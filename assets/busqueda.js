@@ -13,7 +13,8 @@
   function esc(s) { return s.replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
   function css() {
-    var st = d.createElement('style');
+    if (d.getElementById('bq-css')) return;
+    var st = d.createElement('style'); st.id = 'bq-css';
     st.textContent = '.bq-btn{font:inherit;background:none;border:1px solid var(--bd);color:var(--fg);border-radius:8px;padding:4px 10px;cursor:pointer}' +
       '.bq-btn.fijo{position:fixed;top:12px;right:12px;z-index:50;background:var(--card)}' +
       '.bq-ov{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.45);display:none;align-items:flex-start;justify-content:center;padding:8vh 12px 0}' +
@@ -24,6 +25,8 @@
       '.bq-t{font-weight:600;font-size:15px}.bq-m{font-size:12px;color:var(--mut);margin-top:2px}.bq-x{font-size:13px;color:var(--mut);margin-top:3px;line-height:1.4}' +
       '.bq-k{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border:1px solid var(--bd);border-radius:99px;padding:1px 7px;margin-right:6px;color:var(--acc)}' +
       '.bq-l mark{background:color-mix(in srgb,var(--acc) 25%,transparent);color:inherit;border-radius:3px}.bq-v{padding:16px;color:var(--mut);font-size:14px}.bq-pie{padding:7px 14px;border-top:1px solid var(--bd);font-size:12px;color:var(--mut)}' +
+      '@keyframes bq-flash{0%,60%{box-shadow:0 0 0 4px color-mix(in srgb,var(--acc) 45%,transparent);background-color:color-mix(in srgb,var(--acc) 14%,transparent)}100%{box-shadow:0 0 0 0 transparent}}' +
+      '.bq-hit{animation:bq-flash 3.5s ease-out;border-radius:6px}@media (prefers-reduced-motion:reduce){.bq-hit{animation:none;box-shadow:0 0 0 3px var(--acc)}}' +
       '@media print{.bq-btn,.bq-ov{display:none!important}}';
     d.head.appendChild(st);
   }
@@ -65,14 +68,22 @@
     return out.slice(0, 40).map(function (x) { return x[1]; });
   }
 
+  /* resalta cada palabra buscada sobre el texto original (la comparación ignora tildes, mayúsculas y letras griegas) */
   function marca(txt, toks) {
-    var h = esc(txt);
-    toks.forEach(function (k) {
-      if (k.length < 2) return;
-      var re = new RegExp('(' + k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'i');
-      h = norm(h) === h.toLowerCase() ? h.replace(re, '<mark>$1</mark>') : h;
+    var nt = '', map = [], i, c, k;
+    for (i = 0; i < txt.length; i++) { c = norm(txt.charAt(i)); for (k = 0; k < c.length; k++) { nt += c.charAt(k); map.push(i); } }
+    var on = new Array(txt.length + 1).join('0').split('');
+    toks.forEach(function (t) {
+      if (t.length < 2) return;
+      for (var p = nt.indexOf(t); p >= 0; p = nt.indexOf(t, p + t.length)) for (var j = p; j < p + t.length; j++) on[map[j]] = '1';
     });
-    return h;
+    var out = '', abierta = false;
+    for (i = 0; i < txt.length; i++) {
+      if (on[i] === '1' && !abierta) { out += '<mark>'; abierta = true; }
+      if (on[i] !== '1' && abierta) { out += '</mark>'; abierta = false; }
+      out += esc(txt.charAt(i));
+    }
+    return out + (abierta ? '</mark>' : '');
   }
 
   function pinta() {
@@ -126,11 +137,35 @@
     var b = d.createElement('button'); b.type = 'button'; b.className = 'bq-btn'; b.id = 'btn-buscar';
     b.innerHTML = '🔍 Buscar'; b.title = 'Buscar en todos los temas (tecla «/» o Ctrl+K)';
     b.addEventListener('click', abrir);
+    css();
     var ref = d.getElementById('btn-sol') || d.getElementById('btn-tema');
     if (ref) { ref.parentNode.insertBefore(b, ref); ref.parentNode.insertBefore(d.createTextNode(' '), ref); }
     else { b.classList.add('fijo'); d.body.appendChild(b); css(); }
-    /* un enlace con #id de una solución la abre */
-    function abre() { var h = location.hash.slice(1), el = h && d.getElementById(h); if (el && el.tagName === 'DETAILS') { el.open = true; setTimeout(function () { el.scrollIntoView(); }, 50); } }
+    /* destinos del buscador (herramientas/construir_busqueda.py): id «bq-sN» a los h2/h3 y «bq-cN» a las cajas sin id, por orden */
+    var main = d.querySelector('main');
+    if (main) {
+      [].forEach.call(main.querySelectorAll('h2,h3'), function (x, i) { if (!x.id) x.id = 'bq-s' + i; });
+      [].forEach.call(main.querySelectorAll('.box'), function (x, i) { if (!x.id) x.id = 'bq-c' + i; });
+    }
+    function destaca(t) {
+      [].forEach.call(d.querySelectorAll('.bq-hit'), function (x) { x.classList.remove('bq-hit'); });
+      void t.offsetWidth; t.classList.add('bq-hit');
+      setTimeout(function () { t.classList.remove('bq-hit'); }, 3500);
+    }
+    function abre() {
+      var h = location.hash; if (h.length < 2) return;
+      var t = d.getElementById(decodeURIComponent(h.slice(1))); if (!t) return;
+      for (var p = t.parentElement; p; p = p.parentElement) if (p.tagName === 'DETAILS') p.open = true;
+      if (t.tagName === 'DETAILS') t.open = true;
+      else if (t.tagName === 'ARTICLE' && t.classList.contains('ejer')) { var sl = t.querySelector(':scope > details.sol'); if (sl) sl.open = true; }
+      /* sin animación (el scroll suave se corta cuando fórmulas, figuras y desplegables aún cambian el diseño); se repite mientras el usuario no mueva la página */
+      var movido = false, parar = function () { movido = true; };
+      ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function (ev) { window.addEventListener(ev, parar, { once: true, passive: true }); });
+      var lleva = function (marca) { if (movido) return; t.scrollIntoView({ block: 'start', behavior: 'instant' }); if (marca === true) destaca(t); };
+      /* la primera vez, tras los scripts de la página (estudio.js puede volver a la vista «Todo» si el destino estaba oculto) */
+      setTimeout(function () { lleva(true); }, 0); setTimeout(lleva, 150); setTimeout(lleva, 700);
+      if (d.readyState !== 'complete') window.addEventListener('load', function () { setTimeout(lleva, 100); });
+    }
     abre(); window.addEventListener('hashchange', abre);
   }
   d.readyState !== 'loading' ? iniciar() : d.addEventListener('DOMContentLoaded', iniciar);
