@@ -28,7 +28,7 @@ Interactivos.registrar('polea-masa', function (c) {
     base = H.cinta(T, [[[1.2, YB], [5.8, YB]]], P.mut, w); c.scene.add(base);
     function rect(col, op) { var q = new T.Mesh(new T.PlaneGeometry(1, 1), new T.MeshBasicMaterial({ color: col, transparent: true, opacity: op })); q.position.z = 0.2; q.poner = function (x0, y0, x1, y1) { q.position.x = (x0 + x1) / 2; q.position.y = (y0 + y1) / 2; q.scale.set(Math.max(1e-6, x1 - x0), Math.max(1e-6, y1 - y0), 1); }; c.scene.add(q); return q; }
     barra1 = rect(P.fg, 0.55); barra2a = rect(P.A, 0.7); barra2b = rect(P.acc, 0.7);
-    eP = c.etiqueta('m·g·s', 2.2, YB - 0.38, 'c'); eB = c.etiqueta('K bloque + K rueda', 4.8, YB - 0.38, 'c');
+    eP = c.etiqueta('m·g·s', 2.2, YB - 0.38, 'c'); eB = c.etiqueta('E_c bloque + E_c rueda', 4.8, YB - 0.38, 'c');
     e1 = c.etiqueta('bloque', 0, 0, 'l'); e2 = c.etiqueta('rueda', WX, WY + WR + 0.28, 'c');
   }
   function calc() {

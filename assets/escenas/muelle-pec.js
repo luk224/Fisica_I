@@ -21,7 +21,7 @@ Interactivos.registrar('muelle-pec', function (c) {
   function tubo(pts, r, clave) { var t = H.tubo(T, pts, r, P[clave]); pintados.push([t.material, clave]); c.scene.add(t); return t; }
   function malla(geo, clave, op) { var m = new T.Mesh(geo, new T.MeshStandardMaterial({ color: P[clave], transparent: op != null, opacity: op == null ? 1 : op })); pintados.push([m.material, clave]); c.scene.add(m); return m; }
   var x = 10, k = 200, g, pared, bloque, muelle, fF, fX, marcaEq, tK, tX, tF, tEq, tU, listo = false;
-  var lU = c.lectura('U = ½ k x²'), lFk = c.lectura('F = k x');
+  var lU = c.lectura('E_pe = ½ k x²'), lFk = c.lectura('F = k x');
   g = suelo(-0.5, 12);
   pared = malla(new T.BoxGeometry(0.4, 2.4, 2.4), 'mut', 0.8); pared.position.set(-3.2, 0, 0.9);
   bloque = malla(new T.BoxGeometry(1, 1.4, 1.4), 'acc', 0.85);

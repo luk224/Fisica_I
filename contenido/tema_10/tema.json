@@ -116,7 +116,7 @@
    "w": "350",
    "h": "232",
    "label": "Vista desde arriba del profesor con mancuernas girando con los brazos extendidos y con las mancuernas pegadas al cuerpo",
-   "pie": "Ejemplo 10.10: sin torca externa, $L_z=I\\omega_z$ se conserva. Al reducir $I$ cinco veces, $\\omega$ crece cinco veces y $K=\\tfrac12I\\omega^2$ también (el trabajo lo hacen los brazos).",
+   "pie": "Ejemplo 10.10: sin torca externa, $L_z=I\\omega_z$ se conserva. Al reducir $I$ cinco veces, $\\omega$ crece cinco veces y $E_c=\\tfrac12I\\omega^2$ también (el trabajo lo hacen los brazos).",
    "src": {
     "l": "P",
     "ref": "Diagrama propio del ejemplo 10.10 de U (p. 321)",
@@ -584,7 +584,7 @@
    "k": "thm",
    "h": "Energía de un cuerpo que rueda",
    "html": [
-    "<p>$$K=\\tfrac12Mv_{cm}^2+\\tfrac12I_{cm}\\omega^2\\qquad\\text{(ec. 10.8)},\\qquad U=Mgy_{cm}$$",
+    "<p>$$E_c=\\tfrac12Mv_{cm}^2+\\tfrac12I_{cm}\\omega^2\\qquad\\text{(ec. 10.8)},\\qquad E_p=Mgy_{cm}$$",
     "  Rodando sin resbalar, la fricción estática actúa en un punto en reposo y <b>no trabaja</b>: la energía mecánica se conserva y la fricción solo pasa energía de traslación a rotación. (La fricción de rodamiento real, por la deformación de rueda y suelo, sí disipa, pero en cuerpos ideales se desprecia.) <b>Ejemplo mínimo (ejemplos 10.4 y 10.5).</b> Con $I_{cm}=cMR^2$ y $\\omega=v_{cm}/R$: $Mgh=\\tfrac12(1+c)Mv_{cm}^2$ ⇒ $v_{cm}=\\sqrt{2gh/(1+c)}$, <b>sin $M$ ni $R$</b>. Llega antes la esfera maciza ($c=\\tfrac25$), luego el cilindro ($\\tfrac12$), la esfera hueca ($\\tfrac23$) y el aro ($1$); todos pierden contra un bloque sin fricción ($c=0$). El yoyó (cilindro, hilo fijo) baja con $v=\\sqrt{4gh/3}$. <b>Error típico:</b> olvidar el término $\\tfrac12I\\omega^2$ (darías $\\sqrt{2gh}$), o meter el trabajo de la fricción estática.</p>"
    ],
    "src": {
@@ -703,7 +703,7 @@
    "h": "Diccionario traslación ↔ rotación",
    "html": [
     "<p>Casi todo el tema es el tema 4-8 «con otras letras»: si sabes la versión lineal, tienes la de giro.</p>",
-    "<table>\n<tr><th>Traslación</th><th>Rotación</th></tr>\n<tr><td>$x,\\ v_x,\\ a_x$</td><td>$\\theta,\\ \\omega_z,\\ \\alpha_z$</td></tr>\n<tr><td>masa $m$</td><td>momento de inercia $I$</td></tr>\n<tr><td>fuerza $F$</td><td>torca $\\tau$</td></tr>\n<tr><td>$\\sum F=ma$</td><td>$\\sum\\tau=I\\alpha$</td></tr>\n<tr><td>$K=\\tfrac12mv^2$</td><td>$K=\\tfrac12I\\omega^2$</td></tr>\n<tr><td>$W=Fx$ (F cte)</td><td>$W=\\tau\\,\\Delta\\theta$ ($\\tau$ cte)</td></tr>\n<tr><td>$P=Fv$</td><td>$P=\\tau\\omega$</td></tr>\n<tr><td>cantidad de movimiento $p=mv$ ($\\sum F=dp/dt$)</td><td>momento angular $L=I\\omega$ ($\\sum\\tau=dL/dt$), §10.5</td></tr>\n</table>"
+    "<table>\n<tr><th>Traslación</th><th>Rotación</th></tr>\n<tr><td>$x,\\ v_x,\\ a_x$</td><td>$\\theta,\\ \\omega_z,\\ \\alpha_z$</td></tr>\n<tr><td>masa $m$</td><td>momento de inercia $I$</td></tr>\n<tr><td>fuerza $F$</td><td>torca $\\tau$</td></tr>\n<tr><td>$\\sum F=ma$</td><td>$\\sum\\tau=I\\alpha$</td></tr>\n<tr><td>$E_c=\\tfrac12mv^2$</td><td>$E_c=\\tfrac12I\\omega^2$</td></tr>\n<tr><td>$W=Fx$ (F cte)</td><td>$W=\\tau\\,\\Delta\\theta$ ($\\tau$ cte)</td></tr>\n<tr><td>$P=Fv$</td><td>$P=\\tau\\omega$</td></tr>\n<tr><td>cantidad de movimiento $p=mv$ ($\\sum F=dp/dt$)</td><td>momento angular $L=I\\omega$ ($\\sum\\tau=dL/dt$), §10.5</td></tr>\n</table>"
    ],
    "src": {
     "l": "P",
@@ -832,7 +832,7 @@
    "html": [
     "<p>Sin torca externa, un cuerpo que gira sigue girando igual. Pero $L=I\\omega$ puede mantenerse aunque cambie $I$, y entonces $\\omega$ cambia al revés: la patinadora que recoge los brazos, el saltador que se encoge para dar más vueltas, el gato que gira en el aire.</p>",
     "  $$\\sum\\vec\\tau_{ext}=0\\ \\Rightarrow\\ \\vec L=\\text{cte}\\ (10.31)\\qquad I_1\\omega_{1z}=I_2\\omega_{2z}\\ (10.30)$$",
-    "  <p>Las torcas internas (músculos, pies sobre una plataforma, un embrague) solo <i>reparten</i> $L$ entre las partes. La energía cinética, en general, <b>no</b> se conserva: $K=L^2/2I$ cambia si cambia $I$. Elige el eje donde actúan las fuerzas desconocidas (pivote, bisagras): su torca es cero. <b>Ejemplo mínimo (ejemplo 10.10).</b> Un profesor en una mesa giratoria con mancuernas de 5,0 kg a 1,0 m gira a 0,50 rev/s; $I_1=3{,}0+2(5{,}0)(1{,}0)^2=13$ kg·m². Al llevarlas a 0,20 m, $I_2=2{,}2+2(5{,}0)(0{,}20)^2=2{,}6$ kg·m² y $\\omega_2=\\tfrac{13}{2{,}6}(0{,}50)=2{,}5$ rev/s; $K$ sube de 64 J a 320 J (trabajo de sus brazos). El mismo método sirve para un «choque» rotacional (ejemplo 10.11, discos que se acoplan) o una bala que se incrusta en una puerta (ejemplo 10.12): ver <a href=\"#e9\">E9</a> y <a href=\"#x6\">X6</a>. <b>Error típico:</b> conservar $K$, o conservar $\\vec p$ cuando hay un pivote (su fuerza cambia $\\vec p$, pero no da torca respecto a él); y olvidar el $mr^2$ de la masa que se añade o los signos de giros opuestos.</p>"
+    "  <p>Las torcas internas (músculos, pies sobre una plataforma, un embrague) solo <i>reparten</i> $L$ entre las partes. La energía cinética, en general, <b>no</b> se conserva: $E_c=L^2/2I$ cambia si cambia $I$. Elige el eje donde actúan las fuerzas desconocidas (pivote, bisagras): su torca es cero. <b>Ejemplo mínimo (ejemplo 10.10).</b> Un profesor en una mesa giratoria con mancuernas de 5,0 kg a 1,0 m gira a 0,50 rev/s; $I_1=3{,}0+2(5{,}0)(1{,}0)^2=13$ kg·m². Al llevarlas a 0,20 m, $I_2=2{,}2+2(5{,}0)(0{,}20)^2=2{,}6$ kg·m² y $\\omega_2=\\tfrac{13}{2{,}6}(0{,}50)=2{,}5$ rev/s; $E_c$ sube de 64 J a 320 J (trabajo de sus brazos). El mismo método sirve para un «choque» rotacional (ejemplo 10.11, discos que se acoplan) o una bala que se incrusta en una puerta (ejemplo 10.12): ver <a href=\"#e9\">E9</a> y <a href=\"#x6\">X6</a>. <b>Error típico:</b> conservar $E_c$, o conservar $\\vec p$ cuando hay un pivote (su fuerza cambia $\\vec p$, pero no da torca respecto a él); y olvidar el $mr^2$ de la masa que se añade o los signos de giros opuestos.</p>"
    ],
    "src": {
     "l": "U",
@@ -853,12 +853,12 @@
    "titulo": "✍️ Comprueba que lo has entendido (2 min)",
    "items": [
     {
-     "q": "Una patinadora pasa de $I=4{,}0$ a $1{,}6$ kg·m² recogiendo los brazos; giraba a 2,0 rev/s. ¿A cuánto gira? ¿Cuánto cambia $K$?",
-     "a": "$\\omega_2=\\tfrac{4{,}0}{1{,}6}(2{,}0)=5{,}0$ rev/s; $K=L^2/2I$ se multiplica por $4{,}0/1{,}6=2{,}5$ (lo ponen sus músculos)."
+     "q": "Una patinadora pasa de $I=4{,}0$ a $1{,}6$ kg·m² recogiendo los brazos; giraba a 2,0 rev/s. ¿A cuánto gira? ¿Cuánto cambia $E_c$?",
+     "a": "$\\omega_2=\\tfrac{4{,}0}{1{,}6}(2{,}0)=5{,}0$ rev/s; $E_c=L^2/2I$ se multiplica por $4{,}0/1{,}6=2{,}5$ (lo ponen sus músculos)."
     },
     {
      "q": "Un disco ($I=0{,}30$ kg·m²) gira a 10 rad/s y le cae encima, centrado, un anillo en reposo ($I=0{,}20$ kg·m²) que se queda pegado. ¿$\\omega$ final y energía perdida?",
-     "a": "$\\omega=\\dfrac{0{,}30(10)}{0{,}50}=6{,}0$ rad/s; $K$ pasa de 15 J a 9,0 J: se pierden 6,0 J (como un choque inelástico)."
+     "a": "$\\omega=\\dfrac{0{,}30(10)}{0{,}50}=6{,}0$ rad/s; $E_c$ pasa de 15 J a 9,0 J: se pierden 6,0 J (como un choque inelástico)."
     },
     {
      "q": "Un niño de 30 kg corre a 2,0 m/s tangente al borde de un tiovivo en reposo ($R=2{,}0$ m, $I=120$ kg·m²) y salta encima. ¿$\\omega$ final?",
@@ -1046,7 +1046,7 @@
     "<p>Guion propio (no es un enunciado de examen real). Define, da la ecuación, un ejemplo con números y cierra con el error típico:</p>",
     "  <ul>",
     "    <li><b>Torca y segunda ley de la rotación:</b> (1) torca $\\tau=Fl=rF\\sin\\phi$, $\\vec\\tau=\\vec r\\times\\vec F$; (2) deducción con una partícula ($F_{tan}r=mr^2\\alpha$) y suma con torcas internas que se anulan: $\\sum\\tau_z=I\\alpha_z$; (3) ejemplo: cilindro con cable (ejemplo 10.2, $\\alpha=6{,}0$ rad/s²); (4) error: $a=F/M$ en un cuerpo con eje fijo.</li>",
-    "    <li><b>Traslación y rotación combinadas (rodadura):</b> (1) $K=\\tfrac12Mv_{cm}^2+\\tfrac12I_{cm}\\omega^2$; (2) rodar sin resbalar, $v_{cm}=R\\omega$, punto de contacto en reposo; (3) $\\sum\\vec F=M\\vec a_{cm}$ y $\\sum\\tau_{cm}=I_{cm}\\alpha$; (4) ejemplo: carrera por una rampa, $v=\\sqrt{2gh/(1+c)}$; (5) la fricción estática no trabaja pero es imprescindible para rodar.</li>",
+    "    <li><b>Traslación y rotación combinadas (rodadura):</b> (1) $E_c=\\tfrac12Mv_{cm}^2+\\tfrac12I_{cm}\\omega^2$; (2) rodar sin resbalar, $v_{cm}=R\\omega$, punto de contacto en reposo; (3) $\\sum\\vec F=M\\vec a_{cm}$ y $\\sum\\tau_{cm}=I_{cm}\\alpha$; (4) ejemplo: carrera por una rampa, $v=\\sqrt{2gh/(1+c)}$; (5) la fricción estática no trabaja pero es imprescindible para rodar.</li>",
     "  </ul>"
    ],
    "src": {
@@ -1081,7 +1081,7 @@
     "    <li>Usar $v_{cm}=R\\omega$ cuando el cuerpo resbala, o fricción cinética ($\\mu_kn$) cuando rueda sin resbalar: la estática vale lo que haga falta, con máximo $\\mu_sn$.</li>",
     "    <li>Dibujar mal el sentido de la fricción: lo decide la $\\alpha$ necesaria, no «el sentido del movimiento».</li>",
     "    <li>Confundir $R$ (donde está la masa, en $I$) con $b$ (donde está la cuerda, en la torca y la ligadura) en yoyós y carretes.</li>",
-    "    <li>Conservar $K$ o $\\vec p$ en vez de $L$ en choques y saltos con un eje o pivote fijo; no tomar momentos respecto al pivote.</li>",
+    "    <li>Conservar $E_c$ o $\\vec p$ en vez de $L$ en choques y saltos con un eje o pivote fijo; no tomar momentos respecto al pivote.</li>",
     "    <li>Olvidar la masa que se añade al $I$ final (bala, corredor, mancuernas) o los signos relativos de $L$.</li>",
     "    <li>Usar revoluciones, grados o rpm en fórmulas que piden radianes y rad/s.</li>",
     "    <li>Confundir $\\Omega$ (precesión) con $\\omega$ (giro) y aplicar (10.33) con precesión rápida.</li>",

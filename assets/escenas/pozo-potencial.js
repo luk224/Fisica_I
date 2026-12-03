@@ -1,17 +1,17 @@
-/* Pozo de potencial (tema 7): U(x), energía total E, K = E − U, puntos de retorno, equilibrios y F = −dU/dx. params: {"dim":2}.
+/* Pozo de potencial (tema 7): E_p(x), energía total E, E_c = E − E_p, puntos de retorno, equilibrios y F = −dE_p/dx. params: {"dim":2}.
    Curvas: resorte U = ½kx² (k = 10 N/m), pozo doble U = U₀[(x/a)⁴ − 2(x/a)²] (U₀ = 10 J, a = 1,2 m) y Lennard-Jones simplificado
    U = U₀[(r₀/x)¹² − 2(r₀/x)⁶] (U₀ = 10 J, r₀ = 1 m). Unidades: x en m, U en J, F en N. */
 Interactivos.registrar('pozo-potencial', function (c) {
   var T = c.THREE, H = c.H, P = c.colores();
   var YL = -12, YH = 24;
   var curvas = [
-    { n: 'Resorte  U = ½kx²  (k = 10 N/m)', x0: -2.3, x1: 2.3, fd: 0.75, Ed: 10, U: function (x) { return 5 * x * x; }, dU: function (x) { return 10 * x; } },
-    { n: 'Pozo doble  U = U₀[(x/a)⁴ − 2(x/a)²]', x0: -2.2, x1: 2.2, fd: 0.75, Ed: -5, U: function (x) { var u = x / 1.2; return 10 * (u * u * u * u - 2 * u * u); }, dU: function (x) { var u = x / 1.2; return 10 * (4 * u * u * u - 4 * u) / 1.2; } },
-    { n: 'Lennard-Jones simplificado  U = U₀[(r₀/x)¹² − 2(r₀/x)⁶]', x0: 0.8, x1: 4.5, fd: 0.08, Ed: -5, U: function (x) { var u = 1 / x, u6 = Math.pow(u, 6); return 10 * (u6 * u6 - 2 * u6); }, dU: function (x) { var u = 1 / x; return 10 * (-12 * Math.pow(u, 13) + 12 * Math.pow(u, 7)); } }
+    { n: 'Resorte  E_p = ½kx²  (k = 10 N/m)', x0: -2.3, x1: 2.3, fd: 0.75, Ed: 10, U: function (x) { return 5 * x * x; }, dU: function (x) { return 10 * x; } },
+    { n: 'Pozo doble  E_p = E_p0[(x/a)⁴ − 2(x/a)²]', x0: -2.2, x1: 2.2, fd: 0.75, Ed: -5, U: function (x) { var u = x / 1.2; return 10 * (u * u * u * u - 2 * u * u); }, dU: function (x) { var u = x / 1.2; return 10 * (4 * u * u * u - 4 * u) / 1.2; } },
+    { n: 'Lennard-Jones simplificado  E_p = E_p0[(r₀/x)¹² − 2(r₀/x)⁶]', x0: 0.8, x1: 4.5, fd: 0.08, Ed: -5, U: function (x) { var u = 1 / x, u6 = Math.pow(u, 6); return 10 * (u6 * u6 - 2 * u6); }, dU: function (x) { var u = 1 / x; return 10 * (-12 * Math.pow(u, 13) + 12 * Math.pow(u, 7)); } }
   ];
   var ic = 1, cv = curvas[ic], E = cv.Ed, f = cv.fd, kx = 1, w, clave = '', sE = null, sX = null;
   var ejes, curva, lineaE, regiones, caida, segK, flecha, pPart, pRet = [], pEq = [];
-  var lU = c.lectura('U(x) en la posición elegida'), lK = c.lectura('Energía cinética K = E − U'), lF = c.lectura('Fuerza F = −dU/dx'),
+  var lU = c.lectura('E_p(x) en la posición elegida'), lK = c.lectura('Energía cinética E_c = E − E_p'), lF = c.lectura('Fuerza F = −dE_p/dx'),
       lR = c.lectura('Región permitida (puntos de retorno)'), lQ = c.lectura('Puntos de equilibrio');
   var fm = function (t, d) { return (Math.round(t * 100) / 100).toString().replace('-', '−').replace('.', ','); };
   var xr = function () { return cv.x0 + f * (cv.x1 - cv.x0); };
@@ -75,15 +75,15 @@ Interactivos.registrar('pozo-potencial', function (c) {
     var W = (cv.x1 - cv.x0) * kx, L = Math.max(-0.3 * W, Math.min(0.3 * W, F * 0.012 * W));
     flecha.poner([x * kx, U], [x * kx + L, U]); flecha.material.color.set(ok ? P.A : P.W);
     lU(fm(U) + ' J   en x = ' + fm(x) + ' m');
-    lK(ok ? fm(K) + ' J   (E = ' + fm(E) + ' J;  K + U = E)' : 'negativa: E < U, la partícula no puede estar aquí (región prohibida)');
-    lF(fm(F) + ' N' + (Math.abs(F) < 0.005 ? '  (equilibrio)' : F > 0 ? '  (hacia +x: empuja hacia donde U baja)' : '  (hacia −x: empuja hacia donde U baja)'));
+    lK(ok ? fm(K) + ' J   (E = ' + fm(E) + ' J;  E_c + E_p = E)' : 'negativa: E < E_p, la partícula no puede estar aquí (región prohibida)');
+    lF(fm(F) + ' N' + (Math.abs(F) < 0.005 ? '  (equilibrio)' : F > 0 ? '  (hacia +x: empuja hacia donde E_p baja)' : '  (hacia −x: empuja hacia donde E_p baja)'));
     lR(reg.length ? reg.map(function (r) {
       var a = r[0] <= cv.x0 + 1e-9 && ic !== 2 ? 'fuera de la gráfica' : r[0] <= cv.x0 + 1e-9 ? '…' : fm(r[0]), b = r[1] >= cv.x1 - 1e-9 ? (ic === 2 ? '∞ (escapa)' : 'fuera de la gráfica') : fm(r[1]);
       return '[' + a + ' ; ' + b + '] m';
-    }).join('  y  ') : 'ninguna: E es menor que el mínimo de U');
+    }).join('  y  ') : 'ninguna: E es menor que el mínimo de E_p');
     lQ((ests.length ? 'estable (mínimo) en x = ' + ests.map(fm).join(' ; ') + ' m' : 'sin mínimos') + '   |   ' + (inests.length ? 'inestable (máximo) en x = ' + inests.map(fm).join(' ; ') + ' m' : 'sin máximos'));
   }
-  c.selector('Curva U(x)', curvas.map(function (q) { return q.n; }), ic, function (i) {
+  c.selector('Curva E_p(x)', curvas.map(function (q) { return q.n; }), ic, function (i) {
     ic = i; cv = curvas[i]; E = cv.Ed; f = cv.fd;
     if (!sE) return; nuevo();
     sE.value = E; sE.dispatchEvent(new Event('input')); sX.value = f; sX.dispatchEvent(new Event('input')); calc();
@@ -95,9 +95,9 @@ Interactivos.registrar('pozo-potencial', function (c) {
     { titulo: 'Arrastra la partícula a lo largo de x', x: function () { var x = xr(); return [x * kx, cv.U(x)]; }, mover: function (wx) { c.fijar(sX, Math.max(0, Math.min(1, (wx / kx - cv.x0) / (cv.x1 - cv.x0)))); } },
     { titulo: 'Arrastra la línea de energía total E hacia arriba o abajo', x: function () { return [(cv.x1 - 0.12 * (cv.x1 - cv.x0)) * kx, E]; }, mover: function (wx, wy) { c.fijar(sE, wy); } }
   ]);
-  c.leyenda([['var(--acc)', 'U(x)', 'linea'], ['var(--mut)', 'energía total E', 'linea'], ['var(--X)', 'región permitida y K = E − U', 'linea'],
-    ['var(--warn-b)', 'puntos de retorno (K = 0)', 'punto'], ['var(--fg)', 'equilibrio estable (mínimo)', 'punto'], ['var(--E)', 'equilibrio inestable (máximo)', 'punto'],
-    ['var(--A)', 'partícula y fuerza F = −dU/dx', 'punto']]);
+  c.leyenda([['var(--acc)', 'E_p(x)', 'linea'], ['var(--mut)', 'energía total E', 'linea'], ['var(--X)', 'región permitida y E_c = E − E_p', 'linea'],
+    ['var(--warn-b)', 'puntos de retorno (E_c = 0)', 'punto'], ['var(--fg)', 'equilibrio estable (mínimo)', 'punto'], ['var(--E)', 'equilibrio inestable (máximo)', 'punto'],
+    ['var(--A)', 'partícula y fuerza F = −dE_p/dx', 'punto']]);
   c.alCambiarTema(function (p) {
     P = p; c.renderer.setClearColor(p.bg);
     if (!ejes) return; clave = ''; nuevo(); calc();

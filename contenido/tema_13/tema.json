@@ -2,7 +2,7 @@
  "num": 13,
  "kick": "Bloque Mecánica · Tema 13",
  "titulo": "Gravitación",
- "descripcion": "¿Por qué cae una manzana y, sin embargo, la Luna no se nos cae encima? Newton vio que es <b>la misma fuerza</b>: todo cuerpo con masa atrae a todos los demás. En este tema aprenderás la ley de gravitación, por qué $g$ vale lo que vale, la energía potencial gravitacional ($U=-GMm/r$) y con ella la rapidez de escape, cómo se mueven satélites y planetas (órbitas circulares y leyes de Kepler), qué pasa <i>dentro</i> de un planeta, por qué pesas un poco menos en el ecuador y qué es un agujero negro.",
+ "descripcion": "¿Por qué cae una manzana y, sin embargo, la Luna no se nos cae encima? Newton vio que es <b>la misma fuerza</b>: todo cuerpo con masa atrae a todos los demás. En este tema aprenderás la ley de gravitación, por qué $g$ vale lo que vale, la energía potencial gravitacional ($E_{pg}=-GMm/r$) y con ella la rapidez de escape, cómo se mueven satélites y planetas (órbitas circulares y leyes de Kepler), qué pasa <i>dentro</i> de un planeta, por qué pesas un poco menos en el ecuador y qué es un agujero negro.",
  "chips": [
   "Libro oficial: Sears-Zemansky, cap. 13 (pp. 398-423; ejercicios y problemas, pp. 424-431)",
   "Examen real: 1 problema y 5 preguntas de teoría (5 convocatorias), todos conservados",
@@ -70,7 +70,7 @@
    "w": "340",
    "h": "210",
    "label": "Energía potencial gravitacional frente a la distancia al centro: curva menos uno entre r y su recta tangente en la superficie, que corresponde a mgh",
-   "pie": "La energía potencial $U=-Gm_Tm/r$ (curva) y la aproximación $U\\approx mgy$ (recta tangente en $r=R_T$): coinciden cerca de la superficie y se separan al subir mucho.",
+   "pie": "La energía potencial $E_{pg}=-Gm_Tm/r$ (curva) y la aproximación $E_{pg}\\approx mgy$ (recta tangente en $r=R_T$): coinciden cerca de la superficie y se separan al subir mucho.",
    "src": {
     "l": "P",
     "ref": "Diagrama propio de U §13.3 (ec. 13.9 y límite mgy)",
@@ -92,7 +92,7 @@
    "w": "340",
    "h": "215",
    "label": "Barras de energía cinética, potencial y total de un satélite en órbita circular: potencial menos dos veces la cinética y total menos la cinética",
-   "pie": "En una órbita circular: $K=+\\tfrac12\\,Gm_Tm/r$, $U=-Gm_Tm/r$ y $E=K+U=-\\tfrac12\\,Gm_Tm/r$. La energía total es negativa: el satélite está ligado.",
+   "pie": "En una órbita circular: $E_c=+\\tfrac12\\,Gm_Tm/r$, $E_{pg}=-Gm_Tm/r$ y $E=E_c+E_{pg}=-\\tfrac12\\,Gm_Tm/r$. La energía total es negativa: el satélite está ligado.",
    "src": {
     "l": "P",
     "ref": "Diagrama propio de U §13.4 (ec. 13.13)",
@@ -213,7 +213,7 @@
    "w": "340",
    "h": "210",
    "label": "Energía potencial gravitacional con dos niveles de energía mecánica: uno negativo, que corta la curva y deja la partícula ligada, y uno positivo, que nunca la corta",
-   "pie": "Con $E<0$ el proyectil solo puede estar donde $U\\le E$ (zona verde, $K=E-U\\ge0$): sube hasta $r_{\\text{máx}}$ y vuelve. Con $E\\ge0$ nunca se detiene y escapa.",
+   "pie": "Con $E<0$ el proyectil solo puede estar donde $E_{pg}\\le E$ (zona verde, $E_c=E-E_{pg}\\ge0$): sube hasta $r_{\\text{máx}}$ y vuelve. Con $E\\ge0$ nunca se detiene y escapa.",
    "src": {
     "l": "P",
     "ref": "Diagrama propio del examen Feb 2022 P-3 (opción 3.2) y de U Ej. 13.5",
@@ -323,7 +323,7 @@
    "w": "340",
    "h": "240",
    "label": "Barras de energía cinética, potencial y total del cohete en las órbitas de radio siete coma dos y ocho coma ocho millones de metros",
-   "pie": "Energías de la nave en las dos órbitas ($m=5{,}00\\times10^3$ kg, unidades de $10^{11}$ J). Al subir, $K$ baja, $U$ sube el doble que lo que baja $K$ y $E$ sube $+0{,}251\\times10^{11}$ J: eso es el trabajo de los motores.",
+   "pie": "Energías de la nave en las dos órbitas ($m=5{,}00\\times10^3$ kg, unidades de $10^{11}$ J). Al subir, $E_c$ baja, $E_{pg}$ sube el doble que lo que baja $E_c$ y $E$ sube $+0{,}251\\times10^{11}$ J: eso es el trabajo de los motores.",
    "src": {
     "l": "P",
     "ref": "Diagrama propio del problema 13.68 de U",
@@ -580,11 +580,11 @@
   {
    "t": "caja",
    "k": "thm",
-   "h": "Energía potencial gravitacional: $U=-GMm/r$",
+   "h": "Energía potencial gravitacional: $E_{pg}=-GMm/r$",
    "html": [
-    "<p>$U=mgy$ supone $g$ constante; lejos del suelo $g$ disminuye y la fórmula falla. Cuando el cuerpo pasa de $r_1$ a $r_2$ (medidas desde el centro), la gravedad ($F_r=-Gm_Tm/r^2$, ec. 13.7) hace un trabajo</p>",
+    "<p>$E_{pg}=mgy$ supone $g$ constante; lejos del suelo $g$ disminuye y la fórmula falla. Cuando el cuerpo pasa de $r_1$ a $r_2$ (medidas desde el centro), la gravedad ($F_r=-Gm_Tm/r^2$, ec. 13.7) hace un trabajo</p>",
     "  $$W_{grav}=\\int_{r_1}^{r_2}F_r\\,dr=Gm_Tm\\left(\\frac1{r_2}-\\frac1{r_1}\\right)\\ (13.8)\\qquad\\Longrightarrow\\qquad\\boxed{\\,U=-\\frac{Gm_Tm}{r}\\,}\\ (13.9)$$",
-    "  <p>Ese trabajo <b>solo depende de $r_1$ y de $r_2$, no del camino</b>: la gravedad es <b>conservativa</b>, y se define $U$ con $W_{grav}=U_1-U_2$ y $U=0$ en el infinito. $U$ es <b>siempre negativa</b> y <b>aumenta</b> (se hace menos negativa) al alejarse: la Tierra es un <b>pozo</b> y subir cuesta energía. Es la energía del <i>sistema</i> Tierra-cuerpo; solo importan las diferencias de $U$. <b>Ejemplo mínimo:</b> un satélite de 1000 kg que sube de $R_T$ a $2R_T$ gana $\\Delta U=\\dfrac{Gm_Tm}{R_T}-\\dfrac{Gm_Tm}{2R_T}=\\dfrac{Gm_Tm}{2R_T}=3{,}13\\times10^{10}$ J. <b>Error típico:</b> mezclar dependencias, porque $F\\propto1/r^2$ pero $U\\propto1/r$ (a doble distancia la fuerza se divide entre 4 y $U$ solo entre 2); u olvidar el signo menos.</p>"
+    "  <p>Ese trabajo <b>solo depende de $r_1$ y de $r_2$, no del camino</b>: la gravedad es <b>conservativa</b>, y se define $E_{pg}$ con $W_{grav}=E_{pg,1}-E_{pg,2}$ y $E_{pg}=0$ en el infinito. $E_{pg}$ es <b>siempre negativa</b> y <b>aumenta</b> (se hace menos negativa) al alejarse: la Tierra es un <b>pozo</b> y subir cuesta energía. Es la energía del <i>sistema</i> Tierra-cuerpo; solo importan las diferencias de $E_{pg}$. <b>Ejemplo mínimo:</b> un satélite de 1000 kg que sube de $R_T$ a $2R_T$ gana $\\Delta E_{pg}=\\dfrac{Gm_Tm}{R_T}-\\dfrac{Gm_Tm}{2R_T}=\\dfrac{Gm_Tm}{2R_T}=3{,}13\\times10^{10}$ J. <b>Error típico:</b> mezclar dependencias, porque $F\\propto1/r^2$ pero $E_{pg}\\propto1/r$ (a doble distancia la fuerza se divide entre 4 y $E_{pg}$ solo entre 2); u olvidar el signo menos.</p>"
    ],
    "src": {
     "l": "U",
@@ -595,8 +595,8 @@
   {
    "t": "libro",
    "img": "../assets/img/fig_u_13_11_energia.png",
-   "alt": "Gráfica de la energía potencial gravitacional U de un astronauta frente a su distancia r al centro de la Tierra: siempre negativa y menos negativa al aumentar r",
-   "pie": "$U(r)=-Gm_Tm/r$: siempre negativa, y menos negativa al aumentar $r$ (vale $-Gm_Tm/R_T$ en la superficie y tiende a 0 en el infinito).",
+   "alt": "Gráfica de la energía potencial gravitacional E<sub>pg</sub> de un astronauta frente a su distancia r al centro de la Tierra: siempre negativa y menos negativa al aumentar r",
+   "pie": "$E_{pg}(r)=-Gm_Tm/r$: siempre negativa, y menos negativa al aumentar $r$ (vale $-Gm_Tm/R_T$ en la superficie y tiende a 0 en el infinito).",
    "src": {
     "l": "U",
     "ref": "U fig. 13.11, p. 405",
@@ -606,10 +606,10 @@
   {
    "t": "caja",
    "k": "thm",
-   "h": "Relación con $U=mgy$",
+   "h": "Relación con $E_{pg}=mgy$",
    "html": [
     "<p>Cerca del suelo, $r_1\\approx r_2\\approx R_T$ y (13.8) da $W_{grav}\\approx\\dfrac{Gm_Tm}{R_T^2}(r_1-r_2)=mg(r_1-r_2)$: <b>$mgy$ es el caso particular de $-GMm/r$ para alturas pequeñas</b>, con el cero en el suelo. La cuenta exacta para subir una altura $h$ es</p>",
-    "  $$\\Delta U=\\frac{Gm_Tm\\,h}{R_T(R_T+h)}=mgh\\,\\frac{R_T}{R_T+h}$$",
+    "  $$\\Delta E_{pg}=\\frac{Gm_Tm\\,h}{R_T(R_T+h)}=mgh\\,\\frac{R_T}{R_T+h}$$",
     "  <p><b>Ejemplo mínimo:</b> el error de $mgh$ es la fracción $h/(R_T+h)$: un 0,16 % a 10 km de altura, pero un 50 % a $h=R_T$ (en el ejemplo anterior, $mgR_T=6{,}24\\times10^{10}$ J, el doble de lo correcto). <b>Error típico:</b> decir que $mgh$ «crece con $h$» y $GMm/r$ «decrece con $r$» y que se contradicen: la expresión general lleva un signo menos y también <b>crece</b> al alejarse (cuestión de examen, <a href=\"#x5\">X5</a>).</p>"
    ],
    "src": {
@@ -627,7 +627,7 @@
    "k": "thm",
    "h": "Conservación de la energía y rapidez de escape",
    "html": [
-    "<p>Si solo trabaja la gravedad, $E=K+U=\\tfrac12mv^2-\\dfrac{GMm}{r}$ <b>se conserva</b>: $K_1+U_1=K_2+U_2$. La <b>rapidez de escape</b> es la mínima para llegar al infinito ($U=0$) con $K=0$, es decir, con $E=0$:</p>",
+    "<p>Si solo trabaja la gravedad, $E=E_c+E_{pg}=\\tfrac12mv^2-\\dfrac{GMm}{r}$ <b>se conserva</b>: $E_{c,1}+E_{pg,1}=E_{c,2}+E_{pg,2}$. La <b>rapidez de escape</b> es la mínima para llegar al infinito ($E_{pg}=0$) con $E_c=0$, es decir, con $E=0$:</p>",
     "  $$\\tfrac12mv^2-\\frac{GMm}{R}=0\\ \\Longrightarrow\\ v_{esc}=\\sqrt{\\frac{2GM}{R}}\\qquad(\\text{Tierra: }1{,}12\\times10^4\\ \\text{m/s}=11{,}2\\ \\text{km/s})$$",
     "  <p>No depende de la masa del cuerpo ni de la dirección de lanzamiento. <b>El signo de $E$ decide:</b> $E\\lt0$ ⇒ <b>ligado</b> (sube hasta $r_{máx}=GMm/|E|$ y vuelve); $E\\ge0$ ⇒ <b>escapa</b>. <b>Ejemplo mínimo (ejemplo 13.5).</b> ¿Rapidez mínima para subir desde la superficie hasta $r=2R_T$? $\\tfrac12mv_1^2-\\dfrac{Gm_Tm}{R_T}=0-\\dfrac{Gm_Tm}{2R_T}$ ⇒ $v_1=\\sqrt{Gm_T/R_T}=7910$ m/s; para escapar ($r_2=\\infty$), $v_1=\\sqrt{2Gm_T/R_T}=1{,}12\\times10^4$ m/s. <b>Error típico:</b> olvidar el 2 ($\\sqrt{GM/R}$ es la rapidez de una órbita rasante, no la de escape), o usar $mgh$ para alturas grandes (con $mgh$ siempre habría una altura máxima finita y no existiría el escape).</p>"
    ],
@@ -642,8 +642,8 @@
    "titulo": "✍️ Comprueba que lo has entendido (2 min)",
    "items": [
     {
-     "q": "Un satélite de 1000 kg sube desde la superficie hasta $r=2R_T$. ¿Cuánto aumenta $U$? ¿Qué daría $mgh$?",
-     "a": "$\\Delta U=\\dfrac{Gm_Tm}{2R_T}=3{,}13\\times10^{10}$ J. Con $mgh=1000(9{,}80)(6{,}37\\times10^6)=6{,}24\\times10^{10}$ J, el doble: $mgh$ no vale a esa altura."
+     "q": "Un satélite de 1000 kg sube desde la superficie hasta $r=2R_T$. ¿Cuánto aumenta $E_{pg}$? ¿Qué daría $mgh$?",
+     "a": "$\\Delta E_{pg}=\\dfrac{Gm_Tm}{2R_T}=3{,}13\\times10^{10}$ J. Con $mgh=1000(9{,}80)(6{,}37\\times10^6)=6{,}24\\times10^{10}$ J, el doble: $mgh$ no vale a esa altura."
     },
     {
      "q": "Calcula la rapidez de escape de la Luna ($M=7{,}35\times10^{22}$ kg, $R=1{,}74\times10^6$ m). ¿Depende de la masa del cohete?",
@@ -651,7 +651,7 @@
     },
     {
      "q": "Un proyectil sale de la superficie con energía mecánica total $E=-2\times10^9$ J. ¿Escapa?",
-     "a": "No: con $E\\lt0$ está ligado; sube hasta $r_{máx}=GMm/|E|$ (donde $K=0$) y vuelve a caer."
+     "a": "No: con $E\\lt0$ está ligado; sube hasta $r_{máx}=GMm/|E|$ (donde $E_c=0$) y vuelve a caer."
     }
    ]
   },
@@ -719,8 +719,8 @@
    "k": "thm",
    "h": "Energía en órbita circular y trabajo para cambiar de órbita",
    "html": [
-    "$$K=\\tfrac12mv^2=\\frac{Gm_Tm}{2r},\\qquad U=-\\frac{Gm_Tm}{r},\\qquad\\boxed{E=K+U=-\\frac{Gm_Tm}{2r}}\\qquad(13.13)$$",
-    "  <p>$E$ es negativa (sistema ligado) y se cumple $U=-2K$, $E=-K$. El trabajo que hacen los motores (o cualquier otra fuerza) es $W_{otras}=E_2-E_1$. <b>Ejemplo mínimo (ejemplo 13.6b-c).</b> Poner 1000 kg en la órbita de 300 km partiendo del reposo en el suelo (sin contar la rotación terrestre): $E_1=-Gm_Tm/R_T=-6{,}25\\times10^{10}$ J y $E_2=-Gm_Tm/2r=-2{,}98\\times10^{10}$ J ⇒ $W=3{,}27\\times10^{10}$ J; para que luego escape ($E=0$) faltan otros $2{,}98\\times10^{10}$ J. <b>Error típico:</b> creer que subir de órbita aumenta la rapidez: al subir $K$ baja, $U$ sube el doble de lo que baja $K$, y $E$ aumenta (<a href=\"#e9\">E9</a>).</p>"
+    "$$E_c=\\tfrac12mv^2=\\frac{Gm_Tm}{2r},\\qquad E_{pg}=-\\frac{Gm_Tm}{r},\\qquad\\boxed{E=E_c+E_{pg}=-\\frac{Gm_Tm}{2r}}\\qquad(13.13)$$",
+    "  <p>$E$ es negativa (sistema ligado) y se cumple $E_{pg}=-2K$, $E=-E_c$. El trabajo que hacen los motores (o cualquier otra fuerza) es $W_{otras}=E_2-E_1$. <b>Ejemplo mínimo (ejemplo 13.6b-c).</b> Poner 1000 kg en la órbita de 300 km partiendo del reposo en el suelo (sin contar la rotación terrestre): $E_1=-Gm_Tm/R_T=-6{,}25\\times10^{10}$ J y $E_2=-Gm_Tm/2r=-2{,}98\\times10^{10}$ J ⇒ $W=3{,}27\\times10^{10}$ J; para que luego escape ($E=0$) faltan otros $2{,}98\\times10^{10}$ J. <b>Error típico:</b> creer que subir de órbita aumenta la rapidez: al subir $E_c$ baja, $E_{pg}$ sube el doble de lo que baja $E_c$, y $E$ aumenta (<a href=\"#e9\">E9</a>).</p>"
    ],
    "src": {
     "l": "U",
@@ -758,8 +758,8 @@
      "a": "$v\\propto1/\\sqrt r$ ⇒ se divide entre 2; $T\\propto r^{3/2}$ ⇒ se multiplica por 8."
     },
     {
-     "q": "Un satélite de 500 kg gira en una órbita circular de radio $7{,}00\times10^6$ m. ¿Cuánto valen $K$, $U$ y $E$?",
-     "a": "$E=-\\dfrac{Gm_Tm}{2r}=-1{,}42\\times10^{10}$ J; $K=-E=1{,}42\\times10^{10}$ J; $U=2E=-2{,}84\\times10^{10}$ J."
+     "q": "Un satélite de 500 kg gira en una órbita circular de radio $7{,}00\times10^6$ m. ¿Cuánto valen $E_c$, $E_{pg}$ y $E$?",
+     "a": "$E=-\\dfrac{Gm_Tm}{2r}=-1{,}42\\times10^{10}$ J; $E_c=-E=1{,}42\\times10^{10}$ J; $E_{pg}=2E=-2{,}84\\times10^{10}$ J."
     }
    ]
   },
@@ -831,7 +831,7 @@
    "html": [
     "<p>En un tiempo corto $dt$ el radio vector barre un triángulo de área $dA=\\tfrac12r\\,(r\\,d\\theta)$. La <b>velocidad areolar</b> es</p>",
     "  $$\\frac{dA}{dt}=\\tfrac12r^2\\frac{d\\theta}{dt}=\\tfrac12\\,rv\\sin\\phi=\\frac{|\\vec r\\times m\\vec v|}{2m}=\\frac{L}{2m}\\qquad(13.14\\text{-}13.16)$$",
-    "  <p>($\\phi$: ángulo entre $\\vec r$, del Sol al planeta, y $\\vec v$). La gravedad es una fuerza <b>central</b> (apunta al Sol): su torca respecto al Sol es cero ⇒ <b>$\\vec L$ es constante</b> ⇒ áreas iguales en tiempos iguales, y además la órbita es <b>plana</b>. En los <b>ápsides</b> (perihelio y afelio, donde $\\vec r\\perp\\vec v$): $v_pr_p=v_ar_a$. <b>Ejemplo mínimo (ejemplo 13.7).</b> ¿Dónde va más rápido un planeta? En el perihelio: con $r$ menor necesita más $v$ para barrer la misma área. Por energía, igual: allí $U$ es más negativa y $K=E-U$, mayor. Para el Halley, $v_p/v_a=r_a/r_p=60$. <b>Error típico:</b> creer que la rapidez orbital es constante en una elipse, o usar $v_pr_p=v_ar_a$ en puntos donde $\\vec v$ no es perpendicular a $\\vec r$.</p>"
+    "  <p>($\\phi$: ángulo entre $\\vec r$, del Sol al planeta, y $\\vec v$). La gravedad es una fuerza <b>central</b> (apunta al Sol): su torca respecto al Sol es cero ⇒ <b>$\\vec L$ es constante</b> ⇒ áreas iguales en tiempos iguales, y además la órbita es <b>plana</b>. En los <b>ápsides</b> (perihelio y afelio, donde $\\vec r\\perp\\vec v$): $v_pr_p=v_ar_a$. <b>Ejemplo mínimo (ejemplo 13.7).</b> ¿Dónde va más rápido un planeta? En el perihelio: con $r$ menor necesita más $v$ para barrer la misma área. Por energía, igual: allí $E_{pg}$ es más negativa y $E_c=E-E_{pg}$, mayor. Para el Halley, $v_p/v_a=r_a/r_p=60$. <b>Error típico:</b> creer que la rapidez orbital es constante en una elipse, o usar $v_pr_p=v_ar_a$ en puntos donde $\\vec v$ no es perpendicular a $\\vec r$.</p>"
    ],
    "src": {
     "l": "U",
@@ -871,7 +871,7 @@
     "  <ol class=\"steps\">",
     "    <li><b>Dos conservaciones:</b> momento angular en los ápsides, $v_pr_p=v_ar_a$; energía, $\\tfrac12v_p^2-\\dfrac{Gm_S}{r_p}=\\tfrac12v_a^2-\\dfrac{Gm_S}{r_a}$ (dividida entre $m$).</li>",
     "    <li><b>Resolver:</b> sustituyendo $v_a=v_pr_p/r_a$, $v_p=\\sqrt{\\dfrac{2Gm_S\\,(1/r_p-1/r_a)}{1-(r_p/r_a)^2}}=5{,}46\\times10^4$ m/s y $v_a=909$ m/s.</li>",
-    "    <li><b>Energías:</b> perihelio, $K_p=3{,}28\\times10^{23}$ J y $U_p=-3{,}34\\times10^{23}$ J; afelio, $K_a=9{,}08\\times10^{19}$ J y $U_a=-5{,}55\\times10^{21}$ J. En los dos, $E=-5{,}46\\times10^{21}$ J $=-\\dfrac{Gm_Sm}{2a}$: la 13.13 con $a$ en lugar de $r$.</li>",
+    "    <li><b>Energías:</b> perihelio, $E_{c,p}=3{,}28\\times10^{23}$ J y $E_{pg,p}=-3{,}34\\times10^{23}$ J; afelio, $E_{c,a}=9{,}08\\times10^{19}$ J y $E_{pg,a}=-5{,}55\\times10^{21}$ J. En los dos, $E=-5{,}46\\times10^{21}$ J $=-\\dfrac{Gm_Sm}{2a}$: la 13.13 con $a$ en lugar de $r$.</li>",
     "    <li><b>Forma general:</b> $v_p=\\sqrt{\\dfrac{Gm_S}{a}\\dfrac{1+e}{1-e}}$, $v_a=\\sqrt{\\dfrac{Gm_S}{a}\\dfrac{1-e}{1+e}}$; con $e=0$ las dos dan $\\sqrt{Gm_S/a}$, la del círculo ✓.</li>",
     "  </ol>",
     "  <div class=\"recipe\"><b>Receta:</b> rapideces en una elipse: $L$ constante en los ápsides + energía constante; dos ecuaciones, dos incógnitas. La energía total solo depende de $a$: $E=-GMm/2a$.</div>"
@@ -931,8 +931,8 @@
    "html": [
     "<p>Piensa en un planeta como una cebolla de <b>cascarones</b> esféricos. Newton demostró que un cascarón (1) atrae a lo que está <b>fuera</b> como si su masa estuviera en el centro y (2) <b>no atrae nada</b> a lo que está <b>dentro</b>: el trozo cercano tiene poca masa pero está cerca y el lejano tiene más masa pero está más lejos, y se compensan exactamente.</p>",
     "  <ul>",
-    "    <li><b>Cascarón de masa $M$ y radio $R$, punto exterior ($r\\gt R$):</b> $F=\\dfrac{GMm}{r^2}$ y $U=-\\dfrac{GMm}{r}$ (13.24).</li>",
-    "    <li><b>Punto interior ($r\\lt R$):</b> $U=-\\dfrac{GMm}{R}$ es <b>constante</b> ⇒ $F=0$ (13.25-13.26).</li>",
+    "    <li><b>Cascarón de masa $M$ y radio $R$, punto exterior ($r\\gt R$):</b> $F=\\dfrac{GMm}{r^2}$ y $E_{pg}=-\\dfrac{GMm}{r}$ (13.24).</li>",
+    "    <li><b>Punto interior ($r\\lt R$):</b> $E_{pg}=-\\dfrac{GMm}{R}$ es <b>constante</b> ⇒ $F=0$ (13.25-13.26).</li>",
     "    <li><b>Esfera sólida:</b> fuera, como una partícula; dentro, <b>solo atrae la masa $M(r)$ que hay a menos de $r$ del centro</b>: $F=GM(r)m/r^2$.</li>",
     "  </ul>",
     "  <p><b>Ejemplo mínimo (ejemplo 13.10).</b> Túnel por el centro de una Tierra uniforme: $M(r)=m_T(r/R_T)^3$ ⇒ $F_g=\\dfrac{Gm_Tm}{R_T^3}\\,r$. Crece <b>linealmente</b> con $r$ (como un resorte): nula en el centro y $Gm_Tm/R_T^2$ en la superficie. Si la densidad no es uniforme, $M(r)=\\int_0^r\\rho\\,4\\pi r'^2\\,dr'$ (<a href=\"#e13\">E13</a>). <b>Error típico:</b> usar $1/r^2$ con la masa total para un punto interior.</p>"
@@ -965,7 +965,7 @@
     },
     {
      "q": "Una masa está dentro de un cascarón esférico hueco, fuera del centro. ¿Qué fuerza le hace el cascarón?",
-     "a": "Ninguna: $U$ es constante dentro del cascarón ⇒ $F=0$ en cualquier punto interior, no solo en el centro."
+     "a": "Ninguna: $E_{pg}$ es constante dentro del cascarón ⇒ $F=0$ en cualquier punto interior, no solo en el centro."
     },
     {
      "q": "En una Tierra uniforme, ¿a qué dos distancias del centro vale $g$ la cuarta parte de $g_0$?",
@@ -1235,7 +1235,7 @@
    "html": [
     "<p>Guion propio (no es un enunciado de examen real). Define, da la ecuación, un ejemplo con números y cierra con el error típico:</p>",
     "  <ul>",
-    "    <li><b>Movimiento de satélites:</b> cañón de Newton (un satélite es un proyectil que no llega al suelo) → gravedad = fuerza centrípeta ⇒ $v=\\sqrt{GM/r}$, $T=2\\pi r^{3/2}/\\sqrt{GM}$ (13.10-13.12) → energía $E=-GMm/2r$, $U=-2K$ (13.13) → ejemplo: a 300 km, 7730 m/s y 90,4 min; trabajo para ponerlo en órbita $3{,}27\\times10^{10}$ J por tonelada → ingravidez aparente (caída libre, no ausencia de gravedad) → $v_{esc}=\\sqrt2\\,v_{circ}$.</li>",
+    "    <li><b>Movimiento de satélites:</b> cañón de Newton (un satélite es un proyectil que no llega al suelo) → gravedad = fuerza centrípeta ⇒ $v=\\sqrt{GM/r}$, $T=2\\pi r^{3/2}/\\sqrt{GM}$ (13.10-13.12) → energía $E=-GMm/2r$, $E_{pg}=-2K$ (13.13) → ejemplo: a 300 km, 7730 m/s y 90,4 min; trabajo para ponerlo en órbita $3{,}27\\times10^{10}$ J por tonelada → ingravidez aparente (caída libre, no ausencia de gravedad) → $v_{esc}=\\sqrt2\\,v_{circ}$.</li>",
     "    <li><b>Peso aparente y rotación terrestre:</b> peso verdadero $w_0=GMm/R^2$ y peso aparente (lo que marca la báscula) → polo $w=w_0$; ecuador $w=w_0-mv^2/R$ (13.27); intermedio, resta vectorial (13.28) → ejemplo: Tierra, $\\omega^2R=0{,}0339$ m/s² (0,35 %) → la diferencia depende del periodo de giro al cuadrado (Titán frente a Marte, X1) → error: sumar en vez de restar.</li>",
     "  </ul>"
    ],
@@ -1265,8 +1265,8 @@
     "<ul>",
     "    <li>Medir $r$ desde la superficie en lugar de desde el <b>centro</b> ($r=R+h$).</li>",
     "    <li>Confundir $G$ (constante universal) con $g$ (aceleración local).</li>",
-    "    <li>Usar $U=mgh$ cuando la altura no es pequeña frente al radio: para escapar o subir mucho hay que usar $U=-GMm/r$.</li>",
-    "    <li>Olvidar el signo menos de $U$ (y el hecho de que $U$ <i>aumenta</i> al alejarse), o mezclar $1/r^2$ (fuerza) con $1/r$ (energía).</li>",
+    "    <li>Usar $E_{pg}=mgh$ cuando la altura no es pequeña frente al radio: para escapar o subir mucho hay que usar $E_{pg}=-GMm/r$.</li>",
+    "    <li>Olvidar el signo menos de $E_{pg}$ (y el hecho de que $E_{pg}$ <i>aumenta</i> al alejarse), o mezclar $1/r^2$ (fuerza) con $1/r$ (energía).</li>",
     "    <li>En órbita circular: creer que subir de órbita aumenta la rapidez (disminuye) o que la rapidez orbital depende de la masa del satélite.</li>",
     "    <li>En Kepler: meter la excentricidad en la tercera ley (solo cuenta $a$), o usar $r$ en lugar de $a$ en una elipse; olvidar que $v$ es mayor en el perihelio.</li>",
     "    <li>Dentro de un planeta: aplicar $1/r^2$ con la masa total; solo cuenta la masa interior (y en un cascarón, nada).</li>",

@@ -61,7 +61,7 @@ Interactivos.registrar('entropia', function (c) {
       eC.poner('ΔS = ' + fm(S, 2) + ' J/K'); eC.mover(rr * L1 + 0.12, S * ys + 0.3); eC.ancla('l'); eD.poner('1'); eD.mover(L1, -0.3);
       eA.ver(true); eB.ver(true); eC.ver(true); eD.ver(true);
       var lnw = 6.022e23 * Math.log(rr);
-      l1('1 mol de gas ideal pasa de V₁ a V₂ = r V₁ con r = ' + fm(rr, 2) + ' (expansión libre: Q = 0, W = 0, ΔU = 0, T no cambia). Es irreversible: ΔS ≠ Q/T = 0.');
+      l1('1 mol de gas ideal pasa de V₁ a V₂ = r V₁ con r = ' + fm(rr, 2) + ' (expansión libre: Q = 0, W = 0, ΔE_int = 0, T no cambia). Es irreversible: ΔS ≠ Q/T = 0.');
       l2('Camino reversible con los mismos extremos (isoterma):  ΔS = nR ln(V₂/V₁) = 8,314 · ln ' + fm(rr, 2) + ' = ' + fm(S, 2) + ' J/K  (con r = 2: 5,76 J/K, ej. 20.8)');
       l3('Microscópico:  w₂/w₁ = r^N ⇒ ln(w₂/w₁) = N ln r = ' + fm(lnw / 1e23, 2) + '·10²³' + '  (N = 6,022·10²³ moléculas)   ⇒   ΔS = k ln(w₂/w₁) = nR ln r');
       l4('Probabilidad de que todas las moléculas vuelvan a V₁: (1/r)^N = e^(−' + fm(lnw / 1e23, 2) + '·10²³): imposible en la práctica, por eso el proceso no se invierte solo. (Los puntos son solo ' + NP + ' moléculas ilustrativas.)');

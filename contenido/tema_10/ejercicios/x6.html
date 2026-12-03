@@ -7,12 +7,12 @@
       <li>Sólido con eje fijo: $L=I\,\omega$; varilla por un extremo: $I=\tfrac13ML^2$; masa puntual: $I=ma^2$</li>
       <li>Conservación: $L_{antes}=L_{despu\acute es}$ (sin torca externa respecto al pivote)</li>
       <li>Cantidad de movimiento: $p=m\,v$; velocidad de un punto que gira: $v=\omega\,r$</li>
-      <li>Energía cinética: $K=\tfrac12mv^2$ y $K=\tfrac12I\omega^2=\dfrac{L^2}{2I}$; calor = energía cinética perdida: $Q=K_i-K_f$</li>
+      <li>Energía cinética: $E_c=\tfrac12mv^2$ y $E_c=\tfrac12I\omega^2=\dfrac{L^2}{2I}$; calor = energía cinética perdida: $Q=E_{c,i}-E_{c,f}$</li>
     </ul></div>
   <p><b>Supuestos:</b> la varilla cuelga vertical y en reposo; la bala llega horizontal, perpendicular a la varilla.</p>
   <ol class="steps">
     <li><b>Qué se conserva.</b> En el choque el pivote da una fuerza impulsiva desconocida, pero aplicada <b>en A</b>.
-      <span class="por">Su torca respecto a A es cero, y el peso no da torca apreciable en un choque instantáneo. Luego $L_A$ se conserva. La cantidad de movimiento $p$ no (el pivote la cambia) y $K$ tampoco (el choque es inelástico).</span></li>
+      <span class="por">Su torca respecto a A es cero, y el peso no da torca apreciable en un choque instantáneo. Luego $L_A$ se conserva. La cantidad de movimiento $p$ no (el pivote la cambia) y $E_c$ tampoco (el choque es inelástico).</span></li>
     <li><b>(a) Antes del choque</b> solo se mueve la bala, y $l=a$:
       $$L_A^{antes}=m\,v\,a$$
       <b>Justo después</b> (conservación):
@@ -27,8 +27,8 @@
       $$p_{despu\acute es}=M\,\omega\frac L2+m\,\omega\,a=\Big(\tfrac12ML+ma\Big)\omega$$
       <span class="por">En general $p_{antes}\ne p_{despu\acute es}$: el pivote ejerce un impulso horizontal. Solo coinciden si $a=\tfrac23L$ (centro de percusión): ahí el pivote no da impulso.</span></li>
     <li><b>(c) Calor desprendido</b> (choque perfectamente inelástico: la energía cinética perdida):
-      $$K_i=\tfrac12mv^2,\qquad K_f=\tfrac12I_A\omega^2=\frac{L_A^2}{2I_A}=\frac{(mva)^2}{2I_A}$$
-      $$Q=K_i-K_f=\tfrac12mv^2\left(1-\frac{ma^2}{\tfrac13ML^2+ma^2}\right)=\frac{M L^2\,m\,v^2}{2\,(ML^2+3\,m\,a^2)}$$</li>
+      $$E_{c,i}=\tfrac12mv^2,\qquad E_{c,f}=\tfrac12I_A\omega^2=\frac{L_A^2}{2I_A}=\frac{(mva)^2}{2I_A}$$
+      $$Q=E_{c,i}-E_{c,f}=\tfrac12mv^2\left(1-\frac{ma^2}{\tfrac13ML^2+ma^2}\right)=\frac{M L^2\,m\,v^2}{2\,(ML^2+3\,m\,a^2)}$$</li>
     <li><b>Control numérico</b> ($m=10$ g, $v=300$ m/s, $M=2$ kg, $L=1$ m, $a=0{,}75$ m):
       $$L_A=0{,}01(300)(0{,}75)=2{,}25,\qquad I_A=\tfrac13(2)(1)^2+0{,}01(0{,}75)^2=0{,}6723$$
       $$\omega=\frac{2{,}25}{0{,}6723}=3{,}35\ \text{rad/s},\qquad p:\ 3{,}00\to(1+0{,}0075)(3{,}347)=3{,}37\ \text{kg}\cdot\text{m/s}$$
@@ -36,10 +36,10 @@
   </ol>
   {{fig:varilla-vertical-que-cuelga-de-un-pivote-a-y-es-}}
   <p><b>Resultado:</b> (a) $L_A=mva$ (y $\omega=\dfrac{3mva}{ML^2+3ma^2}$); (b) $p_{antes}=mv$, $p_{después}=(\tfrac12ML+ma)\omega$, distintos salvo $a=\tfrac23L$; (c) $Q=\dfrac{ML^2\,mv^2}{2(ML^2+3ma^2)}$.</p>
-  <div class="recipe"><b>Receta:</b> choque contra un cuerpo con pivote: conserva $L$ <b>respecto al pivote</b> (no $\vec p$, no $K$). $L_{antes}=mv\,l$ (brazo = distancia perpendicular del pivote a la trayectoria); $L_{después}=I_{total}\,\omega$ con $I_{total}$ incluyendo la bala.</div>
+  <div class="recipe"><b>Receta:</b> choque contra un cuerpo con pivote: conserva $L$ <b>respecto al pivote</b> (no $\vec p$, no $E_c$). $L_{antes}=mv\,l$ (brazo = distancia perpendicular del pivote a la trayectoria); $L_{después}=I_{total}\,\omega$ con $I_{total}$ incluyendo la bala.</div>
   <div class="box warn"><span class="h">Error típico</span><p>Conservar $\vec p$ (el pivote lo impide); olvidar el término $ma^2$ en $I$; usar $\tfrac1{12}ML^2$ en lugar de $\tfrac13ML^2$.</p></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): a) momento angular (1) · b) cantidad de movimiento antes y después (1) · c) energía desprendida (1). Dentro de cada apartado suele valorarse en este orden:</p>
-    <ul><li><b>Planteamiento (≈30 %):</b> identificar que $L_A$ se conserva (el pivote está en A) y que $\vec p$ no.</li><li><b>Ecuaciones (≈40 %):</b> $L_A=mva$, $I_A=\tfrac13ML^2+ma^2$, $p_{desp}=(\tfrac12ML+ma)\omega$ y $Q=K_i-K_f$.</li><li><b>Resultado y unidades (≈30 %):</b> expresiones simbólicas correctas y su comprobación numérica o con el caso $a=\tfrac23L$.</li></ul>
+    <ul><li><b>Planteamiento (≈30 %):</b> identificar que $L_A$ se conserva (el pivote está en A) y que $\vec p$ no.</li><li><b>Ecuaciones (≈40 %):</b> $L_A=mva$, $I_A=\tfrac13ML^2+ma^2$, $p_{desp}=(\tfrac12ML+ma)\omega$ y $Q=E_{c,i}-E_{c,f}$.</li><li><b>Resultado y unidades (≈30 %):</b> expresiones simbólicas correctas y su comprobación numérica o con el caso $a=\tfrac23L$.</li></ul>
     <p>Un resultado numérico sin planteamiento rara vez puntúa; un planteamiento correcto con un fallo de cuentas sí suele puntuar la mayor parte.</p></div>

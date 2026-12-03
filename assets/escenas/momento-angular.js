@@ -10,7 +10,7 @@ Interactivos.registrar('momento-angular', function (c) {
   var plat, platB, cuerpo, brazos, ma, mb, mca, mcb, grp, marca, ejes;
   var BX = 4.4, BH = 4.3, BY = -2.7, bL, bK, bK1, lL, lK;
   var lI = c.lectura('Momento de inercia I = I_cuerpo + 2 m r²'), lw = c.lectura('Velocidad angular ω = L / I'), lLz = c.lectura('Momento angular L = I ω (constante)'),
-      lKk = c.lectura('Energía cinética K = ½ I ω²'), lW = c.lectura('Trabajo hecho por los brazos = K − K₁');
+      lKk = c.lectura('Energía cinética E_c = ½ I ω²'), lW = c.lectura('Trabajo hecho por los brazos = E_c − E_c1');
   var f2 = function (x) { var q = Math.round(x * 100) / 100; return String(q === 0 ? 0 : q).replace('-', '−').replace('.', ','); };
   var f1 = function (x) { var q = Math.round(x * 10) / 10; return String(q === 0 ? 0 : q).replace('-', '−').replace('.', ','); };
   function Icu(rr) { return 2.0 + 1.0 * rr; }
@@ -35,7 +35,7 @@ Interactivos.registrar('momento-angular', function (c) {
     ma = H.punto(T, 0, 0, 0.2, P.A); mb = H.punto(T, 0, 0, 0.2, P.A); ma.position.z = 0.1; mb.position.z = 0.1; grp.add(ma, mb);
     marca = H.cinta(T, [[[0, 0], [RP * 0.97, 0]]], P.S, w * 1.1, [w * 4, w * 3]); marca.position.z = -0.05; grp.add(marca);
     bL = rect(P.S, 0.7); bK = rect(P.A, 0.7); bK1 = H.cinta(T, [], P.fg, w * 0.9, [w * 5, w * 3]); bK1.position.z = 0.3; c.scene.add(bK1);
-    c.etiqueta('vista desde arriba', CX, 3.05, 'c'); lL = c.etiqueta('L (constante)', BX + 0.55, BY - 0.35, 'c'); lK = c.etiqueta('K', BX + 2.5, BY - 0.35, 'c');
+    c.etiqueta('vista desde arriba', CX, 3.05, 'c'); lL = c.etiqueta('L (constante)', BX + 0.55, BY - 0.35, 'c'); lK = c.etiqueta('E_c', BX + 2.5, BY - 0.35, 'c');
     ejes = H.cinta(T, [[[BX - 0.4, BY], [BX + 3.6, BY]]], P.fg, w); c.scene.add(ejes);
   }
   function calc() {
@@ -58,7 +58,7 @@ Interactivos.registrar('momento-angular', function (c) {
   c.agarres([{ titulo: 'Arrastra una mancuerna hacia el eje o hacia fuera: distancia r', x: function () { var x = r * sx, a = ph * rad; return [CX + x * Math.cos(a), 0.1 + x * Math.sin(a)]; },
     mover: function (wx, wy) { c.fijar(sR, Math.hypot(wx - CX, wy - 0.1) / sx); } }]);
   c.reproductor({ max: 360, valor: 35, paso: 1, vel: function () { return om(r) / rad * 0.35; }, ciclico: true, etiqueta: 'Giro de la mesa', fmt: function (v) { return Math.round(v) + '°'; }, cb: function (v) { ph = v; calc(); } });
-  c.leyenda([['var(--A)', 'mancuernas (masa m)', 'punto'], ['var(--U)', 'barra azul: L = I ω (constante)', 'area'], ['var(--A)', 'barra naranja: K (la línea discontinua marca K₁)', 'area']]);
+  c.leyenda([['var(--A)', 'mancuernas (masa m)', 'punto'], ['var(--U)', 'barra azul: L = I ω (constante)', 'area'], ['var(--A)', 'barra naranja: E_c (la línea discontinua marca E_c1)', 'area']]);
   nuevo(); listo = true;
   c.alCambiarTema(function (p) {
     P = p; c.renderer.setClearColor(p.bg);

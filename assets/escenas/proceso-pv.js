@@ -1,7 +1,7 @@
 /* Procesos de un gas ideal en el diagrama pV (tema 19, §19.5, §19.7-19.8; ec. 19.3, 19.4, 19.13, 19.22, 19.24-19.26 de U). params: {"dim":2,"marcas":false}.
    n = 1 mol; estado 1: p1 = 1 atm, T1 ajustable (V1 = nRT1/p1). Ejes normalizados: x = V/V1, y = p/p1.
    Procesos desde el estado 1: isobárico (V2 = r·V1), isocórico (p2 = q·p1), isotérmico (V2 = r·V1) y adiabático (V2 = r·V1, p·V^γ = cte).
-   W = ∫p dV; ΔU = n·Cv·ΔT (cualquier proceso de gas ideal); Q = ΔU + W.  Monoatómico Cv = 3R/2, γ = 5/3; diatómico Cv = 5R/2, γ = 7/5. */
+   W = ∫p dV; ΔE_int = n·Cv·ΔT (cualquier proceso de gas ideal); Q = ΔE_int + W.  Monoatómico Cv = 3R/2, γ = 5/3; diatómico Cv = 5R/2, γ = 7/5. */
 Interactivos.registrar('proceso-pv', function (c) {
   var T = c.THREE, H = c.H, P = c.colores(), listo = false;
   var R = 8.314, p1 = 101325, n = 1;
@@ -60,9 +60,9 @@ Interactivos.registrar('proceso-pv', function (c) {
     lE1('Estado 1:  p₁ = 1,00 atm   V₁ = ' + fm(V1 * 1000, 1) + ' L   T₁ = ' + fm(T1, 0) + ' K   (n = 1 mol)');
     lE2('Estado 2:  p₂ = ' + fm(p2 / 101325, 2) + ' atm   V₂ = ' + fm(V2 * 1000, 1) + ' L   T₂ = ' + fm(T2, 1) + ' K');
     lW('Trabajo del gas  W = ∫p dV = ' + fm(W, 0) + ' J' + (W > 0.5 ? '  (expansión: lo hace el gas)' : W < -0.5 ? '  (compresión: lo hace el entorno)' : ''));
-    lU('Energía interna  ΔU = nCv ΔT = ' + fm(dU, 0) + ' J' + (proc === 2 ? '  (isoterma de gas ideal: U solo depende de T)' : ''));
-    lQ('Calor  Q = ΔU + W = ' + fm(Q, 0) + ' J' + (Q > 0.5 ? '  (entra calor)' : Q < -0.5 ? '  (sale calor)' : '  (no hay intercambio de calor)'));
-    lC('Primera ley: Q − W = ' + fm(Q - W, 0) + ' J  =  ΔU = ' + fm(dU, 0) + ' J ✓   ·   γ = ' + fm(g, 3) + '   Cv = ' + fm(CV / R, 1) + ' R');
+    lU('Energía interna  ΔE_int = nCv ΔT = ' + fm(dU, 0) + ' J' + (proc === 2 ? '  (isoterma de gas ideal: E_int solo depende de T)' : ''));
+    lQ('Calor  Q = ΔE_int + W = ' + fm(Q, 0) + ' J' + (Q > 0.5 ? '  (entra calor)' : Q < -0.5 ? '  (sale calor)' : '  (no hay intercambio de calor)'));
+    lC('Primera ley: Q − W = ' + fm(Q - W, 0) + ' J  =  ΔE_int = ' + fm(dU, 0) + ' J ✓   ·   γ = ' + fm(g, 3) + '   Cv = ' + fm(CV / R, 1) + ' R');
   }
   function mostrar() { sl.forEach(function (q_) { q_[1].parentNode.style.display = q_[0] ? '' : 'none'; }); sl[0][1].parentNode.style.display = proc === 1 ? 'none' : ''; sl[1][1].parentNode.style.display = proc === 1 ? '' : 'none'; }
   c.selector('Proceso', NOM, 0, function (i) { proc = i; if (listo) { mostrar(); calc(); } });

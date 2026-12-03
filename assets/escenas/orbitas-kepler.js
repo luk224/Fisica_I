@@ -66,7 +66,7 @@ Interactivos.registrar('orbitas-kepler', function (c) {
     barU = H.cinta(T, [], P.acc, w * 3.2); barU.position.z = 0.2; c.scene.add(barU);
     barE = H.cinta(T, [], P.fg, w * 1.6); barE.position.z = 0.3; c.scene.add(barE);
     if (!etTierra) {
-      etTierra = c.etiqueta('Tierra', 0, 0, 'c'); etK = c.etiqueta('K', 0, 0, 'c'); etU = c.etiqueta('U', 0, 0, 'c'); etE = c.etiqueta('E', 0, 0, 'l'); etL = c.etiqueta('0', 0, 0, 'r');
+      etTierra = c.etiqueta('Tierra', 0, 0, 'c'); etK = c.etiqueta('E_c', 0, 0, 'c'); etU = c.etiqueta('E_pg', 0, 0, 'c'); etE = c.etiqueta('E', 0, 0, 'l'); etL = c.etiqueta('0', 0, 0, 'r');
     }
     etLanz = c.etiqueta('lanzamiento', 1 + 0.05 * S, 0.1 * S, 'l');
     var xb = -1.35 * S; etK.mover(xb - 0.16 * S, 0.8 * S); etU.mover(xb + 0.16 * S, 0.8 * S); etE.mover(xb + 0.3 * S, 0.25 * S); etL.mover(xb - 0.36 * S, 0);
@@ -130,7 +130,7 @@ Interactivos.registrar('orbitas-kepler', function (c) {
       lA('rₚ = ' + fm(rpp * R0 / 1e6) + '×10⁶ m   ·   vₚ = ' + fm(k * VC / 1000) + ' km/s   ·   rapidez residual en el infinito: ' + fm(Math.sqrt(Math.max(0, 2 * E)) * VC / 1000) + ' km/s');
     }
     var minutos = t * T0 / 60;
-    lN(fm(minutos, 1) + ' min   ·   r = ' + fm(r * R0 / 1e6) + '×10⁶ m (' + fm(r) + ' r₀)   ·   v = ' + fm(v * VC / 1000) + ' km/s   ·   K/|U| = ' + fm(K / Math.abs(U)) + (crash && s >= 1 - 1e-9 ? '   ·   ¡se estrella!' : ''));
+    lN(fm(minutos, 1) + ' min   ·   r = ' + fm(r * R0 / 1e6) + '×10⁶ m (' + fm(r) + ' r₀)   ·   v = ' + fm(v * VC / 1000) + ' km/s   ·   E_c/|E_pg| = ' + fm(K / Math.abs(U)) + (crash && s >= 1 - 1e-9 ? '   ·   ¡se estrella!' : ''));
   }
   sK = c.slider('Rapidez de lanzamiento v₀ / vc  (tangente a la superficie)', 0.7, 1.5, 0.01, k, function (v) { k = v; if (listo) calc(); }, function (v) { return fm(v) + ' vc  (' + fm(v * VC / 1000) + ' km/s)' + (v * v >= 2 - 1e-9 ? '  ≥ v_esc' : ''); });
   c.selector('Sectores de igual tiempo (2.ª ley)', ['Mostrar', 'Ocultar'], 0, function (i) { verSec = i; sucio = true; if (listo) calc(); });
@@ -146,7 +146,7 @@ Interactivos.registrar('orbitas-kepler', function (c) {
         rep.pause(); rep.poner(tt[lo] / tmax);
       } }]);
   c.leyenda([['var(--acc)', 'Tierra (RT = 6370 km)', 'linea'], ['var(--mut)', 'trayectoria', 'linea'], ['var(--fg)', 'nave', 'punto'], ['var(--A)', 'velocidad (proporcional a v)', 'linea'],
-    ['var(--X)', 'fuerza gravitatoria hacia el centro (proporcional a 1/r²)', 'linea'], ['var(--X)', 'primer sector barrido en el intervalo de tiempo', 'area'], ['var(--A)', 'segundo sector (mismo intervalo, misma área)', 'area'], ['var(--acc)', 'barras de la izquierda: K (arriba, verde), U (abajo, azul) y E (raya fina)', 'area']]);
+    ['var(--X)', 'fuerza gravitatoria hacia el centro (proporcional a 1/r²)', 'linea'], ['var(--X)', 'primer sector barrido en el intervalo de tiempo', 'area'], ['var(--A)', 'segundo sector (mismo intervalo, misma área)', 'area'], ['var(--acc)', 'barras de la izquierda: E_c (arriba, verde), E_pg (abajo, azul) y E (raya fina)', 'area']]);
   c.alCambiarTema(function (p) {
     P = p; c.renderer.setClearColor(p.bg);
     if (!listo) return; clave = ''; sucio = true; calc();

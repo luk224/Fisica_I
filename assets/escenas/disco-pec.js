@@ -22,7 +22,7 @@ Interactivos.registrar('disco-pec', function (c) {
   function tubo(pts, r, clave) { var t = H.tubo(T, pts, r, P[clave]); pintados.push([t.material, clave]); c.scene.add(t); return t; }
   function malla(geo, clave, op) { var m = new T.Mesh(geo, new T.MeshStandardMaterial({ color: P[clave], transparent: op != null, opacity: op == null ? 1 : op })); pintados.push([m.material, clave]); c.scene.add(m); return m; }
   var M = 4, R = 0.5, om = 6, I = 0.5 * M * R * R, ang = 0, g, disco, gs, marcas = [], ejeT, fW, fR, fV, sq, listo = false, tO, tE, tR, tV, tM, tA;
-  var lI = c.lectura('I = ½ M R²'), lK = c.lectura('K = ½ I ω²'), lV = c.lectura('v = ω R');
+  var lI = c.lectura('I = ½ M R²'), lK = c.lectura('E_c = ½ I ω²'), lV = c.lectura('v = ω R');
   g = suelo(-1.8, 10);
   gs = new T.Group(); c.scene.add(gs);
   disco = malla(new T.CylinderGeometry(1, 1, 0.3, 56), 'acc', 0.6); disco.rotation.z = Math.PI / 2; gs.add(disco);

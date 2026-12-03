@@ -2,22 +2,22 @@
 {{fig:x3-planteamiento}}
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Monoatómico: $\Delta U=nC_V\Delta T=\tfrac32\Delta(pV)$; $C_p=\tfrac52R$</li>
-      <li>Trabajo = área bajo la curva en el diagrama $pV$; $Q=\Delta U+W$</li>
-      <li>Ciclo: $\Delta U=0$, $W=\sum Q$; eficiencia $e=\dfrac{W}{Q_H}$ ($Q_H$ = todo el calor que entra)</li>
+      <li>Monoatómico: $\Delta E_{int}=nC_V\Delta T=\tfrac32\Delta(pV)$; $C_p=\tfrac52R$</li>
+      <li>Trabajo = área bajo la curva en el diagrama $pV$; $Q=\Delta E_{int}+W$</li>
+      <li>Ciclo: $\Delta E_{int}=0$, $W=\sum Q$; eficiencia $e=\dfrac{W}{Q_H}$ ($Q_H$ = todo el calor que entra)</li>
     </ul></div>
   <ol class="steps">
     <li><b>Estados:</b> $a$ (0,55 m³; $4\times10^5$ Pa); $b$ (0,82; $4\times10^5$) tras la isóbara; $c$ (0,82; $2\times10^5$) tras la isócora. La recta une $c$ con $a$.
       <span class="por">No hace falta $n$: trabajamos con $pV$; así $T_b/T_a=1{,}49$ y $T_c/T_a=0{,}745$.</span>
       $$(pV)_a=220\,000\ \text{J},\quad(pV)_b=328\,000\ \text{J},\quad(pV)_c=164\,000\ \text{J}$$</li>
     <li><b>(b) Tramo $a\to b$ (isóbara):</b>
-      $$W=p(V_b-V_a)=4\times10^5(0{,}27)=\mathbf{108\,000\ J},\quad\Delta U=\tfrac32(328\,000-220\,000)=\mathbf{162\,000\ J},\quad Q=\mathbf{270\,000\ J}$$</li>
+      $$W=p(V_b-V_a)=4\times10^5(0{,}27)=\mathbf{108\,000\ J},\quad\Delta E_{int}=\tfrac32(328\,000-220\,000)=\mathbf{162\,000\ J},\quad Q=\mathbf{270\,000\ J}$$</li>
     <li><b>Tramo $b\to c$ (isócora):</b>
-      $$W=0,\qquad\Delta U=Q=\tfrac32(164\,000-328\,000)=\mathbf{-246\,000\ J}$$</li>
+      $$W=0,\qquad\Delta E_{int}=Q=\tfrac32(164\,000-328\,000)=\mathbf{-246\,000\ J}$$</li>
     <li><b>Tramo $c\to a$ (recta):</b> trabajo = área del trapecio, negativa porque $V$ disminuye:
-      $$W=\frac{p_c+p_a}{2}(V_a-V_c)=3\times10^5(-0{,}27)=\mathbf{-81\,000\ J},\quad\Delta U=\tfrac32(220\,000-164\,000)=\mathbf{84\,000\ J},\quad Q=\mathbf{+3000\ J}$$</li>
+      $$W=\frac{p_c+p_a}{2}(V_a-V_c)=3\times10^5(-0{,}27)=\mathbf{-81\,000\ J},\quad\Delta E_{int}=\tfrac32(220\,000-164\,000)=\mathbf{84\,000\ J},\quad Q=\mathbf{+3000\ J}$$</li>
     <li><b>Ciclo completo:</b>
-      $$\Delta U=0\ \checkmark,\qquad W=108\,000-81\,000=\mathbf{27\,000\ J},\qquad Q_{neto}=270\,000-246\,000+3000=27\,000\ \text{J}$$
+      $$\Delta E_{int}=0\ \checkmark,\qquad W=108\,000-81\,000=\mathbf{27\,000\ J},\qquad Q_{neto}=270\,000-246\,000+3000=27\,000\ \text{J}$$
       <span class="por">$W$ es el área del triángulo: $\tfrac12(0{,}27)(2\times10^5)=27\,000$ J.</span></li>
     <li><b>(c) Eficiencia.</b> La recta tiene pendiente $-7{,}41\times10^5$ Pa/m³ y en ella el calor cambia de signo: $dQ=\big(\tfrac52p+\tfrac32V\tfrac{dp}{dV}\big)dV$ se anula en $V^*=0{,}681$ m³. De $c$ a $V^*$ entra 28 521 J y de $V^*$ a $a$ sale 25 521 J (neto $+3000$ J):
       $$Q_H=270\,000+28\,521=298\,521\ \text{J},\qquad e=\frac{27\,000}{298\,521}=\mathbf{0{,}090}\ (9{,}0\ \%)$$
@@ -25,10 +25,10 @@
   </ol>
   {{fig:diagrama-pv-del-ciclo-triangular-isobara-de-a-a-}}
 
-  <div class="recipe"><b>Receta:</b> cuando no te dan $n$, trabaja con $pV$: $\Delta U=\tfrac{C_V}{R}\Delta(pV)$; el trabajo es siempre el área bajo la curva en el diagrama $pV$ (rectángulo, trapecio…).</div>
+  <div class="recipe"><b>Receta:</b> cuando no te dan $n$, trabaja con $pV$: $\Delta E_{int}=\tfrac{C_V}{R}\Delta(pV)$; el trabajo es siempre el área bajo la curva en el diagrama $pV$ (rectángulo, trapecio…).</div>
   <div class="box warn"><span class="h">Error típico</span><p>Pensar que hace falta $n$ (o inventarlo); dar el trabajo de la recta con un solo valor de $p$ (es el área bajo la recta, un trapecio); calcular $Q_H$ con el neto de un tramo en el que el calor cambia de signo.</p><span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X3">P</span></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
-    <p>Reparto orientativo (el enunciado solo fija 3 puntos): a) diagrama (0,6) · b) $Q$, $W$ y $\Delta U$ de cada proceso y del ciclo (1,6) · c) eficiencia (0,8). Dentro de cada apartado suele valorarse en este orden:</p>
-    <ul><li><b>Planteamiento (≈30 %):</b> estados a partir de los datos ($V_c=V_b$, $p_b=p_a$) y recta $c\to a$ en el diagrama.</li><li><b>Ecuaciones (≈40 %):</b> $\Delta U=\tfrac32\Delta(pV)$, $W$ como área bajo cada tramo, $Q=\Delta U+W$ y comprobación $\Delta U_{ciclo}=0$.</li><li><b>Resultado y unidades (≈30 %):</b> $W_{ciclo}=27\,000$ J, calores por tramo y $e=W/Q_H$ con el $Q_H$ correcto (calor que entra en el ciclo).</li></ul>
+    <p>Reparto orientativo (el enunciado solo fija 3 puntos): a) diagrama (0,6) · b) $Q$, $W$ y $\Delta E_{int}$ de cada proceso y del ciclo (1,6) · c) eficiencia (0,8). Dentro de cada apartado suele valorarse en este orden:</p>
+    <ul><li><b>Planteamiento (≈30 %):</b> estados a partir de los datos ($V_c=V_b$, $p_b=p_a$) y recta $c\to a$ en el diagrama.</li><li><b>Ecuaciones (≈40 %):</b> $\Delta E_{int}=\tfrac32\Delta(pV)$, $W$ como área bajo cada tramo, $Q=\Delta E_{int}+W$ y comprobación $\Delta E_{int,ciclo}=0$.</li><li><b>Resultado y unidades (≈30 %):</b> $W_{ciclo}=27\,000$ J, calores por tramo y $e=W/Q_H$ con el $Q_H$ correcto (calor que entra en el ciclo).</li></ul>
     <p>Un resultado numérico sin planteamiento rara vez puntúa; un planteamiento correcto con un fallo de cuentas sí suele puntuar la mayor parte.</p></div>

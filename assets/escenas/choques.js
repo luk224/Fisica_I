@@ -10,8 +10,8 @@ Interactivos.registrar('choques', function (c) {
   var YP = -4.8, YK = -7.2, KP = 2.3, KK = 4.7, BW = 0.75;
   var f2 = function (t) { var r = Math.round(t * 100) / 100; return String(r === 0 ? 0 : r).replace('-', '−').replace('.', ','); };
   var lT = c.lectura('Instante t (el choque ocurre en t = 0)'), lV0 = c.lectura('Velocidades antes (vA1 ; vB1)'), lV1 = c.lectura('Velocidades después (vA2 ; vB2)'),
-      lP = c.lectura('Cantidad de movimiento total P: antes → después'), lK = c.lectura('Energía cinética total K: antes → después'),
-      lD = c.lectura('Energía cinética perdida ΔK'), lC = c.lectura('Velocidad del centro de masa (constante)'), lR = c.lectura('Velocidad relativa vB − vA: antes → después'), lE = c.lectura('Tipo de choque');
+      lP = c.lectura('Cantidad de movimiento total P: antes → después'), lK = c.lectura('Energía cinética total E_c: antes → después'),
+      lD = c.lectura('Energía cinética perdida ΔE_c'), lC = c.lectura('Velocidad del centro de masa (constante)'), lR = c.lectura('Velocidad relativa vB − vA: antes → después'), lE = c.lectura('Tipo de choque');
 
   function caja(col, op, z) {
     var m = new T.Mesh(new T.PlaneGeometry(1, 1), new T.MeshBasicMaterial({ color: col, transparent: true, opacity: op, side: T.DoubleSide }));
@@ -30,7 +30,7 @@ Interactivos.registrar('choques', function (c) {
     a1 = H.flecha2D(T, P.acc, w * 1.6); a2 = H.flecha2D(T, P.A, w * 1.6); a1.position.z = 0.3; a2.position.z = 0.3; c.scene.add(a1, a2);
     base1 = H.cinta(T, [[[-8.8, YP], [-0.4, YP]]], P.mut, w); base2 = H.cinta(T, [[[0.4, YK], [8.8, YK]]], P.mut, w); c.scene.add(base1, base2);
     [P.acc, P.A, P.fg, P.acc, P.A, P.fg, P.acc, P.A, P.fg, P.acc, P.A, P.fg].forEach(function (col, i) { barras.push(caja(col, 0.7, 0.2)); });
-    c.etiqueta('Cantidad de movimiento p', -4.6, -2.15); c.etiqueta('Energía cinética K', 4.6, -2.15);
+    c.etiqueta('Cantidad de movimiento p', -4.6, -2.15); c.etiqueta('Energía cinética E_c', 4.6, -2.15);
     [['antes', -6.95], ['después', -2.25], ['antes', 2.25], ['después', 6.95]].forEach(function (q) { c.etiqueta(q[0], q[1], -7.95); });
     etCM = c.etiqueta('CM', 0, -0.6, 'l');
   }
@@ -65,7 +65,7 @@ Interactivos.registrar('choques', function (c) {
     lP(f2(p1 + p2) + ' → ' + f2(q1 + q2) + ' kg·m/s' + (choque ? '  (se conserva)' : '')); lK(f2(K0) + ' → ' + f2(Kf) + ' J');
     var perd = K0 - Kf; lD(f2(perd) + ' J' + (K0 > 1e-9 ? '  (' + f2(100 * perd / K0) + ' % de la inicial)' : ''));
     lC(f2(vcm) + ' m/s'); lR(f2(v2 - v1) + ' → ' + f2(vf2 - vf1) + ' m/s' + (choque ? '  (cociente = −e = ' + f2(-e) + ')' : ''));
-    lE(!choque ? 'No hay choque: el cuerpo A no alcanza al cuerpo B (hace falta vA1 > vB1).' : e >= 0.995 ? 'Choque elástico: se conserva K.' : e <= 0.005 ? 'Totalmente inelástico: quedan unidos, misma velocidad final.' : 'Choque inelástico: se pierde parte de K.');
+    lE(!choque ? 'No hay choque: el cuerpo A no alcanza al cuerpo B (hace falta vA1 > vB1).' : e >= 0.995 ? 'Choque elástico: se conserva E_c.' : e <= 0.005 ? 'Totalmente inelástico: quedan unidos, misma velocidad final.' : 'Choque inelástico: se pierde parte de E_c.');
   }
   sM1 = c.slider('Masa del cuerpo A, mA (kg)  — también arrastrando el borde del bloque', 0.1, 5, 0.1, m1, function (v) { m1 = v; calc(); }, function (v) { return f2(v) + ' kg'; });
   sM2 = c.slider('Masa del cuerpo B, mB (kg)  — también arrastrando el borde del bloque', 0.1, 5, 0.1, m2, function (v) { m2 = v; calc(); }, function (v) { return f2(v) + ' kg'; });

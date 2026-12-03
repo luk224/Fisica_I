@@ -49,7 +49,7 @@ Interactivos.registrar('mas-circulo', function (c) {
     q0.material.color.set(P.mut); ctn = [ejes, tcks, eq, pared, circ, guias, conec, curva, muelle];
     eMas = c.etiqueta('+A', GX - 0.06, 0, 'r'); eMenos = c.etiqueta('−A', GX - 0.06, 0, 'r');
     eT = c.etiqueta('T', GX + GW, -0.13, 'c'); e2T = c.etiqueta('2T', GX + 2 * GW, -0.13, 'c'); et = c.etiqueta('t', GX + 2 * GW + 0.2, 0.12, 'c'); ex = c.etiqueta('x', GX + 0.1, 1.2, 'l');
-    eE = c.etiqueta('E', BX[0], BY - 0.12, 'c'); eK = c.etiqueta('K', BX[1], BY - 0.12, 'c'); eU = c.etiqueta('U', BX[2], BY - 0.12, 'c'); eEq = c.etiqueta('x = 0', XB - 0.35, 0.0, 'r');
+    eE = c.etiqueta('E', BX[0], BY - 0.12, 'c'); eK = c.etiqueta('E_c', BX[1], BY - 0.12, 'c'); eU = c.etiqueta('E_p', BX[2], BY - 0.12, 'c'); eEq = c.etiqueta('x = 0', XB - 0.35, 0.0, 'r');
   }
   function calc() {
     if (!listo) return; par();
@@ -74,7 +74,7 @@ Interactivos.registrar('mas-circulo', function (c) {
     lw('ω = ' + fm(om, 2) + ' rad/s   ·   f = ' + fm(om / (2 * Math.PI), 2) + ' Hz   ·   T = ' + fm(Tp, 3) + ' s   (no dependen de x₀ ni de v₀ₓ)');
     lA('A = ' + sg(A, 3) + ' m   ·   φ = ' + fm(phi, 3) + ' rad (' + fm(phi * 180 / Math.PI, 1) + '°)');
     lt('t = ' + fm(s * Tp, 3) + ' s:   x = ' + sg(xx, 3) + ' m   ·   v = ' + sg(vv, 3) + ' m/s   ·   a = ' + sg(aa, 3) + ' m/s²');
-    le('E = ½kA² = ' + sg(E, 3) + ' J   ·   K = ' + sg(K, 3) + ' J   ·   U = ' + sg(U, 3) + ' J   (K = U cuando |x| = A/√2 = ' + fm(A / Math.SQRT2 * 100, 2) + ' cm, 4 veces por periodo)');
+    le('E = ½kA² = ' + sg(E, 3) + ' J   ·   E_c = ' + sg(K, 3) + ' J   ·   E_p = ' + sg(U, 3) + ' J   (E_c = E_p cuando |x| = A/√2 = ' + fm(A / Math.SQRT2 * 100, 2) + ' cm, 4 veces por periodo)');
   }
   c.slider('Masa m (kg)', 0.1, 5, 0.1, m, function (v) { m = v; calc(); }, function (v) { return fm(v, 1) + ' kg'; });
   c.slider('Constante del resorte k (N/m)', 10, 500, 10, k, function (v) { k = v; calc(); }, function (v) { return fm(v, 0) + ' N/m'; });
@@ -84,7 +84,7 @@ Interactivos.registrar('mas-circulo', function (c) {
     mover: function (wx, wy) { c.fijar(sX0, wy * Av * 100); c.fijar(sV0, -om * wx * Av); } }]);
   c.reproductor({ max: 2, valor: 0, paso: 0.005, vel: 0.25, ciclico: true, etiqueta: 'Tiempo (en periodos)',
     fmt: function (v) { return 't = ' + fm(v * Tp, 2) + ' s = ' + fm(v, 2) + ' T'; }, cb: function (v) { s = v; calc(); } });
-  c.leyenda([['var(--U)', 'fasor de longitud A (gira con ω)', 'linea'], ['var(--acc)', 'x(t) = A cos(ωt+φ)', 'linea'], ['var(--X)', 'barra K', 'area'], ['var(--A)', 'barra U (K+U = E, la barra gris)', 'area'], ['var(--warn-b)', 'Q y su proyección x', 'punto']]);
+  c.leyenda([['var(--U)', 'fasor de longitud A (gira con ω)', 'linea'], ['var(--acc)', 'x(t) = A cos(ωt+φ)', 'linea'], ['var(--X)', 'barra E_c', 'area'], ['var(--A)', 'barra E_p (E_c+E_p = E, la barra gris)', 'area'], ['var(--warn-b)', 'Q y su proyección x', 'punto']]);
   c.alCambiarTema(function (p) {
     P = p; c.renderer.setClearColor(p.bg);
     if (!ejes) return;

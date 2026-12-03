@@ -61,7 +61,7 @@ Interactivos.registrar('choque-2d', function (c) {
     var cosg = (a1x * a2x + a1y * a2y) / (s1 * s2 || 1), gam = Math.acos(Math.max(-1, Math.min(1, cosg))) * 180 / Math.PI;
     lG(s1 > 1e-6 && s2 > 1e-6 ? f1(gam) + '°' + (Math.abs(gam - 90) < 0.05 && e > 0.995 ? '  (¡90°: masas iguales y choque elástico!)' : '') : 'no definido (un disco queda en reposo)');
     lP('(' + f2(m1 * v0) + ' ; 0) → (' + f2(m1 * a1x + m2 * a2x) + ' ; ' + f2(m1 * a1y + m2 * a2y) + ') kg·m/s'); lK(f2(K0) + ' → ' + f2(Kf) + ' J  (pérdida ' + f2(K0 - Kf) + ' J)'); lC(f2(vcx) + ' m/s, siempre en +x');
-    lE(b >= R - 0.011 ? 'Roce casi tangente: casi no hay interacción.' : e >= 0.995 ? 'Choque elástico: se conservan P y K.' : 'Choque inelástico (solo se pierde la componente normal): se conserva P, no K.');
+    lE(b >= R - 0.011 ? 'Roce casi tangente: casi no hay interacción.' : e >= 0.995 ? 'Choque elástico: se conservan P y E_c.' : 'Choque inelástico (solo se pierde la componente normal): se conserva P, no E_c.');
   }
   c.slider('Masa del disco 1 (incidente), m₁ (kg)', 0.1, 5, 0.1, m1, function (v) { m1 = v; calc(); }, function (v) { return f2(v) + ' kg'; });
   c.slider('Masa del disco 2 (en reposo), m₂ (kg)', 0.1, 5, 0.1, m2, function (v) { m2 = v; calc(); }, function (v) { return f2(v) + ' kg'; });

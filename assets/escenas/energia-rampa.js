@@ -6,8 +6,8 @@ Interactivos.registrar('energia-rampa', function (c) {
   var m = 1.5, th = 30, mu = 0.5, U0 = 119, s = 6, g = 9.8, P = c.colores(), w;
   var sS, sTh, ejes, suelo, pared, muelle, blq, barras = [], marco, pA;
   var lS = c.lectura('Recorrido s por la rampa desde A'), lX = c.lectura('Compresión del resorte'), lUe = c.lectura('Energía potencial elástica'),
-      lK = c.lectura('Energía cinética K (rapidez v)'), lUg = c.lectura('Energía potencial gravitatoria = m·g·s·sen θ'),
-      lQ = c.lectura('Energía interna ganada por fricción ΔU int = μk·m·g·cos θ·s'), lT = c.lectura('Suma: elástica + cinética + gravitatoria + interna'), lE = c.lectura('Estado');
+      lK = c.lectura('Energía cinética E_c (rapidez v)'), lUg = c.lectura('Energía potencial gravitatoria = m·g·s·sen θ'),
+      lQ = c.lectura('Energía interna ganada por fricción ΔE_int = μk·m·g·cos θ·s'), lT = c.lectura('Suma: elástica + cinética + gravitatoria + interna'), lE = c.lectura('Estado');
   var fm = function (t) { return (Math.round(t * 100) / 100).toString().replace('-', '−').replace('.', ','); };
   var f1 = function (t) { return (Math.round(t * 10) / 10).toString().replace('-', '−').replace('.', ','); };
 
@@ -56,7 +56,7 @@ Interactivos.registrar('energia-rampa', function (c) {
     lX(se < x0 ? fm(x0 - se) + ' m  (inicial ' + fm(x0) + ' m, k = 2000 N/m)' : '0  (resorte en su longitud natural; el bloque ya no lo toca)');
     lUe(fm(Ue) + ' J'); lK(fm(K) + ' J   (v = ' + fm(Math.sqrt(2 * K / m)) + ' m/s)'); lUg(fm(Ug) + ' J'); lQ(fm(Q) + ' J');
     lT(fm(Ue + K + Ug + Q) + ' J  =  energía elástica inicial ' + fm(U0) + ' J  (la energía total se conserva)');
-    lE(!mueve ? 'La fuerza del resorte no vence a mg·sen θ + fricción: el bloque no se mueve.' : parado ? 'K = 0: se detiene (aquí acaba el modelo).' : se < x0 ? 'El resorte aún empuja al bloque.' : 'Resorte relajado: solo actúan peso y fricción.');
+    lE(!mueve ? 'La fuerza del resorte no vence a mg·sen θ + fricción: el bloque no se mueve.' : parado ? 'E_c = 0: se detiene (aquí acaba el modelo).' : se < x0 ? 'El resorte aún empuja al bloque.' : 'Resorte relajado: solo actúan peso y fricción.');
   }
   c.slider('Masa m (kg)', 0.5, 5, 0.1, m, function (v) { m = v; calc(); }, function (v) { return f1(v) + ' kg'; });
   sTh = c.slider('Ángulo de la rampa θ (°)', 10, 60, 1, th, function (v) { th = v; calc(); }, function (v) { return v + '°'; });
@@ -70,7 +70,7 @@ Interactivos.registrar('energia-rampa', function (c) {
       mover: function (wx, wy) { c.fijar(sTh, Math.atan2(wy, Math.max(wx, 1e-6)) / rad); } }
   ]);
   c.selector('Valor de g', ['9,80 m/s²', '9,81 m/s²'], 0, function (i) { g = i ? 9.81 : 9.8; calc(); });
-  c.leyenda([['var(--acc)', 'energía elástica del resorte', 'area'], ['var(--X)', 'energía cinética K', 'area'], ['var(--A)', 'energía potencial gravitatoria (altura ganada)', 'area'], ['var(--warn-b)', 'energía interna ganada por fricción (−W de la fricción)', 'area'],
+  c.leyenda([['var(--acc)', 'energía elástica del resorte', 'area'], ['var(--X)', 'energía cinética E_c', 'area'], ['var(--A)', 'energía potencial gravitatoria (altura ganada)', 'area'], ['var(--warn-b)', 'energía interna ganada por fricción (−W de la fricción)', 'area'],
     ['var(--mut)', 'barra completa = energía elástica inicial', 'linea']]);
   c.alCambiarTema(function (p) {
     P = p; c.renderer.setClearColor(p.bg);
