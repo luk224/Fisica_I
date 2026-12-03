@@ -72,7 +72,7 @@
    "w": "340",
    "h": "230",
    "label": "Curva de energía potencial con tangentes y flechas de la fuerza en tres puntos",
-   "pie": "F<sub>x</sub> = −dU/dx: donde la curva baja hacia la derecha (pendiente −12,5 J/m en x = 0,6 m) la fuerza apunta a la derecha; en el fondo del pozo (x = 1,2 m) la pendiente es 0 y F = 0; donde sube (+62,5 J/m en x = 1,8 m) apunta a la izquierda. Curva E<sub>p</sub> = 10[(x/1,2)⁴ − 2(x/1,2)²] J (flechas no a escala).",
+   "pie": "F<sub>x</sub> = −dE_p/dx: donde la curva baja hacia la derecha (pendiente −12,5 J/m en x = 0,6 m) la fuerza apunta a la derecha; en el fondo del pozo (x = 1,2 m) la pendiente es 0 y F = 0; donde sube (+62,5 J/m en x = 1,8 m) apunta a la izquierda. Curva E<sub>p</sub> = 10[(x/1,2)⁴ − 2(x/1,2)²] J (flechas no a escala).",
    "src": {
     "l": "P",
     "ref": "Diagrama propio (U §7.4, ec. 7.16 p. 221; Fig. 7.24 p. 225)",
@@ -94,7 +94,7 @@
    "w": "360",
    "h": "138",
    "label": "Tres tipos de equilibrio: estable en un mínimo de E<sub>p</sub>, inestable en un máximo y neutro en un tramo plano",
-   "pie": "Una bolita sobre un perfil que representa E<sub>p</sub>(x): en el fondo del valle (mínimo) la fuerza la devuelve; en la cima (máximo) la aleja; en el llano no hay fuerza. En el punto de equilibrio F<sub>x</sub> = −dU/dx = 0.",
+   "pie": "Una bolita sobre un perfil que representa E<sub>p</sub>(x): en el fondo del valle (mínimo) la fuerza la devuelve; en la cima (máximo) la aleja; en el llano no hay fuerza. En el punto de equilibrio F<sub>x</sub> = −dE_p/dx = 0.",
    "src": {
     "l": "P",
     "ref": "Diagrama propio (U §7.5, p. 225)",
@@ -529,7 +529,7 @@
    "html": [
     "<p>Un resorte deformado es como un <b>arco tensado</b>: guarda el trabajo que costó deformarlo. Con $x$ medida desde la <b>longitud natural</b> ($x\\gt0$ estirado, $x\\lt0$ comprimido):</p>",
     "  $$E_{pe}=\\tfrac12kx^2\\ \\ \\text{(7.10)}\\qquad W_{el}=\\tfrac12kx_1^2-\\tfrac12kx_2^2=-\\Delta E_{pe}\\ \\ \\text{(7.11)}$$",
-    "  <p>Nunca es negativa; estirar o comprimir lo mismo guarda lo mismo, y el doble de deformación guarda el <b>cuádruple</b>. <b>Ejemplo mínimo (ej. 7.7).</b> Un deslizador de 0,200 kg unido a un resorte de $k=5{,}00$ N/m se suelta estirado 0,100 m sin fricción. En $x=0{,}080$ m: $E_c=\\tfrac12k(0{,}100^2-0{,}080^2)=0{,}0090$ J y $v=\\sqrt{2K/m}=0{,}30$ m/s.</p>"
+    "  <p>Nunca es negativa; estirar o comprimir lo mismo guarda lo mismo, y el doble de deformación guarda el <b>cuádruple</b>. <b>Ejemplo mínimo (ej. 7.7).</b> Un deslizador de 0,200 kg unido a un resorte de $k=5{,}00$ N/m se suelta estirado 0,100 m sin fricción. En $x=0{,}080$ m: $E_c=\\tfrac12k(0{,}100^2-0{,}080^2)=0{,}0090$ J y $v=\\sqrt{2E_c/m}=0{,}30$ m/s.</p>"
    ],
    "src": {
     "l": "U",
@@ -740,7 +740,7 @@
    "h": "La fuerza es la pendiente de $E_p$ cambiada de signo",
    "html": [
     "<p>Piensa en $E_p(x)$ como el perfil de una montaña: una canica rueda <b>cuesta abajo</b> y empuja más donde la pendiente es mayor. De $F_x\\Delta x=-\\Delta E_p$, en el límite:</p>",
-    "  $$F_x(x)=-\\frac{dU(x)}{dx}\\qquad\\text{(ec. 7.16)}$$",
+    "  $$F_x(x)=-\\frac{dE_p(x)}{dx}\\qquad\\text{(ec. 7.16)}$$",
     "  <p><b>Ejemplo mínimo.</b> Gravedad: $E_p=mgy\\Rightarrow F_y=-mg$. Resorte: $E_p=\\tfrac12kx^2\\Rightarrow F_x=-kx$, siempre hacia $x=0$ (fuerza restauradora). Repulsión eléctrica (ej. 7.13): $E_p=C/x\\Rightarrow F_x=C/x^2\\gt0$.</p>"
    ],
    "src": {
@@ -756,10 +756,10 @@
   {
    "t": "caja",
    "k": "thm",
-   "h": "En dos o tres dimensiones: $\\vec F=-\\vec\\nabla U$",
+   "h": "En dos o tres dimensiones: $\\vec F=-\\vec\\nabla E_p$",
    "html": [
     "<p>Cada componente es la derivada <i>parcial</i> (las otras coordenadas, constantes):</p>",
-    "  $$F_x=-\\frac{\\partial U}{\\partial x},\\ F_y=-\\frac{\\partial U}{\\partial y},\\ F_z=-\\frac{\\partial U}{\\partial z}\\ \\ \\text{(7.17)}\\qquad\\vec F=-\\vec\\nabla U\\ \\ \\text{(7.18)}$$",
+    "  $$F_x=-\\frac{\\partial E_p}{\\partial x},\\ F_y=-\\frac{\\partial E_p}{\\partial y},\\ F_z=-\\frac{\\partial E_p}{\\partial z}\\ \\ \\text{(7.17)}\\qquad\\vec F=-\\vec\\nabla E_p\\ \\ \\text{(7.18)}$$",
     "  <p><b>Ejemplo mínimo (ej. 7.14).</b> $E_p=\\tfrac12k(x^2+y^2)\\Rightarrow\\vec F=-k(x\\,\\hat\\imath+y\\,\\hat\\jmath)=-k\\vec r$: hacia el origen, de módulo $kr$, como un resorte fijo en el origen.</p>"
    ],
    "src": {
@@ -772,7 +772,7 @@
    "t": "caja",
    "k": "warn",
    "h": "El signo de $E_p$ no decide el sentido de la fuerza",
-   "html": "<p>Lo decide el signo de $-dU/dx$, no el de $E_p$. Por eso sumar una constante a $E_p$ no cambia nada, pero desplazar la variable (usar $\\tfrac12k(x-x_1)^2$ en lugar de $\\tfrac12kx^2-\\tfrac12kx_1^2$) <b>sí</b> cambia la fuerza (cuestión de <a href=\"#x6\">X6</a>).</p>",
+   "html": "<p>Lo decide el signo de $-dE_p/dx$, no el de $E_p$. Por eso sumar una constante a $E_p$ no cambia nada, pero desplazar la variable (usar $\\tfrac12k(x-x_1)^2$ en lugar de $\\tfrac12kx^2-\\tfrac12kx_1^2$) <b>sí</b> cambia la fuerza (cuestión de <a href=\"#x6\">X6</a>).</p>",
    "src": {
     "l": "U",
     "ref": "U §7.5 «Cuidado: energía potencial y la dirección de una fuerza conservativa», p. 225",
@@ -785,7 +785,7 @@
    "items": [
     {
      "q": "$E_p(x)=5x^2+2$ (J, con $x$ en m). ¿Fuerza en $x=0{,}30$ m? ¿Importa el «+2»?",
-     "a": "$F_x=-dU/dx=-10x=-3{,}0$ N (hacia $x=0$). El +2 no importa: la derivada de una constante es cero."
+     "a": "$F_x=-dE_p/dx=-10x=-3{,}0$ N (hacia $x=0$). El +2 no importa: la derivada de una constante es cero."
     },
     {
      "q": "$E_p(x,y)=3x^2y$ (J). ¿Fuerza en el punto (1, 2) m?",
@@ -831,7 +831,7 @@
    "t": "caja",
    "k": "thm",
    "h": "Equilibrio estable e inestable",
-   "html": "<p>Equilibrio donde $F_x=-dU/dx=0$. Un <b>mínimo</b> de $E_p$ es <b>estable</b> (si te apartas, la fuerza te devuelve); un <b>máximo</b> es <b>inestable</b> (la fuerza te aleja). Si $E$ supera la barrera de un lado y la curva sigue bajando fuera, la partícula <b>escapa</b>; si no, queda atrapada.</p>",
+   "html": "<p>Equilibrio donde $F_x=-dE_p/dx=0$. Un <b>mínimo</b> de $E_p$ es <b>estable</b> (si te apartas, la fuerza te devuelve); un <b>máximo</b> es <b>inestable</b> (la fuerza te aleja). Si $E$ supera la barrera de un lado y la curva sigue bajando fuera, la partícula <b>escapa</b>; si no, queda atrapada.</p>",
    "src": {
     "l": "U",
     "ref": "U §7.5, p. 225 y Fig. 7.24",
@@ -842,7 +842,7 @@
    "t": "libro",
    "img": "../assets/img/fig_u_7_24_pozo.png",
    "alt": "Figura 7.24 de U: a) función de energía potencial E<sub>p</sub>(x) hipotética con varios mínimos y máximos y las energías totales E0, E1, E2 y E3; los mínimos son equilibrios estables y los máximos inestables; con E1 la partícula queda atrapada entre xa y xb, con E2 entre xc y xd y con E3 puede escapar. b) la fuerza correspondiente Fx = −dE<sub>p</sub>/dx, positiva donde E<sub>p</sub> baja hacia la derecha y negativa donde sube, con flechas rojas.",
-   "pie": "Fig. 7.24 de U: arriba, una $E_p(x)$ hipotética con varias energías totales; abajo, la fuerza $F_x=-dU/dx$ correspondiente (cero en los puntos de equilibrio $x_1$ a $x_4$).",
+   "pie": "Fig. 7.24 de U: arriba, una $E_p(x)$ hipotética con varias energías totales; abajo, la fuerza $F_x=-dE_p/dx$ correspondiente (cero en los puntos de equilibrio $x_1$ a $x_4$).",
    "src": {
     "l": "U",
     "ref": "U Fig. 7.24, p. 225",
@@ -884,7 +884,7 @@
    "items": [
     {
      "q": "$E_p(x)=x^3-3x$ (J, con $x$ en m). ¿Dónde hay equilibrio y de qué tipo?",
-     "a": "$dU/dx=3x^2-3=0\\Rightarrow x=\\pm1$ m. En $x=1$, mínimo ($E_p=-2$ J): estable. En $x=-1$, máximo ($E_p=+2$ J): inestable."
+     "a": "$dE_p/dx=3x^2-3=0\\Rightarrow x=\\pm1$ m. En $x=1$, mínimo ($E_p=-2$ J): estable. En $x=-1$, máximo ($E_p=+2$ J): inestable."
     },
     {
      "q": "En esa curva, una partícula con $E=0$ está en $x=1$ m. ¿Cuánto vale su $E_c$ allí y entre qué puntos se mueve?",
@@ -999,7 +999,7 @@
     "<p>Guion propio (no es un enunciado de examen real). Define, da la ecuación, un ejemplo con números y cierra con el error típico:</p>",
     "  <ul>",
     "    <li><b>Energía potencial elástica:</b> (1) idea: el resorte guarda el trabajo de deformarlo; (2) $E_{pe}=\\tfrac12kx^2$ (7.10) con $x$ desde la longitud natural y $W_{el}=-\\Delta E_{pe}$ (7.11); (3) conservación con resorte (7.12) y caso general (7.13-7.14); (4) ejemplo: deslizador del ej. 7.7, 0,30 m/s; (5) error: elegir mal el cero o escribir $\\tfrac12k(x_1-x_2)^2$.</li>",
-    "    <li><b>Diagramas de energía:</b> (1) $F_x=-dU/dx$ (7.16); (2) línea $E$ y $E_c=E-E_p\\ge0$: región permitida y puntos de retorno; (3) mínimos estables, máximos inestables; (4) ejemplo: resorte entre $-A$ y $+A$, o una $E_p(x)$ con dos pozos; (5) error: creer que el signo de $E_p$ da el sentido de la fuerza.</li>",
+    "    <li><b>Diagramas de energía:</b> (1) $F_x=-dE_p/dx$ (7.16); (2) línea $E$ y $E_c=E-E_p\\ge0$: región permitida y puntos de retorno; (3) mínimos estables, máximos inestables; (4) ejemplo: resorte entre $-A$ y $+A$, o una $E_p(x)$ con dos pozos; (5) error: creer que el signo de $E_p$ da el sentido de la fuerza.</li>",
     "  </ul>"
    ],
    "src": {
