@@ -24,6 +24,7 @@ def main():
     correr(H / 'prioridades.py')
     correr(H / 'practica.py')
     correr(H / 'flashcards.py')
+    correr(H / 'flashcards_app.py')
     correr(H / 'construir_busqueda.py')
     correr(H / 'exportar_anki.py')
     correr(H / 'generar_cambios.py')
