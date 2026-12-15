@@ -26,7 +26,7 @@ CSS = """
 .fc-ayuda{font:14px/1.5 var(--sans)}
 .fc-ayuda li{margin:.25em 0}
 #fc-hojas{display:flex;flex-direction:column;align-items:center;gap:18px;overflow-x:auto;padding-bottom:10px}
-.hoja{box-sizing:border-box;width:210mm;height:297mm;flex:none;background:#fff;color:#111;box-shadow:0 2px 12px rgba(0,0,0,.25);display:grid;grid-template-columns:repeat(2,100mm);grid-auto-rows:70mm;justify-content:center;align-content:center;position:relative;break-after:page;page-break-after:always}
+.hoja{box-sizing:border-box;width:210mm;height:296mm;overflow:hidden;flex:none;background:#fff;color:#111;box-shadow:0 2px 12px rgba(0,0,0,.25);display:grid;grid-template-columns:repeat(2,100mm);grid-auto-rows:70mm;justify-content:center;align-content:center;position:relative}
 .hoja.dorso::before{content:"DORSO · voltear por el lado largo";position:absolute;top:2.5mm;left:0;right:0;text-align:center;font:6.5pt sans-serif;color:#999}
 .hoja.tiras{grid-template-columns:repeat(2,100mm)}
 .tarjeta{box-sizing:border-box;width:100mm;height:70mm;border:.25mm dashed #888;display:flex;flex-direction:column;padding:3.2mm 4.2mm 2.4mm;font-family:"Segoe UI",system-ui,sans-serif;line-height:1.28;overflow:hidden;background:#fff}
@@ -48,21 +48,21 @@ CSS = """
   .topbar,.side-toc,.hero,.fc-panel,#fc-cuenta,.fc-ayuda,footer,.fc-nota{display:none!important}
   .layout,main{display:block!important;margin:0!important;padding:0!important;max-width:none!important;width:auto!important}
   #fc-hojas{display:block;gap:0;padding:0;overflow:visible}
-  .hoja{box-shadow:none;margin:0;zoom:1}
-  .hoja:last-child{break-after:auto;page-break-after:auto}
+  .hoja{box-shadow:none;margin:0;zoom:1!important;transform:none}
+  .hoja+.hoja{break-before:page;page-break-before:always}
   .tarjeta,.tarjeta.respuesta{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 """
 
 AYUDA = """
-<h2 id="uso">Cómo imprimirlas</h2>
-<ol class="fc-ayuda">
+<div class="fc-ayuda"><h2 id="uso">Cómo imprimirlas</h2>
+<ol>
 <li>Elige qué tarjetas quieres (prioridad, módulo, tipos) y el modo. Las tarjetas ●●● son las de mayor prioridad de examen.</li>
 <li><b>Doble cara (recomendado):</b> imprime en A4 con «impresión a doble cara, voltear por el lado largo». Cada hoja de preguntas lleva detrás su hoja de respuestas (las columnas ya van invertidas para que coincidan). Márgenes: «Ninguno» o «Predeterminado», escala 100 %.</li>
 <li><b>Sin impresión a doble cara:</b> elige «Tiras para plegar»: cada tira lleva pregunta a la izquierda y respuesta a la derecha; recorta, dobla por la mitad y pega.</li>
 <li>Recorta por las líneas discontinuas (guillotina o tijeras): salen tarjetas de 100×70 mm.</li>
 <li>Úsalas así: lee la pregunta, di la respuesta en voz alta y compara. Las que falles van a un montón aparte para repasar primero.</li>
-</ol>
+</ol></div>
 """
 
 
