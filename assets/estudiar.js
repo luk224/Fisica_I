@@ -67,12 +67,25 @@
     $('fa-girar').hidden = vuelta;
   }
 
-  function girar() { if (cola.length && i < cola.length) { vuelta = !vuelta; pintar(); } }
+  var girando = false;
+  function girar() {
+    if (!cola.length || i >= cola.length || girando) return;
+    var el = $('fa-card'), P = 'perspective(1100px) ';
+    if (!el.animate || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) { vuelta = !vuelta; pintar(); return; }
+    girando = true;
+    var a = el.animate([{ transform: P + 'rotateY(0deg)' }, { transform: P + 'rotateY(90deg)' }], { duration: 170, easing: 'ease-in', fill: 'forwards' });
+    setTimeout(function () {
+      vuelta = !vuelta; pintar(); a.cancel();
+      el.animate([{ transform: P + 'rotateY(-90deg)' }, { transform: P + 'rotateY(0deg)' }], { duration: 200, easing: 'ease-out' });
+      setTimeout(function () { girando = false; }, 200);
+    }, 170);
+  }
   function marcar(sabe) {
     if (!cola.length || i >= cola.length || !vuelta && false) return;
     var c = cola[i], e = estado(c);
     e.v++; if (sabe) { e.s++; sabidas++; } else { e.s = 0; e.f++; falladas++; var pos = Math.min(cola.length, i + 5); cola.splice(pos, 0, c); }
     prog[c.id] = e; hechas++; i++; vuelta = false; guardar(); pintar();
+    var n = $('fa-card'); if (n.animate && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) n.animate([{ opacity: 0, transform: 'translateX(' + (sabe ? 28 : -28) + 'px)' }, { opacity: 1, transform: 'none' }], { duration: 200, easing: 'ease-out' });
   }
   function mover(d) { if (!cola.length) return; i = Math.max(0, Math.min(cola.length, i + d)); vuelta = false; pintar(); }
 

@@ -17,7 +17,7 @@ CSS = """
 .fa-linea b{color:var(--fg)}
 .fa-bar{height:6px;border-radius:3px;background:var(--bd);overflow:hidden;margin:.3em 0 .9em}
 .fa-bar div{height:100%;width:0;background:var(--acc);transition:width .25s}
-.fa-card{box-sizing:border-box;min-height:min(52vh,480px);display:flex;flex-direction:column;border:2px solid var(--bd);border-radius:18px;background:var(--card);padding:14px 20px 12px;cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:pan-y;box-shadow:0 4px 18px rgba(0,0,0,.12);transition:background .15s,border-color .15s}
+.fa-card{box-sizing:border-box;min-height:min(52vh,480px);display:flex;flex-direction:column;border:2px solid var(--bd);border-radius:18px;background:var(--card);padding:14px 20px 12px;cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:pan-y;box-shadow:0 4px 18px rgba(0,0,0,.12);transition:background .15s,border-color .15s;backface-visibility:hidden}
 .fa-card.vuelta{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 7%,var(--card))}
 .fa-cab{display:flex;justify-content:space-between;font:600 12px var(--sans);text-transform:uppercase;letter-spacing:.07em;color:var(--mut);border-bottom:1px solid var(--bd);padding-bottom:8px}
 .fa-cuerpo{flex:1;display:flex;align-items:center;justify-content:center;padding:14px 0;overflow:auto}
