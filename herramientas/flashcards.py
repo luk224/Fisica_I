@@ -12,7 +12,6 @@ from pagina_extra import pagina
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 TIPOS = {'formula', 'concepto', 'metodo', 'teoria', 'cuestion', 'error', 'ejemplo'}
-MAX_Q, MAX_A = 140, 300
 
 CSS = """
 .fc-panel{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:end;border:1px solid var(--bd);border-radius:12px;background:var(--card);padding:14px 16px;margin:1em 0;font:14px var(--sans)}

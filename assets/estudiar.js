@@ -57,14 +57,14 @@
     }
     cont.hidden = false; $('fa-botones').hidden = false; fin.hidden = true;
     var c = cola[i], e = estado(c);
-    cont.className = 'fa-card p' + c.p + (vuelta ? ' vuelta' : '');
+    cont.className = 'fa-card p' + c.p + (c.calc ? ' calc' : '') + (vuelta ? ' vuelta' : '');
     cont.innerHTML = '<div class="fa-cab"><span>Tema ' + c.t + ' · ' + (TIPOS[c.tipo] || c.tipo) + '</span><span title="Prioridad ' + c.p + '">' + '●'.repeat(4 - c.p) + '</span></div>'
       + '<div class="fa-cuerpo">' + cara(c, vuelta ? 'a' : 'q') + '</div>'
       + '<div class="fa-pie"><span>' + ((ajustes.sentido === 'aq') === vuelta ? 'Pregunta' : 'Respuesta') + '</span><span>' + (vuelta && c.ref ? c.ref : (e.v ? 'vista ' + e.v + '×' : 'nueva')) + '</span></div>';
     cont.style.setProperty('--tam', ajustes.tam);
     if (window.renderMathInElement) renderMathInElement(cont, { delimiters: [{ left: '$$', right: '$$', display: true }, { left: '$', right: '$', display: false }], throwOnError: false });
     $('fa-no').hidden = $('fa-si').hidden = !vuelta;
-    $('fa-girar').hidden = vuelta;
+    $('fa-girar').textContent = vuelta ? '↺ Ver pregunta' : 'Ver respuesta';
   }
 
   var girando = false;

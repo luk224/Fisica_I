@@ -23,12 +23,15 @@ CSS = """
 .fa-cuerpo{flex:1;display:flex;align-items:center;justify-content:center;padding:14px 0;overflow:auto}
 .fa-txt{width:100%;font:calc(1.2rem*var(--tam,1))/1.45 var(--sans);text-align:left}
 .fa-card:not(.vuelta) .fa-txt{font-weight:600;text-align:center;font-size:calc(1.35rem*var(--tam,1))}
+.fa-card.calc .fa-txt{font-size:calc(1.02rem*var(--tam,1));line-height:1.65}
+.fa-card.calc:not(.vuelta) .fa-txt{font-size:calc(1.12rem*var(--tam,1));text-align:left}
 .fa-pie{display:flex;justify-content:space-between;font:12px var(--sans);color:var(--mut)}
 .fa-acc{display:flex;gap:10px;margin:.9em 0 .4em}
 .fa-acc button{flex:1;font:600 16px var(--sans);padding:14px 10px;border-radius:12px;border:2px solid var(--bd);background:var(--card);color:var(--fg);cursor:pointer;min-height:52px}
 #fa-girar{background:var(--acc);border-color:var(--acc);color:#fff}
+.fa-card.vuelta~.fa-acc #fa-girar{background:var(--card);color:var(--acc)}
 #fa-no{border-color:#c0392b;color:#c0392b}#fa-si{border-color:#1e8449;color:#1e8449}
-#fa-no[hidden],#fa-si[hidden],#fa-girar[hidden]{display:none}
+#fa-no[hidden],#fa-si[hidden]{display:none}
 .fa-acc{position:sticky;bottom:0;background:var(--bg);padding:8px 0;z-index:5}
 .fa-nav{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:.5em 0}
 .fa-nav button,#fa-fin button{font:14px var(--sans);padding:8px 14px;border-radius:9px;border:1px solid var(--bd);background:var(--card);color:var(--fg);cursor:pointer}

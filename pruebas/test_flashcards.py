@@ -25,12 +25,13 @@ class Flashcards(unittest.TestCase):
         self.assertGreater(len(t), 150)
         for i, c in enumerate(t):
             with self.subTest(i=i, q=c['q'][:40]):
-                self.assertLessEqual(set(c), {'t', 'tipo', 'p', 'q', 'a', 'ref'})
+                self.assertLessEqual(set(c), {'t', 'tipo', 'p', 'q', 'a', 'ref', 'calc'})
                 self.assertIn(c['tipo'], TIPOS)
                 self.assertIn(c['p'], (1, 2, 3))
                 self.assertIn(c['t'], range(1, 21))
-                self.assertLessEqual(len(c['q']), 160)
-                self.assertLessEqual(len(c['a']), 340)
+                mq, ma = (340, 860) if c.get('calc') else (160, 340)
+                self.assertLessEqual(len(c['q']), mq)
+                self.assertLessEqual(len(c['a']), ma)
                 for k in 'qa':
                     self.assertEqual(c[k].count('$') % 2, 0, 'dólares sin cerrar')
                     self.assertNotIn('$$', c[k])
