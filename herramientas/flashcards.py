@@ -20,14 +20,13 @@ CSS = """
 .fc-panel select{font:14px var(--sans);padding:5px 8px;border-radius:8px;border:1px solid var(--bd);background:var(--bg);color:var(--fg)}
 .fc-panel fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px 12px}
 .fc-panel fieldset legend{font-weight:600;font-size:12.5px;color:var(--mut);padding:0;margin-bottom:3px}
-.fc-panel fieldset label{flex-direction:row;align-items:center;gap:5px;font-weight:400;color:var(--fg);font-size:16px}
+.fc-panel fieldset label{flex-direction:row;align-items:center;gap:5px;font-weight:400;color:var(--fg);font-size:19px}
 .fc-panel button{font:600 14px var(--sans);padding:8px 16px;border-radius:9px;border:0;background:var(--acc);color:#fff;cursor:pointer}
 #fc-cuenta{font:600 14px var(--sans);margin:.2em 0 1em}
 .fc-ayuda{font:14px/1.5 var(--sans)}
 .fc-ayuda li{margin:.25em 0}
 #fc-hojas{display:flex;flex-direction:column;align-items:center;gap:18px;overflow-x:auto;padding-bottom:10px}
 .hoja{box-sizing:border-box;width:210mm;height:296mm;overflow:hidden;flex:none;background:#fff;color:#111;box-shadow:0 2px 12px rgba(0,0,0,.25);display:grid;grid-template-columns:repeat(2,100mm);grid-auto-rows:70mm;justify-content:center;align-content:center;position:relative}
-.hoja.dorso::before{content:"DORSO · voltear por el lado largo";position:absolute;top:2.5mm;left:0;right:0;text-align:center;font:6.5pt sans-serif;color:#999}
 .hoja.tiras{grid-template-columns:repeat(2,100mm)}
 .tarjeta{box-sizing:border-box;width:100mm;height:70mm;border:.25mm dashed #888;display:flex;flex-direction:column;padding:3.2mm 4.2mm 2.4mm;font-family:"Segoe UI",system-ui,sans-serif;line-height:1.28;overflow:hidden;background:#fff}
 .tarjeta.respuesta{background:#f1f1f1}
@@ -36,7 +35,7 @@ CSS = """
 .tarjeta .pr{letter-spacing:.1em;font-size:6pt}
 .tarjeta .cuerpo{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:1.4mm 0;text-align:left}
 .tarjeta.pregunta .cuerpo{text-align:center}
-.tarjeta .txt{width:100%;font-size:16px}
+.tarjeta .txt{width:100%;font-size:19px}
 .tarjeta.pregunta .txt{font-weight:600}
 .tarjeta .pie{display:flex;justify-content:space-between;gap:3mm;font:6.5pt/1 "Segoe UI",system-ui,sans-serif;color:#666}
 .tarjeta .pie span:nth-child(2){flex:1;text-align:center;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}

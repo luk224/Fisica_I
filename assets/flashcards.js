@@ -80,7 +80,7 @@
   function ajustar() {
     var go = function () {
       document.querySelectorAll('.tarjeta .cuerpo').forEach(function (c) {
-        var t = c.firstChild, s = 16;
+        var t = c.firstChild, s = 19;
         t.style.fontSize = s + 'px';
         while (s > 6.5 && (t.scrollHeight > c.clientHeight + 1 || t.scrollWidth > c.clientWidth + 1)) { s -= 0.5; t.style.fontSize = s + 'px'; }
         if (s < 8) c.parentNode.classList.add('apretada');
