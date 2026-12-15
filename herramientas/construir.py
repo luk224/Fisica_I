@@ -23,6 +23,7 @@ def main():
     correr(H / 'formulario.py')
     correr(H / 'prioridades.py')
     correr(H / 'practica.py')
+    correr(H / 'flashcards.py')
     correr(H / 'construir_busqueda.py')
     correr(H / 'exportar_anki.py')
     correr(H / 'generar_cambios.py')
