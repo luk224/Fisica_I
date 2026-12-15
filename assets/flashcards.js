@@ -90,6 +90,7 @@
   }
 
   cargar();
+  try { var q = new URLSearchParams(location.search); ['prio', 'modulo', 'modo', 'orden'].forEach(function (k) { if (q.get(k)) el[k].value = q.get(k); }); } catch (e) {}
   [el.prio, el.modulo, el.modo, el.orden].concat(tiposSel).forEach(function (x) { x.addEventListener('change', function () { guardar(); montar(); }); });
   el.imprimir.addEventListener('click', function () { window.print(); });
   window.addEventListener('beforeprint', ajustar);
