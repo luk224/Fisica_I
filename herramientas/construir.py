@@ -18,6 +18,7 @@ def correr(*args):
 
 
 def main():
+    correr(H / 'donde.py')     # línea «Donde» de cada fórmula (falla si queda algún símbolo sin definir)
     for d in sorted((RAIZ / 'contenido').glob('tema_*')):
         correr(H / 'tema_datos.py', 'generar', int(d.name.split('_')[1]))
     correr(H / 'formulario.py')
