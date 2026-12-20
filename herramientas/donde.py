@@ -29,7 +29,7 @@ CONTENIDO = RAIZ / 'contenido'
 GLOSARIO = CONTENIDO / 'simbolos_comun.json'
 
 GRIEGAS = {'alpha', 'beta', 'gamma', 'delta', 'epsilon', 'varepsilon', 'eta', 'theta', 'lambda', 'mu', 'nu', 'pi', 'rho', 'sigma',
-           'tau', 'phi', 'varphi', 'omega', 'Omega', 'Phi', 'Gamma', 'Sigma', 'kappa', 'xi', 'zeta', 'chi', 'psi'}
+           'tau', 'phi', 'varphi', 'omega', 'Omega', 'Phi', 'ell', 'Gamma', 'Sigma', 'kappa', 'xi', 'zeta', 'chi', 'psi'}
 TRANSPARENTES = {'vec', 'hat', 'mathbf', 'boldsymbol', 'bar', 'overline', 'dot', 'ddot', 'boxed', 'displaystyle', 'mathit', 'tilde'}
 BORRAR_ARGUMENTO = {'text', 'mathrm', 'operatorname', 'textbf', 'mbox', 'color', 'ce', 'underbrace', 'overbrace'}
 
@@ -87,6 +87,8 @@ def simbolos_de(math):
     """Símbolos (clave normalizada) que aparecen en un trozo de LaTeX, en orden de aparición."""
     s = re.sub(r'_\s*\{\s*\\(?:text|mathrm)\{([^{}]*)\}\s*\}', r'_{\1}', math)   # _{\text{x}} → _{x}
     s = re.sub(r'_\s*\\(?:text|mathrm)\{([^{}]*)\}', r'_{\1}', s)                 # _\text{x} → _{x}
+    s = re.sub(r'\\to\b', '→', s)                                  # flechas dentro de subíndices (F_{A→B})
+    s = re.sub(r'\{\s*d\s*\}\s*\{\s*d(?=[A-Za-z\\])', '{ }{ ', s)   # operador derivada d/dx, no un símbolo
     for c in BORRAR_ARGUMENTO:
         s = _quita_arg(s, c)
     # unidades escritas sin \text tras una cifra («215\ J/(kg\cdot K)», «4{,}76\times10^4\ Pa»)
@@ -223,10 +225,13 @@ def significado(simbolo, tema, glos, presentes, locales):
 
 
 def latex_simbolo(s):
+    s = s.replace('→', '\\to ')
     if s.startswith('Δ'):
         return '\\Delta ' + latex_simbolo(s[1:])
     if '_' in s:
         b, sub = s.split('_', 1)
+        if sub in ('parallel', 'perp'):
+            return f'{b}_{{\\{sub}}}'
         if re.fullmatch(r'[0-9]|[A-Za-z]', sub) or True:
             return f'{b}_{{{sub}}}' if not re.fullmatch(r'[A-Za-zñáéíóú]{2,}', sub) else f'{b}_\\text{{{sub}}}'
     return s
@@ -252,7 +257,7 @@ DONDE_RE = re.compile(r'\n?[ \t]*<p class="donde">.*?</p>', re.S)
 
 def simbolos_unidad(html, solo_formulas=False):
     """Símbolos de las fórmulas de una unidad; `presentes` = todos los de la unidad."""
-    trozos = segmentos_math(DONDE_RE.sub('', html))
+    trozos = segmentos_math(re.sub(r'<!--.*?-->', '', DONDE_RE.sub('', html), flags=re.S))   # los comentarios de definición no son fórmulas
     todos = []
     for _, m in trozos:
         todos += simbolos_de(m)
@@ -276,7 +281,7 @@ def procesar_html_caja(html, tema, glos):
     loc = locales_de(html)
     linea, faltan = linea_donde(simbs, tema, glos, presentes, loc)
     if not linea:
-        return html, faltan
+        return sin, faltan
     ultimo = list(re.finditer(r'\$\$.+?\$\$', sin, re.S))
     pos = ultimo[-1].end() if ultimo else len(sin.rstrip())
     return sin[:pos] + '\n' + linea + sin[pos:], faltan
@@ -291,7 +296,7 @@ def procesar_ejercicio(html, tema, glos):
     loc = locales_de(html)
     linea, faltan = linea_donde(simbs, tema, glos, presentes, loc)
     if not linea:
-        return html, faltan
+        return sin, faltan
     return sin[:m.end(1)] + '    ' + linea + sin[m.end(1):], faltan
 
 
@@ -301,7 +306,7 @@ def procesar_tabla(html, tema, glos, etiqueta='Símbolos'):
     loc = locales_de(html)
     linea, faltan = linea_donde(simbs, tema, glos, presentes, loc, etiqueta)
     if not linea:
-        return html, faltan
+        return sin, faltan
     return sin.rstrip('\n') + '\n' + linea + '\n', faltan
 
 
@@ -313,7 +318,10 @@ def trabajar(n, glos, escribir=True):
     t = json.loads(tj.read_text(encoding='utf8'))
     mod = False
     for i, b in enumerate(t['bloques']):
-        if b.get('t') == 'caja' and b.get('k') in ('def', 'thm', 'intu', 'tip', 'warn', 'ex') and isinstance(b.get('html'), str):
+        if b.get('t') == 'caja' and b.get('k') in ('def', 'thm', 'intu', 'tip', 'warn', 'ex') and isinstance(b.get('html'), (str, list)):
+            if isinstance(b['html'], list):          # `html` como lista de líneas: se unen igual que hace tema_datos
+                b['html'] = '\n'.join(b['html'])
+                mod = True
             nuevo, f = procesar_html_caja(b['html'], n, glos)
             if f:
                 faltan[f'tema.json caja {i} «{b.get("h", "")[:40]}»'] = f
@@ -339,7 +347,7 @@ def trabajar(n, glos, escribir=True):
             continue
         txt = f.read_text(encoding='utf8')
         if nombre == 'en5.html':
-            m = re.search(r'(<h3>Las 6 fórmulas que hay que saber</h3>\s*<table>.*?</table>)(.*?)(<h3>Qué cae en examen</h3>)', txt, re.S)
+            m = re.search(r'(<h3>Las 6 [^<]*(?:fórmulas|reglas)[^<]*</h3>\s*<table>.*?</table>)(.*?)(<h3>Qué cae en examen</h3>)', txt, re.S)
             if not m:
                 continue
             tabla, medio = m.group(1), m.group(2)

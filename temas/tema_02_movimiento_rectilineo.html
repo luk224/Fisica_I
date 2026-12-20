@@ -67,8 +67,7 @@
 <tr><td>$v_x^2=v_{0x}^2+2a_x(x-x_0)$</td><td>$a$ constante y <b>no</b> interviene el tiempo: frenar en una distancia, altura máxima, velocidad al llegar al suelo.</td></tr>
 <tr><td>$v_x=v_{0x}+\displaystyle\int_0^t a_x\,dt',\quad x=x_0+\int_0^t v_x\,dt'$</td><td>La aceleración <b>depende del tiempo</b> ($a(t)$, $g(t)$, fuerza que cambia por tramos).</td></tr>
 </table>
-<p class="donde"><b>Símbolos:</b> $v_{x}$ velocidad en el eje $x$; $x$ posición; $t$ tiempo; $v_{x}$ componente $x$ de la velocidad; $a_{x}$ componente $x$ de la aceleración; $d$ distancia; $v_{0x}$ componente $x$ inicial de la velocidad; $a$ aceleración; $x_{0}$ posición inicial; $g$ aceleración de la gravedad.</p>
-<p style="font-size:.9rem;color:var(--mut)">La cuarta ecuación de aceleración constante, $x-x_0=\tfrac12(v_{0x}+v_x)t$ (sin $a_x$), está en el §4 y en la chuleta.</p>
+<p class="donde"><b>Símbolos:</b> $v_{x}$ velocidad (componente $x$); $\Delta x$ desplazamiento (variación de la posición $x$); $\Delta t$ intervalo de tiempo; $x$ posición (coordenada sobre el eje $x$); $t$ tiempo; $a_{x}$ aceleración (componente $x$); $d$ distancia recorrida; $v_{0x}$ velocidad inicial (componente $x$); $a$ aceleración; $x_{0}$ posición inicial; $g$ aceleración de la gravedad.</p>
 
 <h3>Qué cae en examen</h3>
 <p>Hay <b>4 preguntas de examen real</b> de este tema, todas resueltas aquí: <b>tres problemas</b> de 3 puntos — un satélite y una bala que se frenan en una distancia conocida (X2, X3: aceleración, fuerza y tiempo) y un cohete con aceleración que cambia con el tiempo y por tramos (X4: hay que integrar) — y <b>una teoría</b> de 4 puntos, «Velocidad instantánea», con dos cuestiones sobre media frente a instantánea (X1). Las técnicas del tema (elegir la ecuación de aceleración constante, el signo de $g$) reaparecen además en casi todos los problemas de Mecánica. <span class="src" data-l="X" data-ref="Examen Febrero 2024 (1ª semana) P-3 Opción A; Febrero 2023 (1ª semana) P-1; Febrero 2024 (1ª semana) P-1; Febrero 2019 (2ª semana) P-1">X ×4</span></p>
@@ -101,12 +100,14 @@
 <p class="previa">🎯 <b>Antes de leer:</b> haces 100 km en 2 horas. ¿Qué has calculado, la velocidad media o la instantánea? ¿Qué te marca el velocímetro? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
 <div class="box def"><span class="h">Posición, desplazamiento y velocidad media</span>
 <p>En este tema todo pasa sobre <b>una recta</b> (el eje $x$) y el objeto se trata como una <b>partícula</b>. Su <b>posición</b> $x$ es un número con signo: positivo a un lado del origen, negativo al otro. El <b>desplazamiento</b> entre $t_1$ y $t_2$ es el cambio de posición, siempre «final menos inicial»:</p>
-$$\Delta x = x_2-x_1 \qquad\text{(2.1)}\qquad\qquad v_{\text{med-}x} = \frac{x_2-x_1}{t_2-t_1} = \frac{\Delta x}{\Delta t} \qquad\text{(2.2)}$$
+$$\Delta x = x_2-x_1 \qquad\text{(2.1)}\qquad\qquad v_{\text{med-x}} = \frac{x_2-x_1}{t_2-t_1} = \frac{\Delta x}{\Delta t} \qquad\text{(2.2)}$$
+<p class="donde"><b>Donde:</b> $\Delta x$ desplazamiento (variación de la posición $x$); $x_{2}$ posición en el instante $t_2$; $x_{1}$ posición en el instante $t_1$; $v_{med-x}$ velocidad media (componente $x$); $t_{2}$ instante final; $t_{1}$ instante inicial; $\Delta t$ intervalo de tiempo; $x$ posición (coordenada sobre el eje $x$).</p>
 <p>La <b>velocidad media</b> tiene <b>signo</b>: positiva si $x$ aumenta (se mueve hacia $+x$), negativa si disminuye. El signo depende del sentido $+$ que hayas elegido para el eje.</p>
-<p><b>Ejemplo mínimo (fig. 2.1-2.2 de U):</b> un coche de arrancones pasa de $x_1=19$ m en $t_1=1.0$ s a $x_2=277$ m en $t_2=4.0$ s: $v_{\text{med-}x}=258\ \text{m}/3.0\ \text{s}=86$ m/s. Una camioneta hace el camino inverso (de 277 m a 19 m) en 9.0 s: $v_{\text{med-}x}=-258\ \text{m}/9.0\ \text{s}=-29$ m/s, negativa porque va hacia $-x$.</p>
+<p><b>Ejemplo mínimo (fig. 2.1-2.2 de U):</b> un coche de arrancones pasa de $x_1=19$ m en $t_1=1.0$ s a $x_2=277$ m en $t_2=4.0$ s: $v_{\text{med-x}}=258\ \text{m}/3.0\ \text{s}=86$ m/s. Una camioneta hace el camino inverso (de 277 m a 19 m) en 9.0 s: $v_{\text{med-x}}=-258\ \text{m}/9.0\ \text{s}=-29$ m/s, negativa porque va hacia $-x$.</p>
   <span class="src" data-l="U" data-ref="U §2.1 ec. (2.1)-(2.2) y fig. 2.1-2.2, pp. 35-36">U p.35-36</span></div>
 <div class="box warn"><span class="h">Velocidad media ≠ rapidez media</span>
-<p>La <b>rapidez media</b> es la <i>distancia total recorrida</i> entre el tiempo: siempre positiva y sin dirección. Solo coincide con $|v_{\text{med-}x}|$ si el objeto no da la vuelta. Un nadador que hace 100.0 m (ida y vuelta en una piscina de 50 m) en 46.91 s tiene rapidez media $100.0/46.91=2.132$ m/s, pero <b>velocidad media cero</b>: acaba donde empezó.</p>
+<p>La <b>rapidez media</b> es la <i>distancia total recorrida</i> entre el tiempo: siempre positiva y sin dirección. Solo coincide con $|v_{\text{med-x}}|$ si el objeto no da la vuelta. Un nadador que hace 100.0 m (ida y vuelta en una piscina de 50 m) en 46.91 s tiene rapidez media $100.0/46.91=2.132$ m/s, pero <b>velocidad media cero</b>: acaba donde empezó.</p>
+<p class="donde"><b>Donde:</b> $v_{med-x}$ velocidad media (componente $x$).</p>
   <span class="src" data-l="U" data-ref="U §2.2 CUIDADO «Rapidez media y velocidad media», p. 38">U p.38</span></div>
 <figure class="fig" data-svg="../assets/figs/t02/ida-de-60-m-y-vuelta-de-40-m-en-una-recta.svg">
 <div class="figph" role="img" aria-label="Ida de 60 m y vuelta de 40 m en una recta" style="aspect-ratio:320/135"></div>
@@ -125,11 +126,13 @@ $$\Delta x = x_2-x_1 \qquad\text{(2.1)}\qquad\qquad v_{\text{med-}x} = \frac{x_2
 <div class="box def"><span class="h">Velocidad instantánea: lo que marca el velocímetro (con signo)</span>
 <p>La velocidad media resume todo un viaje; el velocímetro dice cómo vas <i>ahora</i>. Esa velocidad «ahora» es el límite de la velocidad media cuando el intervalo se hace cero, es decir, la <b>derivada</b> de la posición:</p>
 $$v_x = \lim_{\Delta t\to0}\frac{\Delta x}{\Delta t} = \frac{dx}{dt} \qquad\text{(2.3)}$$
+<p class="donde"><b>Donde:</b> $v_{x}$ velocidad (componente $x$); $\Delta x$ desplazamiento (variación de la posición $x$); $\Delta t$ intervalo de tiempo; $x$ posición (coordenada sobre el eje $x$); $t$ tiempo; $v$ velocidad (su módulo es la rapidez).</p>
 <p>Tiene el signo del movimiento ($+$ hacia $+x$, $-$ hacia $-x$). Su valor absoluto es la <b>rapidez instantánea</b> $v=|v_x|\ge0$: $v_x=25$ m/s y $v_x=-25$ m/s van en sentidos opuestos con la misma rapidez. «Velocidad» a secas significa siempre la instantánea.</p>
 <p><b>Ejemplo mínimo (ejemplo 2.1 de U):</b> un guepardo sigue $x=20\ \text{m}+(5.0\ \text{m/s}^2)t^2$. Entre $t=1.0$ s y $t=2.0$ s se desplaza $40-25=15$ m (velocidad media 15 m/s). Derivando, $v_x=(10\ \text{m/s}^2)\,t$: $v_x=10$ m/s en $t=1.0$ s y 20 m/s en $t=2.0$ s. La media del intervalo no coincide con la velocidad de ningún extremo.</p>
   <span class="src" data-l="U" data-ref="U §2.2 ec. (2.3) y ejemplo 2.1, pp. 37-39">U p.37-39</span></div>
 <div class="box thm"><span class="h">En la gráfica $x$–$t$: cuerda = velocidad media, tangente = velocidad instantánea</span>
 <p>La <b>velocidad media</b> entre dos instantes es la pendiente de la <b>cuerda</b> que une $(t_1,x_1)$ y $(t_2,x_2)$. Al acercar los dos puntos, la cuerda tiende a la <b>tangente</b>: su pendiente es la <b>velocidad instantánea</b>. Leer la gráfica: tangente que sube ⇒ $v_x\gt 0$; que baja ⇒ $v_x\lt 0$; horizontal ⇒ $v_x=0$ (el objeto da la vuelta o está parado); cuanto más empinada, más rapidez. Conviene acompañarla de un <b>diagrama de movimiento</b> (fig. 2.8): la partícula dibujada en varios instantes con su flecha de velocidad.</p>
+<p class="donde"><b>Donde:</b> $t_{1}$ instante inicial; $x_{1}$ posición en el instante $t_1$; $t_{2}$ instante final; $x_{2}$ posición en el instante $t_2$; $v_{x}$ velocidad (componente $x$).</p>
   <span class="src" data-l="U" data-ref="U §2.2 fig. 2.7-2.8, pp. 39-40">U p.39-40</span></div>
 <figure class="bookfig">
 <img src="../assets/img/fig_u_2_pendiente_tangente.png" alt="Figura 2.7 de U: tres gráficas x-t del mismo movimiento con intervalos Δt cada vez más cortos (2.0 s, 1.0 s) hasta llegar a la tangente en el panel c, cuya pendiente es la velocidad instantánea." loading="lazy">
@@ -151,7 +154,8 @@ $$v_x = \lim_{\Delta t\to0}\frac{\Delta x}{\Delta t} = \frac{dx}{dt} \qquad\text
 <p class="previa">🎯 <b>Antes de leer:</b> un coche tiene velocidad negativa y aceleración positiva. ¿Acelera o frena? <i>(Piénsalo 20 s; la respuesta está en esta sección.)</i></p>
 <div class="box def"><span class="h">Aceleración: cómo cambia la velocidad</span>
 <p>Es el mismo patrón otra vez, un escalón más arriba: la aceleración mide cómo cambia la <i>velocidad</i>.</p>
-$$a_{\text{med-}x} = \frac{v_{2x}-v_{1x}}{t_2-t_1} = \frac{\Delta v_x}{\Delta t} \quad\text{(2.4)}\qquad a_x = \lim_{\Delta t\to0}\frac{\Delta v_x}{\Delta t} = \frac{dv_x}{dt} = \frac{d^2x}{dt^2} \quad\text{(2.5)-(2.6)}$$
+$$a_{\text{med-x}} = \frac{v_{2x}-v_{1x}}{t_2-t_1} = \frac{\Delta v_x}{\Delta t} \quad\text{(2.4)}\qquad a_x = \lim_{\Delta t\to0}\frac{\Delta v_x}{\Delta t} = \frac{dv_x}{dt} = \frac{\mathrm{d}^2x}{dt^2} \quad\text{(2.5)-(2.6)}$$
+<p class="donde"><b>Donde:</b> $a_{med-x}$ aceleración media (componente $x$); $v_{2x}$ velocidad (componente $x$) en el instante $t_2$; $v_{1x}$ velocidad (componente $x$) en el instante $t_1$; $t_{2}$ instante final; $t_{1}$ instante inicial; $\Delta v_{x}$ variación de la velocidad (componente $x$); $\Delta t$ intervalo de tiempo; $a_{x}$ aceleración (componente $x$); $v_{x}$ velocidad (componente $x$); $t$ tiempo; $x$ posición (coordenada sobre el eje $x$).</p>
 <p>En la gráfica $v_x$–$t$: aceleración media = pendiente de la cuerda; aceleración instantánea = pendiente de la tangente. Unidades: m/s².</p>
 <p><b>Ejemplo mínimo (ejemplo 2.3 de U):</b> un coche lleva $v_x=60\ \text{m/s}+(0.50\ \text{m/s}^3)t^2$. Derivando, $a_x=(1.0\ \text{m/s}^3)\,t$: vale 1.0 m/s² en $t=1.0$ s y 3.0 m/s² en $t=3.0$ s. Como cambia con el tiempo, aquí no sirven las ecuaciones de aceleración constante del §4.</p>
   <span class="src" data-l="U" data-ref="U §2.3 ec. (2.4)-(2.6) y ejemplo 2.3, pp. 40-43">U p.40-43</span></div>
@@ -162,6 +166,7 @@ $$a_{\text{med-}x} = \frac{v_{2x}-v_{1x}}{t_2-t_1} = \frac{\Delta v_x}{\Delta t}
 <li>$v_x$ y $a_x$ con <b>signos opuestos</b> ⇒ la rapidez <b>disminuye</b>: con $v_x=-8$ m/s y $a_x=+2$ m/s², el objeto <i>frena</i> aunque la aceleración sea positiva.</li>
 </ul>
 <p>Por eso conviene evitar la palabra «desaceleración»: puede ser $a_x$ positiva o negativa según el signo de $v_x$.</p>
+<p class="donde"><b>Donde:</b> $a_{x}$ aceleración (componente $x$); $v_{x}$ velocidad (componente $x$); $x$ posición (coordenada sobre el eje $x$).</p>
   <span class="src" data-l="U" data-ref="U §2.3 CUIDADO y Tabla 2.3, p. 43">U p.43</span></div>
 <details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
 <ol>
@@ -182,11 +187,13 @@ $$a_{\text{med-}x} = \frac{v_{2x}-v_{1x}}{t_2-t_1} = \frac{\Delta v_x}{\Delta t}
 <tr><td>2.13</td><td>$v_x^2 = v_{0x}^2+2a_x(x-x_0)$</td><td>$t$</td></tr>
 <tr><td>2.14</td><td>$x-x_0 = \tfrac12(v_{0x}+v_x)t$</td><td>$a_x$</td></tr>
 </table>
-<p>Elige la que no contiene la magnitud que ni tienes ni te piden. Solo con $a_x$ constante, además, $v_{\text{med-}x}=\tfrac12(v_{0x}+v_x)$ (2.10).</p>
+<p>Elige la que no contiene la magnitud que ni tienes ni te piden. Solo con $a_x$ constante, además, $v_{\text{med-x}}=\tfrac12(v_{0x}+v_x)$ (2.10).</p>
 <p><b>Ejemplo mínimo (ejemplo 2.4 de U):</b> un motorista está en $x_0=5.0$ m con $v_{0x}=15$ m/s y $a_x=4.0$ m/s². En $t=2.0$ s: $x=5.0+15(2.0)+\tfrac12(4.0)(2.0)^2=43$ m (2.12) y $v_x=15+4.0(2.0)=23$ m/s (2.8). ¿Dónde va a 25 m/s? Falta $t$ ⇒ 2.13: $x=5.0+\dfrac{25^2-15^2}{2(4.0)}=55$ m.</p>
+<p class="donde"><b>Donde:</b> $a_{x}$ aceleración (componente $x$); $x_{0}$ posición inicial; $v_{0x}$ velocidad inicial (componente $x$); $t$ tiempo; $x$ posición (coordenada sobre el eje $x$); $v_{x}$ velocidad (componente $x$); $v_{med-x}$ velocidad media (componente $x$).</p>
   <span class="src" data-l="U" data-ref="U §2.4 ec. (2.8)-(2.14), Tabla 2.4 y ejemplo 2.4, pp. 45-48">U p.45-48</span></div>
 <div class="box intu"><span class="h">Las gráficas del movimiento con aceleración constante</span>
 <p>Con $a_x$ constante, la gráfica $v_x$–$t$ es una <b>recta</b> de pendiente $a_x$ (2.8) y la gráfica $x$–$t$ una <b>parábola</b> (2.12), cóncava hacia arriba si $a_x\gt 0$ y hacia abajo si $a_x\lt 0$. El <b>área bajo la recta</b> $v_x$–$t$ (rectángulo $v_{0x}t$ + triángulo $\tfrac12a_xt^2$) es justo el desplazamiento $x-x_0$: de ahí sale la ec. 2.12.</p>
+<p class="donde"><b>Donde:</b> $a_{x}$ aceleración (componente $x$); $v_{x}$ velocidad (componente $x$); $t$ tiempo; $x$ posición (coordenada sobre el eje $x$); $v_{0x}$ velocidad inicial (componente $x$); $x_{0}$ posición inicial.</p>
   <span class="src" data-l="U" data-ref="U §2.4 fig. 2.17-2.19 y Estrategia 2.1, pp. 46-48">U p.46-48</span></div>
 <figure class="fig" data-svg="../assets/figs/t02/grafica-v-t-con-aceleracion-constante-y-area-baj.svg">
 <div class="figph" role="img" aria-label="Gráfica v-t con aceleración constante y área bajo la recta" style="aspect-ratio:320/190"></div>
@@ -202,6 +209,7 @@ $$a_{\text{med-}x} = \frac{v_{2x}-v_{1x}}{t_2-t_1} = \frac{\Delta v_x}{\Delta t}
 </figure>
 <div class="box tip"><span class="h">Truco de examen: la lista de cinco y las palabras clave</span>
 <p>Antes de tocar ninguna fórmula escribe $x-x_0,\ t,\ v_{0x},\ v_x,\ a_x$ y marca qué sabes y qué te piden. Traduce el enunciado: «parte del reposo» ⇒ $v_{0x}=0$; «se detiene» ⇒ $v_x=0$; «¿dónde está cuando va a 25 m/s?» ⇒ $x$ cuando $v_x=25$ m/s. Con <b>dos móviles</b> (persecución), escribe $x(t)$ de cada uno con el <b>mismo origen y el mismo reloj</b> e iguálalas (E5). Si la aceleración cambia en un instante, cada tramo tiene sus propias ecuaciones y el final de uno es el inicio del siguiente.</p>
+<p class="donde"><b>Donde:</b> $x$ posición (coordenada sobre el eje $x$); $x_{0}$ posición inicial; $t$ tiempo; $v_{0x}$ velocidad inicial (componente $x$); $v_{x}$ velocidad (componente $x$); $a_{x}$ aceleración (componente $x$).</p>
   <span class="src" data-l="U" data-ref="U Estrategia para resolver problemas 2.1 y ejemplo 2.5, pp. 48-49">U p.48-49</span></div>
 <details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
 <ol>
@@ -216,9 +224,11 @@ $$a_{\text{med-}x} = \frac{v_{2x}-v_{1x}}{t_2-t_1} = \frac{\Delta v_x}{\Delta t}
 <div class="box def"><span class="h">Caída libre: aceleración constante hacia abajo</span>
 <p>Si se desprecia el aire, todos los cuerpos caen en un lugar dado con la <b>misma aceleración</b>, sea cual sea su peso (Galileo). Es el modelo de <b>caída libre</b>, que incluye también el movimiento hacia arriba. Cerca de la superficie terrestre su magnitud es $g=9.80\ \text{m/s}^2$ (en la Luna, 1.6 m/s²). $g$ es una <b>magnitud</b>: siempre positiva. Con $+y$ hacia arriba, $a_y=-g$ y valen las cuatro ecuaciones del §4 cambiando $x$ por $y$.</p>
 <p><b>Ejemplo mínimo (ejemplo 2.7 de U):</b> pelota lanzada hacia arriba a 15.0 m/s. En $t=1.00$ s: $y=15.0(1.00)-\tfrac12(9.80)(1.00)^2=+10.1$ m y $v_y=15.0-9.80(1.00)=+5.2$ m/s (sube frenando). Altura máxima ($v_y=0$, ec. 2.13): $y=15.0^2/(2\cdot9.80)=11.5$ m. A 5.00 m de altura, $v_y=\pm11.3$ m/s: pasa <b>dos veces</b>, subiendo y bajando, con la misma rapidez.</p>
+<p class="donde"><b>Donde:</b> $g$ aceleración de la gravedad; $y$ posición (coordenada sobre el eje vertical $y$); $a_{y}$ aceleración (componente $y$); $x$ posición (coordenada sobre el eje $x$); $t$ tiempo; $v_{y}$ velocidad (componente $y$).</p>
   <span class="src" data-l="U" data-ref="U §2.5 y ejemplo 2.7, pp. 50-52">U p.50-52</span></div>
 <div class="box warn"><span class="h">Error típico: el signo de $g$ y el punto más alto</span>
 <p>Fija el sentido $+$ <i>antes</i> de sustituir y no lo cambies: con $+y$ arriba, $a_y=-9.80$ m/s² <b>tanto subiendo como bajando</b>; con $+y$ abajo, $a_y=+9.80$ m/s². Y en el punto más alto $v_y=0$, pero la aceleración <b>no</b> es cero: sigue siendo $-g$ (si lo fuera, la pelota se quedaría flotando).</p>
+<p class="donde"><b>Donde:</b> $y$ posición (coordenada sobre el eje vertical $y$); $a_{y}$ aceleración (componente $y$); $v_{y}$ velocidad (componente $y$); $g$ aceleración de la gravedad.</p>
   <span class="src" data-l="U" data-ref="U §2.5 CUIDADO, pp. 50 y 52">U p.50, 52</span></div>
 <details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
 <ol>
@@ -233,11 +243,13 @@ $$a_{\text{med-}x} = \frac{v_{2x}-v_{1x}}{t_2-t_1} = \frac{\Delta v_x}{\Delta t}
 <div class="box thm"><span class="h">Si la aceleración cambia con el tiempo: integrar</span>
 <p>Las cuatro ecuaciones del §4 <b>solo valen con $a_x$ constante</b>. Si te dan $a_x(t)$, se vuelve a la definición: la velocidad es el área acumulada bajo $a_x$–$t$, y la posición, el área acumulada bajo $v_x$–$t$:</p>
 $$v_x = v_{0x} + \int_0^t a_x\,dt' \quad\text{(2.17)}\qquad x = x_0 + \int_0^t v_x\,dt' \quad\text{(2.18)}$$
+<p class="donde"><b>Donde:</b> $v_{x}$ velocidad (componente $x$); $v_{0x}$ velocidad inicial (componente $x$); $t$ tiempo; $a_{x}$ aceleración (componente $x$); $x$ posición (coordenada sobre el eje $x$); $x_{0}$ posición inicial; $a$ aceleración; $v$ velocidad (su módulo es la rapidez); $v_\text{máx}$ velocidad máxima.</p>
 <p>El área cuenta con signo (por debajo del eje, negativa). Se integra dos veces: primero $a\to v$, luego $v\to x$.</p>
 <p><b>Ejemplo mínimo (ejemplo 2.9 de U):</b> un coche pasa por $x_0=50$ m a $v_{0x}=10$ m/s con $a_x=2.0\ \text{m/s}^2-(0.10\ \text{m/s}^3)t$. Integrando: $v_x=10+2.0t-0.050t^2$ y $x=50+10t+1.0t^2-t^3/60$. La velocidad es máxima cuando $a_x=0$, en $t=20$ s: $v_{\text{máx}}=30$ m/s, en $x=517$ m. Después $a_x\lt 0$ con $v_x\gt 0$: frena.</p>
   <span class="src" data-l="U" data-ref="U §2.6 ec. (2.17)-(2.18) y ejemplo 2.9, pp. 54-55">U p.54-55</span></div>
 <div class="box tip"><span class="h">Truco de examen: la señal para integrar</span>
 <p>Si el enunciado da $a$ (o $g$, o una fuerza) <b>como función de $t$</b>, o la cambia de valor a mitad del movimiento, integra; no uses $y=\tfrac12at^2$ con una «aceleración media» inventada. Con varios tramos, el valor <b>final</b> de $v$ y $x$ en un tramo es el valor <b>inicial</b> del siguiente: $v$ y $x$ son continuas aunque $a$ salte. Es el método del cohete de examen (X4).</p>
+<p class="donde"><b>Donde:</b> $a$ aceleración; $g$ aceleración de la gravedad; $t$ tiempo; $y$ posición (coordenada sobre el eje vertical $y$); $v$ velocidad (su módulo es la rapidez); $x$ posición (coordenada sobre el eje $x$).</p>
   <span class="src" data-l="P" data-ref="Explicación propia basada en U §2.6 y en el ejercicio X4">P</span></div>
 <details class="check"><summary>✍️ Comprueba que lo has entendido (2 min)</summary>
 <ol>
@@ -270,8 +282,7 @@ $$v_x = v_{0x} + \int_0^t a_x\,dt' \quad\text{(2.17)}\qquad x = x_0 + \int_0^t v
     <ul>
       <li>$a$ constante: $x-x_0=\tfrac12(v_{0x}+v_x)\,t$ (no contiene $a_x$)</li>
       <li>$v_x=v_{0x}+a_x\,t$</li>
-    </ul>
-    <p class="donde"><b>Donde:</b> $a$ aceleración; $x$ posición; $x_{0}$ posición inicial; $v_{0x}$ componente $x$ inicial de la velocidad; $v_{x}$ componente $x$ de la velocidad; $t$ tiempo; $a_{x}$ componente $x$ de la aceleración; $v$ velocidad.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $x$ posición (coordenada sobre el eje $x$); $x_{0}$ posición inicial; $t$ tiempo; $v_{x}$ velocidad (componente $x$); $v_{0x}$ velocidad inicial (componente $x$); $a_{x}$ aceleración (componente $x$); $a$ aceleración.</p></div>
   <ol class="steps">
     <li><b>Datos:</b>
       $$x-x_0=70.0\ \text{m},\quad t=6.00\ \text{s},\quad v_x=15.0\ \text{m/s};\quad\text{incógnitas: }v_{0x},\ a_x$$</li>
@@ -300,8 +311,7 @@ $$v_x = v_{0x} + \int_0^t a_x\,dt' \quad\text{(2.17)}\qquad x = x_0 + \int_0^t v
     <ul>
       <li>Caída libre con $+y$ hacia arriba: $a_y=-g=-9.80$ m/s²</li>
       <li>$v_y^2=v_{0y}^2+2a_y\,\Delta y$; $v_y=v_{0y}+a_y\,t$; altura máxima $v_0^2/(2g)$</li>
-    </ul>
-    <p class="donde"><b>Donde:</b> $v_{0}$ velocidad inicial; $y$ altura; $a_{y}$ componente $y$ de la aceleración; $g$ aceleración de la gravedad; $v_{y}$ componente $y$ de la velocidad; $v_{0y}$ componente $y$ inicial de la velocidad; $t$ tiempo; $h_{m\acute ax}$ altura máx.; $a$ aceleración.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $h_\text{máx}$ altura máxima; $v_{y}$ velocidad (componente $y$); $t$ tiempo; $v_{0y}$ velocidad inicial (componente $y$); $a_{y}$ aceleración (componente $y$); $v_{0}$ velocidad inicial (módulo); $y$ posición (coordenada sobre el eje vertical $y$); $g$ aceleración de la gravedad; $\Delta y$ desplazamiento vertical (variación de la posición $y$).</p></div>
   <ol class="steps">
     <li><b>¿Llega al techo?</b>
       $$h_{m\acute ax}=\frac{9.50^2}{2(9.80)}=4.60\ \text{m}>3.60\ \text{m}\ \Rightarrow\ \text{sí, todavía subiendo}$$</li>
@@ -329,9 +339,8 @@ $$v_x = v_{0x} + \int_0^t a_x\,dt' \quad\text{(2.17)}\qquad x = x_0 + \int_0^t v
 <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>$v_{med-x}=\dfrac{x_2-x_1}{t_2-t_1}$; $v_x=\dfrac{dx}{dt}$; «en reposo» ⇒ $v_x=0$</li>
-      <li>Derivada: $\dfrac{d}{dt}t^n=n\,t^{n-1}$</li>
-    </ul>
-    <p class="donde"><b>Donde:</b> $x$ posición; $t$ tiempo; $b$ constante ($\text{m/s}^2$); $c$ constante ($\text{m/s}^3$); $v_{med-x}$ velocidad media en el eje $x$; $x_{2}$ posición en el punto 2; $x_{1}$ posición en el punto 1; $t_{2}$ tiempo en el punto 2; $t_{1}$ tiempo en el punto 1; $v_{x}$ componente $x$ de la velocidad; $d$ distancia; $n$ exponente; $v_{med}$ velocidad media.</p></div>
+      <li>Derivada: $\dfrac{\mathrm{d}}{\mathrm{d}t}t^n=n\,t^{n-1}$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $x$ posición (coordenada sobre el eje $x$); $v_\text{med}$ velocidad media; $v_{x}$ velocidad (componente $x$); $t$ tiempo; $b$ constante de $x(t)=bt^2-ct^3$ (en m/s²); $c$ constante de $x(t)=bt^2-ct^3$ (en m/s³); $v_{med-x}$ velocidad media (componente $x$); $x_{2}$ posición en el instante $t_2$; $x_{1}$ posición en el instante $t_1$; $t_{2}$ instante final; $t_{1}$ instante inicial; $n$ exponente de la potencia.</p></div>
   <ol class="steps">
     <li><b>a) Velocidad media</b> ($x(0)=0$):
       $$x(10)=2.40(100)-0.120(1000)=240-120=120\ \text{m},\qquad v_{med}=\frac{120-0}{10}=\mathbf{12.0\ m/s}$$</li>
@@ -348,6 +357,9 @@ $$v_x = v_{0x} + \int_0^t a_x\,dt' \quad\text{(2.17)}\qquad x = x_0 + \int_0^t v
 </figure>
 
   <div class="recipe"><b>Receta:</b> velocidad media con dos posiciones y ec. 2.2; velocidad instantánea derivando $x(t)$; "se detiene" siempre significa resolver $v_x(t)=0$, no evaluar $x(t)/t$.</div>
+<!--def: b = constante de $x(t)=bt^2-ct^3$ (en m/s²)-->
+<!--def: c = constante de $x(t)=bt^2-ct^3$ (en m/s³)-->
+<!--def: n = exponente de la potencia-->
 </details>
 </details>
 <details class="sol" id="e5"><summary>E5 — Problema 2.34: persecución de dos móviles <span class="prio p1">🔴</span> <span class="src" data-l="E" data-ref="Solucionario 2-11, Prob. 2.34">E</span></summary>
@@ -360,8 +372,7 @@ $$v_x = v_{0x} + \int_0^t a_x\,dt' \quad\text{(2.17)}\qquad x = x_0 + \int_0^t v
     <ul>
       <li>Coche (desde el reposo): $x_c=\tfrac12a\,t^2$; camión (velocidad constante): $x_k=v\,t$</li>
       <li>Alcance: $x_c=x_k$ (descartar la raíz $t=0$); velocidad del coche: $v_c=a\,t$</li>
-    </ul>
-    <p class="donde"><b>Donde:</b> $a$ aceleración; $v$ velocidad; $x_{c}$ posición del coche; $t$ tiempo; $x_{k}$ posición del camión; $v_{c}$ velocidad del coche; $x$ posición.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $x_{c}$ posición del coche; $t$ tiempo; $x_{k}$ posición del camión; $x$ posición (coordenada sobre el eje $x$); $v$ velocidad constante del camión; $a$ aceleración constante del coche; $v_{c}$ velocidad del coche.</p></div>
   <ol class="steps">
     <li><b>Posiciones</b> (mismo origen y mismo reloj):
       $$x_c(t)=\tfrac12(2.80)t^2=1.40\,t^2,\qquad x_k(t)=20.0\,t$$</li>
@@ -375,6 +386,11 @@ $$v_x = v_{0x} + \int_0^t a_x\,dt' \quad\text{(2.17)}\qquad x = x_0 + \int_0^t v
   </ol>
   <div class="recipe"><b>Receta:</b> escribe $x(t)$ de cada móvil con el mismo origen y reloj, iguálalas y resuelve para $t$, descartando la raíz $t=0$.</div>
   <div class="recipe"><b>Error típico:</b> creer que "se alcanzan" cuando tienen la misma velocidad. Eso ocurre en $t=v/a=7.14$ s, que es el instante de <i>máxima separación</i> (mientras el camión va más rápido, se aleja; en cuanto el coche lo supera en velocidad, empieza a acercarse) — no el instante de encuentro.</div>
+<!--def: x_c = posición del coche-->
+<!--def: x_k = posición del camión-->
+<!--def: v_c = velocidad del coche-->
+<!--def: v = velocidad constante del camión-->
+<!--def: a = aceleración constante del coche-->
 </details>
 </details>
 <details class="sol" id="x3"><summary>X3 — Bala que penetra un material <span class="prio p1">🔴 examen real</span> <span class="src" data-l="X" data-ref="Examen Febrero 2024 (1ª semana) P-1">X</span></summary>
@@ -391,8 +407,7 @@ $$v_x = v_{0x} + \int_0^t a_x\,dt' \quad\text{(2.17)}\qquad x = x_0 + \int_0^t v
     <ul>
       <li>MRUA hasta parar: $|a|=\dfrac{v_0^2}{2d}$; $t=\dfrac{2d}{v_0}$ (comprobación: $t=v_0/|a|$)</li>
       <li>Segunda ley ($+x$ hacia abajo, en el avance): $m\,g-F=m(-|a|)$ ⇒ $F=m(g+|a|)$</li>
-    </ul>
-    <p class="donde"><b>Donde:</b> $g$ aceleración de la gravedad; $a$ aceleración; $v_{0}$ velocidad inicial; $d$ distancia; $t$ tiempo; $x$ posición; $m$ masa; $F$ fuerza; $v$ velocidad.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $v_{0}$ velocidad inicial (módulo); $v$ velocidad (su módulo es la rapidez); $d$ distancia recorrida; $m$ masa; $a$ aceleración; $F$ fuerza; $g$ aceleración de la gravedad; $t$ tiempo; $x$ posición (coordenada sobre el eje $x$).</p></div>
   <ol class="steps">
     <li><b>Datos:</b>
       $$v_0=100\ \text{m/s},\quad v=0,\quad d=2\ \text{m},\quad m=0.010\ \text{kg}$$</li>
@@ -433,8 +448,7 @@ $$v_x = v_{0x} + \int_0^t a_x\,dt' \quad\text{(2.17)}\qquad x = x_0 + \int_0^t v
       <li>MRUA hasta parar ($v=0$): $v^2=v_0^2+2a\,d$ ⇒ $|a|=\dfrac{v_0^2}{2d}$; $d=\tfrac12 v_0\,t$ ⇒ $t=\dfrac{2d}{v_0}$</li>
       <li>Segunda ley (con $+y$ hacia abajo): $m\,g-N=m(-|a|)$ ⇒ $N=m(|a|+g)$</li>
       <li>$1\ \text{km/h}=1/3.6\ \text{m/s}$</li>
-    </ul>
-    <p class="donde"><b>Donde:</b> $g$ aceleración de la gravedad; $v$ velocidad; $v_{0}$ velocidad inicial; $a$ aceleración; $d$ distancia; $t$ tiempo; $y$ altura; $m$ masa; $N$ fuerza normal.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $v_{0}$ velocidad de impacto; $d$ distancia recorrida; $a$ aceleración; $N$ fuerza normal (la que ejerce el suelo); $m$ masa; $g$ aceleración de la gravedad; $t$ tiempo; $v$ velocidad (su módulo es la rapidez); $y$ eje vertical, positivo hacia abajo.</p></div>
   <ol class="steps">
     <li><b>Datos en SI</b> (impacto vertical, $+y$ hacia abajo):
       $$v_0=\frac{311}{3.6}=86.39\ \text{m/s},\qquad d=0.81\ \text{m}$$</li>
@@ -458,6 +472,8 @@ $$v_x = v_{0x} + \int_0^t a_x\,dt' \quad\text{(2.17)}\qquad x = x_0 + \int_0^t v
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): a) aceleración (1) · b) fuerza del suelo (1) · c) tiempo (1). Dentro de cada apartado suele valorarse en este orden:</p>
     <ul><li><b>Planteamiento (≈30 %):</b> datos en SI ($311$ km/h $=86{,}4$ m/s), eje y sentido, e impacto supuesto vertical.</li><li><b>Ecuaciones (≈40 %):</b> $|a|=v_0^2/2d$; segunda ley con el peso, $N=m(|a|+g)$; $t=2d/v_0$.</li><li><b>Resultado y unidades (≈30 %):</b> $a=4{,}61\times10^3$ m/s², $N=9{,}69\times10^5$ N y $t=1{,}88\times10^{-2}$ s con unidades.</li></ul>
     <p>Un resultado numérico sin planteamiento rara vez puntúa; un planteamiento correcto con un fallo de cuentas sí suele puntuar la mayor parte.</p></div>
+<!--def: y = eje vertical, positivo hacia abajo-->
+<!--def: v_0 = velocidad de impacto-->
 </details>
 </details>
 <details class="sol" id="x4"><summary>X4 — Cohete con aceleración variable por tramos <span class="prio p1">🔴 examen real</span> <span class="src" data-l="X" data-ref="Examen Febrero 2019 (2ª semana) P-1">X</span></summary>
@@ -474,8 +490,7 @@ $$v_x = v_{0x} + \int_0^t a_x\,dt' \quad\text{(2.17)}\qquad x = x_0 + \int_0^t v
     <ul>
       <li>Segunda ley con $F=kM$: $M\,a=kM-Mg(t)$ ⇒ $a(t)=k-g_0+k_3\,t$ (la masa se cancela)</li>
       <li>$v=\int a\,dt$; $y=\int v\,dt$; en el cambio de tramo, $v$ e $y$ son continuas</li>
-    </ul>
-    <p class="donde"><b>Donde:</b> $g$ aceleración de la gravedad; $t$ tiempo; $g_{0}$ aceleración de la gravedad en el instante inicial; $k_{3}$ constante del modelo 3; $F_{1}$ fuerza del cuerpo 1; $k_{1}$ constante del modelo 1; $M$ masa; $F_{2}$ fuerza del cuerpo 2; $k_{2}$ constante del modelo 2; $F$ fuerza; $k$ constante del modelo; $a$ aceleración; $v$ velocidad; $y$ altura; $a_{1}$ aceleración del cuerpo 1; $v_{1}$ velocidad en el punto 1; $y_{1}$ altura en el punto 1; $a_{2}$ aceleración del cuerpo 2; $v_{2}$ velocidad en el punto 2; $y_{2}$ altura en el punto 2; $x$ posición.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $a_{1}$ aceleración en el tramo 1 (0-10 s); $t$ tiempo; $v_{1}$ velocidad en el tramo 1; $y_{1}$ altura en el tramo 1; $a_{2}$ aceleración en el tramo 2 (10-60 s); $v_{2}$ velocidad en el tramo 2; $y_{2}$ altura en el tramo 2; $g$ aceleración de la gravedad; $g_{0}$ aceleración de la gravedad efectiva en $t=0$; $k_{3}$ ritmo con que decrece la gravedad efectiva, en m/s³; $F_{1}$ fuerza del motor en el primer tramo; $k_{1}$ constante del empuje en el primer tramo (0-10 s), en m/s²; $M$ masa del cohete; $F_{2}$ fuerza del motor en el segundo tramo; $k_{2}$ constante del empuje en el segundo tramo (10-60 s), en m/s²; $F$ fuerza; $k$ constante del empuje ($k_1$ o $k_2$ según el tramo); $a$ aceleración; $v$ velocidad (su módulo es la rapidez); $y$ altura del cohete.</p></div>
   <ol class="steps">
     <li><b>Tramo 1</b> (0-10 s; $k_1=20$):
       $$a_1(t)=20-10+0.1\,t=10+0.1\,t,\qquad v_1(t)=10\,t+0.05\,t^2,\qquad y_1(t)=5\,t^2+\frac{t^3}{60}$$</li>
@@ -502,6 +517,21 @@ $$v_x = v_{0x} + \int_0^t a_x\,dt' \quad\text{(2.17)}\qquad x = x_0 + \int_0^t v
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): una sola pregunta: altura a los 60 s. Dentro de cada apartado suele valorarse en este orden:</p>
     <ul><li><b>Planteamiento (≈30 %):</b> segunda ley del cohete con el peso, $F-Mg=Ma$, y cancelación de la masa.</li><li><b>Ecuaciones (≈40 %):</b> $a(t)=k-g(t)$ en cada tramo, dos integraciones y empalme de $v$ e $y$ en $t=10$ s.</li><li><b>Resultado y unidades (≈30 %):</b> $y(60)\approx15\,350$ m con unidades.</li></ul>
     <p>Un resultado numérico sin planteamiento rara vez puntúa; un planteamiento correcto con un fallo de cuentas sí suele puntuar la mayor parte.</p></div>
+<!--def: k_1 = constante del empuje en el primer tramo (0-10 s), en m/s²-->
+<!--def: k_2 = constante del empuje en el segundo tramo (10-60 s), en m/s²-->
+<!--def: k_3 = ritmo con que decrece la gravedad efectiva, en m/s³-->
+<!--def: k = constante del empuje ($k_1$ o $k_2$ según el tramo)-->
+<!--def: M = masa del cohete-->
+<!--def: F_1 = fuerza del motor en el primer tramo-->
+<!--def: F_2 = fuerza del motor en el segundo tramo-->
+<!--def: g_0 = aceleración de la gravedad efectiva en $t=0$-->
+<!--def: a_1 = aceleración en el tramo 1 (0-10 s)-->
+<!--def: a_2 = aceleración en el tramo 2 (10-60 s)-->
+<!--def: v_1 = velocidad en el tramo 1-->
+<!--def: v_2 = velocidad en el tramo 2-->
+<!--def: y_1 = altura en el tramo 1-->
+<!--def: y_2 = altura en el tramo 2-->
+<!--def: y = altura del cohete-->
 </details>
 </details>
 <div class="nivel"><b>🟡 Práctica: 2 ejercicios más</b><span>Repasan las definiciones con números: velocidad media frente a rapidez media en un viaje de ida y vuelta, y aceleración media tramo a tramo a partir de una tabla de velocidades. Antes de leer los pasos, dibuja el eje y decide los signos.</span></div>
@@ -511,8 +541,7 @@ $$v_x = v_{0x} + \int_0^t a_x\,dt' \quad\text{(2.17)}\qquad x = x_0 + \int_0^t v
     <ul>
       <li>Velocidad media: $v_{med-x}=\dfrac{\Delta x}{\Delta t}$ (con signo)</li>
       <li>Rapidez media: $\dfrac{\text{distancia total recorrida}}{\Delta t}$ (siempre positiva)</li>
-    </ul>
-    <p class="donde"><b>Donde:</b> $v_{med-x}$ velocidad media en el eje $x$; $x$ posición; $t$ tiempo.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $\Delta x$ desplazamiento (variación de la posición $x$); $\Delta t$ intervalo de tiempo; $v_{med-x}$ velocidad media (componente $x$); $x$ posición (coordenada sobre el eje $x$).</p></div>
   <ol class="steps">
     <li><b>Desplazamiento y tiempo</b> (este = $+x$):
       $$\Delta x=+60.0-40.0=+20.0\ \text{m},\qquad\Delta t=28.0+36.0=64.0\ \text{s}$$</li>
@@ -529,8 +558,7 @@ $$v_x = v_{0x} + \int_0^t a_x\,dt' \quad\text{(2.17)}\qquad x = x_0 + \int_0^t v
     <ul>
       <li>Aceleración media: $a_{med-x}=\dfrac{\Delta v_x}{\Delta t}$ (cada tramo por separado)</li>
       <li>$1\ \text{mph}=0.44704\ \text{m/s}$</li>
-    </ul>
-    <p class="donde"><b>Donde:</b> $t$ tiempo; $v$ velocidad; $a_{med-x}$ aceleración media en el eje $x$; $v_{x}$ componente $x$ de la velocidad; $a_{med}$ aceleración media.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $a_\text{med}$ aceleración media; $t$ tiempo; $v$ velocidad (su módulo es la rapidez); $a_{med-x}$ aceleración media (componente $x$); $\Delta v_{x}$ variación de la velocidad (componente $x$); $\Delta t$ intervalo de tiempo; $v_{x}$ velocidad (componente $x$).</p></div>
   <ol class="steps">
     <li><b>Velocidades en m/s:</b>
       $$60\to26.82,\qquad200\to89.41,\qquad253\to113.10\ \text{m/s}$$</li>
@@ -573,8 +601,7 @@ $$v_x = v_{0x} + \int_0^t a_x\,dt' \quad\text{(2.17)}\qquad x = x_0 + \int_0^t v
     <ul>
       <li>Velocidad media: $v_{med-x}=\dfrac{\Delta x}{\Delta t}$; instantánea: $v_x=\dfrac{dx}{dt}$; aceleración: $a_x=\dfrac{dv_x}{dt}$</li>
       <li>Teorema del valor medio: existe un instante con $v_x=v_{med-x}$; con $a$ constante, $v_{med-x}=\tfrac12(v_{0x}+v_x)$</li>
-    </ul>
-    <p class="donde"><b>Donde:</b> $v_{med-x}$ velocidad media en el eje $x$; $x$ posición; $t$ tiempo; $v_{x}$ componente $x$ de la velocidad; $a_{x}$ componente $x$ de la aceleración; $a$ aceleración; $v_{0x}$ componente $x$ inicial de la velocidad; $t_{1}$ tiempo en el punto 1; $t_{2}$ tiempo en el punto 2; $T$ tiempo; $y$ altura; $v_{0}$ velocidad inicial; $a$ aceleración; $v_{y}$ componente $y$ de la velocidad; $a_{y}$ componente $y$ de la aceleración; $g$ aceleración de la gravedad; $v_{x}$ velocidad en el eje $x$.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $v_{med-x}$ velocidad media (componente $x$); $\Delta x$ desplazamiento (variación de la posición $x$); $\Delta t$ intervalo de tiempo; $v_{x}$ velocidad (componente $x$); $x$ posición (coordenada sobre el eje $x$); $t$ tiempo; $a_{x}$ aceleración (componente $x$); $a$ aceleración; $v_{0x}$ velocidad inicial (componente $x$); $t_{1}$ instante inicial; $t_{2}$ instante final; $T$ tiempo total del tiro (de la salida al regreso); $\Delta y$ desplazamiento vertical (variación de la posición $y$); $v_{0}$ velocidad inicial (módulo); $a_\text{med}$ aceleración media; $\Delta v_{y}$ variación de la velocidad (componente $y$); $v_{y}$ velocidad (componente $y$); $a_{y}$ aceleración (componente $y$); $g$ aceleración de la gravedad.</p></div>
   <ol class="steps">
     <li><b>Motivación.</b> La velocidad media (ec. 2.2) resume todo un intervalo de tiempo en un solo número, pero no dice nada sobre lo que pasó "en un instante" dentro de ese intervalo: un coche puede tener velocidad media 0 en una hora si sale y vuelve al mismo sitio, aunque haya ido a 120 km/h por el camino.</li>
     <li><b>Definición.</b> La velocidad instantánea se define como el límite de la velocidad media cuando el intervalo de tiempo tiende a cero: $v_x=\lim_{\Delta t\to0}\Delta x/\Delta t = dx/dt$ (ec. 2.3). Es la derivada de la posición respecto al tiempo.</li>
@@ -587,13 +614,15 @@ $$v_x = v_{0x} + \int_0^t a_x\,dt' \quad\text{(2.17)}\qquad x = x_0 + \int_0^t v
     <li><b>(b) ¿Cuándo coinciden v media e instantánea?</b> Si la velocidad es constante en todo el intervalo, coinciden trivialmente en cualquier instante. En general (por el teorema del valor medio del cálculo) existe siempre <i>al menos un</i> instante dentro del intervalo donde la velocidad instantánea iguala a la media. Si además la aceleración es constante, ese instante es exactamente el punto medio del intervalo (consecuencia directa de $v_{\text{med-}x}=\tfrac12(v_{0x}+v_x)$, ec. 2.10, junto con $v_x=v_{0x}+a_xt$).</li>
   </ol>
   <div class="recipe"><b>Receta:</b> en una pregunta de teoría, sigue siempre el guion motivación → definición formal (límite) → signo/interpretación → gráfica (tangente vs. cuerda) → ejemplo numérico → relación con conceptos vecinos (aceleración, integral); y responde las cuestiones cortas apoyándote en un caso concreto (aquí, el tiro vertical) en vez de solo en abstracto.</div>
+<!--def: T = tiempo total del tiro (de la salida al regreso)-->
 </details>
 <div class="box tip"><span class="h">Si te toca otra pregunta de teoría del tema: «Aceleración» o «Movimiento con aceleración constante»</span>
 <p>Guion propio (no es un enunciado de examen real). Define, da la ecuación, un ejemplo con números y cierra con el error típico:</p>
   <ul>
-    <li><b>Aceleración:</b> (1) idea: cómo cambia la velocidad; (2) media $\Delta v_x/\Delta t$ e instantánea $dv_x/dt=d^2x/dt^2$; (3) pendiente de la cuerda y de la tangente en $v_x$–$t$; (4) regla de signos: acelera si $v_x$ y $a_x$ tienen el mismo signo, frena si no; (5) ejemplo: $v_x=60+0.50t^2$ ⇒ $a_x=1.0t$; (6) error típico: velocidad nula no implica aceleración nula (punto más alto del tiro vertical).</li>
+    <li><b>Aceleración:</b> (1) idea: cómo cambia la velocidad; (2) media $\Delta v_x/\Delta t$ e instantánea $dv_x/dt=\mathrm{d}^2x/dt^2$; (3) pendiente de la cuerda y de la tangente en $v_x$–$t$; (4) regla de signos: acelera si $v_x$ y $a_x$ tienen el mismo signo, frena si no; (5) ejemplo: $v_x=60+0.50t^2$ ⇒ $a_x=1.0t$; (6) error típico: velocidad nula no implica aceleración nula (punto más alto del tiro vertical).</li>
     <li><b>Aceleración constante:</b> (1) $v_x$–$t$ recta y $x$–$t$ parábola; (2) deducción: $v_x=v_{0x}+a_xt$ y el desplazamiento como área bajo $v_x$–$t$ ⇒ $x=x_0+v_{0x}t+\tfrac12a_xt^2$; eliminando $t$, $v_x^2=v_{0x}^2+2a_x(x-x_0)$; (3) Tabla 2.4: qué magnitud falta en cada una; (4) caída libre con $a_y=-g$; (5) ejemplo: frenar desde 25 m/s con 5.0 m/s² ⇒ 62.5 m; (6) error típico: aplicarlas cuando $a$ depende del tiempo.</li>
   </ul>
+<p class="donde"><b>Donde:</b> $\Delta v_{x}$ variación de la velocidad (componente $x$); $\Delta t$ intervalo de tiempo; $v_{x}$ velocidad (componente $x$); $t$ tiempo; $x$ posición (coordenada sobre el eje $x$); $a_{x}$ aceleración (componente $x$); $v_{0x}$ velocidad inicial (componente $x$); $x_{0}$ posición inicial; $a_{y}$ aceleración (componente $y$); $g$ aceleración de la gravedad; $a$ aceleración.</p>
   <span class="src" data-l="P" data-ref="Guion propio basado en U §2.3-2.5">P</span></div>
 <h2 id="chuleta"><span class="n">8</span>Chuleta, errores frecuentes y lista de comprobación</h2>
 <table>
@@ -608,7 +637,7 @@ $$v_x = v_{0x} + \int_0^t a_x\,dt' \quad\text{(2.17)}\qquad x = x_0 + \int_0^t v
 <tr><td>Caída libre</td><td>$a_y=-g$ con $+y$ arriba; $g=9.80\ \text{m/s}^2$ (siempre positivo); altura máxima $h=v_0^2/2g$ en $t=v_0/g$</td></tr>
 <tr><td>Aceleración variable</td><td>$v_x=v_{0x}+\int_0^t a_x\,dt'$ (2.17); $x=x_0+\int_0^t v_x\,dt'$ (2.18); área bajo $a$–$t$ $=\Delta v_x$, área bajo $v_x$–$t$ $=\Delta x$</td></tr>
 </table>
-<p class="donde"><b>Símbolos:</b> $x$ posición; $x_{2}$ posición en el punto 2; $x_{1}$ posición en el punto 1; $v_{x}$ velocidad en el eje $x$; $t$ tiempo; $v_{x}$ componente $x$ de la velocidad; $a_{x}$ aceleración en el eje $x$; $a_{x}$ componente $x$ de la aceleración; $d$ distancia; $v_{0x}$ componente $x$ inicial de la velocidad; $x_{0}$ posición inicial; $a$ aceleración; $v_{0}$ velocidad inicial; $a_{y}$ componente $y$ de la aceleración; $g$ aceleración de la gravedad; $y$ altura; $h$ altura.</p>
+<p class="donde"><b>Símbolos:</b> $\Delta x$ desplazamiento (variación de la posición $x$); $x_{2}$ posición en el instante $t_2$; $x_{1}$ posición en el instante $t_1$; $v_{x}$ velocidad (componente $x$); $\Delta t$ intervalo de tiempo; $x$ posición (coordenada sobre el eje $x$); $t$ tiempo; $a_{x}$ aceleración (componente $x$); $\Delta v_{x}$ variación de la velocidad (componente $x$); $d$ distancia recorrida; $v_{0x}$ velocidad inicial (componente $x$); $x_{0}$ posición inicial; $a$ aceleración; $v_{0}$ velocidad inicial (módulo); $a_{y}$ aceleración (componente $y$); $g$ aceleración de la gravedad; $y$ posición (coordenada sobre el eje vertical $y$); $h$ altura.</p>
 <div class="box warn"><span class="h">Otros errores frecuentes de este tema</span>
 <ul>
     <li>Calcular «la velocidad en $t$» como $x(t)/t$ en vez de derivar.</li>
@@ -617,6 +646,7 @@ $$v_x = v_{0x} + \int_0^t a_x\,dt' \quad\text{(2.17)}\qquad x = x_0 + \int_0^t v
     <li>Quedarse con una raíz sin sentido físico (tiempo negativo, «sigue subiendo» cuando ya baja), o creer que dos móviles se alcanzan cuando tienen la misma velocidad.</li>
     <li>Operar con km/h sin pasar a m/s; confundir la fuerza de contacto $N=m(|a|+g)$ con la fuerza neta $m|a|$.</li>
 </ul>
+<p class="donde"><b>Donde:</b> $t$ tiempo; $x$ posición (coordenada sobre el eje $x$); $a_{x}$ aceleración (componente $x$); $v_{x}$ velocidad (componente $x$); $a$ aceleración; $v$ velocidad (su módulo es la rapidez); $N$ fuerza normal (la que ejerce el suelo); $m$ masa; $g$ aceleración de la gravedad.</p>
   <span class="src" data-l="P" data-ref="Resumen propio de los errores tratados en el tema">P</span></div>
 <ul class="checklist">
   <li>Sé calcular desplazamiento y velocidad media con signo, y distinguir velocidad media de rapidez media (§1, E1).</li>

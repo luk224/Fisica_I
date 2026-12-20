@@ -67,7 +67,7 @@
 <tr><td>$A_1v_1=A_2v_2$, $\ Q=Av$</td><td>«tubo que se estrecha», «caudal», «litros por segundo», «volumen descargado en una hora».</td></tr>
 <tr><td>$p_1+\rho gy_1+\tfrac12\rho v_1^2=p_2+\rho gy_2+\tfrac12\rho v_2^2$ $\ $(Torricelli: $v=\sqrt{2gh}$)</td><td>«presión en otro punto de la tubería», «rapidez de salida por un orificio», «Venturi», «sustentación».</td></tr>
 </table>
-<p class="donde"><b>Símbolos:</b> $\rho$ densidad; $m$ masa; $V$ volumen; $p$ presión; $F$ fuerza; $A$ área; $p_{0}$ presión en la superficie (atmosférica); $g$ aceleración de la gravedad; $h$ profundidad; $F_{1}$ fuerza 1; $A_{1}$ área 1; $F_{2}$ fuerza 2; $A_{2}$ área 2; $B$ empuje; $\rho_{fluido}$ densidad (fluido); $V_{sum}$ volumen (sum); $\rho_{cuerpo}$ densidad (cuerpo); $v_{1}$ rapidez del fluido en el punto 1; $v_{2}$ rapidez del fluido en el punto 2; $Q$ caudal; $v$ rapidez del fluido; $p_{1}$ presión en el punto 1; $y_{1}$ altura en el punto 1; $p_{2}$ presión en el punto 2; $y_{2}$ altura en el punto 2.</p>
+<p class="donde"><b>Símbolos:</b> $\rho$ densidad; $m$ masa; $V$ volumen; $p$ presión; $F_{\perp}$ fuerza perpendicular a la superficie; $A$ área; $p_{0}$ presión en la superficie del fluido; $g$ aceleración de la gravedad; $h$ profundidad bajo la superficie (o altura sobre el nivel de referencia); $F_{1}$ fuerza en el punto 1; $A_{1}$ área en el punto 1; $F_{2}$ fuerza en el punto 2; $A_{2}$ área en el punto 2; $B$ empuje (fuerza de flotación); $\rho_\text{fluido}$ densidad del fluido; $V_\text{sum}$ volumen sumergido; $\rho_\text{cuerpo}$ densidad del cuerpo; $v_{1}$ rapidez del fluido en el punto 1; $v_{2}$ rapidez del fluido en el punto 2; $Q$ caudal (volumen de fluido por unidad de tiempo); $v$ rapidez del fluido; $p_{1}$ presión en el punto 1; $y_{1}$ altura del punto 1; $p_{2}$ presión en el punto 2; $y_{2}$ altura del punto 2.</p>
 
 <h3>Qué cae en examen</h3>
 <p><b>Ningún examen de 2018 a 2025 tiene un problema ni una pregunta de teoría de este tema.</b> Aun así entra en el temario y en la PEC 3 (módulo 3, temas 12-16). Prepáralo así: (1) domina la <b>hidrostática con diagrama de cuerpo libre</b> (presión con la profundidad y empuje, secciones 2-3), que es el mismo método de equilibrio de los temas 4, 5 y 11; (2) aprende la pareja <b>continuidad + Bernoulli</b> (secciones 4-5), que es conservación de la masa y de la energía; (3) por si sale de teoría, lleva preparado el guion de «Preguntas de teoría». <span class="src" data-l="P" data-ref="Revisión de fuentes_txt/examenes_por_tema.md: sin ejercicios de examen del tema 12">P</span></p>
@@ -80,6 +80,10 @@
 </div>
 <div class="leyprio"><span><span class="prio p1">🔴 imprescindible</span> hace falta para resolver los problemas del tema</span><span><span class="prio p2">🟡 conveniente</span> refuerza, aparece en el libro</span><span><span class="prio p3">⚪ extra</span> cultura, no suele pedirse</span></div>
 </section>
+<!--def: F_1 = fuerza sobre el émbolo 1 (elevador hidráulico)-->
+<!--def: F_2 = fuerza sobre el émbolo 2-->
+<!--def: A_1 = área del émbolo o de la sección 1-->
+<!--def: A_2 = área del émbolo o de la sección 2-->
 <section id="decide" aria-labelledby="decide-t">
 <h2 id="decide-t" style="margin-top:1.4em"><span class="n">¿?</span>¿Qué tipo de problema es? <span class="prio p1">🔴</span> <span class="src" data-l="P" data-ref="Resumen y guía de decisión propios, basados en U cap. 12 y en los ejercicios de este tema">P</span></h2>
 <p>Lee el enunciado, busca la pista en la primera columna y ve directo al método y al ejercicio modelo.</p>
@@ -108,6 +112,7 @@
 <div class="box def"><span class="h">Densidad: masa por unidad de volumen, $\rho=m/V$</span>
 <p>Un clavo de hierro pesa menos que un tronco de corcho, pero el hierro «es más pesado» que el corcho: lo que distingue al <i>material</i> es cuánta masa cabe en cada unidad de volumen. Eso es la <b>densidad</b>; una llave y un clavo del mismo acero tienen masas distintas pero la misma densidad.</p>
   $$\rho=\frac{m}{V}\qquad\text{(ec. 12.1)}$$
+<p class="donde"><b>Donde:</b> $\rho$ densidad; $m$ masa; $V$ volumen; $\rho_\text{agua}$ densidad del agua.</p>
   <p>Unidad del SI: kg/m³; $1\ \text{g/cm}^3=1000\ \text{kg/m}^3$. La <b>gravedad específica</b> (densidad relativa) es $\rho/\rho_{agua}$ con el agua a 4,0 °C (1000 kg/m³): un número puro (aluminio: 2,7). Si el material no es homogéneo (cuerpo humano, atmósfera), $m/V$ da la densidad <i>media</i>; en general $\rho$ depende de la temperatura y de la presión.</p>
   <p><b>Ejemplo mínimo (ejemplo 12.1):</b> el aire de una habitación de $4{,}0\times5{,}0\times3{,}0$ m ($V=60$ m³) a 20 °C tiene $m=\rho V=(1{,}20)(60)=72$ kg y pesa $\approx700$ N, lo que un adulto; el mismo volumen de agua pesaría $5{,}9\times10^5$ N.</p>
   <p><b>Error típico:</b> mezclar unidades (el agua es 1000 kg/m³, no 1) o confundir «más denso» con «más pesado»: la densidad es del material, no del objeto.</p>
@@ -143,6 +148,7 @@
 <div class="box def"><span class="h">Presión: fuerza perpendicular por unidad de área (un escalar)</span>
 <p>Un fluido en reposo empuja <b>perpendicularmente</b> contra cualquier superficie que toca (paredes, tu cuerpo en la piscina). Por eso un tacón de aguja marca el suelo y una zapatilla no: la misma fuerza repartida en menos área da más presión.</p>
   $$p=\frac{dF_\perp}{dA}\ \ (12.2)\qquad\qquad p=\frac{F_\perp}{A}\ \text{ si es uniforme}\ \ (12.3)$$
+<p class="donde"><b>Donde:</b> $p$ presión; $F_{\perp}$ fuerza perpendicular a la superficie; $A$ área; $F$ fuerza.</p>
   <p>Unidad del SI: el <b>pascal</b>, $1\ \text{Pa}=1\ \text{N/m}^2$. También $1\ \text{bar}=10^5$ Pa, $1\ \text{mbar}=100$ Pa y $1\ \text{atm}=1{,}013\times10^5\ \text{Pa}=1013\ \text{mbar}=14{,}70\ \text{lb/in}^2$ (presión atmosférica media al nivel del mar). En un punto, la presión es la misma en todas las direcciones.</p>
   <p><b>Ejemplo mínimo (ejemplo 12.2):</b> el aire a 1,00 atm empuja el suelo de 20 m² de la habitación con $F=pA=(1{,}013\times10^5)(20)=2{,}0\times10^6$ N, el peso de unas 200 toneladas. No lo hunde porque, por debajo, el aire empuja igual hacia arriba.</p>
   <p><b>Error típico:</b> tratar la presión como un vector. La fuerza sí lo es ($F_\perp=pA$, perpendicular a cada superficie); la presión no tiene dirección propia: el doble de área recibe el doble de fuerza con la misma presión.</p>
@@ -154,6 +160,7 @@
 <div class="box thm"><span class="h">Presión y profundidad: $p=p_0+\rho gh$</span>
 <p>A una profundidad $h$, el fluido sostiene la <b>columna que tiene encima</b>: cuanto más hondo, más peso encima y más presión. El equilibrio de una capa fina (espesor $dy$, área $A$) da $pA-(p+dp)A-\rho gA\,dy=0$:</p>
   $$\frac{dp}{dy}=-\rho g\ \ (12.4)\qquad p_2-p_1=-\rho g\,(y_2-y_1)\ \ (12.5)\qquad\boxed{\,p=p_0+\rho g h\,}\ \ (12.6)$$
+<p class="donde"><b>Donde:</b> $p$ presión; $y$ altura (coordenada vertical, positiva hacia arriba); $\rho$ densidad; $g$ aceleración de la gravedad; $p_{2}$ presión en el punto 2; $p_{1}$ presión en el punto 1; $y_{2}$ altura del punto 2; $y_{1}$ altura del punto 1; $p_{0}$ presión en la superficie del fluido; $h$ profundidad bajo la superficie (o altura sobre el nivel de referencia); $A$ área.</p>
   <p>($\rho$ uniforme, $y$ hacia arriba, $h$ = profundidad bajo el punto de presión $p_0$.) La presión es <b>igual en todos los puntos de un mismo nivel</b> del mismo fluido, sea cual sea la forma del recipiente.</p>
   <p><b>Regla de bolsillo:</b> en agua, <b>cada ≈ 10 m suman ≈ 1 atm</b> ($\rho g\cdot10=9{,}8\times10^4$ Pa). En un gas, $\rho$ es tan pequeña que la diferencia es despreciable: en 3,0 m de aire, $\rho gh=(1{,}2)(9{,}8)(3{,}0)=35$ Pa, unas 0,00035 atm.</p>
   <p><b>Error típico:</b> medir $h$ desde el fondo en lugar de <i>hacia abajo desde la superficie libre</i>; o usar una sola densidad cuando hay dos líquidos (hay que ir capa a capa).</p>
@@ -165,6 +172,7 @@
 <div class="box def"><span class="h">Presión absoluta y presión manométrica</span>
 <p>La <b>absoluta</b> es la presión total, medida desde el vacío; la <b>manométrica</b> es el exceso sobre la atmosférica (negativa en un vacío parcial):</p>
   $$p_{man}=p-p_{atm}$$
+<p class="donde"><b>Donde:</b> $p_\text{man}$ presión manométrica (presión absoluta menos presión atmosférica); $p$ presión; $p_\text{atm}$ presión atmosférica; $\rho$ densidad; $g$ aceleración de la gravedad; $h$ profundidad bajo la superficie (o altura sobre el nivel de referencia).</p>
   <p>Los manómetros de uso diario (neumáticos, bombonas) marcan la manométrica: un neumático a «32 lb/in²» tiene $\approx2{,}2\times10^5$ Pa manométricos y $\approx3{,}2\times10^5$ Pa absolutos.</p>
   <p><b>Ejemplo mínimo (ejemplo 12.3):</b> en el fondo de un tanque abierto con 12,0 m de agua, manométrica $=\rho gh=(1000)(9{,}8)(12{,}0)=1{,}18\times10^5$ Pa ($\approx1{,}16$ atm) y absoluta $=1{,}01\times10^5+1{,}18\times10^5=2{,}19\times10^5$ Pa ($\approx2{,}16$ atm).</p>
   <p><b>Error típico:</b> mezclar las dos en una misma ecuación. Si $p_{atm}$ actúa en los dos lados (pistón, cuerpo sumergido, dos puntos abiertos al aire), se cancela y puedes trabajar todo en manométricas.</p>
@@ -176,8 +184,9 @@
 <div class="box thm"><span class="h">Ley de Pascal y elevador hidráulico</span>
 <p><b>La presión aplicada a un fluido encerrado se transmite sin disminución a todas las partes del fluido y a las paredes del recipiente</b> (en la ec. 12.6, si subes $p_0$ con un pistón, $p$ sube lo mismo en todas partes). En el <b>elevador hidráulico</b>, una fuerza pequeña $F_1$ sobre un pistón pequeño $A_1$ crea una presión que actúa también sobre el grande $A_2$:</p>
   $$p=\frac{F_1}{A_1}=\frac{F_2}{A_2}\quad\Rightarrow\quad F_2=\frac{A_2}{A_1}F_1\qquad\text{(ec. 12.7)}$$
+<p class="donde"><b>Donde:</b> $p$ presión; $F_{1}$ fuerza aplicada sobre el pistón pequeño; $A_{1}$ área del pistón pequeño; $F_{2}$ fuerza que ejerce el pistón grande; $A_{2}$ área del pistón grande; $p_{0}$ presión en la superficie del fluido; $F$ fuerza; $d$ distancia que recorre el pistón.</p>
   <p><b>Ejemplo mínimo:</b> pistones de 2,0 cm y 20 cm de diámetro: $A_2/A_1=(20/2{,}0)^2=100$; con 100 N en el pequeño, el grande empuja con $1{,}0\times10^4$ N.</p>
-  <p><b>Error típico:</b> creer que se gana energía. El pistón pequeño recorre una distancia mayor en la misma proporción ($\times100$ en el ejemplo) y el trabajo $F\,d$ es el mismo. Y otro: usar el cociente de diámetros en lugar del de áreas.</p>
+  <p><b>Error típico:</b> creer que se gana energía. El pistón pequeño recorre una distancia mayor en la misma proporción ($\times100$ en el ejemplo) y el trabajo $F\,d$ es el mismo. Y otro: usar el cociente de diámetros en lugar del de áreas.</p><!--def: F_1 = fuerza aplicada sobre el pistón pequeño--><!--def: A_1 = área del pistón pequeño--><!--def: F_2 = fuerza que ejerce el pistón grande--><!--def: A_2 = área del pistón grande--><!--def: d = distancia que recorre el pistón-->
   <span class="src" data-l="U" data-ref="U §12.2, ley de Pascal, ec. 12.7, fig. 12.7, p. 373">U p.373</span></div>
 <figure class="bookfig">
 <img src="../assets/img/fig_u_12_7_elevador.png" alt="Figura 12.7 de U. Elevador hidráulico: una fuerza pequeña F1 sobre un pistón de área A1 produce la misma presión p en el fluido; en el pistón grande de área A2 la fuerza F2 es mayor y sostiene un automóvil." loading="lazy" style="max-width:400px!important">
@@ -188,6 +197,7 @@
   $$p-p_{atm}=\rho g(y_2-y_1)=\rho gh\qquad\text{(ec. 12.8)}$$
   <p>La diferencia de alturas mide la presión <i>manométrica</i>. <b>Barómetro de mercurio:</b> tubo cerrado arriba ($p_0\approx0$, solo vapor de mercurio) e invertido en un plato con mercurio:</p>
   $$p_{atm}=\rho g h\qquad\text{(ec. 12.9)}$$
+<p class="donde"><b>Donde:</b> $p$ presión; $p_\text{atm}$ presión atmosférica; $\rho$ densidad; $g$ aceleración de la gravedad; $y_{2}$ altura del punto 2; $y_{1}$ altura del punto 1; $h$ profundidad bajo la superficie (o altura sobre el nivel de referencia); $p_{0}$ presión en la superficie del fluido; $\rho_\text{Hg}$ densidad del mercurio.</p>
   <p><b>Ejemplo mínimo:</b> con $\rho_{Hg}=13{,}6\times10^3$ kg/m³, $h=\dfrac{1{,}013\times10^5}{(13{,}6\times10^3)(9{,}8)}=0{,}760$ m: 1 atm $=760$ mm Hg $=760$ torr (1 mm Hg = 1 torr). El <b>manómetro de Bourdon</b> (un tubo curvado que se endereza al subir la presión y mueve una aguja) también mide manométrica.</p>
   <p><b>Error típico:</b> igualar presiones a una altura donde a un lado hay un líquido y al otro, otro distinto: solo vale dentro del <i>mismo fluido continuo</i>.</p>
   <span class="src" data-l="U" data-ref="U §12.2, ecs. 12.8-12.9, figs. 12.8-12.9, pp. 374-375">U p.374-375</span></div>
@@ -209,6 +219,7 @@
 <p>Imagina dentro del agua una «bolsa» de agua con la forma del cuerpo. No sube ni baja: el agua de alrededor la empuja hacia arriba justo con su peso. Si cambias la bolsa por el cuerpo, el agua de alrededor empuja <b>exactamente igual</b>, sea de lo que sea el cuerpo:</p>
   <p><b>Si un cuerpo está parcial o totalmente sumergido en un fluido, este ejerce sobre él una fuerza hacia arriba igual al peso del fluido que desplaza:</b></p>
   $$B=\rho_{fluido}\,V_{sum}\,g$$
+<p class="donde"><b>Donde:</b> $B$ empuje (fuerza de flotación); $\rho_\text{fluido}$ densidad del fluido; $V_\text{sum}$ volumen sumergido; $V$ volumen; $m$ masa; $\rho_\text{oro}$ densidad del oro; $T$ tensión de la cuerda; $g$ aceleración de la gravedad.</p>
   <p>($V_{sum}$ = volumen de cuerpo que está dentro del fluido.) El empuje existe porque la presión crece con la profundidad: la cara inferior recibe más fuerza que la superior (figura). Su línea de acción pasa por el centro de gravedad del fluido desplazado.</p>
   <p><b>Ejemplo mínimo (ejemplo 12.5):</b> estatua de oro de 15,0 kg colgada de un cable bajo el agua de mar. $V=m/\rho_{oro}=15{,}0/(19{,}3\times10^3)=7{,}77\times10^{-4}$ m³; $B=(1030)(7{,}77\times10^{-4})(9{,}8)=7{,}84$ N; $T=mg-B=147-7{,}84=139$ N. En el aire el empuje ($9{,}1\times10^{-3}$ N) es despreciable y $T=147$ N.</p>
   <p><b>Error típico:</b> calcular el empuje con la densidad del <i>cuerpo</i> (es la del <i>fluido</i>) o con el volumen total cuando solo está sumergida una parte.</p>
@@ -228,6 +239,7 @@
 <div class="box def"><span class="h">¿Flota o se hunde? Compara densidades</span>
 <p>Un cuerpo que flota en equilibrio cumple $B=mg$: $\rho_{fluido}V_{sum}g=\rho_{cuerpo}Vg$, y la <b>fracción sumergida</b> es</p>
   $$f=\frac{V_{sum}}{V}=\frac{\rho_{cuerpo}}{\rho_{fluido}}$$
+<p class="donde"><b>Donde:</b> $f$ fracción del volumen del cuerpo que queda sumergida; $V_\text{sum}$ volumen sumergido; $V$ volumen; $\rho_\text{cuerpo}$ densidad del cuerpo; $\rho_\text{fluido}$ densidad del fluido; $B$ empuje (fuerza de flotación); $m$ masa; $g$ aceleración de la gravedad.</p>
   <p>Si $\rho_{cuerpo}\lt\rho_{fluido}$ flota con parte fuera; si $\rho_{cuerpo}\gt\rho_{fluido}$ se hunde. Cuenta la densidad <b>media</b>: un barco de acero flota porque está hueco, y un pez ajusta la suya con una vejiga de gas. En un fluido más denso flotas más alto (agua de mar frente a agua dulce); un <b>hidrómetro</b> (flotador calibrado) mide así la densidad de un líquido.</p>
   <p><b>Ejemplo mínimo:</b> hielo ($920$ kg/m³): $f=0{,}92$ en agua dulce y $0{,}92/1{,}03=0{,}89$ en agua de mar (figura).</p>
   <p><b>Error típico:</b> pensar que un cuerpo que flota tiene empuje mayor que su peso: flotando en reposo, $B=mg$ exactamente; lo que se ajusta es cuánto se sumerge.</p>
@@ -264,6 +276,7 @@
 <div class="box thm"><span class="h">Ecuación de continuidad: lo que entra sale, $A_1v_1=A_2v_2$</span>
 <p>Cuando tapas con el dedo la salida de la manguera, el chorro sale más rápido: el agua que entra por la parte ancha tiene que salir por la estrecha. En un tiempo $dt$ entra por $A_1$ un volumen $A_1v_1\,dt$ y sale por $A_2$ otro $A_2v_2\,dt$; si el fluido es incompresible y el flujo estable, son iguales:</p>
   $$A_1v_1=A_2v_2\ \ (12.10)\qquad\qquad Q=\frac{dV}{dt}=Av\ \ (12.11)$$
+<p class="donde"><b>Donde:</b> $A_{1}$ área en el punto 1; $v_{1}$ rapidez del fluido en el punto 1; $A_{2}$ área en el punto 2; $v_{2}$ rapidez del fluido en el punto 2; $Q$ caudal (volumen de fluido por unidad de tiempo); $V$ volumen; $t$ tiempo; $A$ área; $v$ rapidez del fluido; $\rho_{1}$ densidad en el punto 1; $\rho_{2}$ densidad en el punto 2; $\pi$ número π (3,1416…); $\rho$ densidad.</p>
   <p>$Q$ es la <b>rapidez de flujo de volumen</b> (caudal), en m³/s (1 L/s $=10^{-3}$ m³/s): la misma en todas las secciones. Si el fluido es compresible se conserva el flujo de <i>masa</i>: $\rho_1A_1v_1=\rho_2A_2v_2$ (12.12).</p>
   <p><b>Ejemplo mínimo (ejemplo 12.6):</b> aceite (850 kg/m³) a 9,5 L/s por un tubo de 8,0 cm de diámetro: $v_1=\dfrac{9{,}5\times10^{-3}}{\pi(0{,}040)^2}=1{,}9$ m/s y flujo de masa $\rho Q=8{,}1$ kg/s. Si el tubo pasa a 4,0 cm: $v_2=v_1(8{,}0/4{,}0)^2=7{,}6$ m/s, con el mismo caudal y el mismo flujo de masa.</p>
   <p><b>Error típico:</b> usar el cociente de diámetros (factor 2) en lugar del de áreas (factor 4): el área va con el <b>cuadrado</b> del diámetro.</p>
@@ -286,6 +299,7 @@
 <p>Si el tubo se estrecha, el fluido <b>acelera</b>: algo lo empuja, y es la propia presión (detrás empuja más que delante). Por eso, a la misma altura, <b>donde el fluido va más rápido la presión es menor</b>; y si además sube, parte de la energía se invierte en altura. El trabajo de las fuerzas de presión sobre un elemento $dV$ es igual a su cambio de energía cinética más potencial:</p>
   $$(p_1-p_2)\,dV=\tfrac12\rho\,dV\,(v_2^2-v_1^2)+\rho g\,dV\,(y_2-y_1)\qquad\text{(ec. 12.16)}$$
   $$p_1+\rho gy_1+\tfrac12\rho v_1^2=p_2+\rho gy_2+\tfrac12\rho v_2^2\ \ (12.17)\qquad p+\rho gy+\tfrac12\rho v^2=\text{cte}\ \ (12.18)$$
+<p class="donde"><b>Donde:</b> $p_{1}$ presión en el punto 1; $p_{2}$ presión en el punto 2; $V$ volumen; $\rho$ densidad; $v_{2}$ rapidez del fluido en el punto 2; $v_{1}$ rapidez del fluido en el punto 1; $g$ aceleración de la gravedad; $y_{2}$ altura del punto 2; $y_{1}$ altura del punto 1; $p$ presión; $y$ altura (coordenada vertical, positiva hacia arriba); $v$ rapidez del fluido.</p>
   <p>Cada término es energía por unidad de volumen (J/m³ = Pa). Con el fluido quieto ($v_1=v_2=0$) se reduce a la hidrostática (12.5).</p>
   <p><b>Solo vale</b> para flujo <b>estable</b> de un fluido <b>incompresible</b> y <b>sin viscosidad</b>, a lo largo de un tubo de flujo; no en flujo turbulento ni con fricción apreciable. Y no es una relación causa-efecto: decir «el aire rápido provoca presión baja» es menos exacto que «el fluido acelera porque delante la presión es menor».</p>
   <span class="src" data-l="U" data-ref="U §12.5, ecs. 12.16-12.18 y CUIDADO, pp. 381-382; EVALÚE 12.5, p. 385">U p.381-382, 385</span></div>
@@ -301,6 +315,7 @@
     <li><b>Comprueba</b> que todas las presiones son del mismo tipo (absolutas o manométricas) y que subir y acelerar <i>bajan</i> la presión.</li>
   </ol>
   <p><b>Ejemplo mínimo (ejemplo 12.7):</b> agua a $4{,}0\times10^5$ Pa y 1,5 m/s por un tubo de 2,0 cm; sube 5,0 m a un baño por un tubo de 1,0 cm. Continuidad: $v_2=1{,}5\cdot(2{,}0/1{,}0)^2=6{,}0$ m/s. Bernoulli: $p_2=p_1-\tfrac12\rho(v_2^2-v_1^2)-\rho g\,\Delta y=4{,}0\times10^5-1{,}69\times10^4-4{,}90\times10^4=3{,}3\times10^5$ Pa. Caudal: $A_2v_2=4{,}7\times10^{-4}$ m³/s $=0{,}47$ L/s.</p>
+<p class="donde"><b>Donde:</b> $y$ altura (coordenada vertical, positiva hacia arriba); $A_{1}$ área en el punto 1; $v_{1}$ rapidez del fluido en el punto 1; $A_{2}$ área en el punto 2; $v_{2}$ rapidez del fluido en el punto 2; $v$ rapidez del fluido; $Q$ caudal (volumen de fluido por unidad de tiempo); $A$ área; $p_{2}$ presión en el punto 2; $p_{1}$ presión en el punto 1; $\rho$ densidad; $g$ aceleración de la gravedad; $\Delta y$ variación de altura (coordenada vertical, positiva hacia arriba).</p>
   <span class="src" data-l="U" data-ref="U Estrategia para resolver problemas 12.1, p. 382; Ejemplo 12.7, p. 383">U p.382-383</span></div>
 <figure class="fig" data-svg="../assets/figs/t12/tuberia-que-sube-5-metros-y-se-estrecha-a-la-der.svg">
 <div class="figph" role="img" aria-label="Tubería que sube 5 metros y se estrecha; a la derecha, un diagrama de barras que muestra cómo la presión baja de 4,0 a 3,3 por la energía cinética y por la altura" style="aspect-ratio:340/232"></div>
@@ -316,6 +331,7 @@
   </ol>
   <p><b>Dónde cae el chorro:</b> si el orificio está a una altura $y_0$ sobre el suelo, el chorro sale horizontal y es un <b>tiro horizontal</b> (tema 3): $x=v\sqrt{2y_0/g}$. Con el tanque abierto y nivel a altura $H$ sobre el suelo, $x=2\sqrt{h(H-h)}$, máximo ($x=H$) con el orificio a media altura.</p>
   <p><b>Error típico:</b> tomar como $h$ la altura del orificio sobre el suelo: es la <b>profundidad bajo la superficie libre</b>. Y en un tanque cerrado, olvidar la sobrepresión del aire.</p>
+<p class="donde"><b>Donde:</b> $A_{1}$ área en el punto 1; $h$ profundidad bajo la superficie (o altura sobre el nivel de referencia); $A_{2}$ área en el punto 2; $p_{0}$ presión en la superficie del fluido; $p_\text{atm}$ presión atmosférica; $y_{1}$ altura del punto 1; $p_{1}$ presión en el punto 1; $y_{2}$ altura del punto 2; $p_{2}$ presión en el punto 2; $v_{1}$ rapidez del fluido en el punto 1; $v_{2}$ rapidez del fluido en el punto 2; $\rho$ densidad; $g$ aceleración de la gravedad; $Q$ caudal (volumen de fluido por unidad de tiempo); $y_{0}$ altura del orificio sobre el suelo; $x$ alcance horizontal del chorro; $v$ rapidez del fluido; $H$ altura inicial del agua en el tanque.</p>
   <span class="src" data-l="U" data-ref="U §12.5, Ejemplo 12.8, pp. 383-384 y fig. 12.25">U pp.383-384</span></div>
 <figure class="fig" data-svg="../assets/figs/t12/tanque-abierto-con-un-orificio-lateral-a-profund.svg">
 <div class="figph" role="img" aria-label="Tanque abierto con un orificio lateral a profundidad h y un chorro; a la derecha una piedra que cae la misma altura h y adquiere la misma rapidez" style="aspect-ratio:340/205"></div>
@@ -333,7 +349,8 @@
     <li><b>Con números</b> (propios): $A_1/A_2=2$ y $h=10{,}0$ cm ⇒ $v_1=\sqrt{\dfrac{2(9{,}8)(0{,}100)}{3}}=0{,}81$ m/s, $v_2=1{,}62$ m/s; para agua $p_1-p_2=\rho gh=980$ Pa. Con $A_1=10$ cm², caudal $Q=A_1v_1=8{,}1\times10^{-4}$ m³/s.</li>
     <li><b>Evaluar:</b> en la garganta, más rápido y <b>menos</b> presión. Error típico: pensar que donde el tubo se estrecha «se aprieta» y la presión sube.</li>
   </ol>
-  <div class="recipe"><b>Receta:</b> medidor de caudal: Bernoulli a la misma altura + continuidad + $\Delta p=\rho gh$ del manómetro ⇒ despejar $v_1$.</div>
+  <div class="recipe"><b>Receta:</b> medidor de caudal: Bernoulli a la misma altura + continuidad + $\Delta p=\rho gh$ del manómetro ⇒ despejar $v_1$.</div><!--def: h = diferencia de altura entre los niveles de líquido de los dos tubos verticales-->
+<p class="donde"><b>Donde:</b> $A_{1}$ área en el punto 1; $A_{2}$ área en el punto 2; $v_{1}$ rapidez del fluido en el punto 1; $h$ diferencia de altura entre los niveles de líquido de los dos tubos verticales; $y_{1}$ altura del punto 1; $y_{2}$ altura del punto 2; $p_{1}$ presión en el punto 1; $\rho$ densidad; $p_{2}$ presión en el punto 2; $v_{2}$ rapidez del fluido en el punto 2; $g$ aceleración de la gravedad; $Q$ caudal (volumen de fluido por unidad de tiempo); $\Delta p$ diferencia de presión.</p>
   <span class="src" data-l="U" data-ref="U Ejemplo 12.9, p. 384 y fig. 12.26">U p.384</span></div>
 <figure class="bookfig">
 <img src="../assets/img/fig_u_12_26_venturi.png" alt="Figura 12.26 de U. Medidor Venturi: un tubo horizontal con un estrechamiento y dos tubos verticales; el nivel es más bajo en la garganta (punto 2), donde la presión es menor; h es la diferencia de alturas." loading="lazy" style="max-width:400px!important">
@@ -361,6 +378,7 @@
 <p>La miel o el aceite de motor no fluyen como el agua: tienen mucha <b>viscosidad</b>, la <b>fricción interna</b> del fluido. La de los líquidos baja al calentarlos (la lava caliente fluye mejor); la de los gases, sube.</p>
   <p>Un fluido viscoso se adhiere a las paredes: en un tubo la rapidez es <b>cero en la pared</b> y <b>máxima en el centro</b> (perfil parabólico, como tubos concéntricos que se deslizan). Para mantener el flujo hace falta más presión detrás que delante <b>aunque el tubo sea horizontal y de sección constante</b>: aparece una caída de presión que Bernoulli no prevé. A caudal fijo, en un tubo de longitud $L$ y radio $R$:</p>
   $$\Delta p\ \propto\ \frac{L}{R^{4}}$$
+<p class="donde"><b>Donde:</b> $\Delta p$ diferencia de presión; $L$ longitud; $R$ radio del tubo.</p>
   <p><b>Ejemplo mínimo:</b> reducir $R$ a la mitad exige $2^4=16$ veces más diferencia de presión; reducirlo un 10 %, $(1/0{,}90)^4=1{,}52$ veces (+52 %). Por eso un leve estrechamiento de una arteria obliga al corazón a trabajar mucho más.</p>
   <p><b>Error típico:</b> usar $R^2$ (como en la continuidad) en lugar de $R^4$.</p>
   <span class="src" data-l="U" data-ref="U §12.6, viscosidad, pp. 385-386 y fig. 12.29">U p.385-386</span></div>
@@ -403,8 +421,7 @@
 <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Flujo viscoso (Poiseuille): a caudal fijo, $\Delta p\propto\dfrac{L}{R^4}$ ⇒ $\Delta p\,R^4=\text{cte}$</li>
-    </ul>
-    <p class="donde"><b>Donde:</b> $p$ presión; $L$ longitud; $R$ radio; $p_{2}$ presión en el punto 2; $p_{1}$ presión en el punto 1; $R_{1}$ radio 1; $R_{2}$ radio 2.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $\Delta p_{2}$ diferencia de presión en la segunda situación; $\Delta p_{1}$ diferencia de presión en el tubo inicial; $R_{1}$ radio del tubo inicial; $R_{2}$ radio del tubo de la segunda situación; $\Delta p$ diferencia de presión; $L$ longitud; $R$ radio del tubo.</p></div>
   <ol class="steps">
     <li><b>Por qué no Bernoulli.</b> Con viscosidad hay fricción interna: hace falta $\Delta p$ solo para mantener el flujo.
       <span class="por">Mismo tubo (misma $L$), mismo caudal: se razona con cocientes, sin conocer la viscosidad.</span></li>
@@ -422,6 +439,10 @@
 
   <div class="recipe"><b>Receta:</b> flujo viscoso en tubo, caudal fijo: $\Delta p\propto L/R^4$ ⇒ razona con cocientes, sin necesidad de conocer la viscosidad.</div>
   <div class="box warn"><span class="h">Error típico</span><p>Usar $R^2$ (como en la continuidad) en lugar de $R^4$.</p></div>
+<!--def: R_1 = radio del tubo inicial-->
+<!--def: R_2 = radio del tubo de la segunda situación-->
+<!--def: Δp_1 = diferencia de presión en el tubo inicial-->
+<!--def: Δp_2 = diferencia de presión en la segunda situación-->
 </details>
 </details>
 <details class="sol" id="e4"><summary>E4 — Problema 12.23: elevador hidráulico I (relación de diámetros) <span class="src" data-l="E" data-ref="Solucionario 12-6, Prob. 12.23">E</span> <span class="prio p1">🔴</span> <span class="src" data-l="U" data-ref="U Ejercicio 12.23, p. 392 y §12.2, ec. 12.7, p. 373">U p.373, 392</span></summary>
@@ -434,8 +455,7 @@
     <ul>
       <li>Ley de Pascal (pistones a la misma altura): $\dfrac{F_1}{A_1}=\dfrac{F_2}{A_2}$</li>
       <li>$A=\dfrac{\pi D^2}{4}$ ⇒ $\dfrac{A_2}{A_1}=\Big(\dfrac{D_2}{D_1}\Big)^2$</li>
-    </ul>
-    <p class="donde"><b>Donde:</b> $F_{1}$ fuerza 1; $A_{1}$ área 1; $F_{2}$ fuerza 2; $A_{2}$ área 2; $A$ área; $D$ diámetro; $D_{2}$ diámetro 2; $D_{1}$ diámetro 1; $m$ masa; $g$ aceleración de la gravedad.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $F_{2}$ peso del auto (fuerza sobre el émbolo grande); $m$ masa; $g$ aceleración de la gravedad; $A_{2}$ área del émbolo grande; $A_{1}$ área del émbolo pequeño; $F_{1}$ fuerza aplicada sobre el émbolo pequeño; $D_{2}$ diámetro del recipiente bajo el auto; $D_{1}$ diámetro del recipiente donde se aplica $F_1$; $A$ área; $\pi$ número π (3,1416…); $D$ diámetro del tanque o del pistón.</p></div>
   <ol class="steps">
     <li><b>Fuerza que debe levantar el pistón grande:</b>
       $$F_2=mg=(1520)(9{,}8)=1{,}49\times10^4\ \text{N}$$</li>
@@ -452,6 +472,12 @@
 
   <div class="recipe"><b>Receta:</b> Pascal: $F_2/F_1=A_2/A_1=(D_2/D_1)^2$.</div>
   <div class="box warn"><span class="h">Error típico</span><p>Dar 119 (cociente de áreas) como cociente de diámetros.</p></div>
+<!--def: F_1 = fuerza aplicada sobre el émbolo pequeño-->
+<!--def: F_2 = peso del auto (fuerza sobre el émbolo grande)-->
+<!--def: A_1 = área del émbolo pequeño-->
+<!--def: A_2 = área del émbolo grande-->
+<!--def: D_1 = diámetro del recipiente donde se aplica $F_1$-->
+<!--def: D_2 = diámetro del recipiente bajo el auto-->
 </details>
 </details>
 <details class="sol" id="e2"><summary>E2 — Problema 12.11: altura mínima de la bolsa de suero <span class="src" data-l="E" data-ref="Solucionario 12-3, Prob. 12.11">E</span> <span class="prio p1">🔴</span> <span class="src" data-l="U" data-ref="U Ejercicio 12.11, p. 391 y §12.2, ec. 12.6, p. 373">U p.373, 391</span></summary>
@@ -464,8 +490,7 @@
     <ul>
       <li>Presión a profundidad $h$: $p=p_{atm}+\rho g\,h$ (manométrica: $\rho g h$)</li>
       <li>Fluido en reposo (caso límite): presiones iguales</li>
-    </ul>
-    <p class="donde"><b>Donde:</b> $h$ profundidad; $p$ presión; $p_{atm}$ presión atmosférica; $\rho$ densidad; $g$ aceleración de la gravedad; $p_{man}$ presión manométrica.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $p$ presión; $p_\text{atm}$ presión atmosférica; $\rho$ densidad; $g$ aceleración de la gravedad; $h$ profundidad bajo la superficie (o altura sobre el nivel de referencia); $p_\text{man}$ presión manométrica (presión absoluta menos presión atmosférica).</p></div>
   <ol class="steps">
     <li><b>Condición.</b> El fluido entra si la presión en la aguja es al menos la de la sangre; en el caso límite están en reposo y las presiones coinciden.</li>
     <li><b>Presión en la aguja</b> (a profundidad $h$ bajo la superficie del depósito, abierta a la atmósfera):
@@ -495,8 +520,7 @@
     <ul>
       <li>Continuidad (fluido incompresible): $A_1v_1=A_2v_2=Q$</li>
       <li>Volumen en un tiempo $t$: $V=Q\,t$</li>
-    </ul>
-    <p class="donde"><b>Donde:</b> $A_{1}$ área 1; $v_{1}$ rapidez del fluido en el punto 1; $A_{2}$ área 2; $v_{2}$ rapidez del fluido en el punto 2; $Q$ caudal; $t$ tiempo; $V$ volumen; $v$ rapidez del fluido; $A$ área.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $Q$ caudal (volumen de fluido por unidad de tiempo); $A_{1}$ área en el punto 1; $v_{1}$ rapidez del fluido en el punto 1; $v$ rapidez del fluido; $A$ área; $V$ volumen; $t$ tiempo; $A_{2}$ área en el punto 2; $v_{2}$ rapidez del fluido en el punto 2.</p></div>
   <ol class="steps">
     <li><b>Caudal</b> (el mismo en todo el tubo):
       $$Q=A_1v_1=(0{,}070)(3{,}50)=0{,}245\ \text{m}^3/\text{s}$$</li>
@@ -529,8 +553,7 @@
     <ul>
       <li>Continuidad: $A_1v_1=A_2v_2$, con $A\propto D^2$</li>
       <li>Bernoulli: $p_2=p_1+\tfrac12\rho(v_1^2-v_2^2)+\rho g(y_1-y_2)$ (presiones manométricas en ambos puntos)</li>
-    </ul>
-    <p class="donde"><b>Donde:</b> $A_{1}$ área 1; $v_{1}$ rapidez del fluido en el punto 1; $A_{2}$ área 2; $v_{2}$ rapidez del fluido en el punto 2; $A$ área; $D$ diámetro; $p_{2}$ presión en el punto 2; $p_{1}$ presión en el punto 1; $\rho$ densidad; $g$ aceleración de la gravedad; $y_{1}$ altura en el punto 1; $y_{2}$ altura en el punto 2.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $v_{2}$ rapidez del fluido en el punto 2; $v_{1}$ rapidez del fluido en el punto 1; $\rho$ densidad; $g$ aceleración de la gravedad; $y_{1}$ altura del punto 1; $y_{2}$ altura del punto 2; $p_{2}$ presión en el punto 2; $A_{1}$ área en el punto 1; $A_{2}$ área en el punto 2; $A$ área; $D$ diámetro del tubo; $p_{1}$ presión en el punto 1.</p></div>
   <ol class="steps">
     <li><b>Continuidad.</b> Diámetro doble ⇒ área cuádruple:
       $$v_2=\frac{v_1}{4}=0{,}750\ \text{m/s}$$</li>
@@ -549,6 +572,7 @@
 
   <div class="recipe"><b>Receta:</b> Bernoulli entre dos puntos de una tubería: (i) continuidad ⇒ $v_2$; (ii) $p_2=p_1+\tfrac12\rho(v_1^2-v_2^2)+\rho g(y_1-y_2)$, con todas las presiones del mismo tipo.</div>
   <div class="box warn"><span class="h">Error típico</span><p>Equivocarse con el signo del término de altura (el punto más bajo tiene <i>más</i> presión); poner $v_2=v_1/2$ (cociente de diámetros).</p></div>
+<!--def: D = diámetro del tubo-->
 </details>
 </details>
 <details class="sol" id="e5"><summary>E5 — Problema 12.26: líquido de densidad mínima en el que flota una roca <span class="src" data-l="E" data-ref="Solucionario 12-6 y 12-7, Prob. 12.26">E</span> <span class="prio p1">🔴</span> <span class="src" data-l="U" data-ref="U Ejercicio 12.26, p. 392 y §12.3, p. 376">U p.376, 392</span></summary>
@@ -562,8 +586,7 @@
       <li>Equilibrio sumergida: $T+B=mg$</li>
       <li>Empuje (Arquímedes): $B=\rho_{fluido}\,V\,g$</li>
       <li>Condición de flotar: $\rho_{liq}\ge\rho_{roca}=m/V$</li>
-    </ul>
-    <p class="donde"><b>Donde:</b> $T$ tensión; $B$ empuje; $m$ masa; $g$ aceleración de la gravedad; $\rho_{fluido}$ densidad (fluido); $\rho_{liq}$ densidad (liq); $\rho_{roca}$ densidad (roca); $V$ volumen; $\rho_{w}$ densidad del agua; $\rho_{liq,\min}$ densidad mínima del líquido.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $B$ empuje (fuerza de flotación); $m$ masa; $g$ aceleración de la gravedad; $T$ tensión de la cuerda; $V$ volumen; $\rho_\text{roca}$ densidad de la roca; $\rho_\text{liq}$ densidad del líquido; $\rho_{liq,min}$ menor densidad del líquido en el que la roca flota; $\rho_\text{fluido}$ densidad del fluido; $\rho_{w}$ densidad del agua.</p></div>
   <ol class="steps">
     <li><b>Empuje en agua:</b>
       $$B=mg-T=(1{,}80)(9{,}8)-12{,}8=17{,}64-12{,}8=4{,}84\ \text{N}$$</li>
@@ -595,8 +618,7 @@
       <li>Bernoulli: $p_1+\rho g y_1+\tfrac12\rho v_1^2=p_2+\rho g y_2+\tfrac12\rho v_2^2$</li>
       <li>Torricelli: $v=\sqrt{2gh}$ ($h$ = profundidad bajo la superficie)</li>
       <li>Caudal: $Q=A\,v$; $A=\dfrac{\pi d^2}{4}$</li>
-    </ul>
-    <p class="donde"><b>Donde:</b> $p_{1}$ presión en el punto 1; $\rho$ densidad; $g$ aceleración de la gravedad; $y_{1}$ altura en el punto 1; $v_{1}$ rapidez del fluido en el punto 1; $p_{2}$ presión en el punto 2; $y_{2}$ altura en el punto 2; $v_{2}$ rapidez del fluido en el punto 2; $v$ rapidez del fluido; $h$ profundidad; $Q$ caudal; $A$ área; $d$ diámetro; $p_{atm}$ presión atmosférica; $H$ altura; $y_{0}$ altura inicial; $x$ alcance horizontal; $A_{orificio}$ área del orificio.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $\rho$ densidad; $g$ aceleración de la gravedad; $h$ profundidad bajo la superficie (o altura sobre el nivel de referencia); $v_{2}$ rapidez del fluido en el punto 2; $v$ rapidez del fluido; $A$ área; $\pi$ número π (3,1416…); $Q$ caudal (volumen de fluido por unidad de tiempo); $x$ alcance horizontal del chorro; $y_{0}$ altura del orificio sobre el suelo; $p_{1}$ presión en el punto 1; $y_{1}$ altura del punto 1; $v_{1}$ rapidez del fluido en el punto 1; $p_{2}$ presión en el punto 2; $y_{2}$ altura del punto 2; $d$ diámetro del orificio o del tubo; $p_\text{atm}$ presión atmosférica; $H$ altura inicial del agua en el tanque.</p></div>
   <ol class="steps">
     <li><b>Bernoulli entre la superficie (1) y el chorro (2).</b> Ambos a $p_{atm}$: las presiones se cancelan. Tanque grande: $v_1\approx0$.
       $$\rho g h=\tfrac12\rho v_2^2\ \Rightarrow\ v_2=\sqrt{2gh}$$</li>
@@ -604,7 +626,7 @@
       $$v=\sqrt{2(9{,}8)(14{,}0)}=\mathbf{16{,}6\ m/s}$$</li>
     <li><b>b) Caudal:</b>
       $$A=\frac{\pi(6{,}00\times10^{-3})^2}{4}=2{,}83\times10^{-5}\ \text{m}^2$$
-      $$Q=A\,v=(2{,}83\times10^{-5})(16{,}57)=\mathbf{4{,}68\times10^{-4}\ m^3/s}=0{,}468\ \text{L/s}$$</li>
+      $$Q=A\,v=(2{,}83\times10^{-5})(16{,}57)=\mathbf{4{,}68\times10^{-4}\ \text{m}^3/\text{s}}=0{,}468\ \text{L/s}$$</li>
     <li><b>Ampliación (alcance).</b> Con el tanque lleno hasta $H=15{,}0$ m, el orificio está a $y_0=1{,}0$ m del suelo; el chorro sale horizontal:
       $$x=v\sqrt{\frac{2y_0}{g}}=16{,}57\sqrt{\frac{2(1{,}0)}{9{,}8}}=7{,}48\ \text{m}$$</li>
   </ol>
@@ -628,8 +650,7 @@
       <li>Presión manométrica por capas: $p=\sum\rho_i\,g\,h_i$</li>
       <li>Equilibrio vertical del bloque: $(p_{inf}-p_{sup})A=mg$ (el empuje es la diferencia de presiones)</li>
       <li>$\rho=m/V$</li>
-    </ul>
-    <p class="donde"><b>Donde:</b> $p$ presión; $\rho_{i}$ densidad del fluido $i$; $g$ aceleración de la gravedad; $h_{i}$ espesor de la capa de fluido $i$; $p_{inf}$ presión en la parte inferior; $p_{sup}$ presión en la superficie; $A$ área; $m$ masa; $\rho$ densidad; $V$ volumen; $\rho_{ac}$ densidad del acero; $\rho_{w}$ densidad del agua; $p_{atm}$ presión atmosférica; $p_{0}$ presión en la superficie (atmosférica); $p_{abajo}$ presión abajo; $p_{arriba}$ presión arriba.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $p_\text{sup}$ presión manométrica en la cara superior del bloque; $\rho_\text{ac}$ densidad del aceite; $p_\text{inf}$ presión manométrica en la cara inferior del bloque; $g$ aceleración de la gravedad; $\rho_{w}$ densidad del agua; $\Delta p$ diferencia de presión; $m$ masa; $A$ área; $\rho$ densidad; $V$ volumen; $p$ presión; $\rho_{i}$ densidad de la capa $i$; $h_{i}$ espesor de la capa $i$; $p_\text{atm}$ presión atmosférica.</p></div>
   <ol class="steps">
     <li><b>Geometría.</b> La interfase está a 10,0 cm bajo la superficie del aceite; la cara inferior, a 1,50 cm bajo la interfase. La cara superior queda a $10{,}0+1{,}50-10{,}0=1{,}50$ cm bajo la superficie del aceite.</li>
     <li><b>a) Cara superior</b> (solo aceite encima):
@@ -660,8 +681,7 @@
       <li>Bernoulli: $p_1+\rho g y_1=p_2+\tfrac12\rho v_2^2$ (con $v_1\approx0$)</li>
       <li>Forma general: $v_2=\sqrt{\dfrac{2(p_1-p_{atm})}{\rho}+2g\,y_1}$</li>
       <li>$1\ \text{atm}=1{,}013\times10^5$ Pa</li>
-    </ul>
-    <p class="donde"><b>Donde:</b> $p_{1}$ presión en el punto 1; $\rho$ densidad; $g$ aceleración de la gravedad; $y_{1}$ altura en el punto 1; $p_{2}$ presión en el punto 2; $v_{2}$ rapidez del fluido en el punto 2; $v_{1}$ rapidez del fluido en el punto 1; $p_{atm}$ presión atmosférica; $y_{2}$ altura en el punto 2; $\rho_{mar}$ densidad (mar); $p_{man}$ presión manométrica; $v$ rapidez del fluido; $h$ profundidad.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $p_{1}$ presión en el punto 1; $p_\text{atm}$ presión atmosférica; $\rho$ densidad; $g$ aceleración de la gravedad; $y_{1}$ altura del punto 1; $v_{2}$ rapidez del fluido en el punto 2; $p_{2}$ presión en el punto 2; $v_{1}$ rapidez del fluido en el punto 1; $y_{2}$ altura del punto 2; $\rho_\text{mar}$ densidad del agua de mar; $p_\text{man}$ presión manométrica (presión absoluta menos presión atmosférica).</p></div>
   <ol class="steps">
     <li><b>Puntos.</b> 1 en la superficie del agua ($y_1=11{,}0$ m, $p_1=p_{atm}+3{,}00$ atm); 2 en el chorro a la salida ($y_2=0$, $p_2=p_{atm}$). $v_1\approx0$ (orificio pequeño).</li>
     <li><b>Términos</b> ($\rho_{mar}=1030$ kg/m³; $3{,}00$ atm $=3{,}04\times10^5$ Pa):
@@ -685,8 +705,7 @@
       <li>Densidad: $\rho=\dfrac mV$; peso: $w=mg$</li>
       <li>Volumen del cubo: $L^3$; del cilindro del orificio: $\pi r^2L$</li>
       <li>$1\ \text{cm}^3=10^{-6}\ \text{m}^3$</li>
-    </ul>
-    <p class="donde"><b>Donde:</b> $\rho$ densidad; $m$ masa; $V$ volumen; $w$ peso; $g$ aceleración de la gravedad; $L$ longitud; $r$ radio; $m_{0}$ masa del cubo antes de taladrarlo; $w_{0}$ peso del cubo antes de taladrarlo.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $V$ volumen; $L$ longitud; $\pi$ número π (3,1416…); $r$ radio; $m$ masa; $w$ peso del cubo con el orificio; $g$ aceleración de la gravedad; $\rho$ densidad; $m_{0}$ masa del cubo macizo (sin orificio); $w_{0}$ peso del cubo macizo (sin orificio).</p></div>
   <ol class="steps">
     <li><b>Volumen de metal</b> (los 6,30 N son del cubo ya agujereado; el orificio, de radio 1,0 cm, atraviesa los 5,0 cm):
       $$V=L^3-\pi r^2L=125-\pi(1{,}0)^2(5{,}0)=125-15{,}7=109\ \text{cm}^3=1{,}09\times10^{-4}\ \text{m}^3$$</li>
@@ -706,6 +725,9 @@
 
   <div class="recipe"><b>Receta:</b> densidad = masa del objeto <i>real</i> / volumen del objeto <i>real</i> (descontando los huecos); luego la densidad es una propiedad del material y sirve para cualquier otra pieza.</div>
   <div class="box warn"><span class="h">Error típico</span><p>Dividir la masa del cubo agujereado entre el volumen del cubo entero; olvidar pasar cm³ a m³.</p></div>
+<!--def: m_0 = masa del cubo macizo (sin orificio)-->
+<!--def: w_0 = peso del cubo macizo (sin orificio)-->
+<!--def: w = peso del cubo con el orificio-->
 </details>
 <details class="sol" id="e3"><summary>E3 — Problema 12.24: elevador hidráulico II (presión necesaria) <span class="src" data-l="E" data-ref="Solucionario 12-6, Prob. 12.24">E</span> <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U Ejercicio 12.24, p. 392 y §12.2, p. 371">U p.371, 392</span></summary>
 <p class="enun">El pistón del elevador hidráulico para autos tiene 0,30 m de diámetro. ¿Qué presión manométrica, en pascales y en atmósferas, se requiere para levantar un auto de 1200 kg?</p>
@@ -714,8 +736,7 @@
       <li>Equilibrio del pistón: $\sum F_y=0$</li>
       <li>Presión: $p=F/A$; área del pistón: $A=\pi r^2$</li>
       <li>$1\ \text{atm}=1{,}013\times10^5$ Pa</li>
-    </ul>
-    <p class="donde"><b>Donde:</b> $F_{y}$ componente $y$ de la fuerza; $p$ presión; $F$ fuerza; $A$ área; $r$ radio; $m$ masa; $g$ aceleración de la gravedad; $p_{atm}$ presión atmosférica; $p_{man}$ presión manométrica.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $p$ presión; $A$ área; $p_\text{atm}$ presión atmosférica; $m$ masa; $g$ aceleración de la gravedad; $\pi$ número π (3,1416…); $p_\text{man}$ presión manométrica (presión absoluta menos presión atmosférica); $F_{y}$ componente vertical de la fuerza; $F$ fuerza; $r$ radio.</p></div>
   <ol class="steps">
     <li><b>Equilibrio del pistón con el auto encima.</b> Hacia arriba: la fuerza del aceite $pA$; hacia abajo: el peso $mg$ y la fuerza del aire $p_{atm}A$.
       $$pA-p_{atm}A-mg=0\ \Rightarrow\ p-p_{atm}=\frac{mg}{A}$$
@@ -742,8 +763,7 @@
     <ul>
       <li>Empuje = peso en aire − tensión sumergida: $B=w-T$</li>
       <li>Arquímedes: $B=\rho_{fluido}\,V\,g$ (mismo $V$ en los dos líquidos)</li>
-    </ul>
-    <p class="donde"><b>Donde:</b> $B$ empuje; $w$ peso; $T$ tensión; $\rho_{fluido}$ densidad (fluido); $g$ aceleración de la gravedad; $V$ volumen; $B_{w}$ empuje en el agua; $B_{L}$ empuje en el líquido; $\rho_{L}$ densidad del líquido; $\rho_{w}$ densidad del agua; $\rho_{roca}$ densidad (roca); $T_{L}$ tensión de la cuerda dentro del líquido; $T_{w}$ tensión de la cuerda dentro del agua.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $B_{w}$ empuje en el agua; $B_{L}$ empuje en el líquido desconocido; $\rho_{L}$ densidad del líquido desconocido; $V$ volumen; $g$ aceleración de la gravedad; $\rho_{w}$ densidad del agua; $\rho_\text{roca}$ densidad de la roca; $B$ empuje (fuerza de flotación); $w$ peso; $T$ tensión de la cuerda; $\rho_\text{fluido}$ densidad del fluido.</p></div>
   <ol class="steps">
     <li><b>Empuje en agua:</b>
       $$B_w=39{,}2-28{,}4=10{,}8\ \text{N}$$</li>
@@ -770,8 +790,7 @@
       <li>Torricelli: $v=\sqrt{2g\,y}$ ($y$ = altura del agua sobre el orificio)</li>
       <li>Caudal de salida: $Q=\dfrac{\pi d^2}{4}\,v$; volumen del tanque: $V=\dfrac{\pi D^2}{4}\,y$</li>
       <li>Conservación del volumen: $-\dfrac{\pi D^2}{4}\dfrac{dy}{dt}=Q$</li>
-    </ul>
-    <p class="donde"><b>Donde:</b> $D$ diámetro; $H$ altura; $y$ altura; $t$ tiempo; $v$ rapidez del fluido; $g$ aceleración de la gravedad; $Q$ caudal; $d$ diámetro; $V$ volumen; $t_{vac}$ tiempo de vaciado; $k$ constante.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $\pi$ número π (3,1416…); $D$ diámetro del tanque; $y$ altura del nivel de agua sobre el orificio; $t$ tiempo; $d$ diámetro del orificio o del tubo; $g$ aceleración de la gravedad; $H$ altura inicial del agua en el tanque; $t_\text{vac}$ tiempo en vaciarse el tanque; $v$ rapidez del fluido; $Q$ caudal (volumen de fluido por unidad de tiempo); $V$ volumen.</p></div>
   <ol class="steps">
     <li><b>Ecuación del vaciado.</b> Lo que sale es lo que baja el nivel:
       $$\frac{\pi D^2}{4}\left(-\frac{dy}{dt}\right)=\frac{\pi d^2}{4}\sqrt{2g\,y}\ \Rightarrow\ \frac{dy}{dt}=-\Big(\frac dD\Big)^2\sqrt{2g}\,\sqrt y$$</li>
@@ -793,6 +812,8 @@
 
   <div class="recipe"><b>Receta:</b> vaciado de un depósito: caudal de salida (Torricelli) = ritmo de pérdida de volumen ⇒ ecuación diferencial $dy/dt=-k\sqrt y$ ⇒ $y=(\sqrt H-kt/2)^2$.</div>
   <div class="box warn"><span class="h">Error típico</span><p>Suponer una rapidez de salida constante (daría un tiempo $(D/d)^2H/\sqrt{2gH}$, la mitad del real) o integrar mal la raíz.</p></div>
+<!--def: y = altura del nivel de agua sobre el orificio-->
+<!--def: D = diámetro del tanque-->
 </details>
 <div class="nivel"><b>🔎 Encuentra el error</b><span>Cuatro soluciones con un fallo típico. Localiza dónde se rompe antes de abrir la respuesta: es la mejor forma de que no te pase en el examen.</span></div>
 <details class="mas"><summary>1. Elevador hidráulico <span class="src" data-l="P" data-ref="Ejercicio propio para detectar errores">P</span></summary>
@@ -817,7 +838,8 @@
   <ul>
     <li><b>Estática de fluidos:</b> (1) densidad $\rho=m/V$ y presión $p=F_\perp/A$, escalar, en Pa; (2) deducción de $p=p_0+\rho gh$ con el equilibrio de una capa (12.4-12.6), con su dibujo; misma presión a un mismo nivel; absoluta y manométrica; (3) ley de Pascal y elevador hidráulico, $F_2=(A_2/A_1)F_1$ con el mismo trabajo; manómetro y barómetro (760 mm Hg); (4) principio de Arquímedes $B=\rho_fV_{sum}g$, por qué existe (diferencia de presión entre caras) y condición de flotación $f=\rho_c/\rho_f$; ejemplo: estatua de oro, $T=139$ N (ejemplo 12.5); (5) error: empuje con la densidad del cuerpo o mezclar absoluta y manométrica.</li>
     <li><b>Fluidos en movimiento:</b> (1) fluido ideal, flujo estable, líneas de flujo, laminar frente a turbulento; (2) continuidad $A_1v_1=A_2v_2$ y caudal $Q=Av$ como conservación de la masa (12.10-12.12); (3) Bernoulli (12.17) deducido con el teorema del trabajo y la energía (12.16) y sus condiciones de validez; (4) aplicaciones: Torricelli $v=\sqrt{2gh}$, Venturi y sustentación; ejemplo: tubería del ejemplo 12.7 ($p_2=3{,}3\times10^5$ Pa); (5) límites: viscosidad ($\Delta p\propto L/R^4$) y turbulencia; error: cociente de diámetros en lugar del de áreas.</li>
-  </ul>
+  </ul><!--def: F_1 = fuerza sobre el pistón pequeño (elevador hidráulico)--><!--def: A_1 = área del pistón pequeño o de la sección 1 (continuidad)--><!--def: F_2 = fuerza sobre el pistón grande--><!--def: A_2 = área del pistón grande o de la sección 2 (continuidad)-->
+<p class="donde"><b>Donde:</b> $\rho$ densidad; $m$ masa; $V$ volumen; $p$ presión; $F_{\perp}$ fuerza perpendicular a la superficie; $A$ área; $p_{0}$ presión en la superficie del fluido; $g$ aceleración de la gravedad; $h$ profundidad bajo la superficie (o altura sobre el nivel de referencia); $F_{2}$ fuerza sobre el pistón grande; $A_{2}$ área del pistón grande o de la sección 2 (continuidad); $A_{1}$ área del pistón pequeño o de la sección 1 (continuidad); $F_{1}$ fuerza sobre el pistón pequeño (elevador hidráulico); $B$ empuje (fuerza de flotación); $\rho_{f}$ densidad del fluido; $V_\text{sum}$ volumen sumergido; $f$ fracción del volumen del cuerpo que queda sumergida; $\rho_{c}$ densidad del cuerpo; $T$ tensión de la cuerda; $v_{1}$ rapidez del fluido en el punto 1; $v_{2}$ rapidez del fluido en el punto 2; $Q$ caudal (volumen de fluido por unidad de tiempo); $v$ rapidez del fluido; $p_{2}$ presión en el punto 2; $\Delta p$ diferencia de presión; $L$ longitud; $R$ radio del tubo.</p>
   <span class="src" data-l="P" data-ref="Explicación propia, sin página en los libros">P</span></div>
 <details class="mas"><summary>Respuesta modelo de teoría (4 puntos): «Estática de fluidos: presión, Pascal y Arquímedes»</summary>
 <div class="box thm"><span class="h">Cómo se puntúa y cómo se escribe <span class="src" data-l="P" data-ref="Respuesta modelo propia basada en U §12.1-12.3, ec. 12.1-12.9; el reparto de puntos es orientativo">P</span></span>
@@ -860,12 +882,17 @@
 <tr><td>Viscosidad</td><td>a caudal fijo, $\Delta p\propto L/R^4$ (reducir $R$ a la mitad ⇒ ×16)</td></tr>
 <tr><td>Valores útiles</td><td>$\rho_{agua}=1000$, $\rho_{mar}=1030$, $\rho_{aire}=1{,}20$, $\rho_{Hg}=13{,}6\times10^3$ kg/m³; $g=9{,}8$ m/s²</td></tr>
 </table>
-<p class="donde"><b>Símbolos:</b> $\rho$ densidad; $m$ masa; $V$ volumen; $\rho_{agua}$ densidad (agua); $p$ presión; $F$ fuerza; $A$ área; $p_{0}$ presión en la superficie (atmosférica); $g$ aceleración de la gravedad; $h$ profundidad; $p_{2}$ presión en el punto 2; $p_{1}$ presión en el punto 1; $y_{2}$ altura en el punto 2; $y_{1}$ altura en el punto 1; $p_{man}$ presión manométrica; $p_{atm}$ presión atmosférica; $F_{2}$ fuerza 2; $A_{2}$ área 2; $A_{1}$ área 1; $F_{1}$ fuerza 1; $D_{2}$ diámetro 2; $D_{1}$ diámetro 1; $B$ empuje; $\rho_{fluido}$ densidad (fluido); $V_{sum}$ volumen (sum); $\rho_{cuerpo}$ densidad (cuerpo); $f$ fuerza de rozamiento; $T$ tensión; $v_{1}$ rapidez del fluido en el punto 1; $v_{2}$ rapidez del fluido en el punto 2; $Q$ caudal; $t$ tiempo; $v$ rapidez del fluido; $\rho_{1}$ densidad 1; $\rho_{2}$ densidad 2; $x$ alcance horizontal; $y_{0}$ altura inicial; $L$ longitud; $R$ radio; $\rho_{mar}$ densidad (mar); $\rho_{aire}$ densidad (aire); $\rho_{Hg}$ densidad (Hg).</p>
+<!--def: F_1 = fuerza sobre el émbolo 1 (elevador hidráulico)-->
+<!--def: F_2 = fuerza sobre el émbolo 2-->
+<!--def: A_1 = área del émbolo o de la sección 1-->
+<!--def: A_2 = área del émbolo o de la sección 2-->
+<p class="donde"><b>Símbolos:</b> $\rho$ densidad; $m$ masa; $V$ volumen; $\rho_\text{agua}$ densidad del agua; $p$ presión; $F_{\perp}$ fuerza perpendicular a la superficie; $A$ área; $p_{0}$ presión en la superficie del fluido; $g$ aceleración de la gravedad; $h$ profundidad bajo la superficie (o altura sobre el nivel de referencia); $p_{2}$ presión en el punto 2; $p_{1}$ presión en el punto 1; $y_{2}$ altura del punto 2; $y_{1}$ altura del punto 1; $p_\text{man}$ presión manométrica (presión absoluta menos presión atmosférica); $p_\text{atm}$ presión atmosférica; $F_{2}$ fuerza sobre el émbolo 2; $A_{2}$ área del émbolo o de la sección 2; $A_{1}$ área del émbolo o de la sección 1; $F_{1}$ fuerza sobre el émbolo 1 (elevador hidráulico); $D_{2}$ diámetro del pistón 2; $D_{1}$ diámetro del pistón 1; $B$ empuje (fuerza de flotación); $\rho_\text{fluido}$ densidad del fluido; $V_\text{sum}$ volumen sumergido; $\rho_\text{cuerpo}$ densidad del cuerpo; $f$ fracción del volumen del cuerpo que queda sumergida; $T$ tensión de la cuerda; $v_{1}$ rapidez del fluido en el punto 1; $v_{2}$ rapidez del fluido en el punto 2; $Q$ caudal (volumen de fluido por unidad de tiempo); $t$ tiempo; $v$ rapidez del fluido; $\rho_{1}$ densidad en el punto 1; $\rho_{2}$ densidad en el punto 2; $x$ alcance horizontal del chorro; $y_{0}$ altura del orificio sobre el suelo; $\Delta p$ diferencia de presión; $L$ longitud; $R$ radio del tubo; $\rho_\text{mar}$ densidad del agua de mar; $\rho_\text{aire}$ densidad del aire; $\rho_\text{Hg}$ densidad del mercurio.</p>
 <div class="box warn"><span class="h">Otros errores frecuentes de este tema</span>
 <ul>
     <li>Signo del término $\rho gy$ en Bernoulli: el punto más bajo tiene más presión.</li>
     <li>Aplicar Bernoulli con viscosidad o en flujo turbulento; usar $R^2$ en lugar de $R^4$ para la caída de presión viscosa.</li>
 </ul>
+<p class="donde"><b>Donde:</b> $\rho$ densidad; $g$ aceleración de la gravedad; $y$ altura (coordenada vertical, positiva hacia arriba); $R$ radio del tubo.</p>
   <span class="src" data-l="P" data-ref="Explicación propia, sin página en los libros">P</span></div>
 <ul class="checklist">
   <li>Sé calcular una densidad (incluso con huecos) y pasar de masa a peso y a volumen (§1, E1).</li>
