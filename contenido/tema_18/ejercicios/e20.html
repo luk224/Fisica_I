@@ -1,14 +1,30 @@
 <p class="enun">Un globo de aire caliente permanece suspendido porque el aire caliente a presión atmosférica es menos denso que el aire frío a la misma presión. Si el volumen del globo es 500,0 m³ y el aire circundante está a 15,0 °C, ¿cuál debe ser la temperatura del aire en el globo para levantar una carga total de 290 kg (además de la masa de aire caliente)? La densidad del aire a 15,0 °C y a presión atmosférica es 1,23 kg/m³.</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$V=500{,}0\ \text{m}^3$, $T_{fr\acute io}=15{,}0\ ^\circ\text{C}=288{,}15\ \text{K}$, $\rho_{fr\acute io}=1{,}23\ \text{kg/m}^3$</li>
+      <li>Carga: $m_{carga}=290\ \text{kg}$ (además del aire caliente)</li>
+      <li>Incógnita: $T_{cal}=\ ?$ para que el globo justo se levante</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Empuje: $B=\rho_{fr\acute io}\,V\,g$; equilibrio: $B=m_{carga}\,g+\rho_{cal}\,V\,g$</li>
       <li>Densidad de un gas: $\rho=\dfrac{pM}{RT}$ ⇒ misma $p$ y gas: $\rho\,T=\text{cte}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $\rho_\text{frío}$ densidad del aire frío; $V$ volumen; $g$ aceleración de la gravedad; $\rho_\text{cal}$ densidad del aire caliente; $T_\text{cal}$ temperatura del aire caliente (dentro del globo); $T_\text{frío}$ temperatura del aire frío (exterior); $B$ empuje (fuerza de flotación); $m_\text{carga}$ masa de la carga y la estructura; $\rho$ densidad; $p$ presión; $M$ masa molar; $R$ constante de los gases ideales; $T$ temperatura.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $\rho_\text{frío}$ densidad del aire frío; $g$ aceleración de la gravedad; $\rho_\text{cal}$ densidad del aire caliente; $V$ volumen; $T_\text{cal}$ temperatura del aire caliente (dentro del globo); $T_\text{frío}$ temperatura del aire frío (exterior); $m_\text{carga}$ masa de la carga y la estructura; $B$ empuje (fuerza de flotación); $\rho$ densidad; $p$ presión; $M$ masa molar; $R$ constante de los gases ideales; $T$ temperatura.</p></div>
   <ol class="steps">
-    <li><b>Equilibrio</b> (empuje hacia arriba; hacia abajo, la carga y el aire caliente):
-      $$\rho_{fr\acute io}Vg=290\,g+\rho_{cal}Vg\ \Rightarrow\ \rho_{cal}=\rho_{fr\acute io}-\frac{290}{V}=1{,}23-0{,}58=0{,}65\ \text{kg/m}^3$$</li>
-    <li><b>Temperatura</b> ($\rho T$ constante):
-      $$T_{cal}=T_{fr\acute io}\frac{\rho_{fr\acute io}}{\rho_{cal}}=288{,}15\cdot\frac{1{,}23}{0{,}65}=\mathbf{545\ K}=272\ ^\circ\text{C}$$
+    <li><b>Planteamos el equilibrio de fuerzas:</b> hacia arriba el empuje (peso del aire frío desalojado); hacia abajo la carga y el aire caliente del globo.
+      $$\rho_{fr\acute io}\,V\,g=290\,g+\rho_{cal}\,V\,g$$</li>
+    <li><b>Simplificamos $g$</b> (aparece en todos los términos) y dividimos entre $V$:
+      $$\rho_{fr\acute io}=\frac{290}{V}+\rho_{cal}$$</li>
+    <li><b>Despejamos $\rho_{cal}$:</b>
+      $$\rho_{cal}=\rho_{fr\acute io}-\frac{290}{V}$$</li>
+    <li><b>Sustituimos y calculamos:</b>
+      $$\frac{290}{500{,}0}=0{,}58\ \text{kg/m}^3\ \Rightarrow\ \rho_{cal}=1{,}23-0{,}58=0{,}65\ \text{kg/m}^3$$</li>
+    <li><b>Relacionamos densidad y temperatura:</b> a igual presión y gas, $\rho=pM/RT$ da $\rho\,T=\text{cte}$.
+      $$\rho_{cal}T_{cal}=\rho_{fr\acute io}T_{fr\acute io}$$</li>
+    <li><b>Despejamos $T_{cal}$:</b>
+      $$T_{cal}=T_{fr\acute io}\frac{\rho_{fr\acute io}}{\rho_{cal}}$$</li>
+    <li><b>Sustituimos y calculamos:</b>
+      $$T_{cal}=288{,}15\cdot\frac{1{,}23}{0{,}65}=288{,}15\cdot1{,}892=\mathbf{545\ K}=272\ ^\circ\text{C}$$
       <span class="por">Si se olvida el peso del propio aire caliente, saldría $\rho_{cal}=0$.</span></li>
   </ol>
   {{fig:diagrama-de-fuerzas-del-globo-de-aire-caliente-e}}

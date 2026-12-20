@@ -1,18 +1,31 @@
 <p class="enun">Atmósferas planetarias. a) Calcule la densidad de la atmósfera en la superficie de Marte (donde la presión es de 650 Pa y la temperatura es normalmente de 253 K, con una atmósfera de CO$_2$), en Venus (con una temperatura media de 730 K y presión de 92 atm, con una atmósfera de CO$_2$), y en la luna de Saturno, Titán (donde la presión es de 1,5 atm y la temperatura de −178 °C con una atmósfera de N$_2$). b) Compare cada una de estas densidades con la de la atmósfera terrestre, que es de 1,20 kg/m³. Consulte el apéndice D para determinar las masas molares.</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Marte: $p=650\ \text{Pa}$, $T=253\ \text{K}$, CO₂ ($M=0{,}044\ \text{kg/mol}$)</li>
+      <li>Venus: $p=92\ \text{atm}$, $T=730\ \text{K}$, CO₂</li>
+      <li>Titán: $p=1{,}5\ \text{atm}$, $T=-178\ ^\circ\text{C}$, N₂ ($M=0{,}028\ \text{kg/mol}$)</li>
+      <li>Tierra: $\rho=1{,}20\ \text{kg/m}^3$. Incógnitas: $\rho$ de cada atmósfera y su cociente con la terrestre</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Densidad de un gas ideal: $\rho=\dfrac{p\,M}{R\,T}$ ($p$ en Pa, $M$ en kg/mol, $T$ en K)</li>
       <li>CO₂: $M=0{,}044$ kg/mol; N₂: $M=0{,}028$ kg/mol</li>
-    </ul>    <p class="donde"><b>Donde:</b> $\rho$ densidad; $p$ presión; $M$ masa molar; $R$ constante de los gases ideales; $T$ temperatura.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $\rho$ densidad; $m$ masa; $V$ volumen; $p$ presión; $M$ masa molar; $R$ constante de los gases ideales; $T$ temperatura; $n$ número de moles.</p></div>
   <ol class="steps">
-    <li><b>Marte:</b>
-      $$\rho=\frac{650(0{,}044)}{(8{,}314)(253)}=\mathbf{0{,}0136\ kg/m^3}$$</li>
-    <li><b>Venus</b> ($p=92(1{,}013\times10^5)=9{,}32\times10^6$ Pa):
-      $$\rho=\frac{(9{,}32\times10^6)(0{,}044)}{(8{,}314)(730)}=\mathbf{67{,}6\ kg/m^3}$$</li>
-    <li><b>Titán</b> ($T=-178+273{,}15=95{,}15$ K):
-      $$\rho=\frac{(1{,}5)(1{,}013\times10^5)(0{,}028)}{(8{,}314)(95{,}15)}=\mathbf{5{,}38\ kg/m^3}$$</li>
-    <li><b>b) Respecto a la Tierra</b> (1,20 kg/m³):
-      $$\text{Marte: }\mathbf{0{,}011},\qquad\text{Venus: }\mathbf{56},\qquad\text{Titán: }\mathbf{4{,}5}\ \text{veces}$$
+    <li><b>Obtenemos la fórmula de la densidad:</b> de $pV=nRT$ con $n=m/M$, queda $pV=\dfrac mM RT$; pasamos $V$ dividiendo y $M$ a la izquierda, y como $\rho=m/V$:
+      $$\rho=\frac{m}{V}=\frac{pM}{RT}$$</li>
+    <li><b>a) Marte</b> (ya está en Pa y K):
+      $$\rho=\frac{650\cdot0{,}044}{8{,}314\cdot253}=\frac{28{,}6}{2103}=\mathbf{0{,}0136\ kg/m^3}$$</li>
+    <li><b>Venus:</b> primero la presión en pascales.
+      $$p=92\cdot1{,}013\times10^5=9{,}32\times10^6\ \text{Pa}$$</li>
+    <li><b>Densidad en Venus:</b>
+      $$\rho=\frac{(9{,}32\times10^6)(0{,}044)}{(8{,}314)(730)}=\frac{4{,}10\times10^5}{6069}=\mathbf{67{,}6\ kg/m^3}$$</li>
+    <li><b>Titán:</b> primero la temperatura en kelvin y la presión en pascales.
+      $$T=-178+273{,}15=95{,}15\ \text{K},\qquad p=1{,}5\cdot1{,}013\times10^5=1{,}52\times10^5\ \text{Pa}$$</li>
+    <li><b>Densidad en Titán:</b>
+      $$\rho=\frac{(1{,}5)(1{,}013\times10^5)(0{,}028)}{(8{,}314)(95{,}15)}=\frac{4255}{791{,}1}=\mathbf{5{,}38\ kg/m^3}$$</li>
+    <li><b>b) Dividimos cada densidad entre la terrestre (1,20 kg/m³):</b>
+      $$\text{Marte: }\frac{0{,}0136}{1{,}20}=\mathbf{0{,}011},\qquad\text{Venus: }\frac{67{,}6}{1{,}20}=\mathbf{56},\qquad\text{Titán: }\frac{5{,}38}{1{,}20}=\mathbf{4{,}5}\ \text{veces}$$
       <span class="por">Titán, con menos presión que Venus, es muy densa por lo fría que está ($\rho\propto1/T$).</span></li>
   </ol>
   {{fig:barras-en-escala-logaritmica-con-las-densidades-}}

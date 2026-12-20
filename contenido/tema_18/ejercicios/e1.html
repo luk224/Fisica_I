@@ -1,11 +1,26 @@
 <p class="enun">Un tanque cilíndrico tiene un pistón ajustado que permite modificar el volumen del tanque. Originalmente contiene 0,110 m³ de aire a 0,355 atm. Se tira lentamente del pistón hasta aumentar el volumen del aire a 0,390 m³. Si la temperatura permanece constante, ¿qué valor final tiene la presión?</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Estado 1: $V_1=0{,}110\ \text{m}^3$, $p_1=0{,}355\ \text{atm}$</li>
+      <li>Estado 2: $V_2=0{,}390\ \text{m}^3$, $p_2=\ ?$</li>
+      <li>Temperatura constante: $T_1=T_2$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Mismo gas: $\dfrac{p_1V_1}{T_1}=\dfrac{p_2V_2}{T_2}$; con $T_1=T_2$: $p_1V_1=p_2V_2$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $p_{2}$ presión en el estado 2; $p_{1}$ presión en el estado 1; $V_{1}$ volumen en el estado 1; $V_{2}$ volumen en el estado 2; $T_{1}$ temperatura en el estado 1; $T_{2}$ temperatura en el estado 2.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $p_{1}$ presión en el estado 1; $V_{1}$ volumen en el estado 1; $T_{1}$ temperatura en el estado 1; $p_{2}$ presión en el estado 2; $V_{2}$ volumen en el estado 2; $T_{2}$ temperatura en el estado 2.</p></div>
   <ol class="steps">
-    <li><b>Despejar</b> (en un cociente las unidades se cancelan):
-      $$p_2=p_1\frac{V_1}{V_2}=0{,}355\cdot\frac{0{,}110}{0{,}390}=\mathbf{0{,}100\ atm}$$
+    <li><b>Partimos de la ley de los gases ideales entre dos estados:</b>
+      $$\frac{p_1V_1}{T_1}=\frac{p_2V_2}{T_2}$$</li>
+    <li><b>Temperatura constante:</b> como $T_1=T_2$, se cancelan.
+      $$p_1V_1=p_2V_2$$</li>
+    <li><b>Despejamos $p_2$:</b> pasamos $V_2$ dividiendo.
+      $$p_2=p_1\frac{V_1}{V_2}$$
+      <span class="por">En un cociente de volúmenes las unidades (m³) se cancelan, así que $p_2$ queda en atm.</span></li>
+    <li><b>Sustituimos los datos:</b>
+      $$p_2=0{,}355\cdot\frac{0{,}110}{0{,}390}$$</li>
+    <li><b>Calculamos:</b> primero el cociente, después el producto.
+      $$\frac{0{,}110}{0{,}390}=0{,}282\ \Rightarrow\ p_2=0{,}355\cdot0{,}282=\mathbf{0{,}100\ atm}$$
       <span class="por">El volumen se multiplica por 3,55 y la presión se divide por 3,55.</span></li>
   </ol>
   {{fig:grafica-pv-con-la-hiperbola-de-la-expansion-isot}}

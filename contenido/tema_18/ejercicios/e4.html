@@ -1,13 +1,27 @@
 <p class="enun">Un tanque cilíndrico grande contiene 0,750 m³ de nitrógeno gaseoso a 27 °C y $7{,}50\times10^3$ Pa (presión absoluta). El tanque tiene un pistón ajustado que permite modificar el volumen. Determine la presión si el volumen se reduce a 0,410 m³ y la temperatura se aumenta a 157 °C.</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Estado 1: $V_1=0{,}750\ \text{m}^3$, $p_1=7{,}50\times10^3\ \text{Pa}$, $T_1=27\ ^\circ\text{C}$</li>
+      <li>Estado 2: $V_2=0{,}410\ \text{m}^3$, $T_2=157\ ^\circ\text{C}$, $p_2=\ ?$</li>
+      <li>Mismo gas (mismo $n$)</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>$p_2=p_1\dfrac{V_1}{V_2}\dfrac{T_2}{T_1}$ (kelvin)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $T_{1}$ temperatura en el estado 1; $T_{2}$ temperatura en el estado 2; $p_{2}$ presión en el estado 2; $p_{1}$ presión en el estado 1; $V_{1}$ volumen en el estado 1; $V_{2}$ volumen en el estado 2; $p$ presión.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $T_{1}$ temperatura en el estado 1; $T_{2}$ temperatura en el estado 2; $p_{1}$ presión en el estado 1; $V_{1}$ volumen en el estado 1; $p_{2}$ presión en el estado 2; $V_{2}$ volumen en el estado 2; $n$ número de moles; $p$ presión.</p></div>
   <ol class="steps">
-    <li><b>Kelvin:</b>
-      $$T_1=300{,}15\ \text{K},\qquad T_2=430{,}15\ \text{K}$$</li>
-    <li><b>Presión final:</b>
-      $$p_2=7{,}50\times10^3\cdot\frac{0{,}750}{0{,}410}\cdot\frac{430{,}15}{300{,}15}=\mathbf{1{,}97\times10^4\ Pa}$$
+    <li><b>Pasamos las temperaturas a kelvin:</b>
+      $$T_1=27+273{,}15=300{,}15\ \text{K},\qquad T_2=157+273{,}15=430{,}15\ \text{K}$$</li>
+    <li><b>Partimos de la ley de los gases entre los dos estados:</b>
+      $$\frac{p_1V_1}{T_1}=\frac{p_2V_2}{T_2}$$</li>
+    <li><b>Despejamos $p_2$:</b> pasamos $V_2$ dividiendo y $T_2$ multiplicando.
+      $$p_2=p_1\frac{V_1}{V_2}\frac{T_2}{T_1}$$</li>
+    <li><b>Sustituimos los datos:</b>
+      $$p_2=7{,}50\times10^3\cdot\frac{0{,}750}{0{,}410}\cdot\frac{430{,}15}{300{,}15}$$</li>
+    <li><b>Calculamos cada factor:</b>
+      $$\frac{0{,}750}{0{,}410}=1{,}829,\qquad\frac{430{,}15}{300{,}15}=1{,}433$$</li>
+    <li><b>Multiplicamos:</b>
+      $$p_2=7{,}50\times10^3\cdot1{,}829\cdot1{,}433=\mathbf{1{,}97\times10^4\ Pa}$$
       <span class="por">Comprimir sube $p$ (factor 1,83) y calentar también (factor 1,43): se multiplican (2,62).</span></li>
   </ol>
   {{fig:grafica-pv-con-dos-isotermas-de-nitrogeno-300-y-}}

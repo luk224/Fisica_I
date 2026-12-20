@@ -1,13 +1,30 @@
 <p class="enun">Recipientes perfectamente rígidos contienen cada uno $n$ moles de gas ideal: uno de ellos es hidrógeno (H$_2$) y el otro es neón (Ne). Si se requieren 300 J de calor para aumentar la temperatura del hidrógeno en 2,50 °C, ¿en cuántos grados elevará la misma cantidad de calor la temperatura del neón?</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>H₂: $Q=300\ \text{J}$, $\Delta T_{H_2}=2{,}50\ \text{K}$ (una variación de 2,50 °C es de 2,50 K)</li>
+      <li>Ne: $Q=300\ \text{J}$, $\Delta T_\text{Ne}=\ ?$</li>
+      <li>Mismo número de moles $n$ en los dos; recipientes rígidos ($V$ constante)</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Volumen constante: $Q=n\,C_V\,\Delta T$</li>
       <li>H₂ (diatómico): $C_V=\tfrac52R$; Ne (monoatómico): $C_V=\tfrac32R$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $C_{V,H_2}$ capacidad calorífica molar a volumen constante del hidrógeno; $\Delta T_{H_2}$ variación de temperatura del hidrógeno; $C_{V,Ne}$ capacidad calorífica molar a volumen constante del neón; $\Delta T_\text{Ne}$ variación de temperatura del neón; $n$ número de moles; $Q$ calor transferido; $C_{V}$ capacidad calorífica molar a volumen constante; $\Delta T$ variación de temperatura; $R$ constante de los gases ideales; $C_{p}$ capacidad calorífica molar a presión constante.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $n$ número de moles; $R$ constante de los gases ideales; $\Delta T_\text{Ne}$ variación de temperatura del neón; $Q$ calor transferido; $\Delta T_{H_2}$ variación de temperatura del hidrógeno; $V$ volumen; $C_{V}$ capacidad calorífica molar a volumen constante; $\Delta T$ variación de temperatura; $C_{p}$ capacidad calorífica molar a presión constante.</p></div>
   <ol class="steps">
-    <li><b>Mismo $Q$ y mismo $n$:</b>
-      $$C_{V,H_2}\,\Delta T_{H_2}=C_{V,Ne}\,\Delta T_{Ne}\ \Rightarrow\ \Delta T_{Ne}=\frac{5/2}{3/2}(2{,}50)=\mathbf{4{,}17\ K}$$
-      <span class="por">El neón se calienta más: toda la energía va a traslación; en el H₂ parte se va a la rotación. (Dato sobrante: $n=300/(\tfrac52R\cdot2{,}50)=5{,}77$ mol.)</span></li>
+    <li><b>Hidrógeno (diatómico):</b> sustituimos los datos en $Q=n\,C_V\,\Delta T$.
+      $$300\ \text{J}=n\cdot\tfrac52R\cdot2{,}50\ \text{K}$$
+      <span class="por">Como $n$ no se conoce, no lo calculamos: lo dejamos pasar a un lado. Pasamos $n$ y $R$ dividiendo.</span>
+      $$\frac{300}{R\,n}=\tfrac52\cdot2{,}50=\frac{25}{4}$$</li>
+    <li><b>Neón (monoatómico):</b> mismo calor, mismos moles, incógnita $\Delta T_\text{Ne}$.
+      $$300\ \text{J}=n\cdot\tfrac32R\cdot\Delta T_\text{Ne}\ \Rightarrow\ \frac{300}{R\,n}=\tfrac32\,\Delta T_\text{Ne}$$</li>
+    <li><b>Igualamos:</b> el miembro de la izquierda es el mismo ($300/Rn$) en las dos ecuaciones.
+      $$\frac{25}{4}=\tfrac32\,\Delta T_\text{Ne}$$
+      <span class="por">$n$ y $R$ se han cancelado: no hace falta saber de qué gas hay cuántos moles.</span></li>
+    <li><b>Despejamos $\Delta T_\text{Ne}$:</b>
+      $$\Delta T_\text{Ne}=\frac{25/4}{3/2}=\frac{25\cdot2}{4\cdot3}=\frac{50}{12}=\mathbf{4{,}17\ K}$$
+      <span class="por">El neón se calienta más: toda la energía va a traslación; en el H₂ parte se va a la rotación.</span></li>
+    <li><b>Dato sobrante (por si se pide $n$):</b> de la ecuación del H₂,
+      $$n=\frac{300}{\tfrac52R\cdot2{,}50}=\frac{300}{\tfrac52(8{,}314)(2{,}50)}=5{,}77\ \text{mol}$$</li>
   </ol>
   {{fig:barras-con-el-reparto-de-300-julios-de-calor-en-}}
 

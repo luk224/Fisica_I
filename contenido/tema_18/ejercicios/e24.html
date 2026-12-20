@@ -1,19 +1,38 @@
 <p class="enun">Un tanque grande de agua tiene una manguera conectada (figura P18.59). El tanque está sellado por arriba y tiene aire comprimido entre la superficie del agua y la tapa. Cuando la altura del agua $h$ es de 3,50 m, la presión absoluta $p$ del aire comprimido es de $4{,}20\times10^5$ Pa. Suponga que ese aire se expande a temperatura constante, y considere que la presión atmosférica es $1{,}00\times10^5$ Pa. a) ¿Con qué rapidez sale agua por la manguera cuando $h=3{,}50$ m? b) Al salir agua del tanque, $h$ disminuye. Calcule la rapidez de flujo para $h=3{,}00$ m y $h=2{,}00$ m. c) ¿En qué valor de $h$ se detiene el flujo? (Figura P18.59: tanque de 4,00 m de alto; la salida de la manguera está a 1,00 m sobre el fondo.)</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Tanque: altura $4{,}00\ \text{m}$; la salida está a $1{,}00\ \text{m}$ del fondo; $p_{atm}=1{,}00\times10^5\ \text{Pa}$; $\rho=1000\ \text{kg/m}^3$</li>
+      <li>Con $h=3{,}50\ \text{m}$ la presión absoluta del aire es $p=4{,}20\times10^5\ \text{Pa}$; el aire se expande a $T$ constante</li>
+      <li>Incógnitas: a) $v_2$ con $h=3{,}50$ m; b) $v_2$ con $h=3{,}00$ m y $2{,}00$ m; c) $h$ en el que cesa el flujo</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Bernoulli (tanque grande, $v_1\approx0$, salida al aire): $v_2=\sqrt{\dfrac{2}{\rho}(p-p_{atm})+2g\,(h-1{,}00)}$</li>
       <li>Boyle (aire a $T$ constante, columna de aire $4{,}00-h$): $p=\dfrac{2{,}10\times10^5}{4{,}00-h}$ Pa</li>
-    </ul>    <p class="donde"><b>Donde:</b> $v_{2}$ rapidez de salida del agua; $p$ presión absoluta del aire comprimido; $h$ altura del agua sobre el fondo del tanque; $v_{1}$ rapidez de descenso del nivel del agua (≈ 0); $\rho$ densidad del agua; $p_\text{atm}$ presión atmosférica; $g$ aceleración de la gravedad; $T$ temperatura; $p_{0}$ presión inicial del aire (con $h=3{,}50$ m).</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $p$ presión absoluta del aire comprimido; $\rho$ densidad del agua; $g$ aceleración de la gravedad; $h$ altura del agua sobre el fondo del tanque; $p_\text{atm}$ presión atmosférica; $v_{2}$ rapidez de salida del agua; $p_{0}$ presión inicial del aire (con $h=3{,}50$ m); $T$ temperatura; $v_{1}$ rapidez de descenso del nivel del agua (≈ 0); $V_{0}$ volumen inicial; $V$ volumen; $h_{0}$ altura del agua sobre el fondo del tanque inicial.</p></div>
   <ol class="steps">
-    <li><b>a) $h=3{,}50$ m</b> ($p=4{,}20\times10^5$ Pa):
-      $$v_2=\sqrt{\frac{2(4{,}20\times10^5-1{,}00\times10^5)}{1000}+2(9{,}80)(2{,}50)}=\sqrt{640+49}=\mathbf{26{,}2\ m/s}$$</li>
-    <li><b>Presión del aire al bajar el agua</b> (columna de aire $4{,}00-h$, $p_0(4{,}00-3{,}50)=p(4{,}00-h)$):
-      $$p=\frac{(4{,}20\times10^5)(0{,}50)}{4{,}00-h}=\frac{2{,}10\times10^5}{4{,}00-h}$$</li>
-    <li><b>b) $h=3{,}00$ m</b> ($p=2{,}10\times10^5$ Pa) y <b>$h=2{,}00$ m</b> ($p=1{,}05\times10^5$ Pa):
-      $$v_2=\sqrt{\frac{2(1{,}10\times10^5)}{1000}+2(9{,}80)(2{,}00)}=\mathbf{16{,}1\ m/s},\qquad v_2=\sqrt{\frac{2(5000)}{1000}+2(9{,}80)(1{,}00)}=\mathbf{5{,}44\ m/s}$$</li>
-    <li><b>c) Se detiene</b> ($v_2=0$):
-      $$\frac{2{,}10\times10^5}{4{,}00-h}-1{,}00\times10^5=-1000(9{,}80)(h-1{,}00)\ \Rightarrow\ 9{,}80\,h^2-149\,h+229{,}2=0$$
-      (en kPa y m); raíces $h=1{,}74$ m y $h=13{,}5$ m. La segunda supera la altura del tanque ⇒ $\mathbf{h=1{,}74\ m}$.
+    <li><b>a) $h=3{,}50$ m.</b> Bernoulli entre la superficie (velocidad $\approx0$, presión $p$) y la salida (presión $p_{atm}$, $2{,}50$ m más abajo, pues $h-1{,}00=2{,}50$). Despejamos $v_2$:
+      $$p+\rho g(h-1{,}00)=p_{atm}+\tfrac12\rho v_2^2\ \Rightarrow\ v_2=\sqrt{\frac{2}{\rho}(p-p_{atm})+2g(h-1{,}00)}$$</li>
+    <li><b>Sustituimos los datos:</b>
+      $$v_2=\sqrt{\frac{2(4{,}20\times10^5-1{,}00\times10^5)}{1000}+2(9{,}80)(2{,}50)}$$</li>
+    <li><b>Calculamos cada sumando bajo la raíz:</b>
+      $$\frac{2(3{,}20\times10^5)}{1000}=640,\qquad2(9{,}80)(2{,}50)=49\ \Rightarrow\ v_2=\sqrt{640+49}=\mathbf{26{,}2\ m/s}$$</li>
+    <li><b>b) La presión del aire cambia al bajar el agua.</b> Temperatura constante (Boyle): $p_0V_0=pV$, y con la misma sección el volumen es proporcional a la columna de aire ($4{,}00-h$). Con $h_0=3{,}50$ m la columna era $0{,}50$ m.
+      $$p_0(0{,}50)=p\,(4{,}00-h)$$</li>
+    <li><b>Despejamos $p$:</b>
+      $$p=\frac{(4{,}20\times10^5)(0{,}50)}{4{,}00-h}=\frac{2{,}10\times10^5}{4{,}00-h}\ \text{Pa}$$</li>
+    <li><b>$h=3{,}00$ m:</b> columna de aire $1{,}00$ m.
+      $$p=\frac{2{,}10\times10^5}{1{,}00}=2{,}10\times10^5\ \text{Pa},\qquad v_2=\sqrt{\frac{2(2{,}10\times10^5-1{,}00\times10^5)}{1000}+2(9{,}80)(2{,}00)}$$
+      $$v_2=\sqrt{\frac{2(1{,}10\times10^5)}{1000}+39{,}2}=\sqrt{220+39{,}2}=\mathbf{16{,}1\ m/s}$$</li>
+    <li><b>$h=2{,}00$ m:</b> columna de aire $2{,}00$ m.
+      $$p=\frac{2{,}10\times10^5}{2{,}00}=1{,}05\times10^5\ \text{Pa},\qquad v_2=\sqrt{\frac{2(5000)}{1000}+2(9{,}80)(1{,}00)}=\sqrt{10+19{,}6}=\mathbf{5{,}44\ m/s}$$</li>
+    <li><b>c) El flujo se detiene</b> cuando $v_2=0$: la presión del aire más la columna de agua sobre la salida solo igualan a la atmosférica.
+      $$p+\rho g(h-1{,}00)=p_{atm}\ \Rightarrow\ \frac{2{,}10\times10^5}{4{,}00-h}=1{,}00\times10^5-1000(9{,}80)(h-1{,}00)$$</li>
+    <li><b>Pasamos a kPa y multiplicamos por $(4{,}00-h)$:</b>
+      $$210=(109{,}8-9{,}80\,h)(4{,}00-h)=439{,}2-149\,h+9{,}80\,h^2$$</li>
+    <li><b>Ordenamos</b> como ecuación de segundo grado:
+      $$9{,}80\,h^2-149\,h+229{,}2=0$$</li>
+    <li><b>Resolvemos:</b> $h=\dfrac{149\pm\sqrt{149^2-4(9{,}80)(229{,}2)}}{2(9{,}80)}=\dfrac{149\pm115}{19{,}6}$, es decir, $h=1{,}74$ m y $h=13{,}5$ m. La segunda supera la altura del tanque ⇒ $\mathbf{h=1{,}74\ m}$.
       <span class="por">Comprobación: el aire está a $9{,}28\times10^4$ Pa y el agua sobre la salida aporta $\rho g(0{,}74)=7{,}2\times10^3$ Pa: total $1{,}00\times10^5$ Pa $=p_{atm}$ ✓.</span></li>
   </ol>
   {{fig:tanque-cerrado-de-4-00-metros-de-altura-con-agua}}
