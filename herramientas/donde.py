@@ -3,7 +3,7 @@
 
 Regla de estudio: ninguna fórmula aparece sin decir qué es cada letra. Este script (re)escribe, de forma
 idempotente, la línea `<p class="donde">` de:
-  · cada caja de teoría `def`/`thm` de `tema.json` con fórmulas en display (`$$…$$`) → tras la última fórmula;
+  · cada caja de `tema.json` (def, thm, intu, tip, warn, ex) con símbolos en sus fórmulas, ejemplos o errores → tras la última fórmula en display (o al final);
   · cada ejercicio (`ejercicios/*.html`) → al final del cuadro «Fórmulas que vamos a usar»;
   · las tablas de fórmulas de las partes (`en5.html`, `chuleta-tabla.html`) → «Símbolos».
 
@@ -271,9 +271,8 @@ def simbolos_unidad(html, solo_formulas=False):
 def procesar_html_caja(html, tema, glos):
     """Devuelve (html nuevo, faltan). Solo toca cajas con fórmula en display."""
     sin = DONDE_RE.sub('', html)
-    # los símbolos que se definen son los de las fórmulas de la caja, sin los párrafos de ejemplo numérico ni de error típico
-    cuerpo = re.sub(r'<p><b>(?:Ejemplo mínimo|Error típico)[^<]*</b>.*?</p>', '', sin, flags=re.S)
-    simbs, presentes = simbolos_unidad(cuerpo, solo_formulas=True)
+    # se definen todos los símbolos de la caja: fórmulas, ejemplos y errores típicos
+    simbs, presentes = simbolos_unidad(sin)
     loc = locales_de(html)
     linea, faltan = linea_donde(simbs, tema, glos, presentes, loc)
     if not linea:
@@ -314,7 +313,7 @@ def trabajar(n, glos, escribir=True):
     t = json.loads(tj.read_text(encoding='utf8'))
     mod = False
     for i, b in enumerate(t['bloques']):
-        if b.get('t') == 'caja' and b.get('k') in ('def', 'thm') and isinstance(b.get('html'), str):
+        if b.get('t') == 'caja' and b.get('k') in ('def', 'thm', 'intu', 'tip', 'warn', 'ex') and isinstance(b.get('html'), str):
             nuevo, f = procesar_html_caja(b['html'], n, glos)
             if f:
                 faltan[f'tema.json caja {i} «{b.get("h", "")[:40]}»'] = f
