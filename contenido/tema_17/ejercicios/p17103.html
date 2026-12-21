@@ -1,18 +1,24 @@
 <p class="enun">Una barra de latón de 12,0 cm, una de cobre de 18,0 cm y una de aluminio de 24,0 cm, todas con sección de 2,30 cm², se sueldan para formar una barra de 54,0 cm, con la de cobre en la parte media. El extremo libre del latón se mantiene a 100,0 °C y el del aluminio a 0,0 °C. No hay pérdida de calor por los costados y se ha establecido una corriente de calor estable. Determina a) la temperatura $T_1$ en la unión latón-cobre; b) la temperatura $T_2$ en la unión cobre-aluminio; c) la corriente de calor en el aluminio.</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Latón: $L=0{,}120\ \text{m}$, extremo a $100{,}0\ ^\circ\text{C}$; cobre: $L=0{,}180\ \text{m}$; aluminio: $L=0{,}240\ \text{m}$, extremo a $0{,}0\ ^\circ\text{C}$</li>
+      <li>$A=2{,}30\ \text{cm}^2=2{,}30\times10^{-4}\ \text{m}^2$</li>
+      <li>Incógnitas: $T_1$, $T_2$ y la corriente $H$ en el aluminio</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Tramos en serie: misma $H$; $R_i=\dfrac{L_i}{k_i}$; $\dfrac HA=\dfrac{\Delta T_{total}}{\sum R_i}$; salto en cada tramo $\Delta T_i=\dfrac HA\,R_i$</li>
       <li>$k_{lat}=109$, $k_{Cu}=385$, $k_{Al}=205$ W/(m·K)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $R_\text{lat}$ resistencia térmica del latón; $R_\text{Cu}$ resistencia térmica del cobre; $R_\text{Al}$ resistencia térmica del aluminio; $R_\text{total}$ resistencia térmica total (suma de las de las capas en serie); $H$ corriente de calor (en W); $A$ área; $T_{1}$ temperatura en la unión latón-cobre; $T_{2}$ temperatura en la unión cobre-aluminio; $R_{i}$ resistencia térmica de la capa $i$; $L_{i}$ espesor de la capa $i$; $k_{i}$ conductividad térmica de la capa $i$; $\Delta T_\text{total}$ variación de diferencia de temperatura entre los dos extremos del conjunto; $\Delta T_{i}$ variación de caída de temperatura en la capa $i$; $k_\text{lat}$ conductividad térmica del latón; $k_\text{Cu}$ conductividad térmica del cobre; $k_\text{Al}$ conductividad térmica del aluminio; $k$ conductividad térmica.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $R_\text{lat}$ resistencia térmica del latón; $R_\text{Cu}$ resistencia térmica del cobre; $R_\text{Al}$ resistencia térmica del aluminio; $R_\text{total}$ resistencia térmica total (suma de las de las capas en serie); $H$ corriente de calor (en W); $A$ área; $T_{1}$ temperatura en la unión latón-cobre; $T_{2}$ temperatura en la unión cobre-aluminio; $L$ longitud; $R_{i}$ resistencia térmica de la capa $i$; $L_{i}$ espesor de la capa $i$; $k_{i}$ conductividad térmica de la capa $i$; $\Delta T_\text{total}$ variación de diferencia de temperatura entre los dos extremos del conjunto; $\Delta T_{i}$ variación de caída de temperatura en la capa $i$; $k_\text{lat}$ conductividad térmica del latón; $k_\text{Cu}$ conductividad térmica del cobre; $k_\text{Al}$ conductividad térmica del aluminio; $R$ resistencia térmica; $k$ conductividad térmica.</p></div>
   <ol class="steps">
-    <li><b>Resistencias:</b>
+    <li><b>Resistencias por m²</b> ($R=L/k$) y corriente por unidad de área (misma $H$ en los tres tramos):
       $$R_{lat}=\frac{0{,}120}{109}=1{,}101\times10^{-3},\quad R_{Cu}=\frac{0{,}180}{385}=4{,}68\times10^{-4},\quad R_{Al}=\frac{0{,}240}{205}=1{,}171\times10^{-3}\ \text{m}^2\text{K/W}$$
-      $$R_{total}=2{,}739\times10^{-3},\qquad\frac HA=\frac{100}{2{,}739\times10^{-3}}=3{,}65\times10^4\ \text{W/m}^2$$</li>
-    <li><b>a) Unión latón-cobre:</b>
+      $$R_{total}=2{,}739\times10^{-3}\ \Rightarrow\ \frac HA=\frac{100}{2{,}739\times10^{-3}}=3{,}65\times10^4\ \text{W/m}^2$$</li>
+    <li><b>a) Unión latón-cobre</b> (se baja desde 100 °C lo que cae en el latón):
       $$T_1=100-\frac HA\,R_{lat}=100-(3{,}65\times10^4)(1{,}101\times10^{-3})=\mathbf{59{,}8\ ^\circ C}$$</li>
     <li><b>b) Unión cobre-aluminio:</b>
       $$T_2=T_1-\frac HA\,R_{Cu}=59{,}8-(3{,}65\times10^4)(4{,}68\times10^{-4})=\mathbf{42{,}7\ ^\circ C}$$</li>
-    <li><b>c) Corriente en el aluminio</b> ($A=2{,}30\times10^{-4}$ m²):
+    <li><b>c) Corriente en el aluminio:</b>
       $$H=\frac HA\,A=(3{,}65\times10^4)(2{,}30\times10^{-4})=\mathbf{8{,}40\ W}$$
       <span class="por">Comprobación con el aluminio: $205(2{,}30\times10^{-4})(42{,}7)/0{,}240=8{,}40$ W ✓.</span></li>
   </ol>

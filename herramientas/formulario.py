@@ -59,30 +59,22 @@ def seccion_tema(n, t, meta):
             f'<p class="ir"><a href="{t["archivo"]}">→ Abrir el tema {n} completo</a></p>\n</section>\n')
 
 
-def generar():
-    datos = json.loads(leer(CONT / 'formulario.json'))
-    temas = {n: json.loads(leer(CONT / f'tema_{n:02d}' / 'tema.json')) for n in range(1, 21)}
-    cuerpo = ['<h2 id="cte">Constantes, unidades y prefijos</h2>\n<table>\n<tr><th>Dato</th><th>Valor</th></tr>\n'
-              + ''.join(f'<tr><td>{a}</td><td>{b}</td></tr>\n' for a, b in datos['constantes']) + '</table>\n']
-    for nombre, rango, rotulo in BLOQUES:
-        cuerpo.append(f'<p class="form-bloque">{nombre} · {rotulo}</p>\n')
-        for n in rango:
-            cuerpo.append(seccion_tema(n, temas[n], datos['temas'][str(n)]))
-    cuerpo.append('<h2 id="resumen">Resumen de los 20 temas</h2>\n<p>Una idea y un error típico por tema. El detalle está en cada tema («El tema en 5 minutos»).</p>\n<div class="resumen-grid">\n')
-    for n in range(1, 21):
-        m, t = datos['temas'][str(n)], temas[n]
-        cuerpo.append(f'<div class="rcard"><h3><a href="{t["archivo"]}"><span>{n}</span>{t["titulo"]}</a></h3>\n'
-                      f'<p>{m["idea"]}</p>\n<p class="ojo"><b>Ojo:</b> {m["ojo"]}</p></div>\n')
-    cuerpo.append('</div>\n')
-    chips = ''.join(f'<span><a href="#f{r[0]}">{nombre}</a></span>' for nombre, r, _ in BLOQUES for r in [list(r)])
-    hero = ('<header class="hero">\n  <div class="kick">Formulario y resumen</div>\n  <h1>Fórmulas y resumen de los 20 temas</h1>\n'
-            '  <p>Todas las fórmulas del curso organizadas por tema: primero lo imprescindible con <b>cuándo se usa</b> cada una, y debajo la chuleta completa. '
-            'Al final, un resumen de una página con la idea de cada tema.</p>\n'
-            f'  <div class="chips">{chips}<span><a href="#cte">Constantes</a></span><span><a href="#resumen">Resumen final</a></span></div>\n</header>\n')
-    return pagina('Física I · Formulario y resumen', hero, ''.join(cuerpo),
-                  'Fórmulas tomadas de la chuleta de cada tema (fuente principal: U, Sears-Zemansky vol. 1). Página generada: se edita en cada tema.',
-                  'formulario.html', CSS)
+PDF = 'Resumenes_Sears_cap1-20.pdf'
+CSS_PDF = """
+.pdf-visor{width:100%;height:85vh;min-height:520px;border:1px solid var(--bd);border-radius:10px;background:var(--card)}
+.pdf-enlace{font:15px var(--sans);margin:.6em 0 1em}
+@media print{.pdf-visor{display:none}}
+"""
 
+
+def generar():
+    """La página es el PDF de resúmenes del usuario (temas/Resumenes_Sears_cap1-20.pdf) incrustado, sin descarga."""
+    hero = ('<header class="hero">\n  <div class="kick">Formulario y resumen</div>\n  <h1>Fórmulas y resumen de los 20 temas</h1>\n'
+            '  <p>Resumen de los capítulos 1-20 del Sears-Zemansky (vol. 1), tal cual.</p>\n</header>\n')
+    cuerpo = (f'<p class="pdf-enlace"><a href="{PDF}" target="_blank" rel="noopener">Abrir el PDF a pantalla completa en otra pestaña →</a></p>\n'
+              f'<iframe class="pdf-visor" src="{PDF}" title="Resumen de los 20 temas (PDF)"></iframe>\n')
+    return pagina('Física I · Formulario y resumen', hero, cuerpo, 'Resumen en PDF de los capítulos 1-20 del libro oficial (U).',
+                  'formulario.html', CSS_PDF)
 
 
 if __name__ == '__main__':

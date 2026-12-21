@@ -1,16 +1,20 @@
 <p class="enun">Una olla con base de acero de 8,50 mm de espesor y área de 0,150 m² descansa en una estufa caliente. El agua dentro de la olla está a 100,0 °C y se evaporan 0,390 kg cada 3,00 min. Calcula la temperatura de la superficie inferior de la olla, que está en contacto con la estufa.</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Base de acero: $L=8{,}50\ \text{mm}=8{,}50\times10^{-3}\ \text{m}$, $A=0{,}150\ \text{m}^2$, $k=50{,}2\ \text{W/(m}\cdot\text{K)}$</li>
+      <li>Agua a $100{,}0\ ^\circ\text{C}$: se evaporan $0{,}390\ \text{kg}$ en $3{,}00\ \text{min}=180\ \text{s}$; $L_v=2{,}256\times10^6\ \text{J/kg}$</li>
+      <li>Incógnita: temperatura $T_H$ de la superficie inferior</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Evaporación: $Q=m\,L_v$ ($L_v=2{,}256\times10^6$ J/kg); $H=\dfrac Qt$</li>
       <li>Conducción: $H=\dfrac{k\,A\,(T_H-T_C)}{L}$; acero $k=50{,}2$ W/(m·K)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $Q$ calor transferido (positivo si entra en el cuerpo); $H$ corriente de calor (en W); $T_{H}$ temperatura del extremo caliente; $T_{C}$ temperatura del extremo frío; $L$ longitud; $k$ conductividad térmica; $A$ área; $m$ masa; $L_{v}$ calor latente de vaporización; $t$ tiempo; $c$ calor específico; $\Delta T$ variación de temperatura, $T_f-T_i$; $L_{f}$ calor latente de fusión.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $Q$ calor transferido (positivo si entra en el cuerpo); $H$ corriente de calor (en W); $T_{H}$ temperatura del extremo caliente; $T_{C}$ temperatura del extremo frío; $L$ longitud; $k$ conductividad térmica; $A$ área; $L_{v}$ calor latente de vaporización; $m$ masa; $t$ tiempo; $c$ calor específico; $\Delta T$ variación de temperatura, $T_f-T_i$; $L_{f}$ calor latente de fusión.</p></div>
   <ol class="steps">
     <li><b>Calor y corriente</b> (todo el calor que atraviesa la base evapora agua a 100 °C):
       $$Q=(0{,}390)(2{,}256\times10^6)=8{,}80\times10^5\ \text{J},\qquad H=\frac{8{,}80\times10^5}{180}=4{,}89\times10^3\ \text{W}$$</li>
-    <li><b>Diferencia de temperatura en la base:</b>
-      $$T_H-T_C=\frac{H\,L}{k\,A}=\frac{(4{,}89\times10^3)(8{,}50\times10^{-3})}{(50{,}2)(0{,}150)}=5{,}52\ \text{C}^\circ$$</li>
-    <li><b>Temperatura de la superficie inferior:</b>
-      $$T_H=100{,}0+5{,}52=\mathbf{105{,}5\ ^\circ C}$$</li>
+    <li><b>Despejamos la diferencia de temperatura</b> de $H=kA(T_H-T_C)/L$ (pasan dividiendo $k$ y $A$ y multiplicando $L$) <b>y la temperatura inferior</b> ($T_C=100{,}0$ °C):
+      $$T_H-T_C=\frac{H\,L}{k\,A}=\frac{(4{,}89\times10^3)(8{,}50\times10^{-3})}{(50{,}2)(0{,}150)}=5{,}52\ \text{C}^\circ\ \Rightarrow\ T_H=100{,}0+5{,}52=\mathbf{105{,}5\ ^\circ C}$$</li>
   </ol>
   {{fig:corte-de-una-olla-la-estufa-a-105-5-c-la-base-de}}
   <div class="recipe"><b>Receta:</b> «conducción que alimenta un cambio de fase»: $H=mL/t$ y luego $\Delta T=HL/(kA)$.</div>

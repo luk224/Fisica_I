@@ -1,18 +1,24 @@
 <p class="enun">Tres moles de gas ideal se llevan por el ciclo $abc$ de la figura P19.42 ($C_p=29{,}1$ J/(mol·K)). El proceso $ac$ se efectúa a presión constante, $ba$ a volumen constante y $cb$ es adiabático. $T_a=300$ K, $T_c=492$ K y $T_b=600$ K. Calcule el trabajo total $W$ del ciclo. (Figura: $a$ abajo a la izquierda, $c$ abajo a la derecha, $b$ arriba encima de $a$.)</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$n=3$ mol; $C_p=29{,}1$ J/(mol·K) ⇒ $C_V=C_p-R=20{,}79$ J/(mol·K)</li>
+      <li>$ac$ isóbara, $ba$ isócora, $cb$ adiabática</li>
+      <li>$T_a=300$ K, $T_c=492$ K, $T_b=600$ K</li>
+      <li>Incógnita: $W$ total del ciclo</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Isóbara: $W=nR\Delta T$; adiabática: $W=-\Delta E_{int}=-n\,C_V\,\Delta T$; isócora: $W=0$</li>
       <li>$C_V=C_p-R=20{,}79$ J/(mol·K)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $W_\text{ac}$ trabajo realizado por el gas (negativo si se comprime) en el proceso a→c; $n$ número de moles; $R$ constante de los gases ideales, 8,314 J/(mol·K); $T_{c}$ temperatura en el estado c; $T_{a}$ temperatura en el estado a; $W_\text{cb}$ trabajo realizado por el gas (negativo si se comprime) en el proceso c→b; $C_{V}$ capacidad calorífica molar a volumen constante; $T_{b}$ temperatura en el estado b; $W_\text{ba}$ trabajo realizado por el gas (negativo si se comprime) en el proceso b→a; $W$ trabajo realizado por el gas (negativo si se comprime); $a$ estado a (punto del diagrama $pV$); $b$ estado b (punto del diagrama $pV$); $c$ estado c (punto del diagrama $pV$); $C_{p}$ capacidad calorífica molar a presión constante; $\Delta T$ variación de temperatura; $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $Q$ calor que entra en el gas (negativo si sale).</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $W_\text{ac}$ trabajo realizado por el gas (negativo si se comprime) en el proceso a→c; $p$ presión; $\Delta V$ variación de volumen; $n$ número de moles; $R$ constante de los gases ideales, 8,314 J/(mol·K); $T_{c}$ temperatura en el estado c; $T_{a}$ temperatura en el estado a; $W_\text{cb}$ trabajo realizado por el gas (negativo si se comprime) en el proceso c→b; $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $C_{V}$ capacidad calorífica molar a volumen constante; $T_{b}$ temperatura en el estado b; $W$ trabajo realizado por el gas (negativo si se comprime); $W_\text{ba}$ trabajo realizado por el gas (negativo si se comprime) en el proceso b→a; $a$ estado a (punto del diagrama $pV$); $b$ estado b (punto del diagrama $pV$); $c$ estado c (punto del diagrama $pV$); $C_{p}$ capacidad calorífica molar a presión constante; $\Delta T$ variación de temperatura; $Q$ calor que entra en el gas (negativo si sale).</p></div>
   <ol class="steps">
     <li><b>$a\to c$ (isóbara):</b>
-      $$W_{ac}=nR(T_c-T_a)=3(8{,}314)(192)=\mathbf{+4789\ J}$$</li>
+      $$W_{ac}=p\Delta V=nR(T_c-T_a)=3(8{,}314)(192)=\mathbf{+4789\ J}$$</li>
     <li><b>$c\to b$ (adiabática, $Q=0$):</b>
-      $$W_{cb}=-nC_V(T_b-T_c)=-3(20{,}79)(108)=\mathbf{-6735\ J}$$</li>
-    <li><b>$b\to a$ (isócora):</b>
-      $$W_{ba}=0$$</li>
+      $$W_{cb}=-\Delta E_{int}=-nC_V(T_b-T_c)=-3(20{,}79)(108)=\mathbf{-6735\ J}$$</li>
+    <li><b>$b\to a$ (isócora):</b> $W_{ba}=0$</li>
     <li><b>Trabajo total:</b>
-      $$W=4789-6735=\mathbf{-1{,}95\times10^3\ J}$$
+      $$W=W_{ac}+W_{cb}+W_{ba}=4789-6735+0=\mathbf{-1{,}95\times10^3\ J}$$
       <span class="por">Negativo: ciclo antihorario (se comprime por la adiabática a presiones más altas de las que se expande).</span></li>
   </ol>
   {{fig:ciclo-abc-del-problema-19-42-isobara-de-a-a-c-ad}}

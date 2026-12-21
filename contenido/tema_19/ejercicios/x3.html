@@ -1,17 +1,23 @@
 <p class="enun"><b>Examen Septiembre 2019 (Reserva) P-2 (3 puntos).</b> Calcular el trabajo desarrollado por 3 l de un gas ideal monoatómico que partiendo de una presión de 1 atm se expansiona reversible y adiabáticamente hasta multiplicar por tres su volumen.</p>
 {{fig:x3-planteamiento}}
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Gas monoatómico ideal ($\gamma=\tfrac53$); expansión adiabática reversible</li>
+      <li>$V_1=3\ \text{L}=3\times10^{-3}\ \text{m}^3$; $p_1=1$ atm $=1{,}013\times10^5$ Pa; $V_2=3V_1$</li>
+      <li>Incógnita: $W$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Adiabática reversible: $p\,V^{\gamma}=\text{cte}$; monoatómico $\gamma=\tfrac53$</li>
       <li>$W=\dfrac{p_1V_1}{\gamma-1}\Big[1-\Big(\dfrac{V_1}{V_2}\Big)^{\gamma-1}\Big]$; $1\ \text{atm}=1{,}013\times10^5$ Pa</li>
-    </ul>    <p class="donde"><b>Donde:</b> $V_{1}$ volumen en el estado 1; $p_{1}$ presión en el estado 1; $V_{2}$ volumen en el estado 2; $p_{2}$ presión en el estado 2; $W$ trabajo realizado por el gas (negativo si se comprime); $\gamma$ cociente $C_p/C_V$ (índice adiabático); $p$ presión; $V$ volumen; $Q$ calor que entra en el gas (negativo si sale); $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $n$ número de moles; $T$ temperatura; $R$ constante de los gases ideales, 8,314 J/(mol·K).</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $p_{1}$ presión en el estado 1; $V_{1}$ volumen en el estado 1; $p_{2}$ presión en el estado 2; $V_{2}$ volumen en el estado 2; $\gamma$ cociente $C_p/C_V$ (índice adiabático); $W$ trabajo realizado por el gas (negativo si se comprime); $p$ presión; $V$ volumen; $Q$ calor que entra en el gas (negativo si sale); $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $n$ número de moles; $T$ temperatura; $R$ constante de los gases ideales, 8,314 J/(mol·K).</p></div>
   <ol class="steps">
     <li><b>Datos en SI:</b>
-      $$V_1=3\times10^{-3}\ \text{m}^3,\quad p_1=1{,}013\times10^5\ \text{Pa}\ \Rightarrow\ p_1V_1=303{,}9\ \text{J},\quad V_2=3V_1$$</li>
-    <li><b>Presión final:</b>
-      $$p_2=p_1\,3^{-5/3}=0{,}160\ \text{atm}=1{,}62\times10^4\ \text{Pa}$$</li>
+      $$p_1V_1=(1{,}013\times10^5)(3\times10^{-3})=303{,}9\ \text{J}$$</li>
+    <li><b>Presión final</b> (para ver el estado final):
+      $$p_2=p_1\Big(\frac{V_1}{V_2}\Big)^{\gamma}=p_1\,3^{-5/3}\ \Rightarrow\ p_2=0{,}160\ \text{atm}=1{,}62\times10^4\ \text{Pa}$$</li>
     <li><b>Trabajo:</b>
-      $$W=\frac{p_1V_1}{\gamma-1}\big[1-3^{-2/3}\big]=\frac{303{,}9}{2/3}(1-0{,}481)\approx\mathbf{237\ J}$$
+      $$W=\frac{p_1V_1}{\gamma-1}\Big[1-\Big(\frac{V_1}{V_2}\Big)^{\gamma-1}\Big]\ \Rightarrow\ W=\frac{303{,}9}{2/3}\big[1-3^{-2/3}\big]=\frac{303{,}9}{2/3}(1-0{,}481)\approx\mathbf{237\ J}$$
       <span class="por">$W>0$ (expansión). Como $Q=0$, $\Delta E_{int}=-237$ J: el gas se enfría ($T_2/T_1=3^{-2/3}=0{,}481$). No hace falta $n$ ni $T$. Con $nRT\ln3$ (isoterma) saldrían 334 J: error.</span></li>
   </ol>
   {{fig:expansion-adiabatica-reversible-de-3-a-9-litros-}}

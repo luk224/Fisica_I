@@ -1,30 +1,36 @@
 <p class="enun"><b>Examen Febrero 2019 (1ª semana) P-1 (3 puntos).</b> Sea un mol de gas monoatómico ($\gamma=5/3$) que describe un ciclo ABCA en el diagrama PV. En el estado inicial A, ocupa un volumen de 0,5 l y se encuentra a una presión de 1 atm. El gas pasa al estado B expandiéndose a presión constante hasta alcanzar un volumen cuatro veces mayor. A continuación sufre una transformación a volumen constante hasta alcanzar una presión un cuarto de la inicial, llegando al estado C y posteriormente vuelve al estado inicial. Se pide calcular: a) la temperatura en estos tres estados; b) el trabajo, calor, variación de la energía interna y la entropía en cada proceso, y c) el rendimiento del ciclo.</p>
 {{fig:x5-planteamiento}}
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$n=1$ mol, monoatómico ($\gamma=\tfrac53$); $A$: $V_A=0{,}5$ L $=5\times10^{-4}\ \text{m}^3$, $p_A=1$ atm $=1{,}013\times10^5$ Pa</li>
+      <li>$A\to B$: $p$ constante, $V_B=4V_A$; $B\to C$: $V$ constante, $p_C=p_A/4$; $C\to A$ cierra el ciclo</li>
+      <li>Incógnitas: $T_A$, $T_B$, $T_C$; $W$, $Q$, $\Delta E_{int}$, $\Delta S$ por tramo; $e$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>$T=\dfrac{pV}{nR}$; monoatómico: $C_V=\tfrac32R$, $C_p=\tfrac52R$; $\Delta E_{int}=\tfrac32\Delta(pV)$</li>
       <li>Isóbara: $W=p\,\Delta V$, $Q=\Delta E_{int}+W$; isócora: $W=0$; isoterma: $\Delta E_{int}=0$, $Q=W=nRT\ln\dfrac{V_2}{V_1}$</li>
       <li>Entropía: isóbara $nC_p\ln\dfrac{T_2}{T_1}$; isócora $nC_V\ln\dfrac{T_2}{T_1}$; isoterma $\dfrac QT$; rendimiento $e=\dfrac{W}{Q_H}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $A$ estado A (punto del diagrama $pV$); $B$ estado B; $C$ estado C; $T_{A}$ temperatura en el estado A; $T_{B}$ temperatura en el estado B; $T_{C}$ temperatura en el estado C; $W$ trabajo realizado por el gas (negativo si se comprime); $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $Q$ calor que entra en el gas (negativo si sale); $R$ constante de los gases ideales, 8,314 J/(mol·K); $e$ eficiencia (rendimiento) del ciclo, $W/Q_H$; $Q_\text{AB}$ calor que entra en el gas (negativo si sale) en el proceso A→B; $\gamma$ cociente $C_p/C_V$ (índice adiabático); $T$ temperatura; $p$ presión; $V$ volumen; $n$ número de moles; $C_{V}$ capacidad calorífica molar a volumen constante; $C_{p}$ capacidad calorífica molar a presión constante; $\Delta V$ variación de volumen; $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1; $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $Q_{H}$ calor absorbido de la fuente caliente; $p_{C}$ presión en el estado C; $V_{C}$ volumen en el estado C; $p_{A}$ presión en el estado A; $V_{A}$ volumen en el estado A; $S$ entropía; $\Delta S$ variación de entropía; $W_\text{ciclo}$ trabajo neto realizado por el gas en el ciclo.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $A$ estado A (punto del diagrama $pV$); $B$ estado B; $C$ estado C; $T_{A}$ temperatura en el estado A; $T_{B}$ temperatura en el estado B; $T_{C}$ temperatura en el estado C; $W$ trabajo realizado por el gas (negativo si se comprime); $p$ presión; $\Delta V$ variación de volumen; $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $Q$ calor que entra en el gas (negativo si sale); $R$ constante de los gases ideales, 8,314 J/(mol·K); $e$ eficiencia (rendimiento) del ciclo, $W/Q_H$; $Q_{H}$ calor absorbido de la fuente caliente; $\gamma$ cociente $C_p/C_V$ (índice adiabático); $n$ número de moles; $V_{A}$ volumen en el estado A; $p_{A}$ presión en el estado A; $V_{B}$ volumen en el estado B; $V$ volumen; $p_{C}$ presión en el estado C; $\Delta S$ variación de entropía; $T$ temperatura; $C_{V}$ capacidad calorífica molar a volumen constante; $C_{p}$ capacidad calorífica molar a presión constante; $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1; $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $V_{C}$ volumen en el estado C; $S$ entropía; $Q_\text{AB}$ calor que entra en el gas (negativo si sale) en el proceso A→B; $W_\text{ciclo}$ trabajo neto realizado por el gas en el ciclo.</p></div>
   <ol class="steps">
     <li><b>Estados</b> (SI) y productos $pV$:
       $$A:(5\times10^{-4};\,1{,}013\times10^5)\to50{,}65\ \text{J},\quad B:(2\times10^{-3};\,1{,}013\times10^5)\to202{,}6\ \text{J},\quad C:(2\times10^{-3};\,2{,}533\times10^4)\to50{,}65\ \text{J}$$
       <span class="por">$p_CV_C=p_AV_A$ ⇒ C y A están en la misma isoterma: C→A se toma como compresión isoterma.</span></li>
-    <li><b>a) Temperaturas</b> ($n=1$):
-      $$T_A=\frac{50{,}65}{8{,}314}=\mathbf{6{,}09\ K},\qquad T_B=4T_A=\mathbf{24{,}4\ K},\qquad T_C=T_A=\mathbf{6{,}09\ K}$$</li>
+    <li><b>a) Temperaturas</b> ($T=pV/nR$, $n=1$):
+      $$T_A=\frac{50{,}65}{8{,}314}=\mathbf{6{,}09\ K}\ \Rightarrow\ T_B=4T_A=\mathbf{24{,}4\ K},\qquad T_C=T_A=\mathbf{6{,}09\ K}$$</li>
     <li><b>b) A→B (isóbara):</b>
-      $$W=1{,}013\times10^5(1{,}5\times10^{-3})=\mathbf{151{,}95\ J},\quad\Delta E_{int}=\tfrac32(202{,}6-50{,}65)=\mathbf{227{,}9\ J},\quad Q=\mathbf{379{,}9\ J}$$</li>
+      $$W=p\Delta V=1{,}013\times10^5(1{,}5\times10^{-3})=\mathbf{151{,}95\ J},\quad\Delta E_{int}=\tfrac32(202{,}6-50{,}65)=\mathbf{227{,}9\ J}\ \Rightarrow\ Q=227{,}9+151{,}95=\mathbf{379{,}9\ J}$$</li>
     <li><b>B→C (isócora):</b>
-      $$W=0,\qquad\Delta E_{int}=Q=\tfrac32(50{,}65-202{,}6)=\mathbf{-227{,}9\ J}$$</li>
+      $$W=0\ \Rightarrow\ \Delta E_{int}=Q=\tfrac32(50{,}65-202{,}6)=\mathbf{-227{,}9\ J}$$</li>
     <li><b>C→A (isoterma):</b>
-      $$\Delta E_{int}=0,\qquad W=Q=50{,}65\ln\tfrac14=\mathbf{-70{,}2\ J}$$</li>
+      $$\Delta E_{int}=0\ \Rightarrow\ W=Q=50{,}65\ln\tfrac14=\mathbf{-70{,}2\ J}$$</li>
     <li><b>Ciclo:</b>
       $$\Delta E_{int}=0\ \checkmark,\qquad W=151{,}95+0-70{,}2=\mathbf{81{,}7\ J}=\sum Q$$</li>
     <li><b>(Tema 20) Entropía por tramo:</b>
       $$A\to B:\ \tfrac52R\ln4=\mathbf{+28{,}8\ J/K},\quad B\to C:\ \tfrac32R\ln\tfrac14=\mathbf{-17{,}3\ J/K},\quad C\to A:\ R\ln\tfrac14=\mathbf{-11{,}5\ J/K}$$
       <span class="por">Suma 0 ✓ ($S$ es función de estado).</span></li>
     <li><b>c) Rendimiento</b> ($Q_H$ = solo el calor que entra, $Q_{AB}$):
-      $$e=\frac{W}{Q_{AB}}=\frac{81{,}7}{379{,}9}=\mathbf{0{,}215}\ (21{,}5\ \%)$$
+      $$e=\frac{W}{Q_{H}}=\frac{81{,}7}{379{,}9}=\mathbf{0{,}215}\ (21{,}5\ \%)$$
       <span class="por">Carnot entre 24,4 K y 6,09 K daría 75 %.</span></li>
   </ol>
   {{fig:ciclo-abca-de-un-mol-de-gas-monoatomico-isobara-}}

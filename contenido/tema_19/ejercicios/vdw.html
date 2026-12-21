@@ -1,18 +1,23 @@
 <p class="enun">La ecuación de estado de van der Waals es $\left[p+\dfrac{an^2}{V^2}\right](V-nb)=nRT$. Para el etano ($\text{C}_2\text{H}_6$): $a=0{,}554$ J·m³/mol² y $b=6{,}38\times10^{-5}$ m³/mol. Calcule el trabajo efectuado por 1,80 mol de etano cuando se expande de $2{,}00\times10^{-3}$ m³ a $4{,}00\times10^{-3}$ m³ a una temperatura constante de 300 K. a) Obtenga una expresión para $W$ integrando $p\,dV$. b) Evalúela: i. con la ecuación de van der Waals; ii. tratándolo como gas ideal.</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$n=1{,}80$ mol de etano a $T=300$ K (constante); $V_1=2{,}00\times10^{-3}\ \text{m}^3\to V_2=4{,}00\times10^{-3}\ \text{m}^3$</li>
+      <li>$a=0{,}554\ \text{J}\cdot\text{m}^3/\text{mol}^2$, $b=6{,}38\times10^{-5}\ \text{m}^3/\text{mol}$</li>
+      <li>Incógnita: $W$ (van der Waals y gas ideal)</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Van der Waals: $p=\dfrac{nRT}{V-nb}-\dfrac{a\,n^2}{V^2}$; trabajo: $W=\int_{V_1}^{V_2}p\,dV$</li>
       <li>Gas ideal isotermo: $W=nRT\ln\dfrac{V_2}{V_1}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $W$ trabajo realizado por el gas (negativo si se comprime); $V_{2}$ volumen en el estado 2; $p$ presión; $V$ volumen; $n$ número de moles; $R$ constante de los gases ideales, 8,314 J/(mol·K); $T$ temperatura; $b$ parámetro de van der Waals (volumen propio de las moléculas, por mol); $V_{1}$ volumen en el estado 1; $a$ parámetro de van der Waals (atracción entre moléculas).</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $W$ trabajo realizado por el gas (negativo si se comprime); $V_{2}$ volumen en el estado 2; $p$ presión; $V$ volumen; $n$ número de moles; $R$ constante de los gases ideales, 8,314 J/(mol·K); $T$ temperatura; $b$ parámetro de van der Waals (volumen propio de las moléculas, por mol); $a$ parámetro de van der Waals (atracción entre moléculas); $V_{1}$ volumen en el estado 1.</p></div>
   <ol class="steps">
-    <li><b>a) Integrar</b> (con $T$ constante):
-      $$W=\int_{V_1}^{V_2}p\,dV=nRT\ln\frac{V_2-nb}{V_1-nb}+a\,n^2\Big(\frac1{V_2}-\frac1{V_1}\Big)$$</li>
+    <li><b>a) Integrar</b> (despejamos $p(V)$ y $T$ constante):
+      $$W=\int_{V_1}^{V_2}p\,dV=\int_{V_1}^{V_2}\Big[\frac{nRT}{V-nb}-\frac{a\,n^2}{V^2}\Big]dV\ \Rightarrow\ W=nRT\ln\frac{V_2-nb}{V_1-nb}+a\,n^2\Big(\frac1{V_2}-\frac1{V_1}\Big)$$</li>
     <li><b>b-i) Van der Waals</b> ($nb=1{,}80(6{,}38\times10^{-5})=1{,}148\times10^{-4}$ m³):
-      $$\text{1.er término}=1{,}80(8{,}314)(300)\ln\frac{3{,}885\times10^{-3}}{1{,}885\times10^{-3}}=3247\ \text{J}$$
-      $$\text{2.º término}=0{,}554(1{,}80)^2(250-500)=-449\ \text{J}$$
+      $$\text{1.er término}=1{,}80(8{,}314)(300)\ln\frac{3{,}885\times10^{-3}}{1{,}885\times10^{-3}}=3247\ \text{J},\qquad\text{2.º término}=0{,}554(1{,}80)^2(250-500)=-449\ \text{J}$$
       $$W=3247-449=\mathbf{2{,}80\times10^3\ J}$$</li>
     <li><b>b-ii) Gas ideal:</b>
-      $$W=1{,}80(8{,}314)(300)\ln2=\mathbf{3{,}11\times10^3\ J}$$
+      $$W=nRT\ln\frac{V_2}{V_1}\ \Rightarrow\ W=1{,}80(8{,}314)(300)\ln2=\mathbf{3{,}11\times10^3\ J}$$
       <span class="por">El gas real hace menos trabajo: la atracción entre moléculas (término $a$) reduce la presión efectiva más de lo que el volumen propio (término $b$) la aumenta.</span></li>
   </ol>
   {{fig:isoterma-a-300-kelvin-del-etano-segun-la-ecuacio}}

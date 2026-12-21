@@ -1,16 +1,22 @@
 <p class="enun">Cinco moles de un gas ideal monoatómico tienen una presión inicial de $2{,}50\times10^3$ Pa y un volumen inicial de 2,10 m³. Al expandirse adiabáticamente, el gas realiza 1480 J de trabajo. ¿Cuál es la presión final?</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$n=5$ mol, monoatómico ($C_V=\tfrac32R$, $\gamma=\tfrac53$); expansión adiabática</li>
+      <li>$p_1=2{,}50\times10^3$ Pa, $V_1=2{,}10\ \text{m}^3$; $W=1480$ J</li>
+      <li>Incógnita: $p_2$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>$T=\dfrac{pV}{nR}$; adiabática: $W=n\,C_V\,(T_1-T_2)$ con $C_V=\tfrac32R$</li>
       <li>Adiabática $T$–$p$: $p_2=p_1\Big(\dfrac{T_2}{T_1}\Big)^{\gamma/(\gamma-1)}$, $\gamma=\tfrac53$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $T_{1}$ temperatura en el estado 1; $p_{1}$ presión en el estado 1; $V_{1}$ volumen en el estado 1; $n$ número de moles; $R$ constante de los gases ideales, 8,314 J/(mol·K); $T_{2}$ temperatura en el estado 2; $W$ trabajo realizado por el gas (negativo si se comprime); $p_{2}$ presión en el estado 2; $T$ temperatura; $p$ presión; $V$ volumen; $C_{V}$ capacidad calorífica molar a volumen constante; $\gamma$ cociente $C_p/C_V$ (índice adiabático); $V_{2}$ volumen en el estado 2; $\Delta V$ variación de volumen.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $T_{1}$ temperatura en el estado 1; $p_{1}$ presión en el estado 1; $V_{1}$ volumen en el estado 1; $n$ número de moles; $R$ constante de los gases ideales, 8,314 J/(mol·K); $T_{2}$ temperatura en el estado 2; $W$ trabajo realizado por el gas (negativo si se comprime); $p_{2}$ presión en el estado 2; $C_{V}$ capacidad calorífica molar a volumen constante; $\gamma$ cociente $C_p/C_V$ (índice adiabático); $T$ temperatura; $p$ presión; $V$ volumen; $V_{2}$ volumen en el estado 2; $\Delta V$ variación de volumen.</p></div>
   <ol class="steps">
     <li><b>Temperatura inicial:</b>
       $$T_1=\frac{p_1V_1}{nR}=\frac{5250}{41{,}57}=126{,}3\ \text{K}$$</li>
-    <li><b>Temperatura final</b> (del trabajo):
+    <li><b>Temperatura final</b> (adiabática: $W=nC_V(T_1-T_2)$, despejamos $T_2$):
       $$T_2=T_1-\frac{W}{n\,\tfrac32R}=126{,}3-\frac{1480}{5(1{,}5)(8{,}314)}=126{,}3-23{,}7=102{,}6\ \text{K}$$</li>
-    <li><b>Presión final:</b>
-      $$p_2=2500\Big(\frac{102{,}6}{126{,}3}\Big)^{5/2}=2500(0{,}8121)^{5/2}=\mathbf{1{,}49\times10^3\ Pa}$$
+    <li><b>Presión final</b> (relación $T$–$p$ de la adiabática):
+      $$p_2=p_1\Big(\frac{T_2}{T_1}\Big)^{5/2}\ \Rightarrow\ p_2=2500\Big(\frac{102{,}6}{126{,}3}\Big)^{5/2}=2500(0{,}8121)^{5/2}=\mathbf{1{,}49\times10^3\ Pa}$$
       <span class="por">Comprobación por volúmenes: $V_2=V_1(T_1/T_2)^{3/2}=2{,}870$ m³ y $p_2=p_1(V_1/V_2)^{5/3}=1486$ Pa ✓. No sirve $W=p\Delta V$: la presión no es constante.</span></li>
   </ol>
   <div class="recipe"><b>Receta:</b> si te dan $W$ de una adiabática, conviértelo en $\Delta T$ con $W=nC_V(T_1-T_2)$ y luego usa la relación adiabática. <b>Error típico:</b> usar $W=p\Delta V$ (la presión no es constante).</div>

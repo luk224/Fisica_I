@@ -394,7 +394,12 @@
 <details class="mas pista"><summary>Pista 1</summary><p>Refrigerador: $K=|Q_C|/|W|$, luego $|W|=Q_C/K$.</p></details>
 <details class="mas pista"><summary>Pista 2</summary><p>Primera ley del ciclo: $|Q_H|=|Q_C|+|W|$ (al exterior va también el trabajo).</p></details>
 <details class="mas pasos"><summary>Solución completa</summary>
-<div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+<div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$K=2{,}10$; $Q_C=3{,}10\times10^4\ \text{J}$ por ciclo</li>
+      <li>Incógnitas: $|W|$ y $|Q_H|$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Refrigerador: $K=\dfrac{Q_C}{|W|}$; primera ley del ciclo: $|Q_H|=Q_C+|W|$</li>
     </ul>    <p class="donde"><b>Donde:</b> $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $Q_{C}$ calor cedido al foco frío por ciclo (negativo; $|Q_C|$ es su valor absoluto); $K$ coeficiente de rendimiento del refrigerador ($|Q_C|/|W|$); $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo).</p></div>
@@ -418,15 +423,20 @@
 <details class="mas pista"><summary>Pista 1</summary><p>Ciclo Otto ideal: $e=1-1/r^{\gamma-1}$.</p></details>
 <details class="mas pista"><summary>Pista 2</summary><p>$|Q_C|=(1-e)Q_H$.</p></details>
 <details class="mas pasos"><summary>Solución completa</summary>
-<div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+<div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$\gamma=1{,}40$; $r=9{,}50$; $Q_H=10\,000\ \text{J}$</li>
+      <li>Incógnitas: $e$ y $|Q_C|$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Ciclo Otto: $e=1-\dfrac{1}{r^{\gamma-1}}$; $|Q_C|=(1-e)\,Q_H$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $e$ eficiencia térmica ($W/Q_H$); $Q_{C}$ calor cedido al foco frío por ciclo (negativo; $|Q_C|$ es su valor absoluto); $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $\gamma$ cociente $C_p/C_V$ del gas; $r$ razón de compresión $V_\text{máx}/V_\text{mín}$; $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo).</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $e$ eficiencia térmica ($W/Q_H$); $r$ razón de compresión $V_\text{máx}/V_\text{mín}$; $Q_{C}$ calor cedido al foco frío por ciclo (negativo; $|Q_C|$ es su valor absoluto); $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $\gamma$ cociente $C_p/C_V$ del gas.</p></div>
   <ol class="steps">
     <li><b>a) Eficiencia:</b>
-      $$e=1-\frac{1}{9{,}50^{0{,}40}}=\mathbf{0{,}594}\ (59{,}4\ \%)$$</li>
+      $$e=1-\frac{1}{r^{\gamma-1}}=1-\frac{1}{9{,}50^{0{,}40}}=1-\frac{1}{2{,}46}=\mathbf{0{,}594}\ (59{,}4\ \%)$$</li>
     <li><b>b) Calor desechado</b> ($Q_H=10\,000$ J):
-      $$|Q_C|=(1-0{,}594)(10\,000)=\mathbf{4060\ J}\quad(W=5940\ \text{J})$$</li>
+      $$|Q_C|=(1-e)\,Q_H=(1-0{,}594)(10\,000)=\mathbf{4060\ J}\quad\Rightarrow\quad W=10\,000-4060=5940\ \text{J}$$</li>
   </ol>
   <div class="recipe"><b>Receta:</b> Otto: $e=1-r^{1-\gamma}$; $|Q_C|=(1-e)Q_H$. <b>Error típico:</b> usar $r^\gamma$ en vez de $r^{\gamma-1}$.</div>
 </details>
@@ -437,7 +447,12 @@
 <details class="mas pista"><summary>Pista 1</summary><p>Expansión libre: $Q=0$, $W=0$, $\Delta E_{int}=0$, pero es irreversible: no vale $\Delta S=Q/T=0$.</p></details>
 <details class="mas pista"><summary>Pista 2</summary><p>Camino reversible con los mismos extremos: isoterma, $\Delta S=nR\ln(V_2/V_1)$ (litros y m³ en el cociente, en las mismas unidades).</p></details>
 <details class="mas pasos"><summary>Solución completa</summary>
-<div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+<div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$n=0{,}100\ \text{mol}$; $V_1=2{,}40\ \text{L}=2{,}40\times10^{-3}\ \text{m}^3$; $V_2=425\ \text{m}^3$</li>
+      <li>Incógnita: $\Delta S$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Expansión libre de gas ideal: $Q=W=\Delta E_{int}=0$ ($T$ constante), pero irreversible</li>
       <li>Camino reversible equivalente (isoterma): $\Delta S=nR\ln\dfrac{V_2}{V_1}$</li>
@@ -461,7 +476,12 @@
 <details class="mas pista"><summary>Pista 1</summary><p>En un ciclo $\Delta E_{int}=0$: $W=|Q_H|-|Q_C|$, luego $Q_H=W+|Q_C|$.</p></details>
 <details class="mas pista"><summary>Pista 2</summary><p>Eficiencia $e=W/Q_H$ (el calor que se <i>suministra</i>, no el cedido).</p></details>
 <details class="mas pasos"><summary>Solución completa</summary>
-<div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+<div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$W=2200\ \text{J}$ y $|Q_C|=4300\ \text{J}$ por ciclo</li>
+      <li>Incógnitas: $Q_H$ y $e$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Ciclo: $W=|Q_H|-|Q_C|$ ⇒ $Q_H=W+|Q_C|$</li>
       <li>Eficiencia: $e=\dfrac{W}{Q_H}$</li>
@@ -485,11 +505,17 @@
 <details class="mas pista"><summary>Pista 1</summary><p>Isotermo de gas ideal: $\Delta E_{int}=0$, luego $Q=W$; «trabajo sobre el gas» significa $W<0$.</p></details>
 <details class="mas pista"><summary>Pista 2</summary><p>Reversible a $T$ constante: $\Delta S=Q/T$ con $T$ en kelvin.</p></details>
 <details class="mas pasos"><summary>Solución completa</summary>
-<div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+<div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$n=3\ \text{mol}$; $T=20{,}0\ ^\circ\text{C}=293{,}15\ \text{K}$ (isoterma reversible)</li>
+      <li>Trabajo hecho sobre el gas: $W=-1850\ \text{J}$</li>
+      <li>Incógnita: $\Delta S$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Isoterma de gas ideal: $\Delta E_{int}=0$ ⇒ $Q=W$</li>
       <li>Reversible a $T$ constante: $\Delta S=\dfrac{Q}{T}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $Q$ calor transferido (positivo si entra en el cuerpo); $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $\Delta S$ variación de entropía; $T$ temperatura; $\Delta E_\text{int}$ variación de energía interna.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $Q$ calor transferido (positivo si entra en el cuerpo); $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $\Delta S$ variación de entropía; $T$ temperatura; $n$ número de moles; $\Delta E_\text{int}$ variación de energía interna.</p></div>
   <ol class="steps">
     <li><b>Calor</b> («trabajo sobre el gas» ⇒ $W=-1850$ J):
       $$Q=W=-1850\ \text{J}$$</li>
@@ -506,10 +532,15 @@
 <details class="mas pista"><summary>Pista 1</summary><p>Carnot: $|Q_C|/|Q_H|=T_C/T_H$ con kelvin.</p></details>
 <details class="mas pista"><summary>Pista 2</summary><p>Luego $W=Q_H-|Q_C|$ y $e=W/Q_H=1-T_C/T_H$.</p></details>
 <details class="mas pasos"><summary>Solución completa</summary>
-<div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+<div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$T_H=520\ \text{K}$, $T_C=300\ \text{K}$, $Q_H=6{,}45\ \text{kJ}=6450\ \text{J}$</li>
+      <li>Incógnitas: $|Q_C|$, $W$ y $e$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Carnot: $\dfrac{|Q_C|}{|Q_H|}=\dfrac{T_C}{T_H}$; $W=|Q_H|-|Q_C|$; $e=1-\dfrac{T_C}{T_H}$ (kelvin)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $Q_{C}$ calor cedido al foco frío por ciclo (negativo; $|Q_C|$ es su valor absoluto); $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $e$ eficiencia térmica ($W/Q_H$); $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $T_{C}$ temperatura del foco frío (en K); $T_{H}$ temperatura del foco caliente (en K).</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $Q_{C}$ calor cedido al foco frío por ciclo (negativo; $|Q_C|$ es su valor absoluto); $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $e$ eficiencia térmica ($W/Q_H$); $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $T_{H}$ temperatura del foco caliente (en K); $T_{C}$ temperatura del foco frío (en K).</p></div>
   <ol class="steps">
     <li><b>a) Calor cedido:</b>
       $$|Q_C|=6450\cdot\frac{300}{520}=\mathbf{3{,}72\times10^3\ J}$$</li>
@@ -531,10 +562,16 @@
 <details class="mas pista"><summary>Pista 1</summary><p>Refrigerador de Carnot: $|Q_H|=|Q_C|\,T_H/T_C$ y $K=T_C/(T_H-T_C)$.</p></details>
 <details class="mas pista"><summary>Pista 2</summary><p>Potencia = trabajo por ciclo $\times$ ciclos por <i>segundo</i> (pasa los ciclos/min).</p></details>
 <details class="mas pasos"><summary>Solución completa</summary>
-<div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+<div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$T_H=320\ \text{K}$, $T_C=270\ \text{K}$; $Q_C=415\ \text{J}$ por ciclo</li>
+      <li>$165\ \text{ciclos/min}=2{,}75\ \text{ciclos/s}$</li>
+      <li>Incógnitas: $|Q_H|$, $P$ y $K$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Carnot: $|Q_H|=Q_C\dfrac{T_H}{T_C}$; $|W|=|Q_H|-Q_C$; $K=\dfrac{Q_C}{|W|}=\dfrac{T_C}{T_H-T_C}$; $P=|W|\cdot(\text{ciclos/s})$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $P$ potencia; $K$ coeficiente de rendimiento del refrigerador ($|Q_C|/|W|$); $Q_{C}$ calor cedido al foco frío por ciclo (negativo; $|Q_C|$ es su valor absoluto); $T_{H}$ temperatura del foco caliente (en K); $T_{C}$ temperatura del foco frío (en K).</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $P$ potencia; $K$ coeficiente de rendimiento del refrigerador ($|Q_C|/|W|$); $T_{H}$ temperatura del foco caliente (en K); $T_{C}$ temperatura del foco frío (en K); $Q_{C}$ calor cedido al foco frío por ciclo (negativo; $|Q_C|$ es su valor absoluto).</p></div>
   <ol class="steps">
     <li><b>a) Calor cedido:</b>
       $$|Q_H|=415\cdot\frac{320}{270}=\mathbf{492\ J}$$</li>
@@ -556,7 +593,13 @@
 <details class="mas pista"><summary>Pista 1</summary><p>El calor extraído del agua es el del cambio de fase: $Q_C=mL_f$.</p></details>
 <details class="mas pista"><summary>Pista 2</summary><p>Carnot con kelvin: $|Q_H|=Q_C\,T_H/T_C$ y $W=Q_C+Q_H$.</p></details>
 <details class="mas pasos"><summary>Solución completa</summary>
-<div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+<div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$m=85{,}0\ \text{kg}$ de agua a $T_C=0{,}0\ ^\circ\text{C}=273{,}15\ \text{K}$ que pasa a hielo; $L_f=3{,}34\times10^5\ \text{J/kg}$</li>
+      <li>Habitación: $T_H=24{,}0\ ^\circ\text{C}=297{,}15\ \text{K}$</li>
+      <li>Incógnitas: $|Q_H|$ y $|W|$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Calor del cambio de fase: $Q=m\,L_f$, $L_f=3{,}34\times10^5$ J/kg</li>
       <li>Refrigerador de Carnot: $|Q_H|=Q_C\dfrac{T_H}{T_C}$; $|W|=|Q_H|-Q_C$</li>
@@ -583,11 +626,17 @@
 <details class="mas pista"><summary>Pista 1</summary><p>El agua cambia de temperatura: $\Delta S=mc\ln(T_2/T_1)$ (integrando $dQ/T$).</p></details>
 <details class="mas pista"><summary>Pista 2</summary><p>El aire recibe el calor a temperatura constante: $\Delta S=Q/T$.</p></details>
 <details class="mas pasos"><summary>Solución completa</summary>
-<div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+<div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$m=0{,}250\ \text{kg}$; $c=4190\ \text{J/(kg}\cdot\text{K)}$</li>
+      <li>$T_1=85{,}0\ ^\circ\text{C}=358{,}15\ \text{K}$ y $T_2=20{,}0\ ^\circ\text{C}=293{,}15\ \text{K}$ (aire a $T=293{,}15\ \text{K}$)</li>
+      <li>Incógnitas: $\Delta S_{agua}$, $\Delta S_{aire}$ y el total</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Cuerpo que cambia de temperatura: $\Delta S=m\,c\ln\dfrac{T_2}{T_1}$</li>
       <li>Entorno a $T$ constante: $\Delta S=\dfrac{Q}{T}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $\Delta S_\text{agua}$ variación de entropía del agua; $\Delta S_\text{aire}$ variación de entropía del aire; $\Delta S$ variación de entropía; $m$ masa; $c$ calor específico; $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $T$ temperatura; $Q$ calor transferido (positivo si entra en el cuerpo).</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $\Delta S_\text{agua}$ variación de entropía del agua; $\Delta S_\text{aire}$ variación de entropía del aire; $m$ masa; $c$ calor específico; $T_{1}$ temperatura en el estado 1; $T_{2}$ temperatura en el estado 2; $T$ temperatura; $\Delta S$ variación de entropía; $Q$ calor transferido (positivo si entra en el cuerpo).</p></div>
   <ol class="steps">
     <li><b>a) Entropía del té:</b>
       $$\Delta S_{agua}=0{,}250(4190)\ln\frac{293{,}15}{358{,}15}=\mathbf{-210\ J/K}$$</li>
@@ -609,7 +658,13 @@
 <details class="mas pista"><summary>Pista 1</summary><p>El hielo funde a temperatura constante: $\Delta S=Q/T$ con $Q=mL_f$.</p></details>
 <details class="mas pista"><summary>Pista 2</summary><p>La fuente (gran masa) pierde ese calor a su temperatura: el total debe salir positivo.</p></details>
 <details class="mas pasos"><summary>Solución completa</summary>
-<div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
+<div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$m=0{,}350\ \text{kg}$ de hielo a $273{,}15\ \text{K}$ que se funde; $L_f=3{,}34\times10^5\ \text{J/kg}$</li>
+      <li>Fuente: $T=25{,}0\ ^\circ\text{C}=298{,}15\ \text{K}$</li>
+      <li>Incógnitas: $\Delta S_{agua}$, $\Delta S_{fuente}$ y $\Delta S_{total}$</li>
+    </ul></div>
+  <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Fusión: $Q=m\,L_f$; a $T$ constante: $\Delta S=\dfrac{Q}{T}$</li>
     </ul>    <p class="donde"><b>Donde:</b> $Q$ calor transferido (positivo si entra en el cuerpo); $\Delta S_\text{agua}$ variación de entropía del agua; $\Delta S_\text{fuente}$ variación de entropía de la fuente; $\Delta S_\text{total}$ variación de entropía total; $m$ masa; $L_{f}$ calor latente de fusión; $T$ temperatura; $\Delta S$ variación de entropía.</p></div>
@@ -641,20 +696,29 @@
 <div class="figph" role="img" aria-label="Planteamiento: ciclo de helio con isócora, isoterma e isóbara en un diagrama pV" style="aspect-ratio:360/348"></div>
 <figcaption>Planteamiento como en el examen: diagrama pV con los estados, los procesos y los datos conocidos (esquema sin escala; sin resultados). <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
 </figure>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$n=1{,}5\ \text{mol}$ de He; $T_{m\acute ax}=573{,}2\ \text{K}$; $R=8{,}314\ \text{J/(mol}\cdot\text{K)}$</li>
+      <li>$p_a=1{,}5\times10^5\ \text{Pa}$; $p_b=4\times10^5\ \text{Pa}$; $a\to b$ isócora, $b\to c$ isoterma, $c\to a$ isóbara</li>
+      <li>Incógnitas: $Q_H$, $|Q_C|$, $W$, $e$ y $e_C$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Helio: $C_V=\tfrac32R$, $C_p=\tfrac52R$; $T_a=T_b\dfrac{p_a}{p_b}$; $e=\dfrac{W}{Q_H}$; Carnot: $e_C=1-\dfrac{T_C}{T_H}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $T_{b}$ temperatura en el estado b; $T_{c}$ temperatura en el estado c; $T_{a}$ temperatura en el estado a; $V_{a}$ volumen en el estado a; $V_{b}$ volumen en el estado b; $V_{c}$ volumen en el estado c; $Q_\text{ab}$ calor transferido (positivo si entra en el cuerpo) en el proceso a→b; $Q_\text{bc}$ calor transferido (positivo si entra en el cuerpo) en el proceso b→c; $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $Q_\text{ca}$ calor transferido (positivo si entra en el cuerpo) en el proceso c→a; $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $e$ eficiencia térmica ($W/Q_H$); $e_{C}$ eficiencia de la máquina de Carnot; $p_{a}$ presión en el estado a; $p_{b}$ presión en el estado b; $a$ estado a del ciclo; $b$ estado b del ciclo; $c$ estado c del ciclo; $R$ constante de los gases ideales; $C_{V}$ capacidad calorífica molar a volumen constante; $C_{p}$ capacidad calorífica molar a presión constante; $T_{C}$ temperatura del foco frío (en K); $T_{H}$ temperatura del foco caliente (en K); $T_\text{máx}$ temperatura máxima; $Q_{C}$ calor cedido al foco frío por ciclo (negativo; $|Q_C|$ es su valor absoluto).</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $T_{b}$ temperatura en el estado b; $T_{c}$ temperatura en el estado c; $T_{a}$ temperatura en el estado a; $p_{a}$ presión en el estado a; $p_{b}$ presión en el estado b; $V_{a}$ volumen en el estado a; $V_{b}$ volumen en el estado b; $n$ número de moles; $R$ constante de los gases ideales; $V_{c}$ volumen en el estado c; $Q_\text{ab}$ calor transferido (positivo si entra en el cuerpo) en el proceso a→b; $C_{V}$ capacidad calorífica molar a volumen constante; $Q_\text{bc}$ calor transferido (positivo si entra en el cuerpo) en el proceso b→c; $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $Q_\text{ca}$ calor transferido (positivo si entra en el cuerpo) en el proceso c→a; $C_{p}$ capacidad calorífica molar a presión constante; $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $Q_{C}$ calor cedido al foco frío por ciclo (negativo; $|Q_C|$ es su valor absoluto); $e$ eficiencia térmica ($W/Q_H$); $e_{C}$ eficiencia de la máquina de Carnot; $a$ estado a del ciclo; $b$ estado b del ciclo; $c$ estado c del ciclo; $T_\text{máx}$ temperatura máxima; $T_{C}$ temperatura del foco frío (en K); $T_{H}$ temperatura del foco caliente (en K); $T$ temperatura; $p$ presión.</p></div>
   <ol class="steps">
-    <li><b>Estados:</b>
-      $$T_b=T_c=573{,}2\ \text{K},\quad T_a=573{,}2\cdot\frac{1{,}5}{4}=\mathbf{214{,}95\ K},\quad V_a=V_b=0{,}01787\ \text{m}^3,\quad V_c=0{,}04766\ \text{m}^3$$</li>
+    <li><b>Estados:</b> $b\to c$ isoterma ⇒ $T_b=T_c$; $a\to b$ isócora ⇒ $T\propto p$:
+      $$T_b=T_c=573{,}2\ \text{K},\quad T_a=T_b\frac{p_a}{p_b}=573{,}2\cdot\frac{1{,}5}{4}=\mathbf{214{,}95\ K}$$
+      $$V_a=V_b=\frac{nRT_b}{p_b}=\frac{1{,}5(8{,}314)(573{,}2)}{4\times10^5}=0{,}01787\ \text{m}^3,\qquad V_c=\frac{nRT_c}{p_a}=0{,}04766\ \text{m}^3$$</li>
     <li><b>(a) Diagrama:</b> vertical $a\to b$, isoterma $b\to c$, horizontal $c\to a$: sentido horario ⇒ máquina.</li>
     <li><b>(b) Calores:</b>
-      $$Q_{ab}=+6702\ \text{J},\quad Q_{bc}=+7011\ \text{J}\ \Rightarrow\ Q_H=\mathbf{13\,713\ J},\qquad Q_{ca}=\mathbf{-11\,169\ J}$$</li>
+      $$Q_{ab}=nC_V(T_b-T_a)=1{,}5\cdot\tfrac32(8{,}314)(358{,}25)=+6702\ \text{J}$$
+      $$Q_{bc}=nRT_b\ln\frac{V_c}{V_b}=1{,}5(8{,}314)(573{,}2)\ln\frac{0{,}04766}{0{,}01787}=+7011\ \text{J}\ \Rightarrow\ Q_H=\mathbf{13\,713\ J}$$
+      $$Q_{ca}=nC_p(T_a-T_c)=1{,}5\cdot\tfrac52(8{,}314)(-358{,}25)=\mathbf{-11\,169\ J}$$</li>
     <li><b>(c) Trabajo:</b>
-      $$W=13\,713-11\,169=\mathbf{2544\ J}$$</li>
+      $$W=Q_H-|Q_C|=13\,713-11\,169=\mathbf{2544\ J}$$</li>
     <li><b>(d) Eficiencia frente a la máxima</b> (Carnot entre 573,2 K y 214,95 K):
-      $$e=\frac{2544}{13\,713}=\mathbf{18{,}5\ \%},\qquad e_C=1-\frac{214{,}95}{573{,}2}=1-\frac{p_a}{p_b}=\mathbf{62{,}5\ \%}$$
+      $$e=\frac{W}{Q_H}=\frac{2544}{13\,713}=\mathbf{18{,}5\ \%},\qquad e_C=1-\frac{214{,}95}{573{,}2}=1-\frac{p_a}{p_b}=\mathbf{62{,}5\ \%}$$
       <span class="por">El ciclo rinde 0,30 veces el máximo: intercambia calor con diferencias finitas de temperatura. Entropía del gas: $+18{,}35$ ($ab$), $+12{,}23$ ($bc$), $-30{,}58$ ($ca$) J/K; suma 0 ✓.</span></li>
   </ol>
   <figure class="fig" data-svg="../assets/figs/t20/ciclo-con-1-5-mol-de-helio-a-b-y-c.svg">
@@ -683,18 +747,27 @@
 <div class="figph" role="img" aria-label="Planteamiento: ciclo con isóbara ab, isócora bc y recta ca en un diagrama pV" style="aspect-ratio:360/348"></div>
 <figcaption>Planteamiento como en el examen: diagrama pV con los estados, los procesos y los datos conocidos (esquema sin escala; sin resultados). <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
 </figure>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Gas monoatómico; $p_a=4\times10^5\ \text{Pa}$, $p_c=2\times10^5\ \text{Pa}$, $V_a=0{,}55\ \text{m}^3$, $V_b=0{,}82\ \text{m}^3$ ($V_c=V_b$)</li>
+      <li>$a\to b$ isóbara, $b\to c$ isócora, $c\to a$ recta</li>
+      <li>Incógnitas: $Q$, $W$, $\Delta E_{int}$ de cada proceso y $e$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Monoatómico: $\Delta E_{int}=\tfrac32\Delta(pV)$; $Q=\Delta E_{int}+W$; $W$ = área bajo cada tramo</li>
       <li>$e=\dfrac{W}{Q_H}$ ($Q_H$ = todo el calor que entra); Carnot: $e_C=1-\dfrac{T_{m\acute in}}{T_{m\acute ax}}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $a$ estado a del ciclo; $b$ estado b del ciclo; $Q$ calor transferido (positivo si entra en el cuerpo); $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $c$ estado c del ciclo; $\Delta E_\text{int}$ variación de energía interna; $W_\text{ciclo}$ trabajo neto en un ciclo; $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $e$ eficiencia térmica ($W/Q_H$); $e_{C}$ eficiencia de la máquina de Carnot; $p_{a}$ presión en el estado a; $p_{c}$ presión en el estado c; $V_{a}$ volumen en el estado a; $V_{b}$ volumen en el estado b; $C_{v}$ capacidad calorífica molar a volumen constante; $R$ constante de los gases ideales; $C_{p}$ capacidad calorífica molar a presión constante; $p$ presión; $V$ volumen; $T_\text{mín}$ temperatura mínima; $T_\text{máx}$ temperatura máxima; $s$ pendiente de la recta $c\to a$ en el diagrama pV (en Pa/m³).</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $a$ estado a del ciclo; $b$ estado b del ciclo; $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $p_{a}$ presión en el estado a; $V_{b}$ volumen en el estado b; $V_{a}$ volumen en el estado a; $\Delta E_\text{int}$ variación de energía interna; $Q$ calor transferido (positivo si entra en el cuerpo); $c$ estado c del ciclo; $W_\text{ciclo}$ trabajo neto en un ciclo; $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $e$ eficiencia térmica ($W/Q_H$); $e_{C}$ eficiencia de la máquina de Carnot; $p_{c}$ presión en el estado c; $C_{v}$ capacidad calorífica molar a volumen constante; $R$ constante de los gases ideales; $C_{p}$ capacidad calorífica molar a presión constante; $V_{c}$ volumen en el estado c; $p$ presión; $V$ volumen; $T_\text{mín}$ temperatura mínima; $T_\text{máx}$ temperatura máxima; $p_{b}$ presión en el estado b; $s$ pendiente de la recta $c\to a$ en el diagrama pV (en Pa/m³).</p></div>
   <ol class="steps">
-    <li><b>Tabla de la primera ley</b> (tema 19):
-      $$ab:\ Q=+270\,000,\ W=+108\,000;\qquad bc:\ Q=-246\,000,\ W=0;\qquad ca:\ W=-81\,000,\ \Delta E_{int}=+84\,000,\ Q=+3000\ \text{J}$$
-      $$W_{ciclo}=27\,000\ \text{J}\ \ (\text{área del triángulo})$$</li>
+    <li><b>Productos $pV$</b> ($V_c=V_b$): $p_aV_a=220\,000$ J, $p_bV_b=328\,000$ J, $p_cV_c=164\,000$ J.</li>
+    <li><b>Tabla de la primera ley</b> (monoatómico: $\Delta E_{int}=\tfrac32\Delta(pV)$; $Q=\Delta E_{int}+W$):
+      $$ab:\ W=p_a(V_b-V_a)=4\times10^5(0{,}27)=108\,000,\ \Delta E_{int}=\tfrac32(108\,000)=162\,000\ \Rightarrow\ Q=\mathbf{+270\,000\ J}$$
+      $$bc:\ W=0,\ \Delta E_{int}=\tfrac32(164\,000-328\,000)=-246\,000\ \Rightarrow\ Q=\mathbf{-246\,000\ J}$$
+      $$ca:\ W=-\tfrac12(4+2)\times10^5(0{,}27)=-81\,000,\ \Delta E_{int}=\tfrac32(56\,000)=84\,000\ \Rightarrow\ Q=\mathbf{+3000\ J}$$
+      $$W_{ciclo}=108\,000+0-81\,000=27\,000\ \text{J}\ \ (\text{área del triángulo})$$</li>
     <li><b>$Q_H$ es todo el calor que entra.</b> En la recta el calor cambia de signo: $dQ=\big(\tfrac52p+\tfrac32sV\big)dV$ con $s=-7{,}41\times10^5$ Pa/m³ se anula en $V^*=0{,}681$ m³. De $c$ a $V^*$ entran <b>28 521 J</b>; de $V^*$ a $a$ salen 25 521 J.</li>
     <li><b>(c) Eficiencia:</b>
-      $$Q_H=270\,000+28\,521=298\,521\ \text{J}\ \Rightarrow\ e=\frac{27\,000}{298\,521}=\mathbf{0{,}090}\ (9{,}0\ \%)$$
+      $$Q_H=270\,000+28\,521=298\,521\ \text{J}\ \Rightarrow\ e=\frac{W}{Q_H}=\frac{27\,000}{298\,521}=\mathbf{0{,}090}\ (9{,}0\ \%)$$
       <span class="por">Con el neto de la recta ($Q_H=273\,000$ J) saldría 9,9 %.</span></li>
     <li><b>Comparación con Carnot</b> (no se pide): $T_{m\acute ax}$ en $b$ ($pV=328\,000$ J) y $T_{m\acute in}$ en $c$ ($pV=164\,000$ J):
       $$e_C=1-\frac{164\,000}{328\,000}=50\ \%$$</li>
@@ -726,18 +799,30 @@
 <div class="figph" role="img" aria-label="Planteamiento: ciclo de aire con dos adiabáticas, una isóbara y una isócora en un diagrama pV" style="aspect-ratio:360/380"></div>
 <figcaption>Planteamiento como en el examen: diagrama pV con los estados, los procesos y los datos conocidos (esquema sin escala; sin resultados). <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
 </figure>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$m=1\ \text{kg}$ de aire; $T_1=15\ ^\circ\text{C}=288{,}15\ \text{K}$, $p_1=1\ \text{atm}$; $p_2=30\ \text{atm}$</li>
+      <li>$Q_{23}=300\ \text{kcal}$; $c_p=0{,}25\ \text{cal/(g}\cdot^\circ\text{C)}$; $\gamma=1{,}4$; $1\ \text{cal}=4{,}18\ \text{J}$</li>
+      <li>Incógnitas: $p$, $V$, $T$ de cada estado y $e$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Calor solo en los tramos no adiabáticos: $Q_{23}=m\,c_p\,\Delta T$ (isóbara); $Q_{41}=m\,c_V\,(T_1-T_4)$ (isócora), $c_V=c_p/\gamma$</li>
       <li>Rendimiento: $e=1-\dfrac{|Q_{sale}|}{Q_{entra}}=1-\dfrac1\gamma\dfrac{T_4-T_1}{T_3-T_2}$; Carnot: $e_C=1-\dfrac{T_{m\acute in}}{T_{m\acute ax}}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $T_{1}$ temperatura en el estado 1; $T_{2}$ temperatura en el estado 2; $T_{3}$ temperatura en el estado 3; $T_{4}$ temperatura en el estado 4; $p_{4}$ presión en el estado 4; $Q_{23}$ calor transferido (positivo si entra en el cuerpo) en el proceso 2→3; $Q_{41}$ calor transferido (positivo si entra en el cuerpo) en el proceso 4→1; $m$ masa; $c_{V}$ calor específico a volumen constante; $e$ eficiencia térmica ($W/Q_H$); $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $e_{C}$ eficiencia de la máquina de Carnot; $c_{p}$ calor específico a presión constante; $\gamma$ cociente $C_p/C_V$ del gas; $\Delta T$ variación de temperatura; $Q_\text{sale}$ calor que sale del gas por ciclo; $Q_\text{entra}$ calor que entra al gas por ciclo; $T_\text{mín}$ temperatura mínima; $T_\text{máx}$ temperatura máxima; $V_{1}$ volumen en el estado 1; $V_{4}$ volumen en el estado 4; $V_{2}$ volumen en el estado 2; $V_{3}$ volumen en el estado 3; $T$ temperatura; $p$ presión; $V$ volumen.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $T_{1}$ temperatura en el estado 1; $T_{2}$ temperatura en el estado 2; $p_{2}$ presión en el estado 2; $p_{1}$ presión en el estado 1; $\gamma$ cociente $C_p/C_V$ del gas; $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1; $\Delta T$ variación de temperatura; $T_{3}$ temperatura en el estado 3; $V_{3}$ volumen en el estado 3; $T_{4}$ temperatura en el estado 4; $p_{4}$ presión en el estado 4; $Q_{23}$ calor transferido (positivo si entra en el cuerpo) en el proceso 2→3; $Q_{41}$ calor transferido (positivo si entra en el cuerpo) en el proceso 4→1; $m$ masa; $c_{V}$ calor específico a volumen constante; $e$ eficiencia térmica ($W/Q_H$); $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $e_{C}$ eficiencia de la máquina de Carnot; $c_{p}$ calor específico a presión constante; $p$ presión; $V$ volumen; $T$ temperatura; $Q_\text{sale}$ calor que sale del gas por ciclo; $Q_\text{entra}$ calor que entra al gas por ciclo; $T_\text{mín}$ temperatura mínima; $T_\text{máx}$ temperatura máxima; $V_{4}$ volumen en el estado 4.</p></div>
   <ol class="steps">
-    <li><b>Estados</b> (detalle en el tema 19; $V_1=V_4=0{,}849$ m³, $V_2=0{,}0748$ m³, $V_3=0{,}1927$ m³):
-      $$T_1=288{,}15\ \text{K},\quad T_2=761{,}5\ \text{K},\quad T_3=1961{,}5\ \text{K},\quad T_4=1083{,}7\ \text{K}\ (p_4=3{,}76\ \text{atm})$$</li>
-    <li><b>Calor que entra y que sale:</b>
+    <li><b>Estados 1 y 2</b> (compresión adiabática $1\to2$; $V_1=V_4=0{,}849$ m³):
+      $$T_1=288{,}15\ \text{K},\qquad T_2=T_1\Big(\frac{p_2}{p_1}\Big)^{(\gamma-1)/\gamma}=288{,}15\cdot30^{0{,}2857}=\mathbf{761{,}5\ K}$$
+      $$V_2=V_1\Big(\frac{p_1}{p_2}\Big)^{1/\gamma}=0{,}849\cdot30^{-1/1{,}4}=\mathbf{0{,}0748\ m^3}$$</li>
+    <li><b>Estado 3</b> (isóbara $2\to3$ con $Q_{23}=300\ \text{kcal}$; $300\,000\ \text{cal}=m\,c_p\,\Delta T$):
+      $$\Delta T=\frac{300\,000}{1000(0{,}25)}=1200\ \text{K}\ \Rightarrow\ T_3=761{,}5+1200=\mathbf{1961{,}5\ K},\qquad V_3=0{,}1927\ \text{m}^3$$</li>
+    <li><b>Estado 4</b> (adiabática $3\to4$ hasta $V_4=V_1$):
+      $$T_4=T_3\Big(\frac{V_3}{V_1}\Big)^{\gamma-1}=1961{,}5\Big(\frac{0{,}1927}{0{,}849}\Big)^{0{,}4}=\mathbf{1083{,}7\ K},\qquad p_4=3{,}76\ \text{atm}$$
+      <span class="por">Detalle de $V_1$, $V_2$ y $V_3$ en el tema 19.</span></li>
+    <li><b>Calor que entra y que sale:</b> $c_V=c_p/\gamma$.
       $$Q_{23}=300\ \text{kcal}=1{,}254\times10^6\ \text{J},\qquad Q_{41}=m\,c_V(T_1-T_4)=-5{,}94\times10^5\ \text{J}$$</li>
     <li><b>Rendimiento:</b>
-      $$e=1-\frac{5{,}94\times10^5}{1{,}254\times10^6}=\mathbf{0{,}526}\ (52{,}6\ \%),\qquad W=6{,}60\times10^5\ \text{J}$$</li>
+      $$e=1-\frac{|Q_{41}|}{Q_{23}}=1-\frac{5{,}94\times10^5}{1{,}254\times10^6}=\mathbf{0{,}526}\ (52{,}6\ \%),\qquad W=1{,}254\times10^6-5{,}94\times10^5=6{,}60\times10^5\ \text{J}$$</li>
     <li><b>Comparación con Carnot:</b>
       $$e_C=1-\frac{288{,}15}{1961{,}5}=85{,}3\ \%$$
       <span class="por">Es el ciclo Diesel de U §20.3; su rendimiento queda por debajo del de Carnot, como exige la segunda ley.</span></li>
@@ -768,23 +853,32 @@
 <div class="figph" role="img" aria-label="Planteamiento: ciclo ABCA de un mol de gas monoatómico en un diagrama pV" style="aspect-ratio:360/364"></div>
 <figcaption>Planteamiento como en el examen: diagrama pV con los estados, los procesos y los datos conocidos (esquema sin escala; sin resultados). <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
 </figure>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$n=1\ \text{mol}$, $\gamma=\tfrac53$; $A$: $V_A=0{,}5\ \text{L}$, $p_A=1\ \text{atm}$</li>
+      <li>$A\to B$ isóbara con $V_B=4V_A$; $B\to C$ isócora hasta $p_C=p_A/4$; $C\to A$</li>
+      <li>Incógnitas: $T_A$, $T_B$, $T_C$; $W$, $Q$, $\Delta E_{int}$, $\Delta S$ de cada proceso; $e$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Entropía de gas ideal por tramo: isóbara $nC_p\ln\dfrac{T_2}{T_1}$; isócora $nC_V\ln\dfrac{T_2}{T_1}$; isoterma $nR\ln\dfrac{V_2}{V_1}$; adiabática reversible 0</li>
       <li>$T=\dfrac{pV}{nR}$; $e=\dfrac{W}{Q_H}$ ($Q_H$ = calor que entra)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $T_{A}$ temperatura en el estado A; $T_{B}$ temperatura en el estado B; $T_{C}$ temperatura en el estado C; $A$ estado A del ciclo; $B$ estado B del ciclo; $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $\Delta E_\text{int}$ variación de energía interna; $Q$ calor transferido (positivo si entra en el cuerpo); $C$ estado C del ciclo; $\Delta S_\text{AB}$ variación de entropía en el proceso A→B; $R$ constante de los gases ideales; $\Delta S_\text{BC}$ variación de entropía en el proceso B→C; $\Delta S_\text{CA}$ variación de entropía en el proceso C→A; $\Delta S_\text{ciclo}$ variación de entropía en un ciclo completo; $e$ eficiencia térmica ($W/Q_H$); $\gamma$ cociente $C_p/C_V$ del gas; $n$ número de moles; $C_{p}$ capacidad calorífica molar a presión constante; $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $C_{V}$ capacidad calorífica molar a volumen constante; $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1; $T$ temperatura; $p$ presión; $V$ volumen; $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $p_{C}$ presión en el estado C; $V_{C}$ volumen en el estado C; $p_{A}$ presión en el estado A; $V_{A}$ volumen en el estado A; $Q_\text{AB}$ calor transferido (positivo si entra en el cuerpo) en el proceso A→B; $\Delta S$ variación de entropía; $W_\text{ciclo}$ trabajo neto en un ciclo.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $T_{A}$ temperatura en el estado A; $T_{B}$ temperatura en el estado B; $V_{B}$ volumen en el estado B; $V_{A}$ volumen en el estado A; $T_{C}$ temperatura en el estado C; $p_{C}$ presión en el estado C; $p_{B}$ presión en el estado B; $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $p_{A}$ presión en el estado A; $\Delta E_\text{int}$ variación de energía interna; $R$ constante de los gases ideales; $Q$ calor transferido (positivo si entra en el cuerpo); $n$ número de moles; $V_{C}$ volumen en el estado C; $\Delta S_\text{AB}$ variación de entropía en el proceso A→B; $C_{p}$ capacidad calorífica molar a presión constante; $\Delta S_\text{BC}$ variación de entropía en el proceso B→C; $\Delta S_\text{CA}$ variación de entropía en el proceso C→A; $\Delta S_\text{ciclo}$ variación de entropía en un ciclo completo; $e$ eficiencia térmica ($W/Q_H$); $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $\gamma$ cociente $C_p/C_V$ del gas; $A$ estado A del ciclo; $B$ estado B del ciclo; $C$ estado C del ciclo; $\Delta S$ variación de entropía; $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $C_{V}$ capacidad calorífica molar a volumen constante; $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1; $T$ temperatura; $p$ presión; $V$ volumen; $Q_\text{AB}$ calor transferido (positivo si entra en el cuerpo) en el proceso A→B; $W_\text{ciclo}$ trabajo neto en un ciclo.</p></div>
   <ol class="steps">
-    <li><b>Estados y temperaturas</b> (A: 0,5 L, 1 atm; B: 2 L, 1 atm; C: 2 L, 0,25 atm):
-      $$T_A=\mathbf{6{,}09\ K},\qquad T_B=4T_A=\mathbf{24{,}4\ K},\qquad T_C=T_A=\mathbf{6{,}09\ K}$$
+    <li><b>a) Temperaturas</b> ($T=pV/nR$; A: 0,5 L, 1 atm; B: 2 L, 1 atm; C: 2 L, 0,25 atm):
+      $$T_A=\frac{(1{,}013\times10^5)(0{,}5\times10^{-3})}{8{,}314}=\mathbf{6{,}09\ K}\ \Rightarrow\ T_B=T_A\frac{V_B}{V_A}=4T_A=\mathbf{24{,}4\ K},\qquad T_C=T_B\frac{p_C}{p_B}=\frac{T_B}{4}=\mathbf{6{,}09\ K}$$
       <span class="por">$p_CV_C=p_AV_A$: C y A están en la misma isoterma; se toma $C\to A$ isoterma (hipótesis que hay que escribir).</span></li>
-    <li><b>b) Primera ley</b> (detalle en el tema 19):
-      $$AB:\ W=151{,}95\ \text{J},\ \Delta E_{int}=227{,}9\ \text{J},\ Q=+379{,}9\ \text{J};\quad BC:\ W=0,\ Q=\Delta E_{int}=-227{,}9\ \text{J};\quad CA:\ \Delta E_{int}=0,\ Q=W=-70{,}2\ \text{J}$$</li>
+    <li><b>b) Primera ley, $A\to B$ (isóbara):</b>
+      $$W=p_A(V_B-V_A)=(1{,}013\times10^5)(1{,}5\times10^{-3})=151{,}95\ \text{J},\quad\Delta E_{int}=\tfrac32R(T_B-T_A)=227{,}9\ \text{J}\ \Rightarrow\ Q=\Delta E_{int}+W=+379{,}9\ \text{J}$$</li>
+    <li><b>$B\to C$ (isócora) y $C\to A$ (isoterma):</b>
+      $$W=0\ \Rightarrow\ Q=\Delta E_{int}=\tfrac32R(T_C-T_B)=-227{,}9\ \text{J}$$
+      $$\Delta E_{int}=0\ \Rightarrow\ Q=W=nRT_C\ln\frac{V_A}{V_C}=8{,}314(6{,}09)\ln\tfrac14=-70{,}2\ \text{J}$$</li>
     <li><b>Entropía de cada proceso:</b>
-      $$\Delta S_{AB}=\tfrac52R\ln4=\mathbf{+28{,}8\ J/K},\quad\Delta S_{BC}=\tfrac32R\ln\tfrac14=\mathbf{-17{,}3\ J/K},\quad\Delta S_{CA}=R\ln\tfrac14=\mathbf{-11{,}5\ J/K}$$
+      $$\Delta S_{AB}=nC_p\ln\frac{T_B}{T_A}=\tfrac52R\ln4=\mathbf{+28{,}8\ J/K},\quad\Delta S_{BC}=\tfrac32R\ln\tfrac14=\mathbf{-17{,}3\ J/K},\quad\Delta S_{CA}=R\ln\tfrac14=\mathbf{-11{,}5\ J/K}$$
       $$\Delta S_{ciclo}=28{,}8-17{,}3-11{,}5=0\ \checkmark$$
       <span class="por">No se usa $Q/T$ en AB y BC: esa fórmula solo vale a $T$ constante.</span></li>
-    <li><b>c) Rendimiento</b> ($Q_H=Q_{AB}$):
-      $$e=\frac{81{,}7}{379{,}9}=\mathbf{0{,}215}\ (21{,}5\ \%)$$
+    <li><b>c) Rendimiento</b> ($Q_H=Q_{AB}$; $W=151{,}95+0-70{,}2=81{,}7$ J):
+      $$e=\frac{W}{Q_H}=\frac{81{,}7}{379{,}9}=\mathbf{0{,}215}\ (21{,}5\ \%)$$
       <span class="por">Con los mismos extremos de temperatura, Carnot daría $1-\frac{6{,}09}{24{,}4}=75\ \%$.</span></li>
   </ol>
   <figure class="fig" data-svg="../assets/figs/t20/ciclo-abca-con-la-variacion-de-entropia-de-cada-.svg">
@@ -817,6 +911,11 @@
 <div class="figph" role="img" aria-label="Planteamiento: cilindro aislado con un pistón conductor que se libera, antes y después" style="aspect-ratio:360/290"></div>
 <figcaption>Planteamiento como en el examen: esquema del cilindro antes y después con los datos y las condiciones de equilibrio (sin resultados). <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
 </figure>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Dos gases en un cilindro aislado: $V=1\ \text{L}$, $T=300\ \text{K}$, $p_1=2\ \text{atm}$ en un lado y $p_2=1\ \text{atm}$ en el otro; volumen total $2\ \text{L}$</li>
+      <li>Incógnitas: $p_f$, $T_f$ y $\Delta S$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Sistema aislado: $\Delta E_{int,total}=0$; gas ideal: $E_{int}$ solo depende de $T$</li>
@@ -866,22 +965,30 @@
 <div class="figph" role="img" aria-label="Planteamiento: ciclo de refrigeración con isoterma ab, isócora bc e isóbara ca en un diagrama pV" style="aspect-ratio:360/348"></div>
 <figcaption>Planteamiento como en el examen: diagrama pV con los estados, los procesos y los datos conocidos (esquema sin escala; sin resultados). <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
 </figure>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$n=1\ \text{mol}$ diatómico; $p_a=70\ \text{kPa}$; $V_a=0{,}03\ \text{m}^3$; $V_b=0{,}1\ \text{m}^3$; $R=8{,}314\ \text{J/(mol}\cdot\text{K)}$</li>
+      <li>$a\to b$ isoterma, $b\to c$ isócora, $c\to a$ isóbara</li>
+      <li>Incógnita: $K$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Diatómico: $\Delta E_{int}=\tfrac52\Delta(pV)$, $C_p=\tfrac72R$; isoterma: $Q=W=p_aV_a\ln\dfrac{V_b}{V_a}$; isóbara: $Q=\tfrac72p\,\Delta V$</li>
       <li>Refrigerador: $K=\dfrac{|Q_C|}{|W|}$, $|Q_H|=|Q_C|+|W|$ ($Q_C$ = calor que absorbe la sustancia en el ciclo)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $T_{a}$ temperatura en el estado a; $p_{b}$ presión en el estado b; $p_{a}$ presión en el estado a; $V_{a}$ volumen en el estado a; $V_{b}$ volumen en el estado b; $V_{c}$ volumen en el estado c; $p_{c}$ presión en el estado c; $T_{c}$ temperatura en el estado c; $Q_\text{ab}$ calor transferido (positivo si entra en el cuerpo) en el proceso a→b; $Q_\text{bc}$ calor transferido (positivo si entra en el cuerpo) en el proceso b→c; $Q_\text{ca}$ calor transferido (positivo si entra en el cuerpo) en el proceso c→a; $W_\text{ca}$ trabajo realizado por el sistema (positivo si lo realiza el gas) en el proceso c→a; $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $Q_{C}$ calor cedido al foco frío por ciclo (negativo; $|Q_C|$ es su valor absoluto); $K$ coeficiente de rendimiento del refrigerador ($|Q_C|/|W|$); $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $a$ estado a del ciclo; $b$ estado b del ciclo; $c$ estado c del ciclo; $C_{V}$ capacidad calorífica molar a volumen constante; $R$ constante de los gases ideales; $C_{p}$ capacidad calorífica molar a presión constante; $\Delta E_\text{int}$ variación de energía interna; $p$ presión; $V$ volumen; $Q$ calor transferido (positivo si entra en el cuerpo); $\Delta V$ variación de volumen; $W_\text{neto}$ trabajo neto en un ciclo; $T_{b}$ temperatura en el estado b; $K_{C}$ coeficiente de rendimiento del refrigerador de Carnot.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $T_{a}$ temperatura en el estado a; $p_{a}$ presión en el estado a; $V_{a}$ volumen en el estado a; $R$ constante de los gases ideales; $p_{b}$ presión en el estado b; $V_{b}$ volumen en el estado b; $V_{c}$ volumen en el estado c; $p_{c}$ presión en el estado c; $T_{c}$ temperatura en el estado c; $Q_\text{ab}$ calor transferido (positivo si entra en el cuerpo) en el proceso a→b; $Q_\text{bc}$ calor transferido (positivo si entra en el cuerpo) en el proceso b→c; $Q_\text{ca}$ calor transferido (positivo si entra en el cuerpo) en el proceso c→a; $W_\text{ca}$ trabajo realizado por el sistema (positivo si lo realiza el gas) en el proceso c→a; $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $Q_{C}$ calor cedido al foco frío por ciclo (negativo; $|Q_C|$ es su valor absoluto); $K$ coeficiente de rendimiento del refrigerador ($|Q_C|/|W|$); $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $a$ estado a del ciclo; $b$ estado b del ciclo; $c$ estado c del ciclo; $C_{V}$ capacidad calorífica molar a volumen constante; $C_{p}$ capacidad calorífica molar a presión constante; $n$ número de moles; $\Delta E_\text{int}$ variación de energía interna; $p$ presión; $V$ volumen; $Q$ calor transferido (positivo si entra en el cuerpo); $\Delta V$ variación de volumen; $W_\text{neto}$ trabajo neto en un ciclo; $T_{b}$ temperatura en el estado b; $K_{C}$ coeficiente de rendimiento del refrigerador de Carnot.</p></div>
   <ol class="steps">
-    <li><b>Estados:</b>
-      $$T_a=\frac{2100}{8{,}314}=\mathbf{252{,}6\ K},\quad p_b=\frac{p_aV_a}{V_b}=\mathbf{21\ kPa},\quad V_c=0{,}1\ \text{m}^3,\ p_c=70\ \text{kPa},\ T_c=\mathbf{842{,}0\ K}$$</li>
+    <li><b>Estados</b> (la isoterma $a\to b$ da $p_b$; $b\to c$ es isócora y $c\to a$ isóbara, así que $V_c=V_b$ y $p_c=p_a$):
+      $$T_a=\frac{p_aV_a}{R}=\frac{2100}{8{,}314}=\mathbf{252{,}6\ K},\qquad p_b=\frac{p_aV_a}{V_b}=\frac{2100}{0{,}1}=\mathbf{21\ kPa}$$
+      $$V_c=0{,}1\ \text{m}^3,\quad p_c=70\ \text{kPa},\quad T_c=\frac{p_cV_c}{R}=\frac{7000}{8{,}314}=\mathbf{842{,}0\ K}$$</li>
     <li><b>a) Diagrama:</b> $a$ (0,03; 70) baja por la hipérbola a $b$ (0,1; 21), sube vertical a $c$ (0,1; 70) y vuelve horizontal a $a$: sentido antihorario ⇒ $W_{neto}<0$ (refrigerador).</li>
-    <li><b>Calor de cada tramo:</b>
-      $$Q_{ab}=2100\ln\tfrac{10}{3}=\mathbf{+2528\ J},\quad Q_{bc}=\tfrac52(7000-2100)=\mathbf{+12\,250\ J},\quad Q_{ca}=\tfrac72(2100-7000)=\mathbf{-17\,150\ J}$$
-      $$W_{ca}=p_a(V_a-V_c)=-4900\ \text{J}$$</li>
+    <li><b>Calor de cada tramo:</b> ($p_aV_a=2100$ J, $p_bV_b=2100$ J, $p_cV_c=7000$ J)
+      $$Q_{ab}=p_aV_a\ln\frac{V_b}{V_a}=2100\ln\tfrac{10}{3}=\mathbf{+2528\ J}$$
+      $$Q_{bc}=\tfrac52(p_cV_c-p_bV_b)=\tfrac52(7000-2100)=\mathbf{+12\,250\ J}$$
+      $$Q_{ca}=\tfrac72(p_aV_a-p_cV_c)=\tfrac72(2100-7000)=\mathbf{-17\,150\ J},\qquad W_{ca}=p_a(V_a-V_c)=-4900\ \text{J}$$</li>
     <li><b>Trabajo neto:</b>
-      $$W=2528+12\,250-17\,150=\mathbf{-2372\ J}\ \ (\text{comprobación: }2528+0-4900)$$</li>
-    <li><b>b) Coeficiente de rendimiento:</b>
-      $$Q_C=2528+12\,250=14\,778\ \text{J},\qquad K=\frac{14\,778}{2372}=\mathbf{6{,}23}\quad(|Q_H|=17\,150=|Q_C|+|W|\ \checkmark)$$
+      $$W=Q_{ab}+Q_{bc}+Q_{ca}=2528+12\,250-17\,150=\mathbf{-2372\ J}\ \ (\text{comprobación: }2528+0-4900)$$</li>
+    <li><b>b) Coeficiente de rendimiento:</b> $Q_C$ es lo que absorbe el gas (los dos $Q>0$).
+      $$Q_C=2528+12\,250=14\,778\ \text{J}\ \Rightarrow\ K=\frac{|Q_C|}{|W|}=\frac{14\,778}{2372}=\mathbf{6{,}23}\quad(|Q_H|=17\,150=|Q_C|+|W|\ \checkmark)$$
       <span class="por">Comprobación con entropía: $R\ln\frac{10}{3}=+10{,}01$; $C_V\ln\frac{T_c}{T_b}=+25{,}02$; $C_p\ln\frac{T_a}{T_c}=-35{,}03$ J/K; suma 0 ✓. No se compara con el $K$ de Carnot ($K_C=0{,}43$ entre 252,6 K y 842 K): el gas absorbe calor también a temperaturas altas (hasta 842 K).</span></li>
   </ol>
   <figure class="fig" data-svg="../assets/figs/t20/ciclo-de-refrigeracion-a-b-c-en-sentido-antihora.svg">
@@ -906,22 +1013,31 @@
 <div class="figph" role="img" aria-label="Planteamiento: ciclo de 3 mol con isócora AB, isoterma BC e isóbara CA" style="aspect-ratio:360/348"></div>
 <figcaption>Planteamiento como en el examen: diagrama pV con los estados, los procesos y los datos conocidos (esquema sin escala; sin resultados). <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
 </figure>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$n=3\ \text{mol}$ monoatómico; $T_{m\acute ax}=300\ ^\circ\text{C}=573{,}15\ \text{K}$; $R=8{,}31\ \text{J/(mol}\cdot\text{K)}$</li>
+      <li>$p_A=p_C=1\times10^5\ \text{Pa}$; $p_B=4\times10^5\ \text{Pa}$; $B\to C$ isoterma</li>
+      <li>Incógnitas: $Q_H$, $|Q_C|$, $W$, $e$ y $e_C$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Monoatómico: $C_V=\tfrac32R$, $C_p=\tfrac52R$; isócora $Q=nC_V\Delta T$; isoterma $Q=W=nRT\ln\dfrac{V_2}{V_1}$; isóbara $Q=nC_p\Delta T$</li>
       <li>$e=\dfrac{W}{Q_H}$; Carnot entre la $T$ máxima y la mínima del ciclo: $e_C=1-\dfrac{T_C}{T_H}$ (kelvin)</li>
       <li>Entropía: isócora $nC_V\ln\dfrac{T_2}{T_1}$; isoterma $nR\ln\dfrac{V_2}{V_1}$; isóbara $nC_p\ln\dfrac{T_2}{T_1}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $T_{B}$ temperatura en el estado B; $T_{C}$ temperatura en el estado C; $T_{A}$ temperatura en el estado A; $V_{A}$ volumen en el estado A; $V_{B}$ volumen en el estado B; $V_{C}$ volumen en el estado C; $Q_\text{AB}$ calor transferido (positivo si entra en el cuerpo) en el proceso A→B; $Q_\text{BC}$ calor transferido (positivo si entra en el cuerpo) en el proceso B→C; $Q_\text{CA}$ calor transferido (positivo si entra en el cuerpo) en el proceso C→A; $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $Q_{C}$ calor cedido al foco frío por ciclo (negativo; $|Q_C|$ es su valor absoluto); $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $e$ eficiencia térmica ($W/Q_H$); $e_{C}$ eficiencia de la máquina de Carnot; $\Delta S_\text{AB}$ variación de entropía en el proceso A→B; $n$ número de moles; $C_{V}$ capacidad calorífica molar a volumen constante; $\Delta S_\text{BC}$ variación de entropía en el proceso B→C; $R$ constante de los gases ideales; $\Delta S_\text{CA}$ variación de entropía en el proceso C→A; $C_{p}$ capacidad calorífica molar a presión constante; $Q$ calor transferido (positivo si entra en el cuerpo); $\Delta T$ variación de temperatura; $T$ temperatura; $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1; $T_{H}$ temperatura del foco caliente (en K); $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $T_\text{máx}$ temperatura máxima; $A$ estado A del ciclo; $B$ estado B del ciclo; $C$ estado C del ciclo.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $T_{B}$ temperatura en el estado B; $T_{C}$ temperatura en el estado C; $T_{A}$ temperatura en el estado A; $p_{A}$ presión en el estado A; $p_{B}$ presión en el estado B; $V_{A}$ volumen en el estado A; $V_{B}$ volumen en el estado B; $n$ número de moles; $R$ constante de los gases ideales; $V_{C}$ volumen en el estado C; $Q_\text{AB}$ calor transferido (positivo si entra en el cuerpo) en el proceso A→B; $C_{V}$ capacidad calorífica molar a volumen constante; $Q_\text{BC}$ calor transferido (positivo si entra en el cuerpo) en el proceso B→C; $Q_\text{CA}$ calor transferido (positivo si entra en el cuerpo) en el proceso C→A; $C_{p}$ capacidad calorífica molar a presión constante; $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $Q_{C}$ calor cedido al foco frío por ciclo (negativo; $|Q_C|$ es su valor absoluto); $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $e$ eficiencia térmica ($W/Q_H$); $e_{C}$ eficiencia de la máquina de Carnot; $\Delta S_\text{AB}$ variación de entropía en el proceso A→B; $\Delta S_\text{BC}$ variación de entropía en el proceso B→C; $\Delta S_\text{CA}$ variación de entropía en el proceso C→A; $T_\text{máx}$ temperatura máxima; $p_{C}$ presión en el estado C; $B$ estado B del ciclo; $C$ estado C del ciclo; $Q$ calor transferido (positivo si entra en el cuerpo); $\Delta T$ variación de temperatura; $T$ temperatura; $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1; $T_{H}$ temperatura del foco caliente (en K); $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $A$ estado A del ciclo; $p$ presión.</p></div>
   <ol class="steps">
-    <li><b>Temperaturas y volúmenes:</b>
-      $$T_B=T_C=573{,}15\ \text{K},\quad T_A=573{,}15\cdot\tfrac14=\mathbf{143{,}29\ K},\quad V_A=V_B=0{,}0357\ \text{m}^3,\quad V_C=4V_B=0{,}1429\ \text{m}^3$$</li>
+    <li><b>Temperaturas y volúmenes:</b> $B\to C$ isoterma ⇒ $T_B=T_C$; $A\to B$ isócora ⇒ $T\propto p$:
+      $$T_B=T_C=573{,}15\ \text{K},\quad T_A=T_B\frac{p_A}{p_B}=573{,}15\cdot\tfrac14=\mathbf{143{,}29\ K}$$
+      $$V_A=V_B=\frac{nRT_A}{p_A}=\frac{3(8{,}31)(143{,}29)}{1\times10^5}=0{,}0357\ \text{m}^3,\qquad V_C=4V_B=0{,}1429\ \text{m}^3$$</li>
     <li><b>(a) Calores:</b>
-      $$Q_{AB}=\mathbf{+16\,075\ J},\qquad Q_{BC}=\mathbf{+19\,808\ J},\qquad Q_{CA}=\mathbf{-26\,791\ J}$$
-      $$Q_H=35\,883\ \text{J}\ \text{(entra)},\qquad|Q_C|=26\,791\ \text{J}\ \text{(sale)}$$</li>
+      $$Q_{AB}=nC_V(T_B-T_A)=3\cdot\tfrac32(8{,}31)(429{,}86)=\mathbf{+16\,075\ J}$$
+      $$Q_{BC}=nRT_B\ln\frac{V_C}{V_B}=3(8{,}31)(573{,}15)\ln4=\mathbf{+19\,808\ J}$$
+      $$Q_{CA}=nC_p(T_A-T_C)=3\cdot\tfrac52(8{,}31)(-429{,}86)=\mathbf{-26\,791\ J}$$
+      $$Q_H=16\,075+19\,808=35\,883\ \text{J}\ \text{(entra)},\qquad|Q_C|=26\,791\ \text{J}\ \text{(sale)}$$</li>
     <li><b>(b) Trabajo por ciclo:</b>
-      $$W=Q_H-|Q_C|=\mathbf{9092\ J}$$</li>
+      $$W=Q_H-|Q_C|=35\,883-26\,791=\mathbf{9092\ J}$$</li>
     <li><b>(c) Eficiencia y comparación con Carnot</b> (el foco caliente a 573,15 K y el frío a 143,29 K):
-      $$e=\frac{9092}{35\,883}=\mathbf{0{,}253}\ (25{,}3\ \%),\qquad e_C=1-\frac{143{,}29}{573{,}15}=\mathbf{0{,}75}\ (75\ \%)$$
+      $$e=\frac{W}{Q_H}=\frac{9092}{35\,883}=\mathbf{0{,}253}\ (25{,}3\ \%),\qquad e_C=1-\frac{143{,}29}{573{,}15}=\mathbf{0{,}75}\ (75\ \%)$$
       <span class="por">Un tercio del máximo: el gas recibe calor mientras su temperatura sube de 143 a 573 K (diferencias finitas de temperatura: irreversible); Carnot solo intercambia calor en isotermas.</span></li>
     <li><b>Entropía del gas</b> (comprobación):
       $$\Delta S_{AB}=nC_V\ln4=+51{,}84,\quad\Delta S_{BC}=nR\ln4=+34{,}56,\quad\Delta S_{CA}=nC_p\ln\tfrac14=-86{,}40\ \text{J/K}\ \ (\text{suma }0\ \checkmark)$$</li>
@@ -957,6 +1073,12 @@
 <figcaption>Planteamiento como en el examen: diagrama pV con los estados, los procesos y los datos conocidos (esquema sin escala; sin resultados). <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
 </figure>
   <div class="box tip"><span class="h">Datos que hay que suponer (y escribirlo en el examen)</span><p>El enunciado no da ni la cantidad ni el tipo de gas. Hipótesis (hay que declararla en el examen): <b>1 mol de gas ideal diatómico ($\gamma=1{,}4$)</b>. Numeración: $1\to2$ expansión isoterma a $T_H=T_1$, $2\to3$ expansión adiabática, $3\to4$ compresión isoterma a $T_C$, $4\to1$ compresión adiabática (la de U fig. 20.13 con números); los datos son coherentes con esto ($p_2&lt;p_1$, $V_3>V_2$). Al final se dan también los resultados con gas monoatómico.</p></div>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$V_1=5\ \text{L}$, $T_1=500\ \text{K}$, $p_2=4\ \text{atm}$, $V_3=20\ \text{L}$; $30\ \text{ciclos/s}$</li>
+      <li>Hipótesis: $n=1\ \text{mol}$, gas diatómico ($\gamma=1{,}4$)</li>
+      <li>Incógnitas: $Q$ y $W$ de cada etapa, $e$ y $P$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Isoterma: $p_1V_1=p_2V_2$; $Q=W=nRT\ln\dfrac{V_2}{V_1}$; adiabática: $T\,V^{\gamma-1}=\text{cte}$, $Q=0$, $W=n\,C_V\,(T_{ini}-T_{fin})$</li>
@@ -990,13 +1112,6 @@
     <tr><td>3</td><td>20,00</td><td>1,57</td><td>382,8</td></tr>
     <tr><td>4</td><td>9,75</td><td>3,22</td><td>382,8</td></tr>
   </table>
-  <table>
-    <tr><th>Estado</th><th>$V$ (L)</th><th>$p$ (atm)</th><th>$T$ (K)</th></tr>
-    <tr><td>1</td><td>5,00</td><td>8,21</td><td>500</td></tr>
-    <tr><td>2</td><td>10,26</td><td>4,00</td><td>500</td></tr>
-    <tr><td>3</td><td>20,00</td><td>1,57</td><td>382,8</td></tr>
-    <tr><td>4</td><td>9,75</td><td>3,22</td><td>382,8</td></tr>
-  </table>
   <figure class="fig" data-svg="../assets/figs/t20/ciclo-de-carnot-con-los-vertices-del-examen-1-2-.svg">
 <div class="figph" role="img" aria-label="Ciclo de Carnot con los vértices del examen: 1, 2, 3 y 4, sentido horario" style="aspect-ratio:340/215"></div>
 <figcaption>Ciclo del examen (1 mol, $\gamma=1{,}4$): 1 (5,00 L; 8,21 atm; 500 K), 2 (10,26; 4,00; 500), 3 (20,00; 1,57; 382,8), 4 (9,75; 3,22; 382,8). Sombreado: $W=700$ J por ciclo. <span class="src" data-l="P" data-ref="Diagrama propio del examen Febrero 2018 (1ª semana) P-2">P</span></figcaption>
@@ -1019,12 +1134,18 @@
 <div class="figph" role="img" aria-label="Planteamiento: refrigerador de Carnot con dos isotermas y dos adiabáticas en un diagrama pV" style="aspect-ratio:360/380"></div>
 <figcaption>Planteamiento como en el examen: diagrama pV con los estados, los procesos y los datos conocidos (esquema sin escala; sin resultados). <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
 </figure>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$n=18\ \text{mol}$ monoatómico ($\gamma=\tfrac53$); $T_H=450\ \text{K}$, $T_C=150\ \text{K}$</li>
+      <li>Ciclos de $2\ \text{s}$; potencia consumida $P=60\ \text{kW}$; tras la expansión isoterma $V_c=0{,}5\ \text{m}^3$</li>
+      <li>Incógnitas: $K$, calores, $V_b/V_a$, $\Delta S$ por etapa, $p_b$ y $V_b$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Refrigerador: $K=\dfrac{|Q_C|}{|W|}$; Carnot: $K=\dfrac{T_C}{T_H-T_C}$; primera ley del ciclo: $|Q_H|=|Q_C|+|W|$</li>
       <li>Trabajo por ciclo: $|W|=P\,t$; isoterma: $Q=W=nRT\ln\dfrac{V_2}{V_1}$; adiabática: $Q=0$, $W=-nC_V\Delta T$</li>
       <li>Entropía: isoterma reversible $\Delta S=\dfrac QT$; adiabática reversible $\Delta S=0$; adiabática: $T\,V^{\gamma-1}=\text{cte}$ ($\gamma=\tfrac53$)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $K$ coeficiente de rendimiento del refrigerador ($|Q_C|/|W|$); $T_{C}$ temperatura del foco frío (en K); $T_{H}$ temperatura del foco caliente (en K); $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $P$ potencia; $t$ tiempo; $Q_{C}$ calor cedido al foco frío por ciclo (negativo; $|Q_C|$ es su valor absoluto); $d$ estado d del ciclo; $c$ estado c del ciclo; $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $b$ estado b del ciclo; $a$ estado a del ciclo; $W_\text{cb}$ trabajo realizado por el sistema (positivo si lo realiza el gas) en el proceso c→b; $n$ número de moles; $C_{V}$ capacidad calorífica molar a volumen constante; $\Delta T$ variación de temperatura; $W_\text{ad}$ trabajo realizado por el sistema (positivo si lo realiza el gas) en el proceso a→d; $R$ constante de los gases ideales; $V_{b}$ volumen en el estado b; $V_{a}$ volumen en el estado a; $\Delta S_\text{dc}$ variación de entropía en el proceso d→c; $\Delta S_\text{ba}$ variación de entropía en el proceso b→a; $\Delta S_\text{adiabáticas}$ variación de entropía en las dos adiabáticas; $\Delta S_\text{ciclo}$ variación de entropía en un ciclo completo; $p_{c}$ presión en el estado c; $V_{c}$ volumen en el estado c; $p_{b}$ presión en el estado b; $Q$ calor transferido (positivo si entra en el cuerpo); $T$ temperatura; $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1; $\Delta S$ variación de entropía; $V$ volumen; $\gamma$ cociente $C_p/C_V$ del gas; $p$ presión; $W_\text{neto}$ trabajo neto en un ciclo; $V_{d}$ volumen en el estado d; $S$ entropía; $T_{c}$ temperatura en el estado c; $p_{a}$ presión en el estado a; $p_{d}$ presión en el estado d; $\Delta E_\text{int}$ variación de energía interna; $\Delta S_\text{gas}$ variación de entropía del gas.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $K$ coeficiente de rendimiento del refrigerador ($|Q_C|/|W|$); $T_{C}$ temperatura del foco frío (en K); $T_{H}$ temperatura del foco caliente (en K); $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $P$ potencia; $t$ tiempo; $Q_{C}$ calor cedido al foco frío por ciclo (negativo; $|Q_C|$ es su valor absoluto); $d$ estado d del ciclo; $c$ estado c del ciclo; $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $b$ estado b del ciclo; $a$ estado a del ciclo; $W_\text{cb}$ trabajo realizado por el sistema (positivo si lo realiza el gas) en el proceso c→b; $n$ número de moles; $C_{V}$ capacidad calorífica molar a volumen constante; $\Delta T$ variación de temperatura; $W_\text{ad}$ trabajo realizado por el sistema (positivo si lo realiza el gas) en el proceso a→d; $R$ constante de los gases ideales; $V_{b}$ volumen en el estado b; $V_{a}$ volumen en el estado a; $\Delta S_\text{dc}$ variación de entropía en el proceso d→c; $\Delta S_\text{ba}$ variación de entropía en el proceso b→a; $\Delta S_\text{adiabáticas}$ variación de entropía en las dos adiabáticas; $\Delta S_\text{ciclo}$ variación de entropía en un ciclo completo; $p_{c}$ presión en el estado c; $V_{c}$ volumen en el estado c; $p_{b}$ presión en el estado b; $\gamma$ cociente $C_p/C_V$ del gas; $\Delta S$ variación de entropía; $Q$ calor transferido (positivo si entra en el cuerpo); $T$ temperatura; $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1; $V$ volumen; $p$ presión; $W_\text{neto}$ trabajo neto en un ciclo; $V_{d}$ volumen en el estado d; $S$ entropía; $T_{c}$ temperatura en el estado c; $p_{a}$ presión en el estado a; $p_{d}$ presión en el estado d; $\Delta E_\text{int}$ variación de energía interna; $\Delta S_\text{gas}$ variación de entropía del gas.</p></div>
   <ol class="steps">
     <li><b>Qué es el ciclo.</b> Sistema de frío = refrigerador de Carnot: el ciclo de U fig. 20.13 recorrido al revés (antihorario): $a\to d$ expansión adiabática ($T_H\to T_C$), $d\to c$ expansión isoterma a $T_C$ (absorbe $Q_C$), $c\to b$ compresión adiabática, $b\to a$ compresión isoterma a $T_H$ (cede $Q_H$).</li>
     <li><b>a) Diagrama $pV$:</b> dos isotermas (450 K arriba, 150 K abajo) unidas por dos adiabáticas más empinadas, recorridas en sentido antihorario ($W_{neto}<0$).</li>
@@ -1058,14 +1179,6 @@
     <tr><td>$b\to a$</td><td>compresión isoterma 450 K</td><td><b>−180</b></td><td>−180</td><td>0</td><td>−400</td></tr>
     <tr><td>Ciclo</td><td></td><td>−120</td><td>−120</td><td>0</td><td>0</td></tr>
   </table>
-  <table>
-    <tr><th>Etapa</th><th>Proceso</th><th>$Q$ (kJ)</th><th>$W$ (kJ)</th><th>$\Delta E_{int}$ (kJ)</th><th>$\Delta S_{gas}$ (J/K)</th></tr>
-    <tr><td>$a\to d$</td><td>expansión adiabática 450 → 150 K</td><td>0</td><td>+67,3</td><td>−67,3</td><td>0</td></tr>
-    <tr><td>$d\to c$</td><td>expansión isoterma 150 K</td><td><b>+60</b></td><td>+60</td><td>0</td><td>+400</td></tr>
-    <tr><td>$c\to b$</td><td>compresión adiabática 150 → 450 K</td><td>0</td><td>−67,3</td><td>+67,3</td><td>0</td></tr>
-    <tr><td>$b\to a$</td><td>compresión isoterma 450 K</td><td><b>−180</b></td><td>−180</td><td>0</td><td>−400</td></tr>
-    <tr><td>Ciclo</td><td></td><td>−120</td><td>−120</td><td>0</td><td>0</td></tr>
-  </table>
   <figure class="fig" data-svg="../assets/figs/t20/ciclo-de-carnot-de-refrigeracion-en-diagrama-pv-.svg">
 <div class="figph" role="img" aria-label="Ciclo de Carnot de refrigeración en diagrama pV con ejes logarítmicos, sentido antihorario" style="aspect-ratio:340/215"></div>
 <figcaption>Ciclo del refrigerador de Carnot (antihorario $a\to d\to c\to b\to a$) en ejes <b>logarítmicos</b>: con ellos las isotermas y las adiabáticas son rectas (el área no representa el trabajo). Vértices: $a$ (6,64·10⁻³ m³; 1,01·10⁷ Pa), $b$ (0,0962; 7,0·10⁵), $c$ (0,5; 4,49·10⁴), $d$ (0,0345; 6,50·10⁵). <span class="src" data-l="P" data-ref="Diagrama propio del examen Febrero 2020 (2ª semana) P-2">P</span></figcaption>
@@ -1086,6 +1199,11 @@
 <div class="nivel"><b>🟡 Práctica: 15 ejercicios más</b><span>Repiten métodos del Núcleo en otras situaciones: otro motor, más ciclos Otto (uno completo con los estados), Carnot al revés (despejar $T_H$), un foco de agua y hielo, diseñar una máquina de Carnot, las entropías de los focos, la mezcla de agua en la bañera, el hielo frío en agua caliente (problema práctico), la central de energía oceánica y tres ciclos del libro (con una adiabática, con una isoterma y con una recta). Antes de leer los pasos, decide: ¿máquina o refrigerador?, ¿qué calores entran?, ¿la $T$ es constante?</span></div>
 <details class="sol" id="e2"><summary>E2 — Problema 20.2: Motor de avión <span class="src" data-l="E" data-ref="Solucionario 20-1, Prob. 20.2">E 20-1</span> <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U Ejercicio 20.2, p. 677">U p.677</span></summary>
 <p class="enun">Un motor de avión recibe 9000 J de calor y cede 6400 J cada ciclo. a) Calcule el trabajo mecánico efectuado por el motor en un ciclo. b) Calcule la eficiencia térmica del motor.</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$Q_H=9000\ \text{J}$ y $|Q_C|=6400\ \text{J}$ por ciclo</li>
+      <li>Incógnitas: $W$ y $e$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>$W=|Q_H|-|Q_C|$; $e=\dfrac{W}{Q_H}$</li>
@@ -1105,6 +1223,11 @@
 </details>
 <details class="sol" id="e5"><summary>E5 — Problema 20.7: Subir la razón de compresión <span class="src" data-l="E" data-ref="Solucionario 20-2, Prob. 20.7">E 20-2</span> <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U Ejercicio 20.7, p. 677">U p.677</span></summary>
 <p class="enun">El ciclo Otto de un motor Mercedes Benz SLK230 tiene una razón de compresión de 8,8. a) ¿Cuál es la eficiencia ideal del motor? Use $\gamma=1{,}40$. b) El motor de un Dodge Viper GT2 tiene una razón de compresión un poco arriba de 9,6. ¿Qué aumento en la eficiencia ideal resulta de este aumento en la razón de compresión?</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$\gamma=1{,}40$; $r=8{,}8$ (SLK230) y $r=9{,}6$ (Viper)</li>
+      <li>Incógnitas: $e$ de cada motor y el aumento</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Ciclo Otto: $e=1-r^{1-\gamma}$, $\gamma=1{,}40$</li>
@@ -1120,6 +1243,11 @@
 </details>
 <details class="sol" id="e7"><summary>E7 — Problema 20.15: Temperatura de la fuente de una máquina de Carnot <span class="src" data-l="E" data-ref="Solucionario 20-5, Prob. 20.15">E 20-5</span> <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U Ejercicio 20.15, p. 677">U p.677</span></summary>
 <p class="enun">Una máquina de Carnot tiene una eficiencia del 66 % y realiza $2{,}5\times10^4$ J de trabajo en cada ciclo. a) ¿Cuánto calor extrae la máquina de su fuente de calor en cada ciclo? b) Suponga que la máquina expulsa calor a temperatura ambiente (20,0 °C). ¿Cuál es la temperatura de su fuente de calor?</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$e=0{,}66$; $W=2{,}5\times10^4\ \text{J}$; $T_C=20{,}0\ ^\circ\text{C}=293{,}15\ \text{K}$</li>
+      <li>Incógnitas: $Q_H$ y $T_H$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>$e=\dfrac{W}{Q_H}$; Carnot: $e=1-\dfrac{T_C}{T_H}$ ⇒ $T_H=\dfrac{T_C}{1-e}$ (kelvin)</li>
@@ -1154,6 +1282,11 @@
 </details>
 <details class="sol" id="e17"><summary>E17 — Problema 20.59: Energía del mar, profundidad del agua fría <span class="src" data-l="E" data-ref="Solucionario 20-24, Prob. 20.59">E 20-24</span> <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U Problema de transición 20.59, p. 681">U p.681</span></summary>
 <p class="enun">La conversión de la energía térmica oceánica usa la diferencia de temperatura entre el agua caliente de la superficie de los océanos tropicales y el agua fría de las profundidades para operar una máquina térmica (la gráfica da la temperatura frente a la profundidad). Si la central eléctrica utiliza un ciclo de Carnot y la eficiencia teórica deseada es del 6,5 %, ¿desde qué profundidad se debe traer el agua fría? a) 100 m; b) 400 m; c) 800 m; d) mayor profundidad que 1000 m.</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$e=6{,}5\ \%$; agua superficial $\approx27\ ^\circ\text{C}\approx300\ \text{K}=T_H$</li>
+      <li>Incógnita: $T_C$ (y con la gráfica, la profundidad)</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Carnot: $e=1-\dfrac{T_C}{T_H}$ ⇒ $T_C=T_H(1-e)$ (kelvin)</li>
@@ -1169,10 +1302,15 @@
 </details>
 <details class="sol" id="e18"><summary>E18 — Problema 20.60: Entropía del amoníaco por segundo <span class="src" data-l="E" data-ref="Solucionario 20-24, Prob. 20.60">E 20-24</span> <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U Problema de transición 20.60, p. 681">U p.681</span></summary>
 <p class="enun">¿Cuál es el cambio en la entropía del amoníaco evaporado por segundo en la central eléctrica de 10 MW, suponiendo una eficiencia de Carnot ideal del 6,5 %? a) $+6\times10^6$ J/K por segundo; b) $+5\times10^5$ J/K por segundo; c) $+1\times10^5$ J/K por segundo; d) 0.</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$P_W=10\ \text{MW}$; $e=6{,}5\ \%$; evaporación del amoníaco a $T\approx300\ \text{K}$</li>
+      <li>Incógnita: $\Delta S/t$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>$e=\dfrac{W/t}{Q_H/t}$; a $T$ fija: $\dfrac{\Delta S}{t}=\dfrac{Q_H/t}{T}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $t$ tiempo; $\Delta S$ variación de entropía; $e$ eficiencia térmica ($W/Q_H$); $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $T$ temperatura.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $t$ tiempo; $\Delta S$ variación de entropía; $P_{W}$ potencia útil (trabajo por unidad de tiempo); $e$ eficiencia térmica ($W/Q_H$); $T$ temperatura; $W$ trabajo realizado por el sistema (positivo si lo realiza el gas).</p></div>
   <ol class="steps">
     <li><b>Calor absorbido por segundo:</b>
       $$\frac{Q_H}{t}=\frac{10\ \text{MW}}{0{,}065}=1{,}54\times10^8\ \text{W}$$</li>
@@ -1183,6 +1321,11 @@
 </details>
 <details class="sol" id="e20"><summary>E20 — Problema 20.62: Eficiencia real de la central <span class="src" data-l="E" data-ref="Solucionario 20-25, Prob. 20.62">E 20-25</span> <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U Problema de transición 20.62, p. 681">U p.681</span></summary>
 <p class="enun">Si la planta propuesta se construye y produce 10 MW, pero la tasa a la que el calor residual es expulsado al agua fría es de 165 MW, ¿cuál es la eficiencia real de la planta? a) 5,7 %; b) 6,1 %; c) 6,5 %; d) 16,5 %.</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$P_W=10\ \text{MW}$; $P_C=165\ \text{MW}$</li>
+      <li>Incógnita: $e$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Potencias: $P_H=P_W+P_C$; $e=\dfrac{P_W}{P_H}$</li>
@@ -1202,6 +1345,12 @@
 </details>
 <details class="sol" id="e10"><summary>E10 — Problema 20.18: Máquina de Carnot entre agua hirviendo y hielo <span class="src" data-l="E" data-ref="Solucionario 20-6, Prob. 20.18">E 20-6</span> <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U Ejercicio 20.18, p. 677">U p.677</span></summary>
 <p class="enun">Una máquina térmica de Carnot utiliza un depósito caliente que consiste en una gran cantidad de agua en ebullición y un depósito frío que consiste en una tina grande llena de hielo y agua. En 5 minutos de operación, el calor expulsado por la máquina derrite 0,0400 kg de hielo. En ese tiempo, ¿cuánto trabajo $W$ efectúa la máquina?</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$m=0{,}0400\ \text{kg}$ de hielo fundido; $L_f=3{,}34\times10^5\ \text{J/kg}$</li>
+      <li>$T_H=100\ ^\circ\text{C}=373{,}15\ \text{K}$, $T_C=0\ ^\circ\text{C}=273{,}15\ \text{K}$</li>
+      <li>Incógnita: $W$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Fusión: $|Q_C|=m\,L_f$; Carnot: $Q_H=|Q_C|\dfrac{T_H}{T_C}$; $W=Q_H-|Q_C|$</li>
@@ -1223,11 +1372,16 @@
 </details>
 <details class="sol" id="e16"><summary>E16 — Problema 20.22: Mezclar agua hirviendo con el baño <span class="src" data-l="E" data-ref="Solucionario 20-7, Prob. 20.22">E 20-7</span> <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U Ejercicio 20.22, p. 678">U p.678</span></summary>
 <p class="enun">Usted llena la tina con 195 kg de agua a 30,0 °C e intenta calentarla más vertiendo 5,00 kg de agua que alcanzó la ebullición en una estufa. a) ¿Se trata de un proceso reversible o irreversible? Utilice un razonamiento de física para explicar el hecho. b) Calcule la temperatura final del agua para el baño. c) Calcule el cambio neto de entropía del sistema (agua del baño + agua en ebullición), suponiendo que no hay intercambio de calor con el aire o con la tina misma.</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Tina: $195\ \text{kg}$ a $30{,}0\ ^\circ\text{C}=303{,}15\ \text{K}$; agua en ebullición: $5{,}00\ \text{kg}$ a $100\ ^\circ\text{C}=373{,}15\ \text{K}$; $c=4190\ \text{J/(kg}\cdot\text{K)}$</li>
+      <li>Incógnitas: $T_f$ y $\Delta S_{total}$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Calorimetría: $\sum m\,c\,(T-T_i)=0$</li>
       <li>Entropía de cada parte: $\Delta S=m\,c\ln\dfrac{T_f}{T_i}$ (kelvin)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $T$ temperatura; $\Delta S_\text{tina}$ variación de entropía del agua de la tina; $\Delta S_\text{hirviendo}$ variación de entropía del agua hirviendo; $\Delta S_\text{total}$ variación de entropía total; $m$ masa; $c$ calor específico; $T_{i}$ temperatura inicial; $\Delta S$ variación de entropía; $T_{f}$ temperatura final.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $T$ temperatura; $\Delta S_\text{tina}$ variación de entropía del agua de la tina; $\Delta S_\text{hirviendo}$ variación de entropía del agua hirviendo; $\Delta S_\text{total}$ variación de entropía total; $c$ calor específico; $T_{f}$ temperatura final; $m$ masa; $T_{i}$ temperatura inicial; $\Delta S$ variación de entropía.</p></div>
   <ol class="steps">
     <li><b>a) ¿Reversible?</b> <b>Irreversible</b>:
       <span class="por">El calor pasa entre aguas con una diferencia finita de temperatura (70 K); nunca se ha visto que el agua tibia se separe sola en caliente y fría.</span></li>
@@ -1247,20 +1401,28 @@
 </details>
 <details class="sol" id="e22"><summary>E22 — Problema 20.41: Máquina con isócora, isoterma e isóbara (2 mol de helio) <span class="src" data-l="E" data-ref="Solucionario 20-15, Prob. 20.41">E 20-15</span> <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U Problema 20.41, p. 679">U p.679</span></summary>
 <p class="enun">Una máquina térmica opera empleando el ciclo de la figura P20.41. La sustancia de trabajo es de 2,00 moles de helio gaseoso, que alcanza una temperatura máxima de 327 °C. Suponga que el helio se puede tratar como gas ideal. El proceso bc es isotérmico. La presión en los estados a y c es de $1{,}00\times10^5$ Pa, y en el estado b, de $3{,}00\times10^5$ Pa. a) ¿Cuánto calor entra en el gas y cuánto sale del gas en cada ciclo? b) ¿Cuánto trabajo efectúa la máquina en cada ciclo y qué eficiencia tiene? c) Compare la eficiencia de esta máquina con la máxima eficiencia posible que puede lograrse con los depósitos caliente y frío que se usan en este ciclo. (Figura: $a\to b$ vertical, $b\to c$ isoterma, $c\to a$ horizontal.)</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$n=2{,}00\ \text{mol}$ de He; $T_{m\acute ax}=T_b=327\ ^\circ\text{C}=600{,}15\ \text{K}$; $bc$ isoterma</li>
+      <li>$p_a=p_c=1{,}00\times10^5\ \text{Pa}$; $p_b=3{,}00\times10^5\ \text{Pa}$; $a\to b$ isócora, $c\to a$ isóbara</li>
+      <li>Incógnitas: $Q_H$, $|Q_C|$, $W$, $e$ y $e_C$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Helio: $C_V=\tfrac32R$, $C_p=\tfrac52R$; isócora $Q=nC_V\Delta T$; isoterma $Q=nRT\ln\dfrac{V_2}{V_1}$; isóbara $Q=nC_p\Delta T$</li>
       <li>$e=\dfrac{W}{Q_H}$; Carnot: $1-\dfrac{T_{m\acute in}}{T_{m\acute ax}}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $T_{b}$ temperatura en el estado b; $T_{c}$ temperatura en el estado c; $T_{a}$ temperatura en el estado a; $p_{a}$ presión en el estado a; $p_{b}$ presión en el estado b; $V_{a}$ volumen en el estado a; $V_{b}$ volumen en el estado b; $n$ número de moles; $R$ constante de los gases ideales; $V_{c}$ volumen en el estado c; $Q_\text{ab}$ calor transferido (positivo si entra en el cuerpo) en el proceso a→b; $C_{V}$ capacidad calorífica molar a volumen constante; $Q_\text{bc}$ calor transferido (positivo si entra en el cuerpo) en el proceso b→c; $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $Q_\text{ca}$ calor transferido (positivo si entra en el cuerpo) en el proceso c→a; $C_{p}$ capacidad calorífica molar a presión constante; $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $e$ eficiencia térmica ($W/Q_H$); $e_{C}$ eficiencia de la máquina de Carnot; $a$ estado a del ciclo; $b$ estado b del ciclo; $c$ estado c del ciclo; $Q$ calor transferido (positivo si entra en el cuerpo); $\Delta T$ variación de temperatura; $T$ temperatura; $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1; $T_\text{mín}$ temperatura mínima; $T_\text{máx}$ temperatura máxima.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $T_{b}$ temperatura en el estado b; $T_{c}$ temperatura en el estado c; $T_{a}$ temperatura en el estado a; $p_{a}$ presión en el estado a; $p_{b}$ presión en el estado b; $V_{a}$ volumen en el estado a; $V_{b}$ volumen en el estado b; $n$ número de moles; $R$ constante de los gases ideales; $V_{c}$ volumen en el estado c; $p_{c}$ presión en el estado c; $Q_\text{ab}$ calor transferido (positivo si entra en el cuerpo) en el proceso a→b; $C_{V}$ capacidad calorífica molar a volumen constante; $Q_\text{bc}$ calor transferido (positivo si entra en el cuerpo) en el proceso b→c; $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $Q_\text{ca}$ calor transferido (positivo si entra en el cuerpo) en el proceso c→a; $C_{p}$ capacidad calorífica molar a presión constante; $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $Q_{C}$ calor cedido al foco frío por ciclo (negativo; $|Q_C|$ es su valor absoluto); $e$ eficiencia térmica ($W/Q_H$); $e_{C}$ eficiencia de la máquina de Carnot; $a$ estado a del ciclo; $b$ estado b del ciclo; $c$ estado c del ciclo; $T_\text{máx}$ temperatura máxima; $Q$ calor transferido (positivo si entra en el cuerpo); $\Delta T$ variación de temperatura; $T$ temperatura; $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1; $T_\text{mín}$ temperatura mínima; $p$ presión.</p></div>
   <ol class="steps">
-    <li><b>Estados:</b>
-      $$T_b=T_c=600{,}15\ \text{K},\quad T_a=T_b\frac{p_a}{p_b}=200{,}05\ \text{K},\quad V_a=V_b=\frac{nRT_b}{p_b}=0{,}0333\ \text{m}^3,\quad V_c=3V_b=0{,}0998\ \text{m}^3$$</li>
-    <li><b>a) Calores:</b>
-      $$Q_{ab}=nC_V(T_b-T_a)=\mathbf{+9980\ J},\qquad Q_{bc}=nRT_b\ln3=\mathbf{+10\,964\ J}\ \Rightarrow\ Q_H=\mathbf{2{,}09\times10^4\ J}$$
-      $$Q_{ca}=nC_p(T_a-T_c)=\mathbf{-16\,633\ J}\ \text{(sale)}$$</li>
+    <li><b>Temperaturas y volúmenes:</b> $bc$ es isoterma, así que $T_c=T_b$; $ab$ es isócora ($V_a=V_b$), así que $T$ es proporcional a $p$:
+      $$T_b=T_c=600{,}15\ \text{K},\qquad T_a=T_b\frac{p_a}{p_b}=600{,}15\cdot\frac13=200{,}05\ \text{K}$$
+      $$V_a=V_b=\frac{nRT_b}{p_b}=\frac{2{,}00(8{,}314)(600{,}15)}{3{,}00\times10^5}=0{,}0333\ \text{m}^3\ \Rightarrow\ V_c=\frac{nRT_c}{p_c}=3V_b=0{,}0998\ \text{m}^3$$</li>
+    <li><b>a) Calores</b> (los positivos entran, el negativo sale):
+      $$Q_{ab}=nC_V(T_b-T_a)=2{,}00\cdot\tfrac32(8{,}314)(400{,}1)=\mathbf{+9980\ J}$$
+      $$Q_{bc}=nRT_b\ln\frac{V_c}{V_b}=2{,}00(8{,}314)(600{,}15)\ln3=\mathbf{+10\,964\ J}\ \Rightarrow\ Q_H=9980+10\,964=\mathbf{2{,}09\times10^4\ J}$$
+      $$Q_{ca}=nC_p(T_a-T_c)=2{,}00\cdot\tfrac52(8{,}314)(-400{,}1)=\mathbf{-16\,633\ J}\ \text{(sale)}$$</li>
     <li><b>b) Trabajo y eficiencia:</b>
-      $$W=20\,944-16\,633=\mathbf{4{,}31\times10^3\ J},\qquad e=\frac{4311}{20\,944}=\mathbf{21\ \%}$$</li>
-    <li><b>c) Frente a Carnot:</b>
+      $$W=Q_H-|Q_C|=20\,944-16\,633=\mathbf{4{,}31\times10^3\ J}\ \Rightarrow\ e=\frac{W}{Q_H}=\frac{4311}{20\,944}=\mathbf{21\ \%}$$</li>
+    <li><b>c) Frente a Carnot</b> (entre $T_{m\acute ax}=600$ K y $T_{m\acute in}=200$ K):
       $$e_C=1-\frac{200}{600}=\mathbf{67\ \%}$$
       <span class="por">La máquina da algo menos de un tercio del máximo.</span></li>
   </ol>
@@ -1272,11 +1434,17 @@
 </details>
 <details class="sol" id="pp"><summary>Problema práctico — Cambios de entropía: hielo frío en agua caliente <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U Problema práctico, Cambios de entropía: hielo frío en agua caliente, p. 675">U p.675</span></summary>
 <p class="enun">Un recipiente aislado de masa despreciable contiene 0,600 kg de agua a 45,0 °C. Se coloca un cubo de hielo de 0,0500 kg a −15,0 °C en el agua. a) Calcule la temperatura final del agua una vez que el hielo se haya fundido. b) Calcule el cambio en la entropía del sistema. (Datos de U: $c_{agua}=4190$ J/(kg·K), $c_{hielo}=2100$ J/(kg·K), $L_f=3{,}34\times10^5$ J/kg.)</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Agua: $0{,}600\ \text{kg}$ a $45{,}0\ ^\circ\text{C}$; hielo: $0{,}0500\ \text{kg}$ a $-15{,}0\ ^\circ\text{C}$</li>
+      <li>$c_{agua}=4190$, $c_{hielo}=2100\ \text{J/(kg}\cdot\text{K)}$; $L_f=3{,}34\times10^5\ \text{J/kg}$</li>
+      <li>Incógnitas: $T_f$ y $\Delta S$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Calorimetría (aislado): $\sum Q=0$; $Q=m\,c\,\Delta T$; fusión $Q=m\,L_f$</li>
       <li>Entropía: $\Delta S=m\,c\ln\dfrac{T_2}{T_1}$ (cambio de temperatura); $\Delta S=\dfrac{m\,L}{T}$ (cambio de fase)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $T$ temperatura; $\Delta S$ variación de entropía; $c_\text{agua}$ calor específico del agua; $c_\text{hielo}$ calor específico del hielo; $L_{f}$ calor latente de fusión; $Q$ calor transferido (positivo si entra en el cuerpo); $m$ masa; $c$ calor específico; $\Delta T$ variación de temperatura; $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $L$ calor latente de fusión del hielo ($L_f$).</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $T$ temperatura; $\Delta S$ variación de entropía; $c_\text{agua}$ calor específico del agua; $c_\text{hielo}$ calor específico del hielo; $L_{f}$ calor latente de fusión; $T_{f}$ temperatura final; $Q$ calor transferido (positivo si entra en el cuerpo); $m$ masa; $c$ calor específico; $\Delta T$ variación de temperatura; $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $L$ calor latente de fusión del hielo ($L_f$).</p></div>
   <ol class="steps">
     <li><b>a) Temperatura final</b> ($\sum Q=0$; el agua cede; el hielo se calienta a 0 °C con $0{,}0500(2100)(15)=1575$ J, se funde y su agua se calienta):
       $$0{,}600(4190)(45-T)=0{,}0500(2100)(15)+0{,}0500(3{,}34\times10^5)+0{,}0500(4190)\,T$$
@@ -1296,6 +1464,11 @@
 </details>
 <details class="sol" id="e23"><summary>E23 — Problema 20.46: Ciclo con una recta <span class="src" data-l="E" data-ref="Solucionario 20-17 y 20-18, Prob. 20.46">E 20-17 y 20-18</span> <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U Problema 20.46, p. 680">U p.680</span></summary>
 <p class="enun">Un gas ideal monoatómico realiza el ciclo de la figura P20.46 en el sentido que se indica. La trayectoria del proceso $c\to a$ es una recta en el diagrama pV. a) Calcule $Q$, $W$ y $\Delta E_{int}$ para cada proceso: $a\to b$, $b\to c$ y $c\to a$. b) Calcule $Q$, $W$ y $\Delta E_{int}$ para un ciclo completo. c) Determine la eficiencia del ciclo. (Figura: $a$ (0,500 m³; $3{,}00\times10^5$ Pa), $b$ (0,800 m³; $3{,}00\times10^5$ Pa), $c$ (0,800 m³; $1{,}00\times10^5$ Pa).)</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Gas monoatómico; $a$: $0{,}500\ \text{m}^3$, $3{,}00\times10^5\ \text{Pa}$; $b$: $0{,}800\ \text{m}^3$, $3{,}00\times10^5\ \text{Pa}$; $c$: $0{,}800\ \text{m}^3$, $1{,}00\times10^5\ \text{Pa}$</li>
+      <li>Incógnitas: $Q$, $W$, $\Delta E_{int}$ de cada proceso y del ciclo; $e$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Monoatómico: $\Delta E_{int}=\tfrac32\Delta(pV)$; $Q=\Delta E_{int}+W$; $W$ = área bajo cada tramo</li>
@@ -1323,12 +1496,19 @@
 </details>
 <details class="sol" id="e24"><summary>E24 — Problema 20.49: Motor Otto de un Passat <span class="src" data-l="E" data-ref="Solucionario 20-19 y 20-20, Prob. 20.49">E 20-19 y 20-20</span> <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U Problema 20.49, p. 680">U p.680</span></summary>
 <p class="enun">Un Volkswagen Passat tiene un motor de ciclo Otto de seis cilindros con razón de compresión $r=10{,}6$. El diámetro de cada cilindro, llamado barreno del motor, es de 82,5 mm. La distancia que el pistón se mueve durante la compresión en la figura 20.5, la carrera del motor, es de 86,4 mm. La presión inicial de la mezcla aire-combustible (en el punto $a$ de la figura 20.6) es de $8{,}50\times10^4$ Pa, y la temperatura inicial es de 300 K (la del aire exterior). Suponga que, en cada ciclo, se agregan 200 J de calor a cada cilindro al quemarse la gasolina y que el gas tiene $C_V=20{,}5$ J/mol·K y $\gamma=1{,}40$. a) Calcule el trabajo total que realiza cada cilindro del motor en un ciclo y el calor disipado cuando el gas se enfría a la temperatura del aire exterior. b) Calcule el volumen de la mezcla aire-combustible en el punto $a$ del ciclo. c) Calcule la presión, el volumen y la temperatura del gas en los puntos $b$, $c$ y $d$ del ciclo. Dibuje un diagrama pV que muestre los valores numéricos de $p$, $V$ y $T$ para cada uno de los cuatro estados. d) Compare la eficiencia de este motor con la de una máquina de Carnot que opera entre las mismas temperaturas máxima y mínima.</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$r=10{,}6$; $\gamma=1{,}40$; $C_V=20{,}5\ \text{J/(mol}\cdot\text{K)}$; $Q_H=200\ \text{J}$ por cilindro</li>
+      <li>Barreno $82{,}5\ \text{mm}$ (radio $0{,}04125\ \text{m}$); carrera $l=86{,}4\ \text{mm}=0{,}0864\ \text{m}$</li>
+      <li>$p_a=8{,}50\times10^4\ \text{Pa}$, $T_a=300\ \text{K}$</li>
+      <li>Incógnitas: $W$, $|Q_C|$, $V_a$, estados $b$, $c$, $d$ y $e_C$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Otto: $e=1-r^{1-\gamma}$; $|Q_C|=(1-e)Q_H$; $W=Q_H-|Q_C|$</li>
       <li>Adiabáticas: $T_b=T_a\,r^{\gamma-1}$; $T_d=T_c\,r^{1-\gamma}$; combustión (isócora): $T_c=T_b+\dfrac{Q_H}{nC_V}$</li>
       <li>$pV=nRT$; carrera: $A\,l=(r-1)\,V_{m\acute in}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $e$ eficiencia térmica ($W/Q_H$); $Q_{C}$ calor cedido al foco frío por ciclo (negativo; $|Q_C|$ es su valor absoluto); $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $V_\text{mín}$ volumen mínimo; $\pi$ número π (3,1416…); $V_{a}$ volumen en el estado a; $r$ razón de compresión $V_\text{máx}/V_\text{mín}$; $b$ estado b del ciclo; $T_{b}$ temperatura en el estado b; $p_{b}$ presión en el estado b; $p_{a}$ presión en el estado a; $T_{a}$ temperatura en el estado a; $V_{b}$ volumen en el estado b; $n$ número de moles; $R$ constante de los gases ideales; $c$ estado c del ciclo; $T_{c}$ temperatura en el estado c; $C_{V}$ capacidad calorífica molar a volumen constante; $p_{c}$ presión en el estado c; $d$ estado d del ciclo; $T_{d}$ temperatura en el estado d; $V_{d}$ volumen en el estado d; $p_{d}$ presión en el estado d; $e_\text{Otto}$ eficiencia del ciclo Otto; $e_{C}$ eficiencia de la máquina de Carnot; $a$ estado a del ciclo; $\gamma$ cociente $C_p/C_V$ del gas; $p$ presión; $V$ volumen; $T$ temperatura; $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $A$ área del pistón; $l$ carrera del pistón (distancia que recorre); $Q_\text{da}$ calor transferido (positivo si entra en el cuerpo) en el proceso d→a.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $e$ eficiencia térmica ($W/Q_H$); $Q_{C}$ calor cedido al foco frío por ciclo (negativo; $|Q_C|$ es su valor absoluto); $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $V_\text{mín}$ volumen mínimo; $\pi$ número π (3,1416…); $V_{a}$ volumen en el estado a; $r$ razón de compresión $V_\text{máx}/V_\text{mín}$; $b$ estado b del ciclo; $T_{b}$ temperatura en el estado b; $p_{b}$ presión en el estado b; $p_{a}$ presión en el estado a; $T_{a}$ temperatura en el estado a; $V_{b}$ volumen en el estado b; $n$ número de moles; $R$ constante de los gases ideales; $c$ estado c del ciclo; $T_{c}$ temperatura en el estado c; $C_{V}$ capacidad calorífica molar a volumen constante; $p_{c}$ presión en el estado c; $d$ estado d del ciclo; $T_{d}$ temperatura en el estado d; $V_{d}$ volumen en el estado d; $p_{d}$ presión en el estado d; $e_\text{Otto}$ eficiencia del ciclo Otto; $e_{C}$ eficiencia de la máquina de Carnot; $a$ estado a del ciclo; $\gamma$ cociente $C_p/C_V$ del gas; $p$ presión; $V$ volumen; $T$ temperatura; $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $l$ carrera del pistón (distancia que recorre); $A$ área del pistón; $Q_\text{da}$ calor transferido (positivo si entra en el cuerpo) en el proceso d→a.</p></div>
   <ol class="steps">
     <li><b>a) Trabajo y calor disipado por cilindro:</b>
       $$e=1-10{,}6^{-0{,}4}=0{,}611,\qquad Q_C=-(1-e)(200)=\mathbf{-78\ J},\qquad W=200-78=\mathbf{122\ J}$$</li>
@@ -1352,11 +1532,17 @@
 </details>
 <details class="sol" id="e11"><summary>E11 — Problema 20.40: Diseñar una máquina de Carnot <span class="src" data-l="E" data-ref="Solucionario 20-14 y 20-15, Prob. 20.40">E 20-14 y 20-15</span> <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U Problema 20.40, p. 679">U p.679</span></summary>
 <p class="enun">Como un ingeniero mecánico en ciernes, le piden diseñar una máquina de Carnot que use como sustancia de trabajo 2,00 moles de un gas ideal monoatómico y que opere con un depósito caliente a 500 °C. La máquina debe levantar 2,00 m una masa de 15,0 kg en cada ciclo, empleando un suministro de calor de 500 J. El gas en la cámara de la máquina puede tener un volumen mínimo de 5,00 L durante el ciclo. a) Dibuje un diagrama pV para este ciclo, indicando dónde entra calor en el gas y dónde sale de él. b) ¿A qué temperatura debe estar el depósito frío? c) Calcule la eficiencia térmica de la máquina. d) ¿Cuánta energía térmica gasta esta máquina en cada ciclo? e) Calcule la presión máxima que tendrá que resistir la cámara de gas.</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$n=2{,}00\ \text{mol}$ (monoatómico); $T_H=500\ ^\circ\text{C}=773{,}15\ \text{K}$; $Q_H=500\ \text{J}$</li>
+      <li>$m=15{,}0\ \text{kg}$ elevada $\Delta y=2{,}00\ \text{m}$; $V_{m\acute in}=5{,}00\ \text{L}=5{,}00\times10^{-3}\ \text{m}^3$</li>
+      <li>Incógnitas: $T_C$, $e$, $|Q_C|$ y $p_{m\acute ax}$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Trabajo por ciclo = energía potencial ganada: $W=m\,g\,\Delta y$</li>
       <li>Carnot: $|Q_C|=Q_H-W$; $T_C=T_H\dfrac{|Q_C|}{Q_H}$; $e=\dfrac{W}{Q_H}$; $p_{m\acute ax}=\dfrac{nRT_H}{V_{m\acute in}}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $m$ masa; $g$ aceleración de la gravedad; $\Delta y$ altura a la que se eleva el cuerpo en cada ciclo; $Q_{C}$ calor cedido al foco frío por ciclo (negativo; $|Q_C|$ es su valor absoluto); $T_{C}$ temperatura del foco frío (en K); $e$ eficiencia térmica ($W/Q_H$); $T_{H}$ temperatura del foco caliente (en K); $p_{a}$ presión en el estado a; $n$ número de moles; $R$ constante de los gases ideales; $V_{a}$ volumen en el estado a; $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $p_\text{máx}$ presión máxima; $V_\text{mín}$ volumen mínimo.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $m$ masa; $g$ aceleración de la gravedad; $\Delta y$ altura a la que se eleva el cuerpo en cada ciclo; $Q_{C}$ calor cedido al foco frío por ciclo (negativo; $|Q_C|$ es su valor absoluto); $T_{C}$ temperatura del foco frío (en K); $e$ eficiencia térmica ($W/Q_H$); $T_{H}$ temperatura del foco caliente (en K); $p_{a}$ presión en el estado a; $n$ número de moles; $R$ constante de los gases ideales; $V_{a}$ volumen en el estado a; $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $V_\text{mín}$ volumen mínimo; $p_\text{máx}$ presión máxima.</p></div>
   <ol class="steps">
     <li><b>a) Diagrama:</b> como en la fig. 20.13: entra calor en la expansión isoterma a 773 K y sale en la compresión isoterma a $T_C$.</li>
     <li><b>Trabajo por ciclo:</b>
@@ -1379,12 +1565,18 @@
 </details>
 <details class="sol" id="e21"><summary>E21 — Problema 20.36: Ciclo isócoro-adiabático-isóbaro con gas diatómico <span class="src" data-l="E" data-ref="Solucionario 20-11 y 20-12, Prob. 20.36">E 20-11 y 20-12</span> <span class="prio p2">🟡</span> <span class="src" data-l="U" data-ref="U Ejercicio 20.36, p. 678">U p.678</span></summary>
 <p class="enun">Una máquina térmica usa como sustancia de trabajo 0,350 moles de un gas diatómico ideal que efectúa el ciclo que se muestra en el diagrama pV de la figura P20.36. El proceso 1→2 es a volumen constante, de 2→3 es adiabático, y de 3→1 es a presión constante de 1,00 atm. Para este gas, $\gamma=1{,}40$. a) Calcule la presión y el volumen en los puntos 1, 2 y 3. b) Calcule $Q$, $W$ y $\Delta E_{int}$ para cada uno de los tres procesos. c) Calcule el trabajo neto efectuado por el gas en el ciclo. d) Calcule el flujo neto de calor de la máquina en un ciclo. e) Determine la eficiencia térmica de la máquina y compárela con la de una máquina de Carnot que opera entre las mismas temperaturas mínima y máxima $T_1$ y $T_2$. (Figura: $T_1=300$ K, $T_2=600$ K, $T_3=492$ K.)</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$n=0{,}350\ \text{mol}$ (diatómico); $\gamma=1{,}40$; $p_1=1{,}00\ \text{atm}=1{,}013\times10^5\ \text{Pa}$</li>
+      <li>$T_1=300\ \text{K}$, $T_2=600\ \text{K}$, $T_3=492\ \text{K}$; $1\to2$ isócora, $2\to3$ adiabática, $3\to1$ isóbara</li>
+      <li>Incógnitas: $p$, $V$ de cada estado; $Q$, $W$, $\Delta E_{int}$ de cada proceso; $e$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>$C_V=\dfrac{R}{\gamma-1}$, $C_p=C_V+R$; $V=\dfrac{nRT}{p}$</li>
       <li>Isócora: $Q=nC_V\Delta T$; adiabática: $Q=0$, $W=-nC_V\Delta T$; isóbara: $W=nR\Delta T$, $Q=nC_p\Delta T$</li>
       <li>$e=\dfrac{W}{Q_H}$; Carnot: $1-\dfrac{T_{m\acute in}}{T_{m\acute ax}}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $C_{V}$ capacidad calorífica molar a volumen constante; $C_{p}$ capacidad calorífica molar a presión constante; $V_{1}$ volumen en el estado 1; $n$ número de moles; $R$ constante de los gases ideales; $T_{1}$ temperatura en el estado 1; $p_{1}$ presión en el estado 1; $p_{2}$ presión en el estado 2; $T_{2}$ temperatura en el estado 2; $V_{2}$ volumen en el estado 2; $p_{3}$ presión en el estado 3; $V_{3}$ volumen en el estado 3; $T_{3}$ temperatura en el estado 3; $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $Q$ calor transferido (positivo si entra en el cuerpo); $\Delta E_\text{int}$ variación de energía interna; $W_\text{neto}$ trabajo neto en un ciclo; $Q_\text{neto}$ calor transferido (positivo si entra en el cuerpo) neto; $e$ eficiencia térmica ($W/Q_H$); $e_{C}$ eficiencia de la máquina de Carnot; $\gamma$ cociente $C_p/C_V$ del gas; $V$ volumen; $T$ temperatura; $p$ presión; $\Delta T$ variación de temperatura; $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $T_\text{mín}$ temperatura mínima; $T_\text{máx}$ temperatura máxima.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $C_{V}$ capacidad calorífica molar a volumen constante; $C_{p}$ capacidad calorífica molar a presión constante; $V_{1}$ volumen en el estado 1; $n$ número de moles; $R$ constante de los gases ideales; $T_{1}$ temperatura en el estado 1; $p_{1}$ presión en el estado 1; $p_{2}$ presión en el estado 2; $T_{2}$ temperatura en el estado 2; $V_{2}$ volumen en el estado 2; $p_{3}$ presión en el estado 3; $V_{3}$ volumen en el estado 3; $T_{3}$ temperatura en el estado 3; $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $Q$ calor transferido (positivo si entra en el cuerpo); $\Delta E_\text{int}$ variación de energía interna; $W_\text{neto}$ trabajo neto en un ciclo; $Q_\text{neto}$ calor transferido (positivo si entra en el cuerpo) neto; $e$ eficiencia térmica ($W/Q_H$); $e_{C}$ eficiencia de la máquina de Carnot; $\gamma$ cociente $C_p/C_V$ del gas; $p$ presión; $V$ volumen; $T$ temperatura; $\Delta T$ variación de temperatura; $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $T_\text{mín}$ temperatura mínima; $T_\text{máx}$ temperatura máxima.</p></div>
   <ol class="steps">
     <li><b>Capacidades:</b>
       $$C_V=\frac{8{,}314}{0{,}40}=20{,}79\ \text{J/(mol}\cdot\text{K)},\qquad C_p=29{,}10\ \text{J/(mol}\cdot\text{K)}$$</li>

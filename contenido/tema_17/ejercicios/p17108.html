@@ -1,16 +1,22 @@
 <p class="enun">Una esfera metálica de 3,20 cm de radio está suspendida en una caja metálica grande cuyas paredes interiores se mantienen a 30,0 °C. Un calentador eléctrico pequeño junto a la esfera le suministra calor a razón de 0,660 J/s para mantenerla a 41,0 °C constantes. a) ¿Cuál es la emisividad de la esfera? b) ¿Qué potencia se requiere para mantenerla a 82,0 °C? ¿Cuál es el cociente de la potencia a 82,0 °C respecto a la de 41,0 °C? ¿Cómo se compara con $2^4$? Explica.</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$R=3{,}20\ \text{cm}=0{,}0320\ \text{m}$; $T_s=30{,}0\ ^\circ\text{C}=303\ \text{K}$</li>
+      <li>Estado 1: $T=41{,}0\ ^\circ\text{C}=314\ \text{K}$, potencia del calentador $0{,}660\ \text{W}$; estado 2: $T=82{,}0\ ^\circ\text{C}=355\ \text{K}$</li>
+      <li>Incógnitas: $e$, la potencia a 355 K y el cociente $P_2/P_1$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Estado estacionario: potencia del calentador $=H_{neta}=A\,e\,\sigma\,(T^4-T_s^4)$ ($T$ en kelvin)</li>
       <li>Esfera: $A=4\pi R^2$; $\sigma=5{,}67\times10^{-8}$ W/(m²·K⁴)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $T$ temperatura; $T_{s}$ temperatura del entorno (alrededores); $A$ área; $\pi$ número π (3,1416…); $e$ emisividad (entre 0 y 1); $P$ potencia; $H_\text{neta}$ corriente neta de calor (emitida menos absorbida); $\sigma$ constante de Stefan-Boltzmann (5,67·10⁻⁸ W/(m²·K⁴)); $R$ radio de la esfera.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $A$ área; $\pi$ número π (3,1416…); $R$ radio de la esfera; $e$ emisividad (entre 0 y 1); $P$ potencia; $T_{s}$ temperatura del entorno (alrededores); $T$ temperatura; $P_{2}$ potencia en el estado 2; $P_{1}$ potencia en el estado 1; $H_\text{neta}$ corriente neta de calor (emitida menos absorbida); $\sigma$ constante de Stefan-Boltzmann (5,67·10⁻⁸ W/(m²·K⁴)).</p></div>
   <ol class="steps">
-    <li><b>Datos en kelvin y área:</b>
-      $$T=314\ \text{K},\quad T_s=303\ \text{K},\quad A=4\pi(0{,}0320)^2=0{,}01287\ \text{m}^2$$</li>
-    <li><b>a) Emisividad:</b>
-      $$e=\frac{0{,}660}{(0{,}01287)(5{,}67\times10^{-8})(314^4-303^4)}=\mathbf{0{,}700}$$</li>
+    <li><b>Área de la esfera:</b>
+      $$A=4\pi R^2=4\pi(0{,}0320)^2=0{,}01287\ \text{m}^2$$</li>
+    <li><b>a) Emisividad.</b> Estado estacionario: potencia del calentador $=A\,e\,\sigma\,(T^4-T_s^4)$; se despeja $e$ pasando el resto dividiendo:
+      $$0{,}660=(0{,}01287)\,e\,(5{,}67\times10^{-8})(314^4-303^4)\ \Rightarrow\ e=\frac{0{,}660}{(0{,}01287)(5{,}67\times10^{-8})(314^4-303^4)}=\mathbf{0{,}700}$$</li>
     <li><b>b) A 82,0 °C = 355 K:</b>
-      $$P=(0{,}01287)(0{,}700)(5{,}67\times10^{-8})(355^4-303^4)=\mathbf{3{,}81\ W},\qquad\frac{3{,}81}{0{,}660}=\mathbf{5{,}77}$$</li>
+      $$P=(0{,}01287)(0{,}700)(5{,}67\times10^{-8})(355^4-303^4)=\mathbf{3{,}81\ W}\ \Rightarrow\ \frac{3{,}81}{0{,}660}=\mathbf{5{,}77}$$</li>
     <li><b>¿Por qué no $2^4=16$?</b>
       <span class="por">«Doblar» de 41 a 82 °C no dobla la temperatura absoluta ($355/314=1{,}13$), y la pérdida neta depende de $T^4-T_s^4$, no de $T^4$. El factor 16 solo saldría doblando la temperatura en kelvin con el entorno a 0 K.</span></li>
   </ol>

@@ -1,17 +1,26 @@
 <p class="enun"><b>Examen Febrero 2025 (2ª semana) P-2 (3 puntos).</b> En un ciclo termodinámico se opera un gas ideal monoatómico. El gas se somete a un proceso isóbaro entre los estados $a$ y $b$ para pasar posteriormente por un proceso isócoro entre los estados $b$ y $c$, cerrándose el ciclo a través de un proceso que puede ser representado como una línea recta en un diagrama presión, volumen, pV. Se conoce que $p_a=4\times10^5$ Pa, $p_c=2\times10^5$ Pa, $V_a=0{,}55$ m³ y $V_b=0{,}82$ m³. […] (a) Dibuje el ciclo termodinámico descrito en un diagrama pV. (b) Calcule el calor intercambiado, el trabajo realizado y la variación de energía interna en cada proceso del ciclo. (c) Determine la eficiencia del ciclo. Considere: $C_v=3R/2$ y $C_p=5R/2$ y $R=8{,}314$ J mol⁻¹K⁻¹.</p>
 {{fig:x8-planteamiento}}
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Gas monoatómico; $p_a=4\times10^5\ \text{Pa}$, $p_c=2\times10^5\ \text{Pa}$, $V_a=0{,}55\ \text{m}^3$, $V_b=0{,}82\ \text{m}^3$ ($V_c=V_b$)</li>
+      <li>$a\to b$ isóbara, $b\to c$ isócora, $c\to a$ recta</li>
+      <li>Incógnitas: $Q$, $W$, $\Delta E_{int}$ de cada proceso y $e$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Monoatómico: $\Delta E_{int}=\tfrac32\Delta(pV)$; $Q=\Delta E_{int}+W$; $W$ = área bajo cada tramo</li>
       <li>$e=\dfrac{W}{Q_H}$ ($Q_H$ = todo el calor que entra); Carnot: $e_C=1-\dfrac{T_{m\acute in}}{T_{m\acute ax}}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $a$ estado a del ciclo; $b$ estado b del ciclo; $Q$ calor transferido (positivo si entra en el cuerpo); $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $c$ estado c del ciclo; $\Delta E_\text{int}$ variación de energía interna; $W_\text{ciclo}$ trabajo neto en un ciclo; $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $e$ eficiencia térmica ($W/Q_H$); $e_{C}$ eficiencia de la máquina de Carnot; $p_{a}$ presión en el estado a; $p_{c}$ presión en el estado c; $V_{a}$ volumen en el estado a; $V_{b}$ volumen en el estado b; $C_{v}$ capacidad calorífica molar a volumen constante; $R$ constante de los gases ideales; $C_{p}$ capacidad calorífica molar a presión constante; $p$ presión; $V$ volumen; $T_\text{mín}$ temperatura mínima; $T_\text{máx}$ temperatura máxima; $s$ pendiente de la recta $c\to a$ en el diagrama pV (en Pa/m³).</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $a$ estado a del ciclo; $b$ estado b del ciclo; $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $p_{a}$ presión en el estado a; $V_{b}$ volumen en el estado b; $V_{a}$ volumen en el estado a; $\Delta E_\text{int}$ variación de energía interna; $Q$ calor transferido (positivo si entra en el cuerpo); $c$ estado c del ciclo; $W_\text{ciclo}$ trabajo neto en un ciclo; $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $e$ eficiencia térmica ($W/Q_H$); $e_{C}$ eficiencia de la máquina de Carnot; $p_{c}$ presión en el estado c; $C_{v}$ capacidad calorífica molar a volumen constante; $R$ constante de los gases ideales; $C_{p}$ capacidad calorífica molar a presión constante; $V_{c}$ volumen en el estado c; $p$ presión; $V$ volumen; $T_\text{mín}$ temperatura mínima; $T_\text{máx}$ temperatura máxima; $p_{b}$ presión en el estado b; $s$ pendiente de la recta $c\to a$ en el diagrama pV (en Pa/m³).</p></div>
   <ol class="steps">
-    <li><b>Tabla de la primera ley</b> (tema 19):
-      $$ab:\ Q=+270\,000,\ W=+108\,000;\qquad bc:\ Q=-246\,000,\ W=0;\qquad ca:\ W=-81\,000,\ \Delta E_{int}=+84\,000,\ Q=+3000\ \text{J}$$
-      $$W_{ciclo}=27\,000\ \text{J}\ \ (\text{área del triángulo})$$</li>
+    <li><b>Productos $pV$</b> ($V_c=V_b$): $p_aV_a=220\,000$ J, $p_bV_b=328\,000$ J, $p_cV_c=164\,000$ J.</li>
+    <li><b>Tabla de la primera ley</b> (monoatómico: $\Delta E_{int}=\tfrac32\Delta(pV)$; $Q=\Delta E_{int}+W$):
+      $$ab:\ W=p_a(V_b-V_a)=4\times10^5(0{,}27)=108\,000,\ \Delta E_{int}=\tfrac32(108\,000)=162\,000\ \Rightarrow\ Q=\mathbf{+270\,000\ J}$$
+      $$bc:\ W=0,\ \Delta E_{int}=\tfrac32(164\,000-328\,000)=-246\,000\ \Rightarrow\ Q=\mathbf{-246\,000\ J}$$
+      $$ca:\ W=-\tfrac12(4+2)\times10^5(0{,}27)=-81\,000,\ \Delta E_{int}=\tfrac32(56\,000)=84\,000\ \Rightarrow\ Q=\mathbf{+3000\ J}$$
+      $$W_{ciclo}=108\,000+0-81\,000=27\,000\ \text{J}\ \ (\text{área del triángulo})$$</li>
     <li><b>$Q_H$ es todo el calor que entra.</b> En la recta el calor cambia de signo: $dQ=\big(\tfrac52p+\tfrac32sV\big)dV$ con $s=-7{,}41\times10^5$ Pa/m³ se anula en $V^*=0{,}681$ m³. De $c$ a $V^*$ entran <b>28 521 J</b>; de $V^*$ a $a$ salen 25 521 J.</li>
     <li><b>(c) Eficiencia:</b>
-      $$Q_H=270\,000+28\,521=298\,521\ \text{J}\ \Rightarrow\ e=\frac{27\,000}{298\,521}=\mathbf{0{,}090}\ (9{,}0\ \%)$$
+      $$Q_H=270\,000+28\,521=298\,521\ \text{J}\ \Rightarrow\ e=\frac{W}{Q_H}=\frac{27\,000}{298\,521}=\mathbf{0{,}090}\ (9{,}0\ \%)$$
       <span class="por">Con el neto de la recta ($Q_H=273\,000$ J) saldría 9,9 %.</span></li>
     <li><b>Comparación con Carnot</b> (no se pide): $T_{m\acute ax}$ en $b$ ($pV=328\,000$ J) y $T_{m\acute in}$ en $c$ ($pV=164\,000$ J):
       $$e_C=1-\frac{164\,000}{328\,000}=50\ \%$$</li>

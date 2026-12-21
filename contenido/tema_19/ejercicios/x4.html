@@ -1,5 +1,11 @@
 <p class="enun"><b>Examen Septiembre 2019 (Original) P-2 (3 puntos).</b> Un cilindro térmicamente aislado, cerrado por ambos extremos, está provisto de un pistón conductor sin rozamiento, que lo divide en dos partes. Inicialmente se sujeta al pistón en el centro del cilindro de forma que este está dividido en dos partes iguales, quedando a un lado un litro de aire a 300 K y a 2 atmósferas y al otro, un litro de aire a 300 K y a 1 atmósfera. Se abandona el pistón asimismo, alcanzándose el equilibrio de presión y temperatura en una nueva posición. Calcúlese la presión y la temperatura finales así como la variación de entropía $\Delta S$. (La entropía es del tema 20.)</p>
 {{fig:x4-planteamiento}}
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Cilindro aislado y rígido; pistón conductor sin rozamiento</li>
+      <li>Parte 1: $V=1$ L, $T=300$ K, $p_1=2$ atm; parte 2: $V=1$ L, $T=300$ K, $p_2=1$ atm</li>
+      <li>Incógnitas: $p_f$, $T_f$, $\Delta S$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Sistema aislado: $W=0$, $Q=0$ ⇒ $\Delta E_{int,total}=0$; gas ideal: $\Delta E_{int}=n\,C_V\,\Delta T$</li>
@@ -9,12 +15,11 @@
   <ol class="steps">
     <li><b>Sistema:</b> los dos gases y el pistón; cilindro rígido y aislado ⇒ $W=0$ y $Q=0$ ⇒ $\Delta E_{int,total}=0$.</li>
     <li><b>Temperatura final</b> (el pistón es conductor):
-      $$n_1C_V(T_f-300)+n_2C_V(T_f-300)=0\ \Rightarrow\ \mathbf{T_f=300\ K}$$</li>
-    <li><b>Moles:</b>
+      $$n_1C_V(T_f-300)+n_2C_V(T_f-300)=0\ \Rightarrow\ (n_1+n_2)C_V(T_f-300)=0\ \Rightarrow\ \mathbf{T_f=300\ K}$$</li>
+    <li><b>Moles</b> ($n=pV/RT$):
       $$n_1=\frac{(2)(1{,}013\times10^5)(10^{-3})}{(8{,}314)(300)}=0{,}0812\ \text{mol},\qquad n_2=0{,}0406\ \text{mol}$$</li>
     <li><b>Presión final</b> (equilibrio mecánico, volumen total 2 L, $T$ común):
-      $$p_f=\frac{(n_1+n_2)RT}{V_{total}}=\frac{p_1V+p_2V}{2V}=\mathbf{1{,}5\ atm}\ (1{,}52\times10^5\ \text{Pa})$$
-      $$V_1'=\frac{n_1RT}{p_f}=\tfrac43\ \text{L},\qquad V_2'=\tfrac23\ \text{L}$$</li>
+      $$p_f=\frac{(n_1+n_2)RT}{V_{total}}=\frac{p_1V+p_2V}{2V}=\mathbf{1{,}5\ atm}\ (1{,}52\times10^5\ \text{Pa})\ \Rightarrow\ V_1'=\frac{n_1RT}{p_f}=\tfrac43\ \text{L},\quad V_2'=\tfrac23\ \text{L}$$</li>
     <li><b>(Tema 20) Entropía:</b>
       $$\Delta S=n_1R\ln\tfrac43+n_2R\ln\tfrac23=\frac{p_1V}{T}\ln\tfrac43+\frac{p_2V}{T}\ln\tfrac23=0{,}1943-0{,}1369=\mathbf{+0{,}057\ J/K}$$
       <span class="por">Positivo, como corresponde a un proceso irreversible en un sistema aislado.</span></li>
