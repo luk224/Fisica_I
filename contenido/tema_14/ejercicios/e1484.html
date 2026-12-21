@@ -1,5 +1,11 @@
 <p class="enun">Dos esferas sólidas uniformes, cada una de masa $M=0{,}800$ kg y radio $R=0{,}0800$ m, están unidas por una varilla corta y ligera que pasa por un diámetro de cada una, y reposan sobre una mesa horizontal. Un resorte de constante $k=160$ N/m tiene un extremo fijo a una pared y el otro unido a un anillo sin fricción que rodea la varilla en el centro de masa de las esferas (a mitad de camino entre sus centros). Se tira de las esferas alejándolas de la pared, estirando el resorte, y se sueltan. Hay fricción suficiente para que rueden sin resbalar. Demuestra que el movimiento del centro de masa es armónico simple y calcula su periodo.</p>
   <p>Mismo método que el problema práctico del Núcleo, con esferas en lugar de cilindros.</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Dos esferas macizas: $M=0{,}800\ \text{kg}$ cada una, $R=0{,}0800\ \text{m}$ (ruedan sin resbalar)</li>
+      <li>Resorte: $k=160\ \text{N/m}$, unido al centro de masa del conjunto (masa $2M$)</li>
+      <li>Incógnitas: demostrar que el cm hace un MAS y su periodo $T$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Traslación: $\sum F_x=2M\,a_{cm}$; rotación de cada esfera: $f_s\,R=I\alpha$, $I=\tfrac25MR^2$</li>
@@ -7,16 +13,13 @@
       <li>MAS: $a=-\omega^2x$; $T=\dfrac{2\pi}{\omega}$</li>
     </ul>    <p class="donde"><b>Donde:</b> $f_{s}$ fuerza de rozamiento estático sobre cada esfera; $R$ radio de cada esfera; $M$ masa de cada esfera; $\alpha$ aceleración angular; $a_\text{cm}$ aceleración del centro de masa; $k$ constante del resorte; $x$ desplazamiento respecto al equilibrio; $\omega$ frecuencia angular, $\omega=2\pi f$; $T$ periodo; $\pi$ número π; $F_{x}$ fuerza (componente $x$; fuerza de restitución); $I$ momento de inercia de cada esfera respecto a su eje; $a$ aceleración del centro de masa; $T_{0}$ periodo si no hubiera giro (sin rodadura).</p></div>
   <ol class="steps">
-    <li><b>Rotación de cada esfera</b> (solo la fricción hace torca):
+    <li><b>Rotación de cada esfera</b> (solo la fricción hace torca; $a_{cm}=R\alpha$):
       $$f_s\,R=\tfrac25MR^2\,\alpha=\tfrac25MR^2\frac{a_{cm}}{R}\ \Rightarrow\ f_s=\tfrac25M\,a_{cm}$$</li>
-    <li><b>Traslación del sistema</b> (masa $2M$; las dos fricciones se oponen a $a_{cm}$):
-      $$-kx-2f_s=2M\,a_{cm}\ \Rightarrow\ -kx-\tfrac45M\,a_{cm}=2M\,a_{cm}$$</li>
-    <li><b>Despejar:</b>
-      $$\tfrac{14}{5}M\,a_{cm}=-kx\ \Rightarrow\ a_{cm}=-\frac{5k}{14M}\,x$$
+    <li><b>Traslación del sistema</b> (masa $2M$; las dos fricciones se oponen a $a_{cm}$) y despeje:
+      $$-kx-2f_s=2M\,a_{cm}\ \Rightarrow\ -kx-\tfrac45M\,a_{cm}=2M\,a_{cm}\ \Rightarrow\ \tfrac{14}{5}M\,a_{cm}=-kx\ \Rightarrow\ a_{cm}=-\frac{5k}{14M}\,x$$
       <span class="por">Forma $a=-\omega^2x$ ⇒ el centro de masa describe un MAS.</span></li>
     <li><b>Frecuencia y periodo:</b>
-      $$\omega=\sqrt{\frac{5k}{14M}}=\sqrt{\frac{5(160)}{14(0{,}800)}}=8{,}45\ \text{rad/s}$$
-      $$T=2\pi\sqrt{\frac{14M}{5k}}=2\pi\sqrt{\frac{14(0{,}800)}{5(160)}}=\mathbf{0{,}743\ s}$$</li>
+      $$\omega=\sqrt{\frac{5k}{14M}}=\sqrt{\frac{5(160)}{14(0{,}800)}}=8{,}45\ \text{rad/s}\ \Rightarrow\ T=\frac{2\pi}{\omega}=2\pi\sqrt{\frac{14M}{5k}}=\mathbf{0{,}743\ s}$$</li>
     <li><b>Comprobación por energía.</b> Masa efectiva $2\big(M+\tfrac{I}{R^2}\big)=\tfrac{14}{5}M$ ✓.
       <span class="por">Sin giro sería $T_0=2\pi\sqrt{2M/k}=0{,}628$ s: rodando, el periodo es $\sqrt{7/5}=1{,}18$ veces mayor. $R$ no interviene; la fricción es estática y no trabaja.</span></li>
   </ol>
