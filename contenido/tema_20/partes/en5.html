@@ -13,16 +13,33 @@
 </div>
 <p style="font-size:.9rem;color:var(--mut)">Es la estrategia del libro para máquinas (signos de $Q_C$, potencias por ciclo, diagrama de flujo y primera ley) ampliada a refrigeradores, Carnot y entropía. <span class="src" data-l="U" data-ref="U Estrategia para resolver problemas 20.1, p. 651">U p.651</span></p>
 
-<h3>Las 6 fórmulas que hay que saber</h3>
+<h3>Las fórmulas base (son las del resumen del capítulo)</h3>
+<p>Solo hay que memorizar estas. Todas las demás de este tema se <b>deducen</b> de ellas (tabla siguiente).</p>
 <table>
 <tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
-<tr><td>$|Q_H|=|Q_C|+|W|$; $\ e=\dfrac{W}{Q_H}=1-\dfrac{|Q_C|}{Q_H}$</td><td>«eficiencia», «rendimiento», «calor entrante y cedido», «potencia» (× ciclos por segundo).</td></tr>
-<tr><td>$K=\dfrac{|Q_C|}{|W|}=\dfrac{|Q_C|}{|Q_H|-|Q_C|}$</td><td>«refrigerador», «ciclo de refrigeración», «coeficiente de rendimiento», «sistema de frío».</td></tr>
-<tr><td>Carnot: $\dfrac{|Q_C|}{|Q_H|}=\dfrac{T_C}{T_H}$, $\ e=1-\dfrac{T_C}{T_H}$, $\ K=\dfrac{T_C}{T_H-T_C}$</td><td>«ciclo de Carnot», «máquina ideal», «máxima eficiencia posible con estos focos» ($T_{max}$ y $T_{min}$).</td></tr>
-<tr><td>Otto: $e=1-\dfrac{1}{r^{\gamma-1}}$</td><td>«razón de compresión», «motor de gasolina» (ciclo Otto ideal).</td></tr>
-<tr><td>$\Delta S=\dfrac{Q}{T}$ ($T$ fija); $\ mc\ln\dfrac{T_2}{T_1}$; $\ nC_V\ln\dfrac{T_2}{T_1}$, $nC_p\ln\dfrac{T_2}{T_1}$, $nR\ln\dfrac{V_2}{V_1}$</td><td>«variación de entropía» de un cuerpo, un foco o un tramo de un ciclo; expansión libre.</td></tr>
-<tr><td>$\Delta S_{total}\ge0$ (0 si reversible); ciclo: $\Delta S_{gas}=0$</td><td>«¿es reversible?», «¿viola la segunda ley?», comprobar el resultado.</td></tr>
+<tr><td>$e=\dfrac{W}{Q_H}=1+\dfrac{Q_C}{Q_H}=1-\dfrac{|Q_C|}{Q_H}$; $\ W=|Q_H|-|Q_C|$</td><td>«eficiencia», «rendimiento», «calor entrante y cedido», «potencia» (× ciclos por segundo).</td></tr>
+<tr><td>$e=1-\dfrac{1}{r^{\gamma-1}}$ (Otto)</td><td>«razón de compresión», «motor de gasolina» (ciclo Otto ideal).</td></tr>
+<tr><td>$K=\dfrac{|Q_C|}{|W|}=\dfrac{|Q_C|}{|Q_H|-|Q_C|}$</td><td>«refrigerador», «coeficiente de rendimiento», «sistema de frío».</td></tr>
+<tr><td>$e_\text{Carnot}=1-\dfrac{T_C}{T_H}=\dfrac{T_H-T_C}{T_H}$; $\ K_\text{Carnot}=\dfrac{T_C}{T_H-T_C}$</td><td>«ciclo de Carnot», «máquina ideal», «máxima eficiencia posible con estos focos» ($T_{max}$ y $T_{min}$).</td></tr>
+<tr><td>$\Delta S=\displaystyle\int_1^2\dfrac{\mathrm{d}Q}{T}$ (proceso reversible)</td><td>«variación de entropía» de un cuerpo, un foco o un tramo de un ciclo; expansión libre.</td></tr>
+<tr><td>$S=k\ln w$</td><td>«estados microscópicos», «desorden».</td></tr>
 </table>
+
+<h3>Cómo sacar todas las demás a partir de esas</h3>
+<table>
+<tr><th>Fórmula derivada</th><th>Cómo se obtiene</th></tr>
+<tr><td>$|Q_H|=|Q_C|+|W|$</td><td>Es $W=|Q_H|-|Q_C|$ despejada (primera ley en un ciclo: $\Delta E_{int}=0$).</td></tr>
+<tr><td>$\dfrac{|Q_C|}{|Q_H|}=\dfrac{T_C}{T_H}$ (Carnot)</td><td>Iguala $1-\dfrac{|Q_C|}{Q_H}$ con $1-\dfrac{T_C}{T_H}$.</td></tr>
+<tr><td>$T_C=T_H(1-e)$; $\ T_H=\dfrac{T_C}{1-e}$</td><td>Despeja la temperatura de $e_\text{Carnot}=1-T_C/T_H$ (kelvin).</td></tr>
+<tr><td>$\Delta S=\dfrac{Q}{T}$ ($T$ fija)</td><td>Si $T$ es constante, sale de la integral: $\Delta S=\dfrac1T\int\mathrm{d}Q$ (focos, cambios de fase $\Delta S=\pm mL/T$).</td></tr>
+<tr><td>$\Delta S=mc\ln\dfrac{T_2}{T_1}$; $\ nC_V\ln\dfrac{T_2}{T_1}$; $\ nC_p\ln\dfrac{T_2}{T_1}$</td><td>$\mathrm{d}Q=mc\,\mathrm{d}T$ (o $nC_V\mathrm{d}T$, $nC_p\mathrm{d}T$) en la integral: $\int\dfrac{\mathrm{d}T}{T}=\ln\dfrac{T_2}{T_1}$.</td></tr>
+<tr><td>$\Delta S=nR\ln\dfrac{V_2}{V_1}$ (isoterma y expansión libre)</td><td>Isoterma de gas ideal: $\Delta E_{int}=0$ ⇒ $\mathrm{d}Q=p\,\mathrm{d}V=\dfrac{nRT}{V}\mathrm{d}V$. La expansión libre tiene el mismo estado inicial y final (la entropía solo depende del estado).</td></tr>
+<tr><td>$\Delta S_{total}\ge0$; ciclo: $\Delta S_{gas}=0$; Carnot: $\dfrac{Q_H}{T_H}+\dfrac{Q_C}{T_C}=0$</td><td>En un ciclo el gas vuelve al estado inicial; en Carnot, $\Delta S$ de los dos focos $=-\dfrac{|Q_H|}{T_H}+\dfrac{|Q_C|}{T_C}=0$ con $\dfrac{|Q_C|}{|Q_H|}=\dfrac{T_C}{T_H}$.</td></tr>
+<tr><td>$P=W\cdot(\text{ciclos/s})$; $\ e=\dfrac{P_W}{P_H}$</td><td>Divide $W$ y $Q_H$ por el tiempo.</td></tr>
+<tr><td>$K=\dfrac{H}{P}$ (refrigerador)</td><td>Es $K=|Q_C|/|W|$ dividida por el tiempo ($H$ = calor extraído por segundo).</td></tr>
+<tr><td>$\Delta S=k\ln\dfrac{w_2}{w_1}$; expansión libre: $\Delta S=nR\ln2$</td><td>Resta $S=k\ln w$ en dos estados; al duplicar el volumen $w_2=2^Nw_1$ y $Nk=nR$.</td></tr>
+</table>
+<p style="font-size:.9rem;color:var(--mut)">Los calores y trabajos de cada tramo del ciclo (isócora, isoterma, isóbara, adiabática) vienen del tema 19.</p>
 <p class="donde"><b>Símbolos:</b> $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $Q_{C}$ calor cedido al foco frío por ciclo (negativo; $|Q_C|$ es su valor absoluto); $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $e$ eficiencia térmica ($W/Q_H$); $K$ coeficiente de rendimiento del refrigerador ($|Q_C|/|W|$); $T_{C}$ temperatura del foco frío (en K); $T_{H}$ temperatura del foco caliente (en K); $T_\text{max}$ temperatura máxima; $T_\text{min}$ temperatura mínima; $r$ razón de compresión $V_\text{máx}/V_\text{mín}$; $\Delta S$ variación de entropía; $Q$ calor transferido (positivo si entra en el cuerpo); $T$ temperatura; $m$ masa; $c$ calor específico; $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $n$ número de moles; $C_{V}$ capacidad calorífica molar a volumen constante; $C_{p}$ capacidad calorífica molar a presión constante; $R$ constante de los gases ideales; $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1; $\Delta S_\text{total}$ variación de entropía total; $\Delta S_\text{gas}$ variación de entropía del gas.</p>
 
 <h3>Qué cae en examen</h3>

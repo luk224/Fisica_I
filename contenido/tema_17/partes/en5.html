@@ -13,15 +13,30 @@
 </div>
 <p style="font-size:.9rem;color:var(--mut)">Es el planteamiento de las tres estrategias para resolver problemas del capítulo 17 del libro (expansión térmica, calorimetría y conducción: identificar, plantear, ejecutar, evaluar). <span class="src" data-l="U" data-ref="U Estrategias para resolver problemas 17.1, 17.2 y 17.3, pp. 553, 563 y 566">U p.553, 563, 566</span></p>
 
-<h3>Las 6 fórmulas que hay que saber</h3>
+<h3>Las fórmulas base (son las del resumen del capítulo)</h3>
+<p>Solo hay que memorizar estas. Todas las demás de este tema se <b>deducen</b> de ellas (tabla siguiente).</p>
 <table>
 <tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
-<tr><td>$T_K=T_C+273{,}15$, $\ T_F=\tfrac95T_C+32^\circ$; intervalos: $1\ \text{K}=1\ \text{C}^\circ=1{,}8\ \text{F}^\circ$</td><td>«exprese en kelvin / Fahrenheit», «¿a qué temperatura coinciden?», «un cambio de … grados».</td></tr>
-<tr><td>$\Delta L=\alpha L_0\Delta T$, $\ \Delta V=\beta V_0\Delta T$ ($\beta=3\alpha$); $\ \dfrac FA=-Y\alpha\Delta T$</td><td>«¿cuánto se alarga?», «remache», «se derrama del frasco», «juntas de dilatación», «barra sujeta entre paredes».</td></tr>
-<tr><td>$Q=mc\Delta T$ $\ $($\Delta T=T_f-T_i$)</td><td>«¿cuánto calor para calentar…?», «resistencia de 200 W: ¿cuánto tarda?», «el martillo calienta el clavo».</td></tr>
-<tr><td>$Q=\pm mL$ $\ $($L_f$ fusión, $L_v$ vaporización); $\ \sum Q=0$</td><td>«hielo a −10 °C hasta vapor», «se mezcla…, ¿temperatura final?», «¿se funde todo el hielo?», «calor específico de un metal».</td></tr>
-<tr><td>$H=kA\dfrac{T_H-T_C}{L}$; $\ R=\dfrac Lk$, $\ H=\dfrac{A\,\Delta T}{\sum R}$</td><td>«varilla entre agua hirviendo y hielo», «temperatura de la unión», «pared de dos capas», «doble acristalamiento», «unión en Y».</td></tr>
-<tr><td>$H=Ae\sigma T^4$; $\ H_\text{neta}=Ae\sigma(T^4-T_s^4)$, $T$ en K</td><td>«potencia radiada», «pérdida neta con el entorno a 20 °C», «emisividad», «¿qué potencia mantiene la esfera a …?».</td></tr>
+<tr><td>$T_F=\tfrac95T_C+32^\circ$; $\ T_K=T_C+273{,}15$</td><td>«exprese en kelvin / Fahrenheit», «¿a qué temperatura coinciden?».</td></tr>
+<tr><td>$\dfrac{T_2}{T_1}=\dfrac{p_2}{p_1}$ (termómetro de gas)</td><td>«temperatura a partir de la presión del gas», cero absoluto.</td></tr>
+<tr><td>$\Delta L=\alpha L_0\Delta T$; $\ \Delta V=\beta V_0\Delta T$; $\ \dfrac FA=-Y\alpha\Delta T$</td><td>«¿cuánto se alarga?», «remache», «se derrama del frasco», «barra sujeta entre paredes».</td></tr>
+<tr><td>$Q=mc\Delta T$; $\ Q=nC\Delta T$; $\ Q=\pm mL$; $\ \sum Q=0$</td><td>«¿cuánto calor para calentar…?», «hielo a −10 °C hasta vapor», «se mezcla…, ¿temperatura final?».</td></tr>
+<tr><td>$H=kA\dfrac{T_H-T_C}{L}$</td><td>«varilla entre agua hirviendo y hielo», «pared de dos capas», «unión en Y».</td></tr>
+<tr><td>$H=Ae\sigma T^4$; $\ H_\text{neta}=Ae\sigma(T^4-T_s^4)$, $T$ en K</td><td>«potencia radiada», «pérdida neta con el entorno a 20 °C», «emisividad».</td></tr>
+</table>
+
+<h3>Cómo sacar todas las demás a partir de esas</h3>
+<table>
+<tr><th>Fórmula derivada</th><th>Cómo se obtiene</th></tr>
+<tr><td>$T_C=\tfrac59(T_F-32^\circ)$; intervalos $1\ \text{K}=1\ \text{C}^\circ=1{,}8\ \text{F}^\circ$</td><td>Se despeja $T_C$ de $T_F=\tfrac95T_C+32^\circ$; un cambio de 1 °C es 1 K (el 273,15 se cancela al restar) y 9/5 °F.</td></tr>
+<tr><td>$L=L_0(1+\alpha\Delta T)$</td><td>$L=L_0+\Delta L$ con $\Delta L=\alpha L_0\Delta T$; se saca $L_0$ factor común.</td></tr>
+<tr><td>$\beta=3\alpha$ (sólidos)</td><td>Un cubo de arista $L_0(1+\alpha\Delta T)$ tiene volumen $V_0(1+\alpha\Delta T)^3\approx V_0(1+3\alpha\Delta T)$.</td></tr>
+<tr><td>Derrame $=\Delta V_\text{líquido}-\Delta V_\text{recipiente}$</td><td>Aplica $\Delta V=\beta V_0\Delta T$ al líquido y al recipiente (misma $V_0$, mismo $\Delta T$) y resta.</td></tr>
+<tr><td>$\dfrac{dT}{dt}=\dfrac{P}{mc}$; $\ t=\dfrac QP$</td><td>Potencia $P=Q/t$ (1 W = 1 J/s) en $Q=mc\Delta T$, con $P$ constante.</td></tr>
+<tr><td>Mezclas: $T_f=\dfrac{\sum m_ic_iT_i}{\sum m_ic_i}$</td><td>De $\sum Q=0$ con $Q_i=m_ic_i(T_f-T_i)$, despejando $T_f$; con hielo o vapor se comparan antes los «presupuestos» de calor.</td></tr>
+<tr><td>$R=\dfrac Lk$; $\ H=\dfrac{A\Delta T}{R}$</td><td>Se escribe $H=kA\dfrac{\Delta T}{L}=\dfrac{A\Delta T}{L/k}$ y se llama $R=L/k$.</td></tr>
+<tr><td>Serie: $H=\dfrac{A\Delta T}{\sum R}$; paralelo o nudo: $\sum H$</td><td>En serie pasa la misma $H$ por todos los tramos y los saltos $\Delta T_i=HR_i/A$ suman $\Delta T$ total; en un nudo no se acumula energía.</td></tr>
+<tr><td>$T(x)=T_H-\dfrac{(T_H-T_C)x}{L}$; $\ H=-kA\dfrac{\mathrm dT}{\mathrm dx}$</td><td>Con $H$ constante, la temperatura baja linealmente de $T_H$ a $T_C$: es la misma $H=kA\Delta T/L$ en cada tramo.</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $T_{K}$ temperatura en kelvin; $T_{C}$ temperatura del extremo frío; $T_{F}$ temperatura en grados Fahrenheit; $\Delta L$ variación de longitud; $\alpha$ coeficiente de dilatación lineal; $L_{0}$ longitud inicial (a la temperatura inicial); $\Delta T$ variación de temperatura, $T_f-T_i$; $\Delta V$ variación de volumen; $\beta$ coeficiente de dilatación volumétrica; $V_{0}$ volumen inicial; $F$ fuerza; $A$ área; $Y$ módulo de Young; $Q$ calor transferido (positivo si entra en el cuerpo); $m$ masa; $c$ calor específico; $T_{f}$ temperatura final; $T_{i}$ temperatura inicial; $L$ longitud; $L_{f}$ calor latente de fusión; $L_{v}$ calor latente de vaporización; $H$ corriente de calor (en W); $k$ conductividad térmica; $T_{H}$ temperatura del extremo caliente; $R$ resistencia térmica; $e$ emisividad (entre 0 y 1); $\sigma$ constante de Stefan-Boltzmann (5,67·10⁻⁸ W/(m²·K⁴)); $T$ temperatura; $H_\text{neta}$ corriente neta de calor (emitida menos absorbida); $T_{s}$ temperatura del entorno (alrededores).</p>
 

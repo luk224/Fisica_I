@@ -57,15 +57,27 @@
 </div>
 <p style="font-size:.9rem;color:var(--mut)">Es la estrategia del libro para la primera ley (definir el sistema, tabla de $Q$, $W$ y $\Delta E_{int}$ por pasos, $\Delta E_{int}$ igual por cualquier camino, revisar signos). <span class="src" data-l="U" data-ref="U Estrategia para resolver problemas 19.1, p. 626">U p.626</span></p>
 
-<h3>Las 6 fórmulas que hay que saber</h3>
+<h3>Las fórmulas base (son las del resumen del capítulo)</h3>
+<p>Solo hay que memorizar estas. Todas las demás de este tema se <b>deducen</b> de ellas (tabla siguiente).</p>
 <table>
 <tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
-<tr><td>$\Delta E_{int}=Q-W$, $\ Q=\Delta E_{int}+W$; ciclo: $\Delta E_{int}=0$, $Q=W$</td><td>en <b>todos</b> los problemas, tramo a tramo; «¿absorbe o desprende calor?», «dos trayectorias entre los mismos estados».</td></tr>
-<tr><td>$W=\displaystyle\int p\,dV$ = área; isóbaro $p\Delta V$; isócoro $0$; isotermo $nRT\ln\dfrac{V_2}{V_1}$</td><td>«¿cuánto trabajo efectúa el gas?», cada tramo de un ciclo; recta oblicua: trapecio.</td></tr>
-<tr><td>$\Delta E_{int}=nC_V\Delta T=\dfrac{C_V}{R}\Delta(pV)$ (gas ideal, cualquier proceso)</td><td>«cambio de energía interna», «temperatura final», ciclos sin $n$.</td></tr>
-<tr><td>$Q=nC_V\Delta T$ ($V$ cte), $\ Q=nC_p\Delta T$ ($p$ cte); $\ C_p=C_V+R$, $\ \gamma=C_p/C_V$</td><td>«recipiente rígido», «a presión constante», «gas monoatómico / diatómico», «dado $\gamma$».</td></tr>
-<tr><td>Adiabático: $pV^{\gamma}$ y $TV^{\gamma-1}$ constantes; $\ T_2=T_1\left(\dfrac{p_2}{p_1}\right)^{(\gamma-1)/\gamma}$</td><td>«se comprime adiabáticamente», «razón de compresión», «sin intercambio de calor», motores.</td></tr>
-<tr><td>$W_{adiab}=\dfrac{p_1V_1-p_2V_2}{\gamma-1}=nC_V(T_1-T_2)$; $\ e=\dfrac{W}{Q_H}$, $\ K=\dfrac{Q_{abs}}{|W|}$</td><td>trabajo de un tramo adiabático; rendimiento de una máquina o refrigerador (se termina en el tema 20).</td></tr>
+<tr><td>$W=\displaystyle\int_{V_1}^{V_2}p\,dV$ (área bajo la curva $pV$); presión constante: $W=p\,(V_2-V_1)$</td><td>«¿cuánto trabajo efectúa el gas?», cada tramo de un ciclo; $W>0$ si el gas se expande.</td></tr>
+<tr><td>$\Delta E_{int}=Q-W$; $\ dE_{int}=dQ-dW$</td><td>en <b>todos</b> los problemas, tramo a tramo; $Q>0$ entra calor, $W>0$ el sistema hace trabajo.</td></tr>
+<tr><td>Procesos: adiabático $Q=0$; isócoro $W=0$; isóbaro $W=p\,\Delta V$; isotermo $T$ constante</td><td>«¿qué proceso es cada tramo?», «sin intercambio de calor», «recipiente rígido».</td></tr>
+<tr><td>$E_{int}$ de un gas ideal solo depende de $T$; $\ Q=nC_V\Delta T$ ($V$ cte), $\ Q=nC_p\Delta T$ ($p$ cte); $\ C_p=C_V+R$; $\ \gamma=\dfrac{C_p}{C_V}$</td><td>«gas monoatómico / diatómico», «a presión constante», «dado $\gamma$».</td></tr>
+<tr><td>Adiabático de gas ideal: $TV^{\gamma-1}$ y $pV^{\gamma}$ constantes; $\ W=nC_V(T_1-T_2)=\dfrac{C_V}{R}(p_1V_1-p_2V_2)=\dfrac{p_1V_1-p_2V_2}{\gamma-1}$</td><td>«se comprime adiabáticamente», «razón de compresión», motores.</td></tr>
+</table>
+
+<h3>Cómo sacar todas las demás a partir de esas</h3>
+<table>
+<tr><th>Fórmula derivada</th><th>Cómo se obtiene</th></tr>
+<tr><td>Ciclo: $\Delta E_{int}=0$ y $W=\sum Q$; sistema aislado: $\Delta E_{int}=0$</td><td>$E_{int}$ es función de estado: vuelve al estado inicial. En un aislado $Q=W=0$ en $\Delta E_{int}=Q-W$.</td></tr>
+<tr><td>Isoterma de gas ideal: $W=nRT\ln\dfrac{V_2}{V_1}=nRT\ln\dfrac{p_1}{p_2}$; $\ \Delta E_{int}=0$, $Q=W$</td><td>En $W=\int p\,dV$ pon $p=nRT/V$ y saca $nRT$ (constante). $T$ cte ⇒ $\Delta E_{int}=0$ (solo depende de $T$) ⇒ $Q=W$.</td></tr>
+<tr><td>$\Delta E_{int}=nC_V\Delta T=\dfrac{C_V}{R}\Delta(pV)$ en <b>cualquier</b> proceso</td><td>En un isócoro $W=0$, así que $\Delta E_{int}=Q=nC_V\Delta T$; como $E_{int}$ solo depende de $T$, vale para cualquier camino. Con $pV=nRT$: $nC_V\Delta T=\tfrac{C_V}{R}\Delta(pV)$.</td></tr>
+<tr><td>Isóbaro: $W=nR\Delta T$; $\ W/Q=R/C_p$, $\ \Delta E_{int}/Q=1/\gamma$</td><td>$W=p\Delta V$ y $pV=nRT$ con $p$ cte; divide $W=nR\Delta T$ entre $Q=nC_p\Delta T$.</td></tr>
+<tr><td>$C_V=\dfrac{R}{\gamma-1}$, $\ C_p=\dfrac{\gamma R}{\gamma-1}$</td><td>De $C_p=C_V+R$ y $\gamma=C_p/C_V$: $\gamma C_V=C_V+R$.</td></tr>
+<tr><td>$T_2=T_1\Big(\dfrac{V_1}{V_2}\Big)^{\gamma-1}$; $\ p_2=p_1\Big(\dfrac{V_1}{V_2}\Big)^{\gamma}$; $\ T_2=T_1\Big(\dfrac{p_2}{p_1}\Big)^{(\gamma-1)/\gamma}$</td><td>Son $TV^{\gamma-1}$ y $pV^{\gamma}$ constantes escritas entre dos estados; la de $p$ y $T$ sale de eliminar $V$ con $pV=nRT$.</td></tr>
+<tr><td>Cualquier proceso sin $n$: $T=\dfrac{pV}{nR}$, $\ \dfrac{T_2}{T_1}=\dfrac{p_2V_2}{p_1V_1}$</td><td>$pV=nRT$ (tema 18) en cada estado; si no dan $n$ se trabaja con los productos $pV$.</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $Q$ calor que entra en el gas (negativo si sale); $W$ trabajo realizado por el gas (negativo si se comprime); $p$ presión; $V$ volumen; $\Delta V$ variación de volumen; $n$ número de moles; $R$ constante de los gases ideales, 8,314 J/(mol·K); $T$ temperatura; $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1; $C_{V}$ capacidad calorífica molar a volumen constante; $\Delta T$ variación de temperatura; $C_{p}$ capacidad calorífica molar a presión constante; $\gamma$ cociente $C_p/C_V$ (índice adiabático); $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $p_{2}$ presión en el estado 2; $p_{1}$ presión en el estado 1; $W_\text{adiab}$ trabajo realizado por el gas en el proceso adiabático; $e$ eficiencia (rendimiento) del ciclo, $W/Q_H$; $Q_{H}$ calor absorbido de la fuente caliente; $K$ coeficiente de rendimiento del refrigerador; $Q_\text{abs}$ calor absorbido.</p>
 
@@ -363,7 +375,7 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Isoterma de gas ideal: $W=nRT\ln\dfrac{V_2}{V_1}=nRT\ln\dfrac{p_1}{p_2}$ ($T$ en kelvin)</li>
+      <li>Base: $W=\int p\,dV$ con $p=\dfrac{nRT}{V}$ ($T$ cte, en kelvin) ⇒ $W=nRT\ln\dfrac{V_2}{V_1}=nRT\ln\dfrac{p_1}{p_2}$</li>
     </ul>    <p class="donde"><b>Donde:</b> $W$ trabajo realizado por el gas (negativo si se comprime); $n$ número de moles; $R$ constante de los gases ideales, 8,314 J/(mol·K); $T$ temperatura; $p_{1}$ presión en el estado 1; $p_{2}$ presión en el estado 2; $p$ presión; $V$ volumen; $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1.</p></div>
   <ol class="steps">
     <li><b>a) Gráfica:</b> hipérbola $pV=$ cte recorrida hacia la izquierda y arriba.</li>
@@ -494,8 +506,8 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Primera ley: $\Delta E_{int}=Q-W$</li>
-      <li>Gas ideal monoatómico: $\Delta E_{int}=n\,C_V\,\Delta T=n\,\tfrac32R\,\Delta T$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $Q$ calor que entra en el gas (negativo si sale); $W$ trabajo realizado por el gas (negativo si se comprime); $\Delta T$ variación de temperatura; $n$ número de moles; $R$ constante de los gases ideales, 8,314 J/(mol·K); $T_{2}$ temperatura en el estado 2; $C_{V}$ capacidad calorífica molar a volumen constante; $T_{1}$ temperatura en el estado 1.</p></div>
+      <li>Base: $E_{int}$ solo depende de $T$ ($\Delta E_{int}=Q_V=nC_V\Delta T$ en cualquier proceso); monoatómico: $\Delta E_{int}=n\,\tfrac32R\,\Delta T$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $Q$ calor que entra en el gas (negativo si sale); $W$ trabajo realizado por el gas (negativo si se comprime); $\Delta T$ variación de temperatura; $n$ número de moles; $R$ constante de los gases ideales, 8,314 J/(mol·K); $T_{2}$ temperatura en el estado 2; $C_{V}$ capacidad calorífica molar a volumen constante; $T_{1}$ temperatura en el estado 1; $E_\text{int}$ energía interna del sistema; $T$ temperatura; $Q_{V}$ calor intercambiado a volumen constante.</p></div>
   <ol class="steps">
     <li><b>Energía interna</b> (primera ley):
       $$\Delta E_{int}=Q-W=1500-2100=-600\ \text{J}$$</li>
@@ -1128,7 +1140,7 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Isóbara: $W=p\,(V_2-V_1)$; con $pV=nRT$: $W=nR\,\Delta T$</li>
+      <li>Base: isóbara $W=p\,(V_2-V_1)$ y $pV=nRT$ con $p$ cte ⇒ $W=nR\,\Delta T$</li>
     </ul>    <p class="donde"><b>Donde:</b> $W$ trabajo realizado por el gas (negativo si se comprime); $p$ presión; $\Delta V$ variación de volumen; $n$ número de moles; $R$ constante de los gases ideales, 8,314 J/(mol·K); $\Delta T$ variación de temperatura; $T$ temperatura; $V$ volumen; $T_{1}$ temperatura en el estado 1; $T_{2}$ temperatura en el estado 2; $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1.</p></div>
   <ol class="steps">
     <li><b>a) Gráfica:</b> a $p$ constante, $V\propto T$: segmento horizontal hacia la derecha (el gas se expande).</li>
@@ -1173,8 +1185,8 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Adiabática con presiones: $T^{\gamma}\,p^{1-\gamma}=\text{cte}$ ⇒ $T_2=T_1\Big(\dfrac{p_2}{p_1}\Big)^{(\gamma-1)/\gamma}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $p_{2}$ presión en el estado 2; $p_{1}$ presión en el estado 1; $\gamma$ cociente $C_p/C_V$ (índice adiabático); $T$ temperatura.</p></div>
+      <li>Base: $pV^{\gamma}$ y $pV=nRT$ (se elimina $V$) ⇒ adiabática con presiones: $T^{\gamma}\,p^{1-\gamma}=\text{cte}$ ⇒ $T_2=T_1\Big(\dfrac{p_2}{p_1}\Big)^{(\gamma-1)/\gamma}$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $p_{2}$ presión en el estado 2; $p_{1}$ presión en el estado 1; $\gamma$ cociente $C_p/C_V$ (índice adiabático); $p$ presión; $V$ volumen; $n$ número de moles; $R$ constante de los gases ideales, 8,314 J/(mol·K); $T$ temperatura.</p></div>
   <ol class="steps">
     <li><b>¿Por qué adiabático?</b>
       <span class="por">El aire es mal conductor y la masa es grande: en el tiempo de subida apenas intercambia calor.</span></li>
@@ -1198,8 +1210,8 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Isóbara de gas ideal: $W=p\,\Delta V=nR\Delta T$; $\Delta E_{int}=\tfrac32nR\Delta T$; $Q=\Delta E_{int}+W$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $W$ trabajo realizado por el gas (negativo si se comprime); $p$ presión; $\Delta V$ variación de volumen; $n$ número de moles; $R$ constante de los gases ideales, 8,314 J/(mol·K); $\Delta T$ variación de temperatura; $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $Q$ calor que entra en el gas (negativo si sale).</p></div>
+      <li>Base: isóbara $W=p\,\Delta V$ y $pV=nRT$ ⇒ $W=nR\Delta T$; $\Delta E_{int}=nC_V\Delta T=\tfrac32nR\Delta T$; $Q=\Delta E_{int}+W$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $W$ trabajo realizado por el gas (negativo si se comprime); $p$ presión; $\Delta V$ variación de volumen; $n$ número de moles; $R$ constante de los gases ideales, 8,314 J/(mol·K); $\Delta T$ variación de temperatura; $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $Q$ calor que entra en el gas (negativo si sale); $V$ volumen; $T$ temperatura; $C_{V}$ capacidad calorífica molar a volumen constante.</p></div>
   <ol class="steps">
     <li><b>Relaciones</b> (en función de $nR\Delta T$):
       $$W=p\Delta V=nR\Delta T,\qquad\Delta E_{int}=\tfrac32nR\Delta T=\tfrac32W$$</li>
@@ -1239,7 +1251,7 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>$\gamma=\dfrac{C_p}{C_V}=1+\dfrac{R}{C_V}$ ⇒ $C_V=\dfrac{R}{\gamma-1}$; $C_p=C_V+R$</li>
+      <li>Base: $\gamma=\dfrac{C_p}{C_V}$ y $C_p=C_V+R$ ⇒ $\gamma=1+\dfrac{R}{C_V}$ ⇒ $C_V=\dfrac{R}{\gamma-1}$</li>
     </ul>    <p class="donde"><b>Donde:</b> $C_{V}$ capacidad calorífica molar a volumen constante; $R$ constante de los gases ideales, 8,314 J/(mol·K); $\gamma$ cociente $C_p/C_V$ (índice adiabático); $C_{p}$ capacidad calorífica molar a presión constante.</p></div>
   <ol class="steps">
     <li><b>A volumen constante</b> (de $\gamma=1+R/C_V$, despejamos $C_V$):
@@ -1260,7 +1272,7 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Adiabática con razón de compresión $r=V_1/V_2$: $T_2=T_1\,r^{\gamma-1}$; $p_2=p_1\,r^{\gamma}$ ($T$ en kelvin)</li>
+      <li>Base: adiabática $TV^{\gamma-1}$ y $pV^{\gamma}$ cte; con $r=V_1/V_2$ ⇒ $T_2=T_1\,r^{\gamma-1}$; $p_2=p_1\,r^{\gamma}$ ($T$ en kelvin)</li>
     </ul>    <p class="donde"><b>Donde:</b> $r$ razón de compresión; $V_{1}$ volumen en el estado 1; $V_{2}$ volumen en el estado 2; $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $p_{2}$ presión en el estado 2; $p_{1}$ presión en el estado 1; $\gamma$ cociente $C_p/C_V$ (índice adiabático); $p$ presión; $V$ volumen; $T$ temperatura.</p></div>
   <ol class="steps">
     <li><b>a) Gráfica:</b> curva adiabática (más empinada que la isoterma) recorrida hacia volúmenes pequeños.</li>
@@ -1287,8 +1299,8 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Isoterma: $W=nRT\ln\dfrac{V_2}{V_1}$; gas ideal: $\Delta E_{int}=0$; $Q=W$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $W$ trabajo realizado por el gas (negativo si se comprime); $n$ número de moles; $R$ constante de los gases ideales, 8,314 J/(mol·K); $T$ temperatura; $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1; $Q$ calor que entra en el gas (negativo si sale); $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $p_{1}$ presión en el estado 1.</p></div>
+      <li>Base: $W=\int p\,dV$ con $p=\dfrac{nRT}{V}$ ⇒ isoterma $W=nRT\ln\dfrac{V_2}{V_1}$; $T$ cte ⇒ $\Delta E_{int}=0$ ⇒ $Q=W$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $W$ trabajo realizado por el gas (negativo si se comprime); $n$ número de moles; $R$ constante de los gases ideales, 8,314 J/(mol·K); $T$ temperatura; $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1; $Q$ calor que entra en el gas (negativo si sale); $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $p_{1}$ presión en el estado 1; $p$ presión; $V$ volumen.</p></div>
   <ol class="steps">
     <li><b>a) Trabajo:</b>
       $$W=nRT\ln\frac{V_2}{V_1}\ \Rightarrow\ W=0{,}150(8{,}314)(350{,}15)\ln0{,}25=\mathbf{-605\ J}$$</li>
@@ -1309,8 +1321,8 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Isócora: $W=0$, $\Delta E_{int}=Q$</li>
-      <li>Gas ideal, $n$ y $V$ fijos: $\dfrac{p_b}{p_a}=\dfrac{T_b}{T_a}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $p_{b}$ presión en el estado b; $p_{a}$ presión en el estado a; $T_{b}$ temperatura en el estado b; $T_{a}$ temperatura en el estado a; $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $Q$ calor que entra en el gas (negativo si sale); $W$ trabajo realizado por el gas (negativo si se comprime); $E_{int,b}$ energía interna en el estado b; $E_{int,a}$ energía interna en el estado a; $a$ estado a (punto del diagrama $pV$); $b$ estado b (punto del diagrama $pV$); $p$ presión; $V$ volumen; $n$ número de moles; $\Delta V$ variación de volumen.</p></div>
+      <li>Base: $pV=nRT$ en cada estado con $n$ y $V$ fijos ⇒ $\dfrac{p_b}{p_a}=\dfrac{T_b}{T_a}$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $p_{b}$ presión en el estado b; $p_{a}$ presión en el estado a; $T_{b}$ temperatura en el estado b; $T_{a}$ temperatura en el estado a; $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $Q$ calor que entra en el gas (negativo si sale); $W$ trabajo realizado por el gas (negativo si se comprime); $E_{int,b}$ energía interna en el estado b; $E_{int,a}$ energía interna en el estado a; $a$ estado a (punto del diagrama $pV$); $b$ estado b (punto del diagrama $pV$); $p$ presión; $V$ volumen; $n$ número de moles; $R$ constante de los gases ideales, 8,314 J/(mol·K); $T$ temperatura; $\Delta V$ variación de volumen.</p></div>
   <ol class="steps">
     <li><b>a) Trabajo:</b> $\Delta V=0\ \Rightarrow\ W=p\,\Delta V=\mathbf{0}$</li>
     <li><b>b) Temperaturas</b> ($n$ y $V$ fijos):
@@ -1365,9 +1377,9 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Adiabática (N₂, $\gamma=1{,}40$): $T_2=T_1\Big(\dfrac{V_1}{V_2}\Big)^{\gamma-1}$</li>
+      <li>Base: adiabática $TV^{\gamma-1}$ cte (N₂, $\gamma=1{,}40$) ⇒ $T_2=T_1\Big(\dfrac{V_1}{V_2}\Big)^{\gamma-1}$</li>
       <li>$n=\dfrac{p_1V_1}{RT_1}$; $\Delta E_{int}=n\,C_V\,\Delta T$ ($C_V=20{,}76$ J/(mol·K))</li>
-    </ul>    <p class="donde"><b>Donde:</b> $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $V_{1}$ volumen en el estado 1; $V_{2}$ volumen en el estado 2; $\gamma$ cociente $C_p/C_V$ (índice adiabático); $\pi$ número π (3,1416…); $n$ número de moles; $p_{1}$ presión en el estado 1; $R$ constante de los gases ideales, 8,314 J/(mol·K); $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $C_{V}$ capacidad calorífica molar a volumen constante; $\Delta T$ variación de temperatura; $r$ razón de compresión; $p$ presión; $V$ volumen; $T$ temperatura; $Q$ calor que entra en el gas (negativo si sale).</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $V_{1}$ volumen en el estado 1; $V_{2}$ volumen en el estado 2; $\gamma$ cociente $C_p/C_V$ (índice adiabático); $\pi$ número π (3,1416…); $n$ número de moles; $p_{1}$ presión en el estado 1; $R$ constante de los gases ideales, 8,314 J/(mol·K); $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $C_{V}$ capacidad calorífica molar a volumen constante; $\Delta T$ variación de temperatura; $r$ razón de compresión; $T$ temperatura; $V$ volumen; $p$ presión; $Q$ calor que entra en el gas (negativo si sale).</p></div>
   <ol class="steps">
     <li><b>a) Temperatura en la compresión máxima</b> ($V_1/V_2=1/0{,}800=1{,}25$):
       $$T_2=T_1\Big(\frac{V_1}{V_2}\Big)^{\gamma-1}\ \Rightarrow\ T_2=293{,}15\,(1{,}25)^{0{,}40}=\mathbf{320{,}5\ K}\ (47{,}4\ ^\circ\text{C})$$</li>
@@ -1423,7 +1435,7 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Isóbara: $W=nR\Delta T$; adiabática: $W=-\Delta E_{int}=-n\,C_V\,\Delta T$; isócora: $W=0$</li>
-      <li>$C_V=C_p-R=20{,}79$ J/(mol·K)</li>
+      <li>Base: $C_p=C_V+R$ ⇒ $C_V=C_p-R=20{,}79$ J/(mol·K)</li>
     </ul>    <p class="donde"><b>Donde:</b> $W_\text{ac}$ trabajo realizado por el gas (negativo si se comprime) en el proceso a→c; $p$ presión; $\Delta V$ variación de volumen; $n$ número de moles; $R$ constante de los gases ideales, 8,314 J/(mol·K); $T_{c}$ temperatura en el estado c; $T_{a}$ temperatura en el estado a; $W_\text{cb}$ trabajo realizado por el gas (negativo si se comprime) en el proceso c→b; $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $C_{V}$ capacidad calorífica molar a volumen constante; $T_{b}$ temperatura en el estado b; $W$ trabajo realizado por el gas (negativo si se comprime); $W_\text{ba}$ trabajo realizado por el gas (negativo si se comprime) en el proceso b→a; $a$ estado a (punto del diagrama $pV$); $b$ estado b (punto del diagrama $pV$); $c$ estado c (punto del diagrama $pV$); $C_{p}$ capacidad calorífica molar a presión constante; $\Delta T$ variación de temperatura; $Q$ calor que entra en el gas (negativo si sale).</p></div>
   <ol class="steps">
     <li><b>$a\to c$ (isóbara):</b>
@@ -1625,19 +1637,26 @@
   <span class="src" data-l="U" data-ref="U Preguntas para análisis P19.1, P19.6, P19.13, P19.14, P19.20 y P19.22, pp. 638-639 (respuestas propias)">U p.638-639</span></div>
 <h2 id="chuleta"><span class="n">8</span>Chuleta, errores frecuentes y lista de comprobación</h2>
 <table>
-<tr><th>Concepto</th><th>Fórmula (ec. de U)</th></tr>
-<tr><td>Signos</td><td>$Q>0$ entra calor; $W>0$ el sistema hace trabajo (U p. 619)</td></tr>
-<tr><td>Trabajo</td><td>$dW=p\,dV$; $W=\int_{V_1}^{V_2}p\,dV$ = área bajo la curva $pV$; isobárico $W=p(V_2-V_1)$; isótermo (gas ideal) $W=nRT\ln\frac{V_2}{V_1}=nRT\ln\frac{p_1}{p_2}$; isócoro $W=0$; ciclo: $W$ = área encerrada (horario $>0$)</td></tr>
-<tr><td>Primera ley</td><td>$\Delta E_{int}=Q-W$; $Q=\Delta E_{int}+W$; $dE_{int}=dQ-p\,dV$; ciclo: $\Delta E_{int}=0$, $Q=W$; aislado: $Q=W=\Delta E_{int}=0$</td></tr>
-<tr><td>Procesos</td><td>adiabático $Q=0$, $\Delta E_{int}=-W$; isocórico $W=0$, $\Delta E_{int}=Q$; isobárico $W=p\Delta V$; isotérmico (gas ideal) $\Delta E_{int}=0$, $Q=W$</td></tr>
-<tr><td>Gas ideal: $E_{int}$</td><td>$E_{int}$ depende solo de $T$; $\Delta E_{int}=nC_V\Delta T$ en <b>cualquier</b> proceso; también $\Delta E_{int}=\frac{C_V}{R}\Delta(pV)$</td></tr>
-<tr><td>Calores molares</td><td>$Q=nC_V\Delta T$ a $V$ cte; $Q=nC_p\Delta T$ a $p$ cte; $C_p=C_V+R$; $\gamma=C_p/C_V$; monoatómico $C_V=\frac32R$, $\gamma=\frac53$; diatómico $C_V=\frac52R$, $\gamma=\frac75$; $C_V=R/(\gamma-1)$</td></tr>
-<tr><td>Adiabático gas ideal</td><td>$TV^{\gamma-1}$ cte; $pV^{\gamma}$ cte; $T^{\gamma} p^{1-\gamma}$ cte, $T_2=T_1(p_2/p_1)^{(\gamma-1)/\gamma}$; $W=nC_V(T_1-T_2)=\dfrac{p_1V_1-p_2V_2}{\gamma-1}$</td></tr>
-<tr><td>Isóbaro: reparto del calor</td><td>$W/Q=R/C_p$ (monoatómico 2/5); $\Delta E_{int}/Q=C_V/C_p=1/\gamma$</td></tr>
+<tr><th colspan="2">Fórmulas base (las del resumen del capítulo)</th></tr>
+<tr><td>Trabajo</td><td>$dW=p\,dV$; $W=\int_{V_1}^{V_2}p\,dV$ = área bajo la curva $pV$; presión constante $W=p(V_2-V_1)$; $W>0$ si el sistema se expande</td></tr>
+<tr><td>Primera ley</td><td>$\Delta E_{int}=Q-W$ ($Q>0$ entra calor, $W>0$ el sistema hace trabajo); $dE_{int}=dQ-dW$</td></tr>
+<tr><td>Procesos</td><td>adiabático $Q=0$; isocórico $W=0$; isobárico $W=p\Delta V$; isotérmico $T$ constante</td></tr>
+<tr><td>Gas ideal</td><td>$E_{int}$ solo depende de $T$; $Q=nC_V\Delta T$ a $V$ cte; $Q=nC_p\Delta T$ a $p$ cte; $C_p=C_V+R$; $\gamma=C_p/C_V$</td></tr>
+<tr><td>Adiabático de gas ideal</td><td>$TV^{\gamma-1}$ cte; $pV^{\gamma}$ cte; $W=nC_V(T_1-T_2)=\dfrac{C_V}{R}(p_1V_1-p_2V_2)=\dfrac{p_1V_1-p_2V_2}{\gamma-1}$</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Ciclo y aislado</td><td>ciclo: $\Delta E_{int}=0$, $Q=W$ = área encerrada (horario $>0$); aislado: $Q=W=\Delta E_{int}=0$ ($E_{int}$ es función de estado)</td></tr>
+<tr><td>Procesos con la primera ley</td><td>adiabático $\Delta E_{int}=-W$; isocórico $\Delta E_{int}=Q$; isotérmico (gas ideal) $\Delta E_{int}=0$, $Q=W$</td></tr>
+<tr><td>Isoterma de gas ideal</td><td>$W=nRT\ln\frac{V_2}{V_1}=nRT\ln\frac{p_1}{p_2}$ (en $\int p\,dV$ con $p=nRT/V$)</td></tr>
+<tr><td>Gas ideal: $\Delta E_{int}$</td><td>$\Delta E_{int}=nC_V\Delta T$ en <b>cualquier</b> proceso (en el isócoro $\Delta E_{int}=Q$ y solo depende de $T$); $=\frac{C_V}{R}\Delta(pV)$</td></tr>
+<tr><td>Calores molares</td><td>$C_V=R/(\gamma-1)$, $C_p=\gamma R/(\gamma-1)$ (de $C_p=C_V+R$ y $\gamma=C_p/C_V$)</td></tr>
+<tr><td>Adiabático entre dos estados</td><td>$T_2=T_1(V_1/V_2)^{\gamma-1}$; $p_2=p_1(V_1/V_2)^{\gamma}$; $T^{\gamma}p^{1-\gamma}$ cte, $T_2=T_1(p_2/p_1)^{(\gamma-1)/\gamma}$ (se elimina $V$ con $pV=nRT$)</td></tr>
+<tr><td>Isóbaro: reparto del calor</td><td>$W=nR\Delta T$; $W/Q=R/C_p$ (monoatómico 2/5); $\Delta E_{int}/Q=C_V/C_p=1/\gamma$</td></tr>
+<tr><th colspan="2">Extras (no están en el resumen del capítulo)</th></tr>
+<tr><td>Valores de $C_V$ y $\gamma$</td><td>monoatómico $C_V=\frac32R$, $\gamma=\frac53$; diatómico $C_V=\frac52R$, $\gamma=\frac75$ (tema 18)</td></tr>
 <tr><td>Ciclos (para el tema 20)</td><td>$e=W/Q_H=1-|Q_C|/Q_H$; refrigerador $K=Q_{abs}/|W|$; Carnot $e=1-T_C/T_H$</td></tr>
 <tr><td>Conversiones</td><td>$1\ \text{L}\!\cdot\!\text{atm}=101{,}3$ J; $1\ \text{atm}=1{,}013\times10^5$ Pa; $1\ \text{cal}=4{,}18$ J (o 4,186); $R=8{,}314$ J/(mol·K)</td></tr>
 </table>
-<p class="donde"><b>Símbolos:</b> $Q$ calor que entra en el gas (negativo si sale); $W$ trabajo realizado por el gas (negativo si se comprime); $p$ presión; $V$ volumen; $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1; $n$ número de moles; $R$ constante de los gases ideales, 8,314 J/(mol·K); $T$ temperatura; $p_{1}$ presión en el estado 1; $p_{2}$ presión en el estado 2; $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $E_\text{int}$ energía interna del sistema; $\Delta V$ variación de volumen; $C_{V}$ capacidad calorífica molar a volumen constante; $\Delta T$ variación de temperatura; $C_{p}$ capacidad calorífica molar a presión constante; $\gamma$ cociente $C_p/C_V$ (índice adiabático); $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $e$ eficiencia (rendimiento) del ciclo, $W/Q_H$; $Q_{H}$ calor absorbido de la fuente caliente; $Q_{C}$ calor cedido a la fuente fría; $K$ coeficiente de rendimiento del refrigerador; $Q_\text{abs}$ calor absorbido; $T_{C}$ temperatura de la fuente fría; $T_{H}$ temperatura de la fuente caliente.</p>
+<p class="donde"><b>Símbolos:</b> $W$ trabajo realizado por el gas (negativo si se comprime); $p$ presión; $V$ volumen; $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1; $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $Q$ calor que entra en el gas (negativo si sale); $E_\text{int}$ energía interna del sistema; $\Delta V$ variación de volumen; $T$ temperatura; $n$ número de moles; $C_{V}$ capacidad calorífica molar a volumen constante; $\Delta T$ variación de temperatura; $C_{p}$ capacidad calorífica molar a presión constante; $R$ constante de los gases ideales, 8,314 J/(mol·K); $\gamma$ cociente $C_p/C_V$ (índice adiabático); $T_{1}$ temperatura en el estado 1; $T_{2}$ temperatura en el estado 2; $p_{1}$ presión en el estado 1; $p_{2}$ presión en el estado 2; $e$ eficiencia (rendimiento) del ciclo, $W/Q_H$; $Q_{H}$ calor absorbido de la fuente caliente; $Q_{C}$ calor cedido a la fuente fría; $K$ coeficiente de rendimiento del refrigerador; $Q_\text{abs}$ calor absorbido; $T_{C}$ temperatura de la fuente fría; $T_{H}$ temperatura de la fuente caliente.</p>
 <ul class="checklist">
   <li>Sé la convención de signos de $Q$ y $W$ y definir sistema, entorno, estado y proceso (§1).</li>
   <li>Sé calcular el trabajo como área bajo la curva $pV$ en isóbaro, isotermo, isócoro y tramos rectos, con su signo (§1; E3, E6, E9, E1).</li>
