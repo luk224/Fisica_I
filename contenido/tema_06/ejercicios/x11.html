@@ -2,16 +2,20 @@
 {{fig:x11-planteamiento}}
 {{fig:cuarto-de-circulo-de-radio-2-1-m-con-tramo-horiz}}
 
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>$m=0{,}5\ \text{kg}$, $R=2{,}1\ \text{m}$ (cuarto de círculo), parte del reposo en A: $v_A=0$</li>
+      <li>$v_B=5{,}2\ \text{m/s}$, tramo horizontal de $5\ \text{m}$ (de B a C), velocidad nula en C, $g=9{,}81\ \text{m/s}^2$</li>
+      <li>Incógnitas: (a) $\mu_k$ en BC; (b) $W_f$ de A a B</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Teorema trabajo-energía: $W_{tot}=E_{c,2}-E_{c,1}$, con $E_c=\tfrac12mv^2$</li>
       <li>Fricción cinética: $f_k=\mu_k\,n$ ($n=mg$ en el tramo horizontal)</li>
       <li>Trabajo del peso: $W=m\,g\,h$ ($h$ = descenso vertical)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $n$ fuerza normal; $m$ masa; $g$ aceleración de la gravedad; $W_{f}$ trabajo de la fuerza de rozamiento; $\mu_{k}$ coeficiente de rozamiento cinético; $s$ desplazamiento (distancia recorrida en línea recta); $v_{B}$ rapidez en el punto B; $W_\text{peso}$ trabajo del peso; $R$ radio del cuarto de círculo; $W_{n}$ trabajo de la fuerza normal; $E_{c,B}$ energía cinética en el punto B; $W_\text{tot}$ trabajo total (suma de los trabajos de todas las fuerzas); $E_{c,2}$ energía cinética final; $E_{c,1}$ energía cinética inicial; $E_{c}$ energía cinética; $v$ rapidez; $f_{k}$ fuerza de rozamiento cinético; $W$ trabajo; $h$ altura; $v_{C}$ rapidez en el punto C; $E_{c,A}$ energía cinética en el punto A; $A$ punto de partida de la partícula (cuarto de círculo); $B$ punto final del cuarto de círculo (inicio del tramo horizontal).</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $\mu_{k}$ coeficiente de rozamiento cinético; $m$ masa; $g$ aceleración de la gravedad; $s$ desplazamiento (distancia recorrida en línea recta); $v_{B}$ rapidez en el punto B; $W_\text{peso}$ trabajo del peso; $R$ radio del cuarto de círculo; $W_{n}$ trabajo de la fuerza normal; $W_{f}$ trabajo de la fuerza de rozamiento; $E_{c,B}$ energía cinética en el punto B; $v_{A}$ rapidez en el punto A; $W_\text{tot}$ trabajo total (suma de los trabajos de todas las fuerzas); $E_{c,2}$ energía cinética final; $E_{c,1}$ energía cinética inicial; $E_{c}$ energía cinética; $v$ rapidez; $f_{k}$ fuerza de rozamiento cinético; $n$ fuerza normal; $W$ trabajo; $h$ altura; $E_{c,A}$ energía cinética en el punto A; $A$ punto de partida de la partícula (cuarto de círculo); $B$ punto final del cuarto de círculo (inicio del tramo horizontal).</p></div>
   <ol class="steps">
-    <li><b>(a) Tramo BC</b> (recto). Peso y normal son perpendiculares al desplazamiento ($W=0$); la fricción va en contra:
-      $$n=mg,\qquad W_f=-\mu_k\,m\,g\,s$$</li>
-    <li><b>Teorema entre B y C</b> ($v_B=5{,}2$ m/s, $v_C=0$, $s=5$ m):
+    <li><b>(a) Tramo BC</b> (recto). Peso y normal son perpendiculares al desplazamiento ($W=0$); la fricción va en contra ($n=mg$):
       $$-\mu_kmg\,s=0-\tfrac12mv_B^2\ \Rightarrow\ \mu_k=\frac{v_B^2}{2g\,s}=\frac{(5{,}2)^2}{2(9{,}81)(5)}=\frac{27{,}04}{98{,}1}=\mathbf{0{,}276}$$
       <span class="por">La masa se cancela.</span></li>
     <li><b>(b) Tramo AB</b> (curvo). La fricción es desconocida y variable, pero no hace falta: se obtiene $W_f$ por diferencia con el teorema.
@@ -20,10 +24,9 @@
       $$W_{peso}=mgR=(0{,}5)(9{,}81)(2{,}1)=+10{,}30\ \text{J},\qquad W_n=0$$
       <span class="por">No es $mg$ por la longitud del arco. La normal es perpendicular a la trayectoria en cada punto.</span></li>
     <li><b>Teorema entre A y B</b> ($E_{c,A}=0$):
-      $$W_{peso}+W_f=E_{c,B}=\tfrac12(0{,}5)(5{,}2)^2=6{,}76\ \text{J}$$
-      $$W_f=6{,}76-10{,}30=\mathbf{-3{,}54\ J}$$
+      $$W_{peso}+W_f=E_{c,B}=\tfrac12(0{,}5)(5{,}2)^2=6{,}76\ \text{J}\ \Rightarrow\ W_f=6{,}76-10{,}30=\mathbf{-3{,}54\ J}$$
       <span class="por">Con $g=9{,}80$ saldría $-3{,}53$ J. Sin fricción llegaría con $v=\sqrt{2gR}=6{,}42$ m/s, mayor que 5,2 m/s: la fricción tiene que quitar energía.</span></li>
-  </ol>
+    </ol>
   <p><b>Resultado:</b> $\mu_k=0{,}276$; $W_f(A\to B)=-3{,}54$ J.</p>
   <div class="recipe"><b>Receta:</b> cuando una fuerza no se puede calcular directamente (fricción en una curva), su trabajo se obtiene por diferencia: $W_{desconocida}=\Delta E_c-\sum W_{conocidas}$.</div>
   <div class="recipe"><b>Error típico:</b> calcular la fricción del arco con $\mu_kmg\cdot(\pi R/2)$ (ni la normal es $mg$ ahí, ni $\mu_k$ tiene por qué ser el del tramo horizontal); poner $W_{peso}=mg\,(\pi R/2)$ en vez de $mgR$.</div>

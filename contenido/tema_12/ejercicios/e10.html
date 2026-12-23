@@ -1,18 +1,20 @@
 <p class="enun">En cierto punto de una tubería, la rapidez del agua es de 3,00 m/s y la presión manométrica es de $5{,}00\times10^4$ Pa. Calcula la presión manométrica en un segundo punto de la tubería, 11,0 m más abajo que el primero, si el diámetro del tubo ahí es el doble que en el primer punto.</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Punto 1: $v_1=3{,}00\ \text{m/s}$, $p_1=5{,}00\times10^4\ \text{Pa}$ (manométrica)</li>
+      <li>Punto 2: $11{,}0\ \text{m}$ más abajo ($y_1-y_2=11{,}0\ \text{m}$), $D_2=2D_1$; agua $\rho=1000\ \text{kg/m}^3$</li>
+      <li>Incógnita: $p_2$ (manométrica)</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Continuidad: $A_1v_1=A_2v_2$, con $A\propto D^2$</li>
       <li>Bernoulli: $p_2=p_1+\tfrac12\rho(v_1^2-v_2^2)+\rho g(y_1-y_2)$ (presiones manométricas en ambos puntos)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $v_{2}$ rapidez del fluido en el punto 2; $v_{1}$ rapidez del fluido en el punto 1; $\rho$ densidad; $g$ aceleración de la gravedad; $y_{1}$ altura del punto 1; $y_{2}$ altura del punto 2; $p_{2}$ presión en el punto 2; $A_{1}$ área en el punto 1; $A_{2}$ área en el punto 2; $A$ área; $D$ diámetro del tubo; $p_{1}$ presión en el punto 1.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $v_{2}$ rapidez del fluido en el punto 2; $v_{1}$ rapidez del fluido en el punto 1; $p_{2}$ presión en el punto 2; $p_{1}$ presión en el punto 1; $y_{1}$ altura del punto 1; $y_{2}$ altura del punto 2; $D_{2}$ diámetro del pistón 2; $D_{1}$ diámetro del pistón 1; $\rho$ densidad; $A_{1}$ área en el punto 1; $A_{2}$ área en el punto 2; $A$ área; $D$ diámetro del tubo; $g$ aceleración de la gravedad.</p></div>
   <ol class="steps">
-    <li><b>Continuidad.</b> Diámetro doble ⇒ área cuádruple:
+    <li><b>Continuidad.</b> Diámetro doble ⇒ área cuádruple ⇒ velocidad cuatro veces menor:
       $$v_2=\frac{v_1}{4}=0{,}750\ \text{m/s}$$</li>
-    <li><b>Término cinético:</b>
-      $$\tfrac12\rho(v_1^2-v_2^2)=\tfrac12(1000)(9{,}00-0{,}5625)=4{,}22\times10^3\ \text{Pa}$$</li>
-    <li><b>Término de altura</b> ($y_1-y_2=11{,}0$ m):
-      $$\rho g(y_1-y_2)=(1000)(9{,}8)(11{,}0)=1{,}078\times10^5\ \text{Pa}$$</li>
-    <li><b>Presión en el punto 2:</b>
-      $$p_2=5{,}00\times10^4+4{,}22\times10^3+1{,}078\times10^5=\mathbf{1{,}62\times10^5\ Pa}\ \text{(manométrica)}$$
+    <li><b>Bernoulli</b> ($p_2=p_1+\tfrac12\rho(v_1^2-v_2^2)+\rho g(y_1-y_2)$):
+      $$p_2=5{,}00\times10^4+\tfrac12(1000)(9{,}00-0{,}5625)+(1000)(9{,}8)(11{,}0)=5{,}00\times10^4+4{,}22\times10^3+1{,}078\times10^5=\mathbf{1{,}62\times10^5\ Pa}\ \text{(manométrica)}$$
       <span class="por">Bajar y frenar hacen subir la presión; el término de altura domina (≈ 26 veces el cinético).</span></li>
   </ol>
 {{fig:tuberia-que-desciende-11-metros-y-duplica-su-dia}}

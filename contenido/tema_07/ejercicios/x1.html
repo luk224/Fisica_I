@@ -2,24 +2,23 @@
 {{fig:x1-planteamiento}}
 {{fig:carril-con-tramo-rugoso-bc-y-resorte-al-final-re}}
 
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Bloque: $m=5\ \text{kg}$, parte del reposo en A a $h=4\ \text{m}$ ($v_A=0$)</li>
+      <li>Rozamiento solo en BC: $L=5\ \text{m}$; resorte: $k=400\ \text{N/m}$, compresión máxima $x=25\ \text{cm}=0{,}25\ \text{m}$ en D ($v_D=0$); $g=9{,}8\ \text{m/s}^2$ (no la dan)</li>
+      <li>Incógnita: coeficiente de rozamiento dinámico $\mu$ en BC</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Conservación con fuerzas no conservativas: $E_{c,1}+E_{p,1}+W_{otras}=E_{c,2}+E_{p,2}$</li>
       <li>$E_{pg}=mgy$; $E_{pe}=\tfrac12kx^2$; $E_c=\tfrac12mv^2$</li>
       <li>Fricción cinética (tramo horizontal): $f_k=\mu\,mg$; $W_f=-\mu\,mg\,L$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $E_{c,1}$ energía cinética en el punto 1; $E_{p,1}$ energía potencial en el punto 1; $m$ masa; $g$ aceleración de la gravedad; $h$ altura; $E_{c,2}$ energía cinética en el punto 2; $E_{p,2}$ energía potencial en el punto 2; $k$ constante del resorte; $x$ estiramiento (o compresión) del resorte respecto a su longitud natural; $W_\text{otras}$ trabajo de las fuerzas no conservativas (rozamiento, fuerza externa…); $\mu$ coeficiente de rozamiento; $L$ longitud del tramo rugoso BC; $E_\text{pg}$ energía potencial gravitatoria; $y$ altura sobre el origen elegido (positiva hacia arriba); $E_\text{pe}$ energía potencial elástica (del resorte); $E_{c}$ energía cinética; $v$ rapidez; $f_{k}$ fuerza de rozamiento cinético; $W_{f}$ trabajo de la fuerza de rozamiento; $v_{D}$ rapidez en el punto D; $y_{A}$ altura del punto A.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $m$ masa; $g$ aceleración de la gravedad; $h$ altura; $\mu$ coeficiente de rozamiento; $L$ longitud del tramo rugoso BC; $k$ constante del resorte; $x$ estiramiento (o compresión) del resorte respecto a su longitud natural; $v_{A}$ rapidez en el punto A; $v_{D}$ rapidez en el punto D; $E_{c,1}$ energía cinética en el punto 1; $E_{p,1}$ energía potencial en el punto 1; $W_\text{otras}$ trabajo de las fuerzas no conservativas (rozamiento, fuerza externa…); $E_{c,2}$ energía cinética en el punto 2; $E_{p,2}$ energía potencial en el punto 2; $E_\text{pg}$ energía potencial gravitatoria; $y$ altura sobre el origen elegido (positiva hacia arriba); $E_\text{pe}$ energía potencial elástica (del resorte); $E_{c}$ energía cinética; $v$ rapidez; $f_{k}$ fuerza de rozamiento cinético; $W_{f}$ trabajo de la fuerza de rozamiento; $y_{A}$ altura del punto A.</p></div>
   <ol class="steps">
     <li><b>Cómo leer el enunciado.</b> «El resorte se ha comprimido 25 cm cuando el bloque alcanza D» ⇒ D es la compresión máxima: $v_D=0$. «Choque elástico»: no se pierde energía al tocar el resorte. No dan $g$: se usa 9,8 m/s².
-      <span class="por">Estado 1 = A (reposo, $y_A=h=4$ m); estado 2 = D (reposo, resorte comprimido $x=0{,}25$ m). Origen de alturas en el tramo horizontal.</span></li>
-    <li><b>Energías:</b>
-      $$E_{c,1}=0,\quad E_{p,1}=mgh;\qquad E_{c,2}=0,\quad E_{p,2}=\tfrac12kx^2$$</li>
-    <li><b>Fricción</b> (solo en BC, $L=5$ m; la normal no trabaja):
-      $$W_{otras}=-\mu\,mg\,L$$</li>
-    <li><b>Balance:</b>
-      $$mgh-\mu\,mg\,L=\tfrac12kx^2\ \Rightarrow\ \mu=\frac{mgh-\tfrac12kx^2}{mgL}$$</li>
-    <li><b>Números:</b>
-      $$mgh=5(9{,}8)(4)=196\ \text{J},\quad\tfrac12kx^2=\tfrac12(400)(0{,}25)^2=12{,}5\ \text{J},\quad mgL=5(9{,}8)(5)=245\ \text{J}$$
-      $$\mu=\frac{196-12{,}5}{245}=\frac{183{,}5}{245}=\mathbf{0{,}749}$$
+      <span class="por">Estado 1 = A (reposo, $y_A=h=4$ m); estado 2 = D (reposo, resorte comprimido $x=0{,}25$ m). Origen de alturas en el tramo horizontal. La fricción solo actúa en BC ($L=5$ m) y la normal no trabaja.</span></li>
+    <li><b>Balance</b> ($E_{c,1}=0$, $E_{p,1}=mgh$, $E_{c,2}=0$, $E_{p,2}=\tfrac12kx^2$, $W_{otras}=-\mu\,mg\,L$):
+      $$mgh-\mu\,mg\,L=\tfrac12kx^2\ \Rightarrow\ \mu=\frac{mgh-\tfrac12kx^2}{mgL}=\frac{5(9{,}8)(4)-\tfrac12(400)(0{,}25)^2}{5(9{,}8)(5)}=\frac{196-12{,}5}{245}=\frac{183{,}5}{245}=\mathbf{0{,}749}$$
       <span class="por">Con $g=9{,}81$ sale lo mismo (0,749). Casi toda la energía (183,5 de 196 J) se disipa en BC.</span></li>
   </ol>
   <p><b>Resultado:</b> $\mu\approx0{,}75$.</p>

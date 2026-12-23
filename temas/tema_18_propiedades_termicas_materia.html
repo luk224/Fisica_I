@@ -57,15 +57,31 @@
 </div>
 <p style="font-size:.9rem;color:var(--mut)">Es el planteamiento de las dos estrategias para resolver problemas del capítulo 18 del libro (gases ideales y teoría cinético-molecular: identificar, plantear, ejecutar, evaluar). <span class="src" data-l="U" data-ref="U Estrategias para resolver problemas 18.1 y 18.2, pp. 587 y 596">U p.587, 596</span></p>
 
-<h3>Las 6 fórmulas que hay que saber</h3>
+<h3>Las fórmulas base (son las del resumen del capítulo)</h3>
+<p>Solo hay que memorizar estas. Todas las demás de este tema se <b>deducen</b> de ellas (tabla siguiente).</p>
 <table>
 <tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
-<tr><td>$pV=nRT$; $\ n=\dfrac{m}{M}$, $\ N=nN_A$, $\ pV=NkT$</td><td>«¿qué presión hay en el tanque?», «¿cuántos moles / moléculas / qué masa?», cada vértice de un ciclo.</td></tr>
-<tr><td>$\dfrac{p_1V_1}{T_1}=\dfrac{p_2V_2}{T_2}$ ($n$ fijo); isoterma $pV$ cte, isócora $p/T$ cte, isóbara $V/T$ cte</td><td>«se comprime y se calienta», «la burbuja sube a la superficie», «el globo se enfría», los estados de un ciclo.</td></tr>
-<tr><td>$\rho=\dfrac{pM}{RT}$</td><td>«densidad de la atmósfera de Marte», «globo de aire caliente», «empuje del aire sobre una esfera».</td></tr>
-<tr><td>$\tfrac12m(v^2)_{med}=\tfrac32kT$, $\ E_{c,tr}=\tfrac32nRT$, $\ v_{rms}=\sqrt{\dfrac{3RT}{M}}$</td><td>«energía cinética media por molécula», «rapidez eficaz», «¿a qué $T$ igualan su $v_{rms}$?», «movimiento browniano».</td></tr>
-<tr><td>$Q=nC_V\Delta T$, $\ C_V=\tfrac32R$ (mono), $\tfrac52R$ (di)</td><td>«recipiente rígido», «mismo calor a H$_2$ y a Ne», calores de los ciclos (con $C_p=C_V+R$, tema 19).</td></tr>
-<tr><td>$v_{mp}:v_{med}:v_{rms}=\sqrt2:\sqrt{8/\pi}:\sqrt3$ $\ (1:1{,}128:1{,}225)$</td><td>«rapidez más probable / media / eficaz», «¿puede escapar alguna molécula?» (la cola de Maxwell-Boltzmann).</td></tr>
+<tr><td>$pV=nRT$ (18.3)</td><td>«¿qué presión hay en el tanque?», «¿cuántos moles?», cada vértice de un ciclo.</td></tr>
+<tr><td>$m_\text{total}=nM$ (18.2); $\ M=N_A\,m$ (18.8)</td><td>«¿qué masa hay?», «masa de una molécula», paso de moles a moléculas.</td></tr>
+<tr><td>$\tfrac12m(v^2)_{med}=\tfrac32kT$ (18.16); $\ E_{c,tr}=\tfrac32nRT$ (18.14); $\ k=R/N_A$</td><td>«energía cinética media por molécula», «a qué $T$ tienen la misma energía».</td></tr>
+<tr><td>$v_{rms}=\sqrt{\dfrac{3kT}{m}}$ (18.19)</td><td>«rapidez eficaz», «¿a qué $T$ igualan su $v_{rms}$?».</td></tr>
+<tr><td>$\lambda=\dfrac{V}{4\pi\sqrt2\,r^2N}$ (18.21)</td><td>«distancia media entre choques».</td></tr>
+<tr><td>$Q=nC_V\Delta T$; $\ C_V=\tfrac32R$ (mono, 18.25), $\tfrac52R$ (di, 18.26), $3R$ (sólido, 18.28)</td><td>«recipiente rígido», «mismo calor a H$_2$ y a Ne», calores de los ciclos.</td></tr>
+<tr><td>$f(v)=4\pi\Big(\dfrac{m}{2\pi kT}\Big)^{3/2}v^2e^{-mv^2/2kT}$ (18.32)</td><td>«¿qué fracción supera tal rapidez?», rapidez más probable y media.</td></tr>
+</table>
+
+<h3>Cómo sacar todas las demás a partir de esas</h3>
+<table>
+<tr><th>Fórmula derivada</th><th>Cómo se obtiene</th></tr>
+<tr><td>$\dfrac{p_1V_1}{T_1}=\dfrac{p_2V_2}{T_2}$</td><td>Escribe $pV=nRT$ en cada estado y divide por $T$: $\dfrac{pV}{T}=nR$ vale lo mismo en los dos porque $n$ y $R$ no cambian.</td></tr>
+<tr><td>Isoterma $pV$ cte; isócora $p/T$ cte; isóbara $V/T$ cte</td><td>Caso particular del anterior: lo que no cambia se cancela.</td></tr>
+<tr><td>$N=nN_A$; $\ pV=NkT$</td><td>$N=nN_A$ es la definición de mol; en $pV=nRT$ pon $n=N/N_A$ y $k=R/N_A$.</td></tr>
+<tr><td>$\rho=\dfrac{pM}{RT}$</td><td>De $pV=\dfrac mMRT$ (con $n=m/M$) despeja $m/V=\rho$.</td></tr>
+<tr><td>$v_{rms}=\sqrt{\dfrac{3RT}{M}}$</td><td>En $v_{rms}=\sqrt{3kT/m}$ sustituye $k=R/N_A$ y $m=M/N_A$: $\dfrac km=\dfrac RM$.</td></tr>
+<tr><td>$v_{mp}=\sqrt{\dfrac{2kT}{m}}$, $\ v_{med}=\sqrt{\dfrac{8kT}{\pi m}}$</td><td>Salen de $f(v)$: $v_{mp}$ es donde $f'(v)=0$ y $v_{med}=\int vf\,\mathrm dv$. Basta recordar la proporción $v_{mp}:v_{med}:v_{rms}=1:1{,}128:1{,}225$.</td></tr>
+<tr><td>$p=p_0e^{-Mgy/RT}$ (atmósfera isoterma)</td><td>$\mathrm dp=-\rho g\,\mathrm dy$ con $\rho=pM/RT$ da $\mathrm dp/p=-\dfrac{Mg}{RT}\mathrm dy$; se integra.</td></tr>
+<tr><td>$pV=\tfrac23N\big[\tfrac12m(v^2)_{med}\big]$</td><td>Suma los choques con las paredes ($p=Nm(v_x^2)_{med}/V$) con $(v_x^2)_{med}=\tfrac13(v^2)_{med}$; con (18.16) vuelve a $pV=NkT$.</td></tr>
+<tr><td>A $V$ y $T$ fijos, $m\propto p_{abs}$</td><td>De $pV=\dfrac mMRT$: $m=\dfrac{pVM}{RT}$.</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $p$ presión; $V$ volumen; $n$ número de moles; $R$ constante de los gases ideales; $T$ temperatura; $m$ masa; $M$ masa molar; $N$ número de moléculas; $N_{A}$ número de Avogadro (6,022·10²³ moléculas/mol); $k$ constante de Boltzmann (1,381·10⁻²³ J/K); $p_{1}$ presión en el estado 1; $V_{1}$ volumen en el estado 1; $T_{1}$ temperatura en el estado 1; $p_{2}$ presión en el estado 2; $V_{2}$ volumen en el estado 2; $T_{2}$ temperatura en el estado 2; $\rho$ densidad; $v$ rapidez; $E_{c,tr}$ energía cinética de traslación de las moléculas; $v_\text{rms}$ rapidez cuadrática media, $\sqrt{(v^2)_\text{med}}$; $Q$ calor transferido; $C_{V}$ capacidad calorífica molar a volumen constante; $\Delta T$ variación de temperatura; $C_{p}$ capacidad calorífica molar a presión constante; $v_\text{mp}$ rapidez más probable; $v_\text{med}$ rapidez media; $\pi$ número π (3,1416…).</p>
 
@@ -425,8 +441,8 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>$\dfrac{p_1V_1}{T_1}=\dfrac{p_2V_2}{T_2}$ ⇒ $\dfrac{V_2}{V_1}=\dfrac{p_1}{p_2}\cdot\dfrac{T_2}{T_1}$ (presiones absolutas y kelvin)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $T_{1}$ temperatura en el estado 1; $T_{2}$ temperatura en el estado 2; $p_{1}$ presión en el estado 1; $V_{1}$ volumen en el estado 1; $p_{2}$ presión en el estado 2; $V_{2}$ volumen en el estado 2; $n$ número de moles.</p></div>
+      <li>Base: $pV=nRT$ en cada estado ⇒ $\dfrac{p_1V_1}{T_1}=\dfrac{p_2V_2}{T_2}$ ⇒ $\dfrac{V_2}{V_1}=\dfrac{p_1}{p_2}\cdot\dfrac{T_2}{T_1}$ (presiones absolutas y kelvin)</li>
+    </ul>    <p class="donde"><b>Donde:</b> $T_{1}$ temperatura en el estado 1; $T_{2}$ temperatura en el estado 2; $p_{1}$ presión en el estado 1; $V_{1}$ volumen en el estado 1; $p_{2}$ presión en el estado 2; $V_{2}$ volumen en el estado 2; $n$ número de moles; $p$ presión; $V$ volumen; $R$ constante de los gases ideales; $T$ temperatura.</p></div>
   <ol class="steps">
     <li><b>Pasamos las temperaturas a kelvin:</b>
       $$T_1=4{,}0+273{,}15=277{,}15\ \text{K},\qquad T_2=23{,}0+273{,}15=296{,}15\ \text{K}$$</li>
@@ -492,7 +508,7 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>$n=\dfrac{pV}{RT}$; $N=n\,N_A$ (o $N=\dfrac{pV}{kT}$); a $V$, $T$ fijos, $N\propto p$</li>
+      <li>Base: $pV=nRT$ ⇒ $n=\dfrac{pV}{RT}$; $N=n\,N_A$ (o, con $k=R/N_A$, $N=\dfrac{pV}{kT}$); a $V$, $T$ fijos, $N\propto p$</li>
     </ul>    <p class="donde"><b>Donde:</b> $p$ presión; $V$ volumen; $n$ número de moles; $R$ constante de los gases ideales; $T$ temperatura; $N$ número de moléculas; $N_{A}$ número de Avogadro (6,022·10²³ moléculas/mol); $N_{2}$ número de moléculas a 1,00 atm (apartado b); $N_{1}$ número de moléculas en el estado 1; $p_{2}$ presión en el estado 2; $p_{1}$ presión en el estado 1; $k$ constante de Boltzmann (1,381·10⁻²³ J/K).</p></div>
   <ol class="steps">
     <li><b>Datos en SI:</b>
@@ -602,9 +618,9 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>$v_{mp}=\sqrt{\dfrac{2RT}{M}}$; $v_{med}=\sqrt{\dfrac{8RT}{\pi M}}$; $v_{rms}=\sqrt{\dfrac{3RT}{M}}$ (porque $k/m=R/M$)</li>
+      <li>Base: $v_{rms}=\sqrt{\dfrac{3kT}{m}}$ y $\dfrac km=\dfrac RM$ ⇒ $v_{rms}=\sqrt{\dfrac{3RT}{M}}$; las otras dos salen de $f(v)$ ($v_{mp}$: $f'=0$; $v_{med}=\int vf\,\mathrm dv$): $v_{mp}=\sqrt{\dfrac{2RT}{M}}$, $v_{med}=\sqrt{\dfrac{8RT}{\pi M}}$</li>
       <li>$M=0{,}0440$ kg/mol</li>
-    </ul>    <p class="donde"><b>Donde:</b> $v_\text{mp}$ rapidez más probable; $v_\text{med}$ rapidez media; $\pi$ número π (3,1416…); $v_\text{rms}$ rapidez cuadrática media, $\sqrt{(v^2)_\text{med}}$; $T$ temperatura; $M$ masa molar; $R$ constante de los gases ideales; $k$ constante de Boltzmann (1,381·10⁻²³ J/K); $m$ masa de una molécula.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $v_\text{mp}$ rapidez más probable; $v_\text{med}$ rapidez media; $\pi$ número π (3,1416…); $v_\text{rms}$ rapidez cuadrática media, $\sqrt{(v^2)_\text{med}}$; $T$ temperatura; $M$ masa molar; $R$ constante de los gases ideales; $k$ constante de Boltzmann (1,381·10⁻²³ J/K); $m$ masa de una molécula; $f$ función de distribución de rapideces de Maxwell-Boltzmann; $v$ rapidez.</p></div>
   <ol class="steps">
     <li><b>a) Rapidez más probable:</b> $v_{mp}=\sqrt{2RT/M}$.
       $$v_{mp}=\sqrt{\frac{2(8{,}314)(300)}{0{,}0440}}=\sqrt{\frac{4988}{0{,}0440}}=\sqrt{1{,}134\times10^5}=\mathbf{337\ m/s}$$</li>
@@ -639,9 +655,9 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>$p_{abs}=p_{man}+p_{atm}$; $pV=\dfrac mM\,RT$ ⇒ a $V$, $T$ fijos: $m\propto p_{abs}$</li>
+      <li>$p_{abs}=p_{man}+p_{atm}$; base $pV=nRT$ con $n=\dfrac mM$ ⇒ a $V$, $T$ fijos: $m\propto p_{abs}$</li>
       <li>Volumen del cilindro: $V=\pi r^2h$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $p_{1}$ presión absoluta inicial; $p_{2}$ presión absoluta final; $V$ volumen; $\pi$ número π (3,1416…); $r$ radio interior del cilindro; $h$ altura del cilindro; $T$ temperatura; $m_{1}$ masa de propano inicial; $M$ masa molar; $R$ constante de los gases ideales; $m_{2}$ masa de propano final; $p_\text{abs}$ presión absoluta; $p_\text{man}$ presión manométrica (sobre la atmosférica); $p_\text{atm}$ presión atmosférica; $p$ presión; $m$ masa.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $p_{1}$ presión absoluta inicial; $p_{2}$ presión absoluta final; $V$ volumen; $\pi$ número π (3,1416…); $r$ radio interior del cilindro; $h$ altura del cilindro; $T$ temperatura; $m_{1}$ masa de propano inicial; $M$ masa molar; $R$ constante de los gases ideales; $m_{2}$ masa de propano final; $p_\text{abs}$ presión absoluta; $p_\text{man}$ presión manométrica (sobre la atmosférica); $p_\text{atm}$ presión atmosférica; $p$ presión; $n$ número de moles; $m$ masa.</p></div>
   <ol class="steps">
     <li><b>Presiones absolutas</b> (sumamos la atmosférica, $1{,}013\times10^5$ Pa):
       $$p_1=1{,}30\times10^6+1{,}013\times10^5=1{,}401\times10^6\ \text{Pa},\qquad p_2=3{,}40\times10^5+1{,}013\times10^5=4{,}413\times10^5\ \text{Pa}$$</li>
@@ -685,9 +701,9 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Densidad de un gas ideal: $\rho=\dfrac{p\,M}{R\,T}$ ($p$ en Pa, $M$ en kg/mol, $T$ en K)</li>
+      <li>Base: $pV=\dfrac mMRT$ ⇒ $\rho=\dfrac mV=\dfrac{p\,M}{R\,T}$ ($p$ en Pa, $M$ en kg/mol, $T$ en K)</li>
       <li>CO₂: $M=0{,}044$ kg/mol; N₂: $M=0{,}028$ kg/mol</li>
-    </ul>    <p class="donde"><b>Donde:</b> $\rho$ densidad; $p$ presión; $T$ temperatura; $M$ masa molar; $R$ constante de los gases ideales.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $\rho$ densidad; $p$ presión; $T$ temperatura; $M$ masa molar; $V$ volumen; $m$ masa; $R$ constante de los gases ideales.</p></div>
   <ol class="steps">
     <li><b>a) Marte</b> (ya está en Pa y K), con $\rho=\dfrac{pM}{RT}$:
       $$\rho=\frac{650\cdot0{,}044}{8{,}314\cdot253}=\frac{28{,}6}{2103}=\mathbf{0{,}0136\ kg/m^3}$$</li>
@@ -1059,8 +1075,8 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Mismo gas: $\dfrac{p_1V_1}{T_1}=\dfrac{p_2V_2}{T_2}$; con $T_1=T_2$: $p_1V_1=p_2V_2$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $p_{1}$ presión en el estado 1; $V_{1}$ volumen en el estado 1; $p_{2}$ presión en el estado 2; $V_{2}$ volumen en el estado 2; $T_{1}$ temperatura en el estado 1; $T_{2}$ temperatura en el estado 2; $T$ temperatura.</p></div>
+      <li>Base: $pV=nRT$ en cada estado. Como $nR$ no cambia, $\dfrac{p_1V_1}{T_1}=\dfrac{p_2V_2}{T_2}$; con $T_1=T_2$: $p_1V_1=p_2V_2$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $p_{1}$ presión en el estado 1; $V_{1}$ volumen en el estado 1; $p_{2}$ presión en el estado 2; $V_{2}$ volumen en el estado 2; $T_{1}$ temperatura en el estado 1; $T_{2}$ temperatura en el estado 2; $p$ presión; $V$ volumen; $n$ número de moles; $R$ constante de los gases ideales; $T$ temperatura.</p></div>
   <ol class="steps">
     <li><b>Temperatura constante:</b> en $\dfrac{p_1V_1}{T_1}=\dfrac{p_2V_2}{T_2}$ se cancelan las $T$.
       $$p_1V_1=p_2V_2\ \Rightarrow\ p_2=p_1\frac{V_1}{V_2}=0{,}355\cdot\frac{0{,}110}{0{,}390}=0{,}355\cdot0{,}282=\mathbf{0{,}100\ atm}$$
@@ -1084,8 +1100,8 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>$p$ y $n$ constantes: $\dfrac{V_1}{T_1}=\dfrac{V_2}{T_2}$ (con $T$ absoluta)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $T_{1}$ temperatura en el estado 1; $V_{1}$ volumen en el estado 1; $V_{2}$ volumen en el estado 2; $T_{2}$ temperatura en el estado 2; $n$ número de moles; $p$ presión; $T$ temperatura; $p_{1}$ presión en el estado 1; $p_{2}$ presión en el estado 2.</p></div>
+      <li>Base: $pV=nRT$. Con $p$ y $n$ constantes, $V/T=nR/p$ no cambia: $\dfrac{V_1}{T_1}=\dfrac{V_2}{T_2}$ (con $T$ absoluta)</li>
+    </ul>    <p class="donde"><b>Donde:</b> $T_{1}$ temperatura en el estado 1; $V_{1}$ volumen en el estado 1; $V_{2}$ volumen en el estado 2; $T_{2}$ temperatura en el estado 2; $n$ número de moles; $p$ presión; $V$ volumen; $R$ constante de los gases ideales; $T$ temperatura; $p_{1}$ presión en el estado 1; $p_{2}$ presión en el estado 2.</p></div>
   <ol class="steps">
     <li><b>Pasamos $T_1$ a kelvin</b> (la ley de los gases exige temperatura absoluta):
       $$T_1=19{,}0+273{,}15=292{,}15\ \text{K}$$</li>
@@ -1111,8 +1127,8 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>$p_2=p_1\dfrac{V_1}{V_2}\dfrac{T_2}{T_1}$ (kelvin)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $T_{1}$ temperatura en el estado 1; $T_{2}$ temperatura en el estado 2; $p_{1}$ presión en el estado 1; $V_{1}$ volumen en el estado 1; $p_{2}$ presión en el estado 2; $V_{2}$ volumen en el estado 2; $n$ número de moles; $p$ presión.</p></div>
+      <li>Base: $pV=nRT$ en cada estado ($nR$ no cambia) ⇒ $p_2=p_1\dfrac{V_1}{V_2}\dfrac{T_2}{T_1}$ (kelvin)</li>
+    </ul>    <p class="donde"><b>Donde:</b> $T_{1}$ temperatura en el estado 1; $T_{2}$ temperatura en el estado 2; $p_{1}$ presión en el estado 1; $V_{1}$ volumen en el estado 1; $p_{2}$ presión en el estado 2; $V_{2}$ volumen en el estado 2; $n$ número de moles; $p$ presión; $V$ volumen; $R$ constante de los gases ideales; $T$ temperatura.</p></div>
   <ol class="steps">
     <li><b>Pasamos las temperaturas a kelvin:</b>
       $$T_1=27+273{,}15=300{,}15\ \text{K},\qquad T_2=157+273{,}15=430{,}15\ \text{K}$$</li>
@@ -1196,8 +1212,8 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>TPE: $T=0$ °C $=273{,}15$ K, $p=1$ atm</li>
-      <li>$V_V=V\,\dfrac{p_T}{p_V}\,\dfrac{T_V}{T_T}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $T_{V}$ temperatura en Venus; $p_{T}$ presión en la Tierra; $V$ volumen; $T_{T}$ temperatura en la Tierra; $p_{V}$ presión en Venus; $V_{V}$ volumen en Venus; $n$ número de moles; $T$ temperatura; $p$ presión.</p></div>
+      <li>Base: $pV=nRT$ en cada estado ($nR$ no cambia) ⇒ $V_V=V\,\dfrac{p_T}{p_V}\,\dfrac{T_V}{T_T}$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $T_{V}$ temperatura en Venus; $p_{T}$ presión en la Tierra; $V$ volumen; $T_{T}$ temperatura en la Tierra; $p_{V}$ presión en Venus; $V_{V}$ volumen en Venus; $n$ número de moles; $T$ temperatura; $p$ presión; $R$ constante de los gases ideales.</p></div>
   <ol class="steps">
     <li><b>Pasamos la temperatura de Venus a kelvin:</b>
       $$T_V=1003+273{,}15=1276{,}15\ \text{K}$$</li>
@@ -1285,9 +1301,9 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Atmósfera isoterma: $p=p_0\,e^{-M g\,y/(R T)}$; altura de escala $H=\dfrac{RT}{Mg}$</li>
+      <li>Atmósfera isoterma: de $\mathrm dp=-\rho g\,\mathrm dy$ con $\rho=\dfrac{pM}{RT}$ ⇒ $p=p_0\,e^{-M g\,y/(R T)}$; altura de escala $H=\dfrac{RT}{Mg}$</li>
       <li>$T=273{,}15$ K, $g=9{,}80$ m/s², $M=0{,}0288$ kg/mol</li>
-    </ul>    <p class="donde"><b>Donde:</b> $p_{0}$ presión al nivel del suelo; $e$ eficiencia (rendimiento) térmica, $e=W/Q_H$; $y$ altura sobre el nivel de referencia; $H$ altura de escala de la atmósfera, $H=RT/(Mg)$; $R$ constante de los gases ideales; $T$ temperatura; $M$ masa molar; $g$ aceleración de la gravedad; $p$ presión a la altura $y$.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $p_{0}$ presión al nivel del suelo; $e$ eficiencia (rendimiento) térmica, $e=W/Q_H$; $y$ altura sobre el nivel de referencia; $H$ altura de escala de la atmósfera, $H=RT/(Mg)$; $R$ constante de los gases ideales; $T$ temperatura; $M$ masa molar; $g$ aceleración de la gravedad; $p$ presión a la altura $y$; $\rho$ densidad.</p></div>
   <ol class="steps">
     <li><b>Condición</b> $p=0{,}90\,p_0$ en $p=p_0\,e^{-y/H}$: se cancela $p_0$, se toma $\ln$ y se despeja $y$:
       $$0{,}90\,p_0=p_0\,e^{-y/H}\ \Rightarrow\ 0{,}90=e^{-y/H}\ \Rightarrow\ \ln0{,}90=-\frac{y}{H}\ \Rightarrow\ y=-H\ln0{,}90$$</li>
@@ -1317,7 +1333,7 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Volumen por molécula: $\dfrac VN=\dfrac{kT}{p}=\dfrac{RT}{N_A\,p}$; arista del cubo: $l=\Big(\dfrac VN\Big)^{1/3}$</li>
+      <li>Base: $pV=NkT$ (de $pV=nRT$ con $n=N/N_A$) ⇒ volumen por molécula: $\dfrac VN=\dfrac{kT}{p}=\dfrac{RT}{N_A\,p}$; arista del cubo: $l=\Big(\dfrac VN\Big)^{1/3}$</li>
     </ul>    <p class="donde"><b>Donde:</b> $T$ temperatura; $p$ presión; $V$ volumen; $N$ número de moléculas; $R$ constante de los gases ideales; $N_{A}$ número de Avogadro (6,022·10²³ moléculas/mol); $l$ distancia media entre moléculas (lado del cubo por molécula); $k$ constante de Boltzmann (1,381·10⁻²³ J/K); $n$ número de moles.</p></div>
   <ol class="steps">
     <li><b>Datos en SI:</b>
@@ -1504,21 +1520,26 @@
   <span class="src" data-l="P" data-ref="Guion propio basado en U §18.1-18.6, pp. 585-607">P</span></div>
 <h2 id="chuleta"><span class="n">8</span>Chuleta, errores frecuentes y lista de comprobación</h2>
 <table>
-<tr><th>Concepto</th><th>Fórmula (ec. de U)</th></tr>
-<tr><td>Cantidad de sustancia</td><td>$m_{total}=nM$ (18.2); $N=nN_A$; $M=N_Am$ (18.8); $N_A=6{,}022\times10^{23}$ mol$^{-1}$; $k=R/N_A=1{,}381\times10^{-23}$ J/K</td></tr>
-<tr><td>Gas ideal</td><td>$pV=nRT$ (18.3); $pV=\tfrac{m}{M}RT$ (18.4); $pV=NkT$ (18.18); $R=8{,}314$ J/(mol·K) $=0{,}08206$ L·atm/(mol·K); 1 mol a TPE: 22,4 L</td></tr>
-<tr><td>Densidad</td><td>$\rho=pM/RT$ (18.5)</td></tr>
-<tr><td>Dos estados (mismo $n$)</td><td>$\dfrac{p_1V_1}{T_1}=\dfrac{p_2V_2}{T_2}$ (18.6); $p$ absoluta y $T$ en K</td></tr>
-<tr><td>Procesos (ciclos)</td><td>isoterma: $pV$ cte; isócora: $p/T$ cte; isóbara: $V/T$ cte; sin $n$: $nT=pV/R$ y $nC_V\Delta T=\tfrac{C_V}{R}\Delta(pV)$</td></tr>
-<tr><td>Si cambia la cantidad de gas</td><td>$n$ o $m$ en cada estado con (18.3)-(18.4) y restar; $V$, $T$ fijos: $m\propto p_{abs}$</td></tr>
-<tr><td>Atmósfera isoterma</td><td>$p=p_0e^{-Mgy/RT}$; altura de escala $RT/Mg\approx8{,}05$ km</td></tr>
+<tr><th colspan="2">Fórmulas base (las del resumen del capítulo)</th></tr>
+<tr><td>Gas ideal</td><td>$pV=nRT$ (18.3); $R=8{,}314$ J/(mol·K) $=0{,}08206$ L·atm/(mol·K); 1 mol a TPE: 22,4 L</td></tr>
+<tr><td>Cantidad de sustancia</td><td>$m_{total}=nM$ (18.2); $M=N_Am$ (18.8); $N_A=6{,}022\times10^{23}$ mol$^{-1}$; $k=R/N_A=1{,}381\times10^{-23}$ J/K</td></tr>
+<tr><td>Energía y temperatura</td><td>$E_{c,tr}=\tfrac32nRT$ (18.14); $\tfrac12m(v^2)_{med}=\tfrac32kT$ (18.16)</td></tr>
+<tr><td>Rapidez eficaz</td><td>$v_{rms}=\sqrt{3kT/m}$ (18.19); $M$ en kg/mol si se usa $R$</td></tr>
+<tr><td>Trayectoria libre media</td><td>$\lambda=\dfrac{V}{4\pi\sqrt2\,r^2N}$ (18.21); $t_{med}=\lambda/v$</td></tr>
+<tr><td>Capacidades caloríficas</td><td>$Q=nC_V\Delta T$; $C_V=\tfrac32R$ monoatómico (18.25); $C_V=\tfrac52R$ diatómico (18.26); sólidos $3R$ (18.28)</td></tr>
+<tr><td>Maxwell-Boltzmann</td><td>$f(v)=4\pi\left(\tfrac{m}{2\pi kT}\right)^{3/2}v^2e^{-mv^2/2kT}$ (18.32)</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Dos estados (mismo $n$)</td><td>$\dfrac{p_1V_1}{T_1}=\dfrac{p_2V_2}{T_2}$: $pV=nRT$ en cada estado y se divide por $T$ ($nR$ no cambia); $p$ absoluta y $T$ en K</td></tr>
+<tr><td>Procesos (ciclos)</td><td>isoterma: $pV$ cte; isócora: $p/T$ cte; isóbara: $V/T$ cte (lo que no cambia se cancela); sin $n$: $nT=pV/R$ y $nC_V\Delta T=\tfrac{C_V}{R}\Delta(pV)$</td></tr>
+<tr><td>Moléculas</td><td>$N=nN_A$; $pV=NkT$ (en $pV=nRT$ pon $n=N/N_A$, $k=R/N_A$)</td></tr>
+<tr><td>Densidad</td><td>$\rho=pM/RT$ (de $pV=\tfrac mMRT$ se despeja $m/V$)</td></tr>
+<tr><td>Si cambia la cantidad de gas</td><td>$n$ o $m$ en cada estado con $pV=\tfrac mMRT$ y restar; $V$, $T$ fijos: $m\propto p_{abs}$</td></tr>
+<tr><td>Rapidez con $R$ y $M$</td><td>$v_{rms}=\sqrt{3RT/M}$ (porque $k/m=R/M$)</td></tr>
+<tr><td>Rapideces de Maxwell-Boltzmann</td><td>$v_{mp}=\sqrt{2kT/m}$ ($f'=0$), $v_{med}=\sqrt{8kT/\pi m}$ ($\int vf\,\mathrm dv$); proporción $v_{mp}:v_{med}:v_{rms}=1:1{,}128:1{,}225$; tabla 18.2</td></tr>
+<tr><td>Atmósfera isoterma</td><td>$p=p_0e^{-Mgy/RT}$: de $\mathrm dp=-\rho g\,\mathrm dy$ con $\rho=pM/RT$; altura de escala $RT/Mg\approx8{,}05$ km</td></tr>
+<tr><td>Presión por choques</td><td>$p=Nm(v_x^2)_{med}/V$ (18.11) y $(v_x^2)_{med}=\tfrac13(v^2)_{med}$ dan $pV=\tfrac23N\left[\tfrac12m(v^2)_{med}\right]$ (18.12)</td></tr>
+<tr><th colspan="2">Extras del libro (no están en el resumen)</th></tr>
 <tr><td>Van der Waals</td><td>$\left(p+\dfrac{an^2}{V^2}\right)(V-nb)=nRT$ (18.7); $b$: volumen de las moléculas; $a$: atracción</td></tr>
-<tr><td>Presión por choques</td><td>$p=Nm(v_x^2)_{med}/V$ (18.11); $pV=\tfrac23N\left[\tfrac12m(v^2)_{med}\right]$ (18.12); $(v_x^2)_{med}=\tfrac13(v^2)_{med}$</td></tr>
-<tr><td>Energía y temperatura</td><td>$E_{c,tr}=\tfrac32nRT$ (18.14); $\tfrac12m(v^2)_{med}=\tfrac32kT$ (18.16); por mol: $\tfrac32RT$ (18.17)</td></tr>
-<tr><td>Rapidez eficaz</td><td>$v_{rms}=\sqrt{3kT/m}=\sqrt{3RT/M}$ (18.19); $M$ en kg/mol</td></tr>
-<tr><td>Trayectoria libre media</td><td>$\lambda=\dfrac{V}{4\pi\sqrt2\,r^2N}=\dfrac{kT}{4\pi\sqrt2\,r^2p}$ (18.21-18.22); $t_{med}=\lambda/v$</td></tr>
-<tr><td>Capacidades caloríficas</td><td>$Q=nC_V\Delta T$ (18.24); $C_V=\tfrac32R$ monoatómico (18.25); $C_V=\tfrac52R$ diatómico (18.26); sólidos $3R$ (18.28)</td></tr>
-<tr><td>Maxwell-Boltzmann</td><td>$f(v)=4\pi\left(\tfrac{m}{2\pi kT}\right)^{3/2}v^2e^{-mv^2/2kT}$ (18.32); $v_{mp}=\sqrt{2kT/m}$, $v_{med}=\sqrt{8kT/\pi m}$, $v_{rms}=\sqrt{3kT/m}$ (18.34-18.36); proporción $1:1{,}128:1{,}225$; tabla 18.2</td></tr>
 <tr><td>Fases</td><td>punto triple (agua 273,16 K; 610 Pa); punto crítico del agua 647,4 K y $221{,}2\times10^5$ Pa; por debajo de la presión del punto triple no hay líquido; sublimación</td></tr>
 </table>
 <!--def: a = constante de van der Waals que mide la atracción entre moléculas-->
@@ -1527,7 +1548,7 @@
 <!--def: m = masa (de una molécula en $\tfrac12 m(v^2)_\text{med}$ y en las rapideces)-->
 <!--def: c = calor específico-->
 <!--def: e = base de los logaritmos neperianos (en la atmósfera isoterma); en la eficiencia térmica es la eficiencia $e=W/Q_H$-->
-<p class="donde"><b>Símbolos:</b> $m_\text{total}$ masa total del gas; $n$ número de moles; $M$ masa molar; $N$ número de moléculas; $N_{A}$ número de Avogadro (6,022·10²³ moléculas/mol); $m$ masa (de una molécula en $\tfrac12 m(v^2)_\text{med}$ y en las rapideces); $k$ constante de Boltzmann (1,381·10⁻²³ J/K); $R$ constante de los gases ideales; $p$ presión; $V$ volumen; $T$ temperatura; $\rho$ densidad; $p_{1}$ presión en el estado 1; $V_{1}$ volumen en el estado 1; $T_{1}$ temperatura en el estado 1; $p_{2}$ presión en el estado 2; $V_{2}$ volumen en el estado 2; $T_{2}$ temperatura en el estado 2; $C_{V}$ capacidad calorífica molar a volumen constante; $\Delta T$ variación de temperatura; $p_\text{abs}$ presión absoluta; $p_{0}$ presión de referencia; $e$ base de los logaritmos neperianos (en la atmósfera isoterma); en la eficiencia térmica es la eficiencia $e=W/Q_H$; $g$ aceleración de la gravedad; $a$ constante de van der Waals que mide la atracción entre moléculas; $b$ constante de van der Waals: volumen propio de un mol de moléculas; $v_{x}$ componente $x$ de la velocidad; $v$ rapidez; $E_{c,tr}$ energía cinética de traslación de las moléculas; $v_\text{rms}$ rapidez cuadrática media, $\sqrt{(v^2)_\text{med}}$; $\lambda$ trayectoria libre media (distancia media entre dos choques); $\pi$ número π (3,1416…); $t_\text{med}$ tiempo libre medio entre choques; $Q$ calor transferido; $f$ función de distribución de rapideces de Maxwell-Boltzmann; $v_\text{mp}$ rapidez más probable; $v_\text{med}$ rapidez media.</p>
+<p class="donde"><b>Símbolos:</b> $p$ presión; $V$ volumen; $n$ número de moles; $R$ constante de los gases ideales; $T$ temperatura; $m_\text{total}$ masa total del gas; $M$ masa molar; $N_{A}$ número de Avogadro (6,022·10²³ moléculas/mol); $m$ masa (de una molécula en $\tfrac12 m(v^2)_\text{med}$ y en las rapideces); $k$ constante de Boltzmann (1,381·10⁻²³ J/K); $E_{c,tr}$ energía cinética de traslación de las moléculas; $v$ rapidez; $v_\text{rms}$ rapidez cuadrática media, $\sqrt{(v^2)_\text{med}}$; $\lambda$ trayectoria libre media (distancia media entre dos choques); $\pi$ número π (3,1416…); $N$ número de moléculas; $t_\text{med}$ tiempo libre medio entre choques; $Q$ calor transferido; $C_{V}$ capacidad calorífica molar a volumen constante; $\Delta T$ variación de temperatura; $f$ función de distribución de rapideces de Maxwell-Boltzmann; $e$ base de los logaritmos neperianos (en la atmósfera isoterma); en la eficiencia térmica es la eficiencia $e=W/Q_H$; $p_{1}$ presión en el estado 1; $V_{1}$ volumen en el estado 1; $T_{1}$ temperatura en el estado 1; $p_{2}$ presión en el estado 2; $V_{2}$ volumen en el estado 2; $T_{2}$ temperatura en el estado 2; $\rho$ densidad; $p_\text{abs}$ presión absoluta; $v_\text{mp}$ rapidez más probable; $v_\text{med}$ rapidez media; $p_{0}$ presión de referencia; $g$ aceleración de la gravedad; $y$ altura sobre el nivel de referencia; $v_{x}$ componente $x$ de la velocidad; $a$ constante de van der Waals que mide la atracción entre moléculas; $b$ constante de van der Waals: volumen propio de un mol de moléculas.</p>
 <div class="box warn"><span class="h">Otros errores frecuentes de este tema</span>
 <ul>
     <li>Usar (18.6) cuando la cantidad de gas cambia (escapa o se añade): hay que calcular $n$ o $m$ en cada estado.</li>

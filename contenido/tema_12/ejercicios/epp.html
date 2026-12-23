@@ -1,4 +1,10 @@
 <p class="enun">Un gran tanque cilíndrico de diámetro $D$ está abierto al aire libre en la parte superior y contiene agua hasta una altura $H$. Se abre en el fondo un pequeño orificio circular de diámetro $d\ll D$ (figura 12.32). Desprecia los efectos de la viscosidad. a) Encuentra $y$, la altura del agua en el tanque un tiempo $t$ después de abrir el orificio, como función de $t$. b) ¿Cuánto tiempo se tarda en vaciar el tanque por completo? c) Si se duplica la altura inicial $H$, ¿en qué factor aumenta el tiempo de vaciado?</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Tanque de diámetro $D$ abierto, con agua hasta $H$; orificio circular de diámetro $d\ll D$ en el fondo</li>
+      <li>Sin viscosidad; Torricelli: $v=\sqrt{2g\,y}$</li>
+      <li>Incógnitas: $y(t)$, tiempo de vaciado $t_{vac}$ y el factor al duplicar $H$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Torricelli: $v=\sqrt{2g\,y}$ ($y$ = altura del agua sobre el orificio)</li>
@@ -9,8 +15,7 @@
     <li><b>Ecuación del vaciado.</b> Lo que sale es lo que baja el nivel:
       $$\frac{\pi D^2}{4}\left(-\frac{dy}{dt}\right)=\frac{\pi d^2}{4}\sqrt{2g\,y}\ \Rightarrow\ \frac{dy}{dt}=-\Big(\frac dD\Big)^2\sqrt{2g}\,\sqrt y$$</li>
     <li><b>a) Integrar</b> (variables separables, $y=H$ en $t=0$):
-      $$\frac{dy}{\sqrt y}=-\Big(\frac dD\Big)^2\sqrt{2g}\,dt\ \Rightarrow\ 2\sqrt y-2\sqrt H=-\Big(\frac dD\Big)^2\sqrt{2g}\;t$$
-      $$y(t)=\left[\sqrt H-\Big(\frac dD\Big)^2\sqrt{\frac g2}\;t\right]^2$$</li>
+      $$\frac{dy}{\sqrt y}=-\Big(\frac dD\Big)^2\sqrt{2g}\,dt\ \Rightarrow\ 2\sqrt y-2\sqrt H=-\Big(\frac dD\Big)^2\sqrt{2g}\;t\ \Rightarrow\ y(t)=\left[\sqrt H-\Big(\frac dD\Big)^2\sqrt{\frac g2}\;t\right]^2$$</li>
     <li><b>b) Vaciado</b> ($y=0$):
       $$t_{vac}=\Big(\frac Dd\Big)^2\sqrt{\frac{2H}{g}}\qquad\text{es decir, }y=H\Big(1-\frac{t}{t_{vac}}\Big)^2$$</li>
     <li><b>c) Doble altura:</b>

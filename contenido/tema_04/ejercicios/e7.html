@@ -1,20 +1,27 @@
 <p class="enun">Una persona de peso 625 N está de pie sobre una báscula dentro de un ascensor que acelera hacia arriba a 2.50 m/s². a) ¿Qué marca la báscula? b) Si además lleva un paquete de 3.85 kg colgado de una cuerda vertical, ¿qué tensión hay en la cuerda?</p>
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Persona: $w=625\ \text{N}$; ascensor con $a=2{,}50\ \text{m/s}^2$ hacia arriba</li>
+      <li>Paquete: $m_p=3{,}85\ \text{kg}$, colgado de una cuerda vertical</li>
+      <li>Incógnitas: lectura de la báscula $n$ y tensión $T$</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>$m=\dfrac{w}{g}$; ascensor que acelera hacia arriba ($+y$): $n-w=m\,a$ ⇒ $n=m(g+a)$</li>
       <li>Paquete colgado: $T-m\,g=m\,a$ ⇒ $T=m(g+a)$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $m$ masa; $n$ fuerza normal; $w$ peso del cuerpo (fuerza de gravedad, $w=mg$); $a$ aceleración; $T$ tensión de la cuerda; $g$ aceleración de la gravedad (9,80 m/s²); $y$ coordenada vertical (eje $y$, positivo hacia arriba).</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $m$ masa; $w$ peso del cuerpo (fuerza de gravedad, $w=mg$); $g$ aceleración de la gravedad (9,80 m/s²); $n$ fuerza normal; $a$ aceleración; $T$ tensión de la cuerda; $m_{p}$ masa del paquete; $y$ coordenada vertical (eje $y$, positivo hacia arriba).</p></div>
   <ol class="steps">
     <li><b>Masa de la persona:</b>
-      $$m=\frac{625}{9.80}=63.8\ \text{kg}$$</li>
+      $$m=\frac{w}{g}=\frac{625}{9.80}=63.8\ \text{kg}$$</li>
     <li><b>a) Lectura de la báscula</b> (la normal, no el peso):
-      $$n=w+m\,a=625+63.8(2.50)=\mathbf{784\ N}$$
+      $$n-w=m\,a\ \Rightarrow\ n=w+m\,a=625+63.8(2.50)=\mathbf{784\ N}$$
       <span class="por">Mayor que el peso real porque la fuerza neta debe apuntar hacia arriba.</span></li>
     <li><b>b) Tensión de la cuerda:</b>
-      $$T=m(g+a)=3.85(9.80+2.50)=3.85(12.30)=\mathbf{47.4\ N}$$
-      <span class="por">Con el ascensor en reposo sería $mg=37.7$ N.</span></li>
+      $$T-m_p g=m_p a\ \Rightarrow\ T=m_p(g+a)=3.85(9.80+2.50)=3.85(12.30)=\mathbf{47.4\ N}$$
+      <span class="por">Con el ascensor en reposo sería $m_p g=37.7$ N.</span></li>
   </ol>
   {{fig:diagramas-de-cuerpo-libre-en-un-ascensor-que-ace}}
 
   <div class="recipe"><b>Receta:</b> en un ascensor que acelera hacia arriba, la normal (o la tensión de algo colgado) vale $m(g+a)$, con $a>0$ hacia arriba; siempre plantea $\sum F=ma$ con un diagrama de cuerpo libre por cada cuerpo (persona y paquete son sistemas distintos).</div>
   <div class="recipe"><b>Error típico:</b> poner $n=w$ (solo es cierto si $a=0$), o invertir el signo ($m(g-a)$ cuando el ascensor acelera hacia arriba en vez de hacia abajo).</div>
+<!--def: m_p = masa del paquete-->

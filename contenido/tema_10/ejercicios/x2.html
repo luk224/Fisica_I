@@ -1,5 +1,11 @@
 <p class="enun">Un cuerpo formado por dos discos macizos y homogéneos de radio 40 mm unidos por un cilindro de masa despreciable y radio 25 mm, similar a un yoyó, tiene una masa total de 100 g. Se enrolla una cuerda de longitud 1 m al cilindro interior. Si el extremo de la cuerda se mantiene fijo y el cuerpo parte del reposo, calcular: (a) la aceleración angular del cuerpo; (b) la aceleración lineal de su centro de masas; (c) la velocidad del centro de masas en el instante en que se ha desenrollado completamente el hilo.</p>
 {{fig:x2-planteamiento}}
+  <div class="box def datos"><span class="h">Datos</span>
+    <ul>
+      <li>Yoyó: $M=100\ \text{g}=0{,}100\ \text{kg}$ (dos discos de $0{,}050\ \text{kg}$ cada uno)</li>
+      <li>Discos: $R=40\ \text{mm}=0{,}040\ \text{m}$; eje: $b=25\ \text{mm}=0{,}025\ \text{m}$; cuerda $L=1\ \text{m}$; $g=9{,}8\ \text{m/s}^2$</li>
+      <li>Parte del reposo con el extremo de la cuerda fijo; incógnitas: a) $\alpha$ · b) $a_{cm}$ · c) $v_{cm}$ al desenrollarse la cuerda</li>
+    </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Disco macizo: $I_d=\tfrac12m_dR^2$ (el yoyó tiene dos discos; el eje no pesa)</li>
@@ -7,40 +13,24 @@
       <li>Rotación respecto al cm: $\sum\tau_{cm}=I_{cm}\,\alpha$</li>
       <li>Ligadura (cuerda fija): $a_{cm}=b\,\alpha$</li>
       <li>MRUA desde el reposo: $v^2=2\,a\,\Delta y$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $M$ masa total del cuerpo; $m_{d}$ masa de cada disco; $R$ radio de los discos; $b$ radio del eje (donde se enrolla la cuerda); $L$ longitud de la cuerda (1 m); $I_\text{cm}$ momento de inercia respecto al eje que pasa por el centro de masa; $g$ aceleración de la gravedad; $T$ tensión de la cuerda; $a_\text{cm}$ aceleración del centro de masa; $\alpha$ aceleración angular; $v$ rapidez del centro de masa al desenrollarse toda la cuerda; $\Delta y$ distancia descendida; $t$ tiempo; $\omega_{f}$ velocidad angular final; $I_{d}$ momento de inercia de cada disco; $F_{y}$ componente y de la fuerza; $\tau_\text{cm}$ torca respecto al centro de masa; $I$ momento de inercia respecto al eje de giro; $y$ coordenada vertical; $v_\text{cm}$ rapidez del centro de masa; $a$ aceleración.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $I_\text{cm}$ momento de inercia respecto al eje que pasa por el centro de masa; $m_{d}$ masa de cada disco; $R$ radio de los discos; $M$ masa total del cuerpo; $g$ aceleración de la gravedad; $T$ tensión de la cuerda; $a_\text{cm}$ aceleración del centro de masa; $b$ radio del eje (donde se enrolla la cuerda); $\alpha$ aceleración angular; $v$ rapidez del centro de masa al desenrollarse toda la cuerda; $\Delta y$ distancia descendida; $L$ longitud de la cuerda (1 m); $t$ tiempo; $\omega_{f}$ velocidad angular final; $v_\text{cm}$ rapidez del centro de masa; $I_{d}$ momento de inercia de cada disco; $F_{y}$ componente y de la fuerza; $\tau_\text{cm}$ torca respecto al centro de masa; $I$ momento de inercia respecto al eje de giro; $y$ coordenada vertical; $a$ aceleración.</p></div>
   <ol class="steps">
-    <li><b>Datos en SI</b> ($g=9{,}8$ m/s²):
-      $$M=0{,}100\ \text{kg}\ (m_d=0{,}050\ \text{kg\ cada\ disco}),\quad R=0{,}040\ \text{m},\quad b=0{,}025\ \text{m},\quad L=1\ \text{m}$$
-      <span class="por">$R$ es el radio de los discos (donde está la masa) y $b$ el del eje (donde sale la cuerda): no se confunden.</span></li>
-    <li><b>Momento de inercia</b> de los dos discos:
-      $$I_{cm}=2\cdot\tfrac12m_dR^2=(0{,}050)(0{,}040)^2=8{,}0\times10^{-5}\ \text{kg}\cdot\text{m}^2$$
-      <span class="por">En $I$ entra $R$.</span></li>
-    <li><b>Fuerzas</b> (eje $y$ hacia abajo): peso $Mg$ en el cm y tensión $T$ hacia arriba.
-      <span class="por">La cuerda está fija y sube vertical: $T$ actúa a distancia $b$ del eje, así que su brazo es $b$.</span></li>
-    <li><b>Traslación:</b>
-      $$Mg-T=M\,a_{cm}\qquad(1)$$</li>
-    <li><b>Rotación respecto al cm</b> (solo $T$ da torca):
-      $$T\,b=I_{cm}\,\alpha\qquad(2)$$</li>
-    <li><b>Ligadura:</b>
-      $$a_{cm}=b\,\alpha\ \Rightarrow\ \alpha=\frac{a_{cm}}{b}\qquad(3)$$
-      <span class="por">El punto de la cuerda en contacto con el eje está instantáneamente en reposo (cuerda fija), igual que el punto de contacto de una rueda.</span></li>
-    <li><b>Despejar $T$</b> de (2) con (3), y sustituir en (1):
-      $$T=\frac{I_{cm}\,a_{cm}}{b^2}\ \Rightarrow\ Mg-\frac{I_{cm}a_{cm}}{b^2}=M\,a_{cm}\ \Rightarrow\ a_{cm}=\frac{g}{1+\dfrac{I_{cm}}{Mb^2}}$$
-      $$\frac{I_{cm}}{Mb^2}=\frac{8{,}0\times10^{-5}}{0{,}100\,(0{,}025)^2}=\frac{8{,}0\times10^{-5}}{6{,}25\times10^{-5}}=1{,}28$$</li>
-    <li><b>(b) Aceleración del cm:</b>
-      $$a_{cm}=\frac{9{,}8}{1+1{,}28}=\frac{9{,}8}{2{,}28}=\mathbf{4{,}30\ m/s^2}\ \text{(hacia abajo)}$$
-      <span class="por">Menor que $g$: parte de la energía se invierte en girar.</span></li>
-    <li><b>(a) Aceleración angular</b> (de 3):
-      $$\alpha=\frac{a_{cm}}{b}=\frac{4{,}298}{0{,}025}=\mathbf{172\ rad/s^2}$$</li>
-    <li><b>(c) Velocidad al terminar de desenrollarse.</b> Todas las fuerzas son constantes ⇒ $a_{cm}$ constante ⇒ MRUA. El cm baja $\Delta y=L=1$ m:
-      $$v^2=2\,a_{cm}\,\Delta y=2(4{,}298)(1)\ \Rightarrow\ v=\sqrt{8{,}596}=\mathbf{2{,}93\ m/s}$$
-      <span class="por">Se desenrollan 1 m de cuerda: el yoyó baja 1 m.</span></li>
+    <li><b>Momento de inercia</b> de los dos discos (en $I$ entra $R$, donde está la masa):
+      $$I_{cm}=2\cdot\tfrac12m_dR^2=(0{,}050)(0{,}040)^2=8{,}0\times10^{-5}\ \text{kg}\cdot\text{m}^2$$</li>
+    <li><b>Ecuaciones</b> (eje $y$ hacia abajo; solo $T$ da torca, con brazo $b$, porque la cuerda sale del eje):
+      $$Mg-T=M\,a_{cm}\qquad(1)\qquad\qquad T\,b=I_{cm}\,\alpha\qquad(2)\qquad\qquad a_{cm}=b\,\alpha\qquad(3)$$
+      <span class="por">Ligadura (3): el punto de la cuerda en contacto con el eje está instantáneamente en reposo (cuerda fija), como el punto de contacto de una rueda.</span></li>
+    <li><b>Despejar</b> $T$ de (2) con (3) y sustituir en (1):
+      $$T=\frac{I_{cm}\,a_{cm}}{b^2}\ \Rightarrow\ Mg-\frac{I_{cm}a_{cm}}{b^2}=M\,a_{cm}\ \Rightarrow\ a_{cm}=\frac{g}{1+\dfrac{I_{cm}}{Mb^2}},\qquad\frac{I_{cm}}{Mb^2}=\frac{8{,}0\times10^{-5}}{0{,}100\,(0{,}025)^2}=\frac{8{,}0\times10^{-5}}{6{,}25\times10^{-5}}=1{,}28$$</li>
+    <li><b>(b) Aceleración del cm</b> y <b>(a) aceleración angular</b> (de 3):
+      $$a_{cm}=\frac{9{,}8}{1+1{,}28}=\frac{9{,}8}{2{,}28}=\mathbf{4{,}30\ m/s^2}\ \Rightarrow\ \alpha=\frac{a_{cm}}{b}=\frac{4{,}298}{0{,}025}=\mathbf{172\ rad/s^2}$$
+      <span class="por">$a_{cm}$ es menor que $g$: parte de la energía se invierte en girar.</span></li>
+    <li><b>(c) Velocidad al terminar de desenrollarse.</b> Fuerzas constantes ⇒ MRUA; el cm baja $\Delta y=L=1$ m:
+      $$v^2=2\,a_{cm}\,\Delta y=2(4{,}298)(1)\ \Rightarrow\ v=\sqrt{8{,}596}=\mathbf{2{,}93\ m/s}$$</li>
     <li><b>Comprobación por energía</b> (la tensión no trabaja, su punto de aplicación está en reposo):
       $$MgL=\tfrac12Mv^2+\tfrac12I_{cm}\frac{v^2}{b^2}\ \Rightarrow\ v=\sqrt{\frac{2gL}{1+I_{cm}/(Mb^2)}}=\sqrt{\frac{19{,}6}{2{,}28}}=2{,}93\ \text{m/s}\ \checkmark$$</li>
     <li><b>Datos extra</b> (no pedidos):
-      $$T=M(g-a_{cm})=0{,}100(9{,}8-4{,}298)=0{,}550\ \text{N}$$
-      $$t=\sqrt{\frac{2L}{a_{cm}}}=\sqrt{\frac{2}{4{,}298}}=0{,}68\ \text{s}$$
-      $$\omega_f=\frac{v}{b}=\frac{2{,}93}{0{,}025}=117\ \text{rad/s}$$</li>
+      $$T=M(g-a_{cm})=0{,}100(9{,}8-4{,}298)=0{,}550\ \text{N},\qquad t=\sqrt{\frac{2L}{a_{cm}}}=\sqrt{\frac{2}{4{,}298}}=0{,}68\ \text{s},\qquad\omega_f=\frac{v}{b}=\frac{2{,}93}{0{,}025}=117\ \text{rad/s}$$</li>
   </ol>
   {{fig:yoyo-de-dos-discos-de-40-milimetros-de-radio-con}}
   <p><b>Resultado:</b> (a) $\alpha=172$ rad/s²; (b) $a_{cm}=4{,}30$ m/s²; (c) $v_{cm}=2{,}93$ m/s (con $g=9{,}81$ salen los mismos valores a 3 cifras).</p>
