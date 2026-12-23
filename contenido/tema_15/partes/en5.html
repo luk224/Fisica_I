@@ -13,15 +13,32 @@
 </div>
 <p style="font-size:.9rem;color:var(--mut)">Es el planteamiento de las dos estrategias para resolver problemas del capítulo 15 del libro (ondas mecánicas y ondas estacionarias: identificar, plantear, ejecutar, evaluar). <span class="src" data-l="U" data-ref="U Estrategias para resolver problemas 15.1 y 15.2, pp. 475 y 490">U p.475, 490</span></p>
 
-<h3>Las 6 fórmulas que hay que saber</h3>
+<h3>Las fórmulas base (son las del resumen del capítulo)</h3>
+<p>Solo hay que memorizar estas. Todas las demás de este tema se <b>deducen</b> de ellas (tabla siguiente).</p>
 <table>
 <tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
-<tr><td>$v=\lambda f$, $\ \omega=2\pi f$, $\ k=\dfrac{2\pi}{\lambda}$, $\ v=\dfrac\omega k$</td><td>Siempre: «longitud de onda de un sonido de … Hz», «frecuencia, periodo y número de onda», pasar de unas magnitudes a otras.</td></tr>
-<tr><td>$y=A\cos(kx-\omega t)$ (hacia $+x$), $\ A\cos(kx+\omega t)$ (hacia $-x$)</td><td>«escribe la función de onda», «¿hacia dónde viaja?», «desplazamiento del punto $x$ en el instante $t$».</td></tr>
-<tr><td>$v_y=\dfrac{\partial y}{\partial t}$, $\ v_{y,máx}=\omega A$, $\ a_{y,máx}=\omega^2A$</td><td>«rapidez transversal de una partícula», «aceleración máxima de un punto de la cuerda» (¡no es $v$!).</td></tr>
-<tr><td>$v=\sqrt{\dfrac F\mu}$, $\ \mu=\dfrac mL$</td><td>«tensión necesaria», «cuerda que pasa por una polea con una masa», «cuerda que pesa…», «qué pasa si se duplica la tensión».</td></tr>
-<tr><td>$P_{med}=\tfrac12\sqrt{\mu F}\,\omega^2A^2$, $\ I=\dfrac{P}{4\pi r^2}$</td><td>«potencia media que transporta», «si la amplitud se reduce a la mitad», «intensidad a otra distancia de una fuente puntual».</td></tr>
-<tr><td>$y=(2A\sin kx)\sin\omega t$; $\ L=n\dfrac{\lambda_n}2$, $\ f_n=n\dfrac{v}{2L}=nf_1$</td><td>«onda estacionaria», «nodos y antinodos», «fundamental, armónicos, sobretonos», «dónde poner el dedo», «dos armónicos consecutivos».</td></tr>
+<tr><td>$v=\lambda f$</td><td>Siempre: «longitud de onda de un sonido de … Hz», pasar de frecuencia a longitud de onda.</td></tr>
+<tr><td>$y(x,t)=A\cos(kx-\omega t)$ (hacia $+x$); $\ y=A\cos(kx+\omega t)$ (hacia $-x$); $\ k=\dfrac{2\pi}\lambda$, $\ \omega=2\pi f=vk$</td><td>«escribe la función de onda», «¿hacia dónde viaja?», «desplazamiento del punto $x$ en el instante $t$».</td></tr>
+<tr><td>$\dfrac{\partial^2y}{\partial x^2}=\dfrac1{v^2}\dfrac{\partial^2y}{\partial t^2}$</td><td>«comprueba que esta función es una onda», «¿con qué rapidez viaja?».</td></tr>
+<tr><td>$v=\sqrt{\dfrac F\mu}$ (cuerda)</td><td>«tensión necesaria», «cuerda que pasa por una polea con una masa», «qué pasa si se duplica la tensión».</td></tr>
+<tr><td>$P_{med}=\tfrac12\sqrt{\mu F}\,\omega^2A^2$; $\ \dfrac{I_1}{I_2}=\dfrac{r_2^2}{r_1^2}$</td><td>«potencia media que transporta», «si la amplitud se reduce a la mitad», «intensidad a otra distancia de una fuente puntual».</td></tr>
+<tr><td>$y=y_1+y_2$ (superposición)</td><td>«suma de pulsos u ondas», «interferencia».</td></tr>
+<tr><td>$y=(A_{OE}\sin kx)\sin\omega t$; $\ f_n=n\dfrac{v}{2L}=nf_1$; $\ f_1=\dfrac1{2L}\sqrt{\dfrac F\mu}$</td><td>«onda estacionaria», «nodos y antinodos», «fundamental, armónicos, sobretonos», «dos armónicos consecutivos».</td></tr>
+</table>
+
+<h3>Cómo sacar todas las demás a partir de esas</h3>
+<table>
+<tr><th>Fórmula derivada</th><th>Cómo se obtiene</th></tr>
+<tr><td>$T=\dfrac1f$; $\ \omega=\dfrac{2\pi}{T}$; $\ v=\dfrac\lambda T=\dfrac\omega k$</td><td>El periodo es el tiempo de una oscilación; $v=\lambda f$ con $f=1/T$, $k=2\pi/\lambda$ y $\omega=2\pi f$.</td></tr>
+<tr><td>$\mu=\dfrac mL$; $\ F=\mu v^2$</td><td>$\mu$ es la masa por unidad de longitud; $F=\mu v^2$ sale de elevar $v=\sqrt{F/\mu}$ al cuadrado.</td></tr>
+<tr><td>$v_y=\dfrac{\partial y}{\partial t}$, $\ v_{y,máx}=\omega A$, $\ a_{y,máx}=\omega^2A$</td><td>Derivar $y=A\cos(kx-\omega t)$ respecto de $t$ (a $x$ fija) una y dos veces: cada derivada multiplica la amplitud por $\omega$. No es $v$.</td></tr>
+<tr><td>$P(x,t)=\sqrt{\mu F}\,\omega^2A^2\sin^2(kx-\omega t)$</td><td>El valor medio de $\sin^2$ es $\tfrac12$, y así sale $P_{med}$; el máximo es el doble de la media.</td></tr>
+<tr><td>$I=\dfrac{P}{4\pi r^2}$</td><td>Fuente puntual: la potencia se reparte en una esfera de área $4\pi r^2$; de ahí $I_1/I_2=r_2^2/r_1^2$.</td></tr>
+<tr><td>Nodos $x=\dfrac{m\lambda}2$; $\ \lambda_n=\dfrac{2L}n$</td><td>Nodo: $\sin kx=0\Rightarrow kx=m\pi\Rightarrow x=m\lambda/2$. Extremos fijos en $0$ y $L$: $kL=n\pi\Rightarrow L=n\lambda_n/2$.</td></tr>
+<tr><td>$f_n=nf_1$; $\ f_{n+1}-f_n=f_1$; $\ f_1L=\text{cte}$</td><td>Con $\lambda_n=2L/n$ en $v=\lambda f$ sale $f_n=nv/2L$; $f_1=v/2L$ y $v$ fija a igual $F$ y $\mu$.</td></tr>
+<tr><td>$v_{y,máx}=\omega_nA_{OE}|\sin k_nx|$</td><td>Cada punto de una estacionaria hace un MAS de amplitud $A_{OE}|\sin kx|$ (derivar $y$ como arriba).</td></tr>
+<tr><td>$\dfrac{\Delta f}f\approx\tfrac12\dfrac{\Delta F}F$</td><td>$f_1\propto\sqrt F$: variación relativa de una raíz = la mitad de la de $F$.</td></tr>
+<tr><td>$\lambda_{aire}=\dfrac{v_{sonido}}f$</td><td>La cuerda y el aire comparten $f$; $v=\lambda f$ en el aire.</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $v$ rapidez de propagación de la onda; $\lambda$ longitud de onda; $f$ frecuencia; $\omega$ frecuencia angular; $\pi$ número π (3,1416…); $k$ número de onda; $y$ desplazamiento transversal de la partícula de la cuerda; $A$ amplitud; $x$ posición a lo largo de la cuerda; $t$ tiempo; $v_{y}$ velocidad transversal de la partícula de la cuerda; $v_{y,máx}$ rapidez transversal máxima de la partícula; $a_{y,máx}$ aceleración transversal máxima de la partícula; $F$ tensión de la cuerda; $\mu$ densidad lineal de masa de la cuerda (masa por unidad de longitud); $m$ masa de la cuerda; $L$ longitud de la cuerda; $P_\text{med}$ potencia media transmitida por la onda; $I$ intensidad (potencia por unidad de área); $P$ potencia; $r$ distancia a la fuente puntual; $n$ número de armónico (entero positivo); $\lambda_{n}$ longitud de onda del armónico $n$; $f_{n}$ frecuencia del armónico $n$; $f_{1}$ frecuencia del modo fundamental (primer armónico).</p>
 

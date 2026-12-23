@@ -57,15 +57,31 @@
 </div>
 <p style="font-size:.9rem;color:var(--mut)">Es el planteamiento de las dos estrategias para resolver problemas del capítulo 16 del libro (ondas sonoras y efecto Doppler: identificar, plantear, ejecutar, evaluar). <span class="src" data-l="U" data-ref="U Estrategias para resolver problemas 16.1 y 16.2, pp. 515 y 530">U p.515, 530</span></p>
 
-<h3>Las 6 fórmulas que hay que saber</h3>
+<h3>Las fórmulas base (son las del resumen del capítulo)</h3>
+<p>Solo hay que memorizar estas. Todas las demás de este tema se <b>deducen</b> de ellas (tabla siguiente).</p>
 <table>
 <tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
-<tr><td>$p_\text{máx}=BkA$, $\ k=\dfrac{2\pi f}{v}$</td><td>«amplitud de presión», «desplazamiento máximo de las moléculas», «umbral de dolor (30 Pa)».</td></tr>
-<tr><td>$v=\sqrt{\dfrac B\rho}$, $\ v=\sqrt{\dfrac Y\rho}$, $\ v=\sqrt{\dfrac{\gamma RT}{M}}$</td><td>«rapidez del sonido en el agua, en una barra, en helio a 27 °C», «¿a qué temperatura…?», «módulo volumétrico a partir de $\lambda$».</td></tr>
-<tr><td>$I=\dfrac{p_\text{máx}^2}{2\rho v}$, $\ I=\dfrac{P}{4\pi r^2}$; $\ \beta=(10\ \text{dB})\log\dfrac I{I_0}$</td><td>«intensidad», «potencia del altavoz», «nivel en decibelios», «¿a qué distancia oirás 60 dB?», «varias fuentes a la vez».</td></tr>
+<tr><td>$p_\text{máx}=BkA$ (onda sonora sinusoidal)</td><td>«amplitud de presión», «desplazamiento máximo de las moléculas», «umbral de dolor (30 Pa)».</td></tr>
+<tr><td>$v=\sqrt{\dfrac B\rho}$ (fluido); $\ v=\sqrt{\dfrac Y\rho}$ (varilla); $\ v=\sqrt{\dfrac{\gamma RT}{M}}$ (gas ideal)</td><td>«rapidez del sonido en el agua, en una barra, en helio a 27 °C», «¿a qué temperatura…?», «módulo volumétrico a partir de $\lambda$».</td></tr>
+<tr><td>$I=\tfrac12\sqrt{\rho B}\,\omega^2A^2=\dfrac{p_\text{máx}^2}{2\rho v}$</td><td>«intensidad a partir de la amplitud de desplazamiento o de presión».</td></tr>
+<tr><td>$\beta=(10\ \text{dB})\log\dfrac I{I_0}$, $\ I_0=10^{-12}$ W/m²</td><td>«nivel en decibelios», «¿cuántos dB más?», «¿qué intensidad es 60 dB?».</td></tr>
 <tr><td>Abierto: $f_n=\dfrac{nv}{2L}$ ($n=1,2,3\dots$); cerrado: $f_n=\dfrac{nv}{4L}$ ($n=1,3,5\dots$)</td><td>«tubo de órgano», «flauta», «tubo de ensayo», «dos armónicos sucesivos», «¿abierto o cerrado?», «resonancia».</td></tr>
-<tr><td>Constructiva $\Delta=n\lambda$, destructiva $\Delta=(n+\tfrac12)\lambda$; $\ f_\text{pulso}=f_a-f_b$</td><td>«dos altavoces en fase», «frecuencia más baja con interferencia destructiva», «pulsos por segundo», «afinar».</td></tr>
-<tr><td>$f_L=\dfrac{v+v_L}{v+v_S}\,f_S$ («+» de $L$ a $S$); $\ \sin\alpha=\dfrac v{v_S}$</td><td>«sirena que se acerca», «tren», «eco en un objeto que se mueve», «radar», «Mach», «¿cuándo se oye el estruendo?».</td></tr>
+<tr><td>$f_\text{pulso}=f_a-f_b$</td><td>«pulsos por segundo», «afinar».</td></tr>
+<tr><td>$f_L=\dfrac{v+v_L}{v+v_S}\,f_S$ («+» de $L$ a $S$)</td><td>«sirena que se acerca», «tren», «eco en un objeto que se mueve», «radar».</td></tr>
+<tr><td>$\sin\alpha=\dfrac v{v_S}$ (onda de choque)</td><td>«Mach», «¿cuándo se oye el estruendo?».</td></tr>
+</table>
+
+<h3>Cómo sacar todas las demás a partir de esas</h3>
+<table>
+<tr><th>Fórmula derivada</th><th>Cómo se obtiene</th></tr>
+<tr><td>$k=\dfrac{2\pi f}{v}$; $\ \lambda=\dfrac vf$</td><td>Definición de número de onda $k=2\pi/\lambda$ y relación de toda onda $v=\lambda f$.</td></tr>
+<tr><td>$I=\dfrac{P}{4\pi r^2}$; $\ \dfrac{I_1}{I_2}=\dfrac{r_2^2}{r_1^2}$</td><td>La potencia $P$ de una fuente puntual se reparte sobre una esfera de área $4\pi r^2$.</td></tr>
+<tr><td>$\Delta\beta=(10\ \text{dB})\log\dfrac{I_2}{I_1}$; $\ \dfrac{I_2}{I_1}=10^{\Delta\beta/10}$</td><td>Resta $\beta_2-\beta_1$ en la definición: $I_0$ se cancela. Duplicar $I$ ⇒ +3 dB; ×10 ⇒ +10 dB; distancia ×2 ⇒ −6 dB.</td></tr>
+<tr><td>$N$ fuentes iguales e independientes: $I=NI_1$, $\ \Delta\beta=10\log N$</td><td>Las intensidades se suman; se pone $I_2/I_1=N$ en el anterior.</td></tr>
+<tr><td>$\lambda_n=\dfrac{2L}{n}$ (abierto), $\ \lambda_n=\dfrac{4L}{n}$ (cerrado)</td><td>Se despeja $\lambda=v/f$ en las frecuencias de los modos normales. N–A $=\lambda/4$, N–N $=\lambda/2$.</td></tr>
+<tr><td>Constructiva $\Delta=n\lambda$; destructiva $\Delta=(n+\tfrac12)\lambda$; $\ \Delta\phi=\dfrac{2\pi\Delta}{\lambda}$</td><td>Una diferencia de recorrido $\Delta$ es un desfase $2\pi\Delta/\lambda$; en fase si es $2\pi n$, en oposición si es $\pi(2n+1)$.</td></tr>
+<tr><td>Receptor móvil: $f_L=\Big(1+\dfrac{v_L}{v}\Big)f_S$; $\ \lambda_\text{delante}=\dfrac{v-v_S}{f_S}$, $\ \lambda_\text{detrás}=\dfrac{v+v_S}{f_S}$</td><td>Se pone $v_S=0$ en el Doppler general, o $f_L=v/\lambda$ con la $\lambda$ comprimida o estirada por la fuente. El eco es Doppler dos veces.</td></tr>
+<tr><td>$\tan\alpha=\dfrac{h}{v_St}$ (estruendo tras $t$)</td><td>Triángulo rectángulo del cono de choque: $\alpha$ con $\sin\alpha=v/v_S$ y recorrido $v_St$ en horizontal.</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $p_\text{máx}$ amplitud de presión del sonido; $B$ módulo de volumen del medio; $k$ número de onda, $k=2\pi/\lambda$; $A$ amplitud de desplazamiento de la onda; $\pi$ número π (3,1416…); $f$ frecuencia; $v$ rapidez de propagación del sonido; $\rho$ densidad del medio; $Y$ módulo de Young; $\gamma$ cociente $C_p/C_V$ del gas; $R$ constante de los gases ideales; $T$ temperatura absoluta del gas; $M$ masa molar del gas (kg/mol); $\lambda$ longitud de onda; $I$ intensidad del sonido (potencia por unidad de área, en W/m²); $P$ potencia; $r$ distancia a la fuente; $\beta$ nivel de intensidad sonora, en decibelios (dB); $I_{0}$ intensidad de referencia, $10^{-12}$ W/m²; $f_{n}$ frecuencia del armónico $n$; $n$ número de armónico; $L$ receptor (oyente, del inglés listener); $f_\text{pulso}$ frecuencia de pulsos (batidos), $|f_a-f_b|$; $f_{a}$ frecuencia del primer sonido; $f_{b}$ frecuencia del segundo sonido; $f_{L}$ frecuencia que percibe el receptor (oyente); $v_{L}$ velocidad del receptor (oyente); $v_{S}$ velocidad de la fuente; $S$ fuente (del inglés source); $\alpha$ semiángulo del cono de Mach.</p>
 
@@ -387,8 +403,8 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Fuentes iguales e independientes: $I=N\,I_1$; $\Delta\beta=10\log N$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $I_{2}$ intensidad del sonido (potencia por unidad de área, en W/m²) en el caso 2; $I_{1}$ intensidad del sonido (potencia por unidad de área, en W/m²) en el caso 1; $\Delta \beta$ variación de nivel de intensidad sonora, en decibelios (dB); $N$ número de fuentes iguales; $I$ intensidad del sonido (potencia por unidad de área, en W/m²).</p></div>
+      <li>Fuentes iguales e independientes: $I=N\,I_1$; con $\beta=(10\ \text{dB})\log\dfrac I{I_0}$ ⇒ $\Delta\beta=10\log N$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $I_{2}$ intensidad del sonido (potencia por unidad de área, en W/m²) en el caso 2; $I_{1}$ intensidad del sonido (potencia por unidad de área, en W/m²) en el caso 1; $\Delta \beta$ variación de nivel de intensidad sonora, en decibelios (dB); $N$ número de fuentes iguales; $I$ intensidad del sonido (potencia por unidad de área, en W/m²); $\beta$ nivel de intensidad sonora, en decibelios (dB); $I_{0}$ intensidad de referencia, $10^{-12}$ W/m².</p></div>
   <ol class="steps">
     <li><b>a) Cuatrillizos:</b>
       $$I_2=4I_1\ \Rightarrow\ \Delta\beta=10\log4=\mathbf{6{,}0\ dB}$$</li>
@@ -443,9 +459,9 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>$\dfrac{I_2}{I_1}=10^{\Delta\beta/10}$</li>
+      <li>Base: $\beta=(10\ \text{dB})\log\dfrac I{I_0}$ en cada caso y se resta ⇒ $\dfrac{I_2}{I_1}=10^{\Delta\beta/10}$</li>
       <li>Fuente puntual: $\dfrac{I_2}{I_1}=\dfrac{r_1^2}{r_2^2}$ (la $I$ cumple el inverso del cuadrado, no los dB)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $\Delta \beta$ variación de nivel de intensidad sonora, en decibelios (dB); $I_{2}$ intensidad del sonido (potencia por unidad de área, en W/m²) en el caso 2; $I_{1}$ intensidad del sonido (potencia por unidad de área, en W/m²) en el caso 1; $r_{2}$ distancia a la fuente en el caso 2; $r_{1}$ distancia a la fuente en el caso 1; $\beta_{1}$ nivel de intensidad sonora, en decibelios (dB) en el caso 1; $\beta_{2}$ nivel de intensidad sonora, en decibelios (dB) en el caso 2; $I$ intensidad del sonido (potencia por unidad de área, en W/m²); $\beta$ nivel de intensidad sonora, en decibelios (dB); $r$ distancia a la fuente.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $\Delta \beta$ variación de nivel de intensidad sonora, en decibelios (dB); $I_{2}$ intensidad del sonido (potencia por unidad de área, en W/m²) en el caso 2; $I_{1}$ intensidad del sonido (potencia por unidad de área, en W/m²) en el caso 1; $r_{2}$ distancia a la fuente en el caso 2; $r_{1}$ distancia a la fuente en el caso 1; $\beta_{1}$ nivel de intensidad sonora, en decibelios (dB) en el caso 1; $\beta_{2}$ nivel de intensidad sonora, en decibelios (dB) en el caso 2; $\beta$ nivel de intensidad sonora, en decibelios (dB); $I$ intensidad del sonido (potencia por unidad de área, en W/m²); $I_{0}$ intensidad de referencia, $10^{-12}$ W/m²; $r$ distancia a la fuente.</p></div>
   <ol class="steps">
     <li><b>De dB a cociente de intensidades:</b>
       $$\Delta\beta=60{,}0-20{,}0=40{,}0\ \text{dB}\ \Rightarrow\ \frac{I_2}{I_1}=10^{4{,}00}$$</li>
@@ -470,9 +486,9 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Tubo cerrado: $L=\dfrac{v}{4f_1}$</li>
-      <li>$L$ fija ⇒ $f\propto v\propto\sqrt{T}$ ($T$ en kelvin): $T_2=T_1\Big(\dfrac{f_2}{f_1}\Big)^2$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $L$ longitud del tubo o de la cuerda; $T_{2}$ temperatura absoluta del gas en el caso 2; $f_{1}$ frecuencia fundamental (primer armónico); $T_{1}$ temperatura absoluta del gas en el caso 1; $v$ rapidez de propagación del sonido; $f_{2}$ frecuencia en el caso 2; $f$ frecuencia; $T$ temperatura absoluta del gas.</p></div>
+      <li>Base: tubo cerrado $f_1=\dfrac{v}{4L}$ ⇒ $L=\dfrac{v}{4f_1}$</li>
+      <li>Base: $v=\sqrt{\gamma RT/M}$; $L$ fija ⇒ $f\propto v\propto\sqrt{T}$ ($T$ en kelvin): $T_2=T_1\Big(\dfrac{f_2}{f_1}\Big)^2$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $L$ longitud del tubo o de la cuerda; $T_{2}$ temperatura absoluta del gas en el caso 2; $f_{1}$ frecuencia fundamental (primer armónico); $T_{1}$ temperatura absoluta del gas en el caso 1; $v$ rapidez de propagación del sonido; $f_{2}$ frecuencia en el caso 2; $\gamma$ cociente $C_p/C_V$ del gas; $R$ constante de los gases ideales; $T$ temperatura absoluta del gas; $M$ masa molar del gas (kg/mol); $f$ frecuencia.</p></div>
   <ol class="steps">
     <li><b>a) Longitud:</b>
       $$L=\frac{344}{4(349)}=\mathbf{0{,}246\ m}$$</li>
@@ -498,8 +514,8 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Pulsos: $f_{pulso}=|f_a-f_b|$</li>
-      <li>Con longitudes de onda: $f_{pulso}=\dfrac{v\,(\lambda_b-\lambda_a)}{\lambda_a\lambda_b}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $f_{a}$ frecuencia del primer sonido; $f_{b}$ frecuencia del segundo sonido; $f_\text{pulso}$ frecuencia de pulsos (batidos), $|f_a-f_b|$; $\lambda_{a}$ longitud de onda del sonido a; $\lambda_{b}$ longitud de onda del sonido b; $v$ rapidez de propagación del sonido.</p></div>
+      <li>Con longitudes de onda (base $f_{pulso}=|f_a-f_b|$ con $f=v/\lambda$): $f_{pulso}=\dfrac{v\,(\lambda_b-\lambda_a)}{\lambda_a\lambda_b}$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $f_{a}$ frecuencia del primer sonido; $f_{b}$ frecuencia del segundo sonido; $f_\text{pulso}$ frecuencia de pulsos (batidos), $|f_a-f_b|$; $\lambda_{a}$ longitud de onda del sonido a; $\lambda_{b}$ longitud de onda del sonido b; $v$ rapidez de propagación del sonido; $f$ frecuencia; $\lambda$ longitud de onda.</p></div>
   <ol class="steps">
     <li><b>Frecuencias</b> (en el aire, $v=344$ m/s):
       $$f_a=\frac{344}{0{,}648}=530{,}9\ \text{Hz},\qquad f_b=\frac{344}{0{,}652}=527{,}6\ \text{Hz}$$</li>
@@ -525,7 +541,7 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Cono de choque: $\sin\alpha=\dfrac{v}{v_S}=\dfrac{1}{\text{Mach}}$</li>
-      <li>Tiempo hasta el estruendo: $\tan\alpha=\dfrac{h}{v_S\,t}$</li>
+      <li>Tiempo hasta el estruendo (triángulo del cono, $\alpha$ de la base): $\tan\alpha=\dfrac{h}{v_S\,t}$</li>
     </ul>    <p class="donde"><b>Donde:</b> $\alpha$ semiángulo del cono de Mach; $t$ tiempo; $h$ altura del avión sobre el observador; $v_{S}$ velocidad de la fuente; $v$ rapidez de propagación del sonido; $M$ masa molar del gas (kg/mol).</p></div>
   <ol class="steps">
     <li><b>a) Ángulo del cono:</b>
@@ -555,7 +571,7 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>$\lambda=\dfrac vf$; $k=\dfrac{2\pi}{\lambda}$</li>
+      <li>Base: $v=\lambda f$ y $k=\dfrac{2\pi}{\lambda}$ ⇒ $\lambda=\dfrac vf$, $k=\dfrac{2\pi f}{v}$</li>
       <li>Amplitud de presión: $p_{m\acute ax}=B\,k\,A$ (mismo medio y $f$: $p_{m\acute ax}\propto A$; mismo $A$: $p_{m\acute ax}\lambda=\text{cte}$)</li>
     </ul>    <p class="donde"><b>Donde:</b> $\lambda$ longitud de onda; $v$ rapidez de propagación del sonido; $f$ frecuencia; $A_{2}$ amplitud de desplazamiento pedida en el apartado b; $A_{1}$ amplitud de desplazamiento del ejemplo 16.1; $p_{2}$ amplitud de presión de la onda del apartado b; $p_{1}$ amplitud de presión del ejemplo 16.1; $\lambda_{2}$ longitud de onda en el caso 2; $\lambda_{1}$ longitud de onda en el caso 1; $f_{2}$ frecuencia en el caso 2; $A$ amplitud de desplazamiento de la onda; $p$ presión; $k$ número de onda, $k=2\pi/\lambda$; $\pi$ número π (3,1416…); $p_\text{máx}$ amplitud de presión del sonido; $B$ módulo de volumen del medio.</p></div>
   <ol class="steps">
@@ -625,7 +641,7 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Tubo abierto: $f_n=n\,f_1$ (todos); armónicos sucesivos difieren en $f_1$</li>
+      <li>Base: $f_n=\dfrac{nv}{2L}$ (abierto) y $\dfrac{nv}{4L}$ (cerrado) ⇒ tubo abierto: $f_n=n\,f_1$ (todos); armónicos sucesivos difieren en $f_1$</li>
       <li>Tubo cerrado: $f_n=n\,f_1$ con $n$ impar; sucesivos difieren en $2f_1$; $L=\dfrac{v}{4f_1}$</li>
     </ul>    <p class="donde"><b>Donde:</b> $f_{1}$ frecuencia fundamental (primer armónico); $n$ número de armónico; $L$ longitud del tubo o de la cuerda; $v$ rapidez de propagación del sonido; $f_{n}$ frecuencia del armónico $n$.</p></div>
   <ol class="steps">
@@ -659,8 +675,8 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Diferencia de caminos: $\Delta=|r_A-r_B|$</li>
-      <li>Constructiva: $\Delta=n\lambda$; destructiva: $\Delta=(n+\tfrac12)\lambda$; $f=\dfrac{v}{\lambda}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $r_{A}$ distancia desde la fuente A hasta el punto considerado; $r_{B}$ distancia desde la fuente B hasta el punto considerado; $n$ número de armónico; $\lambda$ longitud de onda; $f$ frecuencia; $v$ rapidez de propagación del sonido.</p></div>
+      <li>Una diferencia de caminos $\Delta$ es un desfase $\Delta\phi=\dfrac{2\pi\Delta}{\lambda}$ ⇒ constructiva: $\Delta=n\lambda$; destructiva: $\Delta=(n+\tfrac12)\lambda$; $f=\dfrac{v}{\lambda}$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $r_{A}$ distancia desde la fuente A hasta el punto considerado; $r_{B}$ distancia desde la fuente B hasta el punto considerado; $n$ número de armónico; $\lambda$ longitud de onda; $f$ frecuencia; $v$ rapidez de propagación del sonido; $\Delta \phi$ diferencia de fase entre las dos ondas; $\pi$ número π (3,1416…).</p></div>
   <ol class="steps">
     <li><b>Caminos hasta Q:</b>
       $$r_A=2{,}00+1{,}00=3{,}00\ \text{m},\qquad r_B=1{,}00\ \text{m}\ \Rightarrow\ \Delta=2{,}00\ \text{m}$$</li>
@@ -691,9 +707,9 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Abierto-abierto: $L=\dfrac{\lambda_1}{2}$, $f_1=\dfrac{v}{2L}$</li>
-      <li>Abierto-cerrado: $L=\dfrac{\lambda_1}{4}$, $f_1=\dfrac{v}{4L}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $L$ longitud del tubo o de la cuerda; $v$ rapidez de propagación del sonido; $f_{1}$ frecuencia fundamental (primer armónico); $\lambda_{1}$ longitud de onda en el caso 1.</p></div>
+      <li>Base: abierto $f_1=\dfrac{v}{2L}$ ⇒ con $\lambda=v/f$: $L=\dfrac{\lambda_1}{2}$</li>
+      <li>Base: cerrado $f_1=\dfrac{v}{4L}$ ⇒ con $\lambda=v/f$: $L=\dfrac{\lambda_1}{4}$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $L$ longitud del tubo o de la cuerda; $v$ rapidez de propagación del sonido; $f_{1}$ frecuencia fundamental (primer armónico); $\lambda_{1}$ longitud de onda en el caso 1; $\lambda$ longitud de onda; $f$ frecuencia.</p></div>
   <ol class="steps">
     <li><b>Extremos:</b> abierto = antinodo de desplazamiento (nodo de presión); cerrado = nodo de desplazamiento.</li>
     <li><b>a) Longitud</b> (abierto-abierto; $2f_1=1048$ Hz):
@@ -726,7 +742,7 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>$\mu=\dfrac mL$; $v=\sqrt{F/\mu}$</li>
-      <li>Segundo sobretono = tercer armónico: $\lambda_3=\dfrac{2L}{3}$, $f_3=\dfrac{3v}{2L}$</li>
+      <li>Segundo sobretono = tercer armónico; para la cuerda (extremos fijos), con $v=\lambda f$: $\lambda_3=\dfrac{2L}{3}$, $f_3=\dfrac{3v}{2L}$</li>
       <li>Sonido: misma $f$; $\lambda_{aire}=\dfrac{v_{aire}}{f}$</li>
     </ul>    <p class="donde"><b>Donde:</b> $\mu$ masa por unidad de longitud de la cuerda; $v$ rapidez de propagación del sonido; $\lambda_{3}$ longitud de onda en el caso 3; $L$ longitud de la cuerda; $f_{3}$ frecuencia en el caso 3; $f$ frecuencia; $\lambda_\text{aire}$ longitud de onda en el aire; $m$ masa de la cuerda; $F$ fuerza; $n$ número de armónico; $\lambda$ longitud de onda; $v_\text{aire}$ rapidez del sonido en el aire.</p></div>
   <ol class="steps">
@@ -793,7 +809,7 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Doppler: $f_L=\dfrac{v+v_L}{v+v_S}\,f_S$ (sentido $+$ de $L$ a $S$); eco = dos pasos</li>
-      <li>Auto que se acerca a una patrulla quieta: $f=\dfrac{v+v_c}{v-v_c}\,f_S$</li>
+      <li>Auto que se acerca a una patrulla quieta (Doppler dos veces, base $f_L=\dfrac{v+v_L}{v+v_S}f_S$): $f=\dfrac{v+v_c}{v-v_c}\,f_S$</li>
     </ul>    <p class="donde"><b>Donde:</b> $f$ frecuencia; $v$ rapidez de propagación del sonido; $v_{c}$ rapidez del automóvil; $f_{S}$ frecuencia emitida por la fuente; $f_{L}$ frecuencia que percibe el receptor (oyente); $v_{L}$ velocidad del receptor (oyente); $v_{S}$ velocidad de la fuente; $L$ receptor (oyente, del inglés listener); $S$ fuente (del inglés source).</p></div>
   <ol class="steps">
     <li><b>Signo.</b> La frecuencia vuelve más alta ⇒ el auto se acerca. $v_c$ = su rapidez.</li>
@@ -832,8 +848,8 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>$\lambda=\dfrac vf$; fase: $\Delta\phi=\dfrac{2\pi\,\Delta}{\lambda}$ ($\Delta$ = diferencia de caminos)</li>
-      <li>Fuente puntual: $I=\dfrac{P}{4\pi r^2}$; $\beta=(10\ \text{dB})\log\dfrac{I}{I_0}$, $I_0=10^{-12}$ W/m²</li>
-      <li>Amplitud de presión: $p_{m\acute ax}=\sqrt{2\rho v I}$; fuentes coherentes: se suman las amplitudes de presión</li>
+      <li>Fuente puntual (la potencia se reparte en una esfera): $I=\dfrac{P}{4\pi r^2}$; $\beta=(10\ \text{dB})\log\dfrac{I}{I_0}$, $I_0=10^{-12}$ W/m²</li>
+      <li>Base: $I=\dfrac{p_{m\acute ax}^2}{2\rho v}$ ⇒ $p_{m\acute ax}=\sqrt{2\rho v I}$; fuentes coherentes: se suman las amplitudes de presión</li>
     </ul>    <p class="donde"><b>Donde:</b> $\lambda$ longitud de onda; $\Delta \phi$ diferencia de fase entre las dos ondas; $\pi$ número π (3,1416…); $I_{A}$ intensidad del sonido (potencia por unidad de área, en W/m²) de la fuente A; $\beta_{A}$ nivel de intensidad sonora, en decibelios (dB) de la fuente A; $I_{B}$ intensidad del sonido (potencia por unidad de área, en W/m²) de la fuente B; $\beta_{B}$ nivel de intensidad sonora, en decibelios (dB) de la fuente B; $p_{A}$ amplitud de presión debida a la fuente A; $p_{B}$ amplitud de presión debida a la fuente B; $\omega$ frecuencia angular, $\omega=2\pi f$; $t$ tiempo; $p$ presión; $I$ intensidad del sonido (potencia por unidad de área, en W/m²); $\rho$ densidad del medio; $v$ rapidez de propagación del sonido; $\beta$ nivel de intensidad sonora, en decibelios (dB); $f$ frecuencia; $P_{A}$ potencia de la fuente A; $P_{B}$ potencia de la fuente B; $r_{A}$ distancia desde la fuente A hasta el punto considerado; $r_{B}$ distancia desde la fuente B hasta el punto considerado; $P$ potencia; $r$ distancia a la fuente; $I_{0}$ intensidad de referencia, $10^{-12}$ W/m²; $p_\text{máx}$ amplitud de presión del sonido.</p></div>
   <ol class="steps">
     <li><b>a) Diferencia de fase:</b>
@@ -868,8 +884,8 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>$\beta_2-\beta_1=(10\ \text{dB})\log\dfrac{I_2}{I_1}$ ⇒ $\dfrac{I_2}{I_1}=10^{\Delta\beta/10}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $I_{2}$ intensidad del sonido (potencia por unidad de área, en W/m²) en el caso 2; $I_{1}$ intensidad del sonido (potencia por unidad de área, en W/m²) en el caso 1; $\Delta \beta$ variación de nivel de intensidad sonora, en decibelios (dB); $\beta_{2}$ nivel de intensidad sonora, en decibelios (dB) en el caso 2; $\beta_{1}$ nivel de intensidad sonora, en decibelios (dB) en el caso 1; $I_{0}$ intensidad de referencia, $10^{-12}$ W/m².</p></div>
+      <li>Base: $\beta=(10\ \text{dB})\log\dfrac I{I_0}$ en cada caso y se resta ($I_0$ se cancela) ⇒ $\beta_2-\beta_1=(10\ \text{dB})\log\dfrac{I_2}{I_1}$ ⇒ $\dfrac{I_2}{I_1}=10^{\Delta\beta/10}$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $I_{2}$ intensidad del sonido (potencia por unidad de área, en W/m²) en el caso 2; $I_{1}$ intensidad del sonido (potencia por unidad de área, en W/m²) en el caso 1; $\Delta \beta$ variación de nivel de intensidad sonora, en decibelios (dB); $\beta$ nivel de intensidad sonora, en decibelios (dB); $I$ intensidad del sonido (potencia por unidad de área, en W/m²); $I_{0}$ intensidad de referencia, $10^{-12}$ W/m²; $\beta_{2}$ nivel de intensidad sonora, en decibelios (dB) en el caso 2; $\beta_{1}$ nivel de intensidad sonora, en decibelios (dB) en el caso 1.</p></div>
   <ol class="steps">
     <li><b>a) Factor de intensidad:</b>
       $$13{,}0=10\log\frac{I_2}{I_1}\ \Rightarrow\ \log\frac{I_2}{I_1}=1{,}30\ \Rightarrow\ \frac{I_2}{I_1}=10^{1{,}30}=\mathbf{20{,}0}$$</li>
@@ -909,7 +925,7 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Tubo cerrado: $L=\dfrac{\lambda}{4}$; $f=\dfrac{v}{\lambda}=\dfrac{v}{4L}$ ($L$ = longitud de la columna de aire)</li>
+      <li>Base: tubo cerrado $f_1=\dfrac{v}{4L}$ ⇒ con $\lambda=v/f$: $L=\dfrac{\lambda}{4}$ ($L$ = longitud de la columna de aire)</li>
     </ul>    <p class="donde"><b>Donde:</b> $\lambda$ longitud de onda; $L$ longitud del tubo o de la cuerda; $f$ frecuencia; $v$ rapidez de propagación del sonido; $f_{1}$ frecuencia fundamental (primer armónico).</p></div>
   <ol class="steps">
     <li><b>a) Tubo vacío</b> ($L=0{,}140$ m; fondo cerrado = nodo, boca = antinodo):
@@ -934,7 +950,7 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Fluido: $v=\sqrt{B/\rho}$; varilla: $v=\sqrt{Y/\rho}$ ⇒ módulo $=\rho\,v^2$</li>
+      <li>Base: fluido $v=\sqrt{B/\rho}$; varilla $v=\sqrt{Y/\rho}$ ⇒ módulo $=\rho\,v^2$</li>
       <li>$v=\lambda f$ o $v=\dfrac Lt$</li>
     </ul>    <p class="donde"><b>Donde:</b> $v$ rapidez de propagación del sonido; $\lambda$ longitud de onda; $f$ frecuencia; $B$ módulo de volumen del medio; $\rho$ densidad del medio; $L$ longitud del tubo o de la cuerda; $t$ tiempo; $Y$ módulo de Young.</p></div>
   <ol class="steps">
@@ -979,7 +995,7 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Pulsos: $f_{pulso}=|f_1-f_2|$</li>
-      <li>Doppler (receptor quieto): $f_L=\dfrac{v}{v+v_S}\,f_S$; la fuente que se acerca tiene $v_S<0$</li>
+      <li>Base: Doppler con $v_L=0$ ⇒ $f_L=\dfrac{v}{v+v_S}\,f_S$; la fuente que se acerca tiene $v_S<0$</li>
     </ul>    <p class="donde"><b>Donde:</b> $f_{L}$ frecuencia que percibe el receptor (oyente); $v_{S}$ velocidad de la fuente; $f$ frecuencia; $f_\text{pulso}$ frecuencia de pulsos (batidos), $|f_a-f_b|$; $v$ rapidez de propagación del sonido; $f_{1}$ frecuencia fundamental (primer armónico); $f_{2}$ frecuencia en el caso 2; $v_{L}$ velocidad del receptor (oyente).</p></div>
   <ol class="steps">
     <li><b>Frecuencia del claxon del amigo.</b> Se acerca ⇒ $f_L>260$ Hz:
@@ -1001,9 +1017,9 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>$p_{m\acute ax}=B\,k\,A$, con $k=\dfrac{2\pi f}{v}$</li>
+      <li>Base: $p_{m\acute ax}=B\,k\,A$, con $k=\dfrac{2\pi}{\lambda}=\dfrac{2\pi f}{v}$ (de $v=\lambda f$)</li>
       <li>Aire: $B=1{,}42\times10^5$ Pa, $v=344$ m/s; $A=0{,}0200\ \text{mm}=2{,}00\times10^{-5}$ m</li>
-    </ul>    <p class="donde"><b>Donde:</b> $k$ número de onda, $k=2\pi/\lambda$; $\pi$ número π (3,1416…); $p_\text{máx}$ amplitud de presión del sonido; $A$ amplitud de desplazamiento de la onda; $B$ módulo de volumen del medio; $v$ rapidez de propagación del sonido; $f$ frecuencia; $p$ presión.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $k$ número de onda, $k=2\pi/\lambda$; $\pi$ número π (3,1416…); $p_\text{máx}$ amplitud de presión del sonido; $A$ amplitud de desplazamiento de la onda; $B$ módulo de volumen del medio; $v$ rapidez de propagación del sonido; $\lambda$ longitud de onda; $f$ frecuencia; $p$ presión.</p></div>
   <ol class="steps">
     <li><b>a) 150 Hz:</b>
       $$k=\frac{2\pi(150)}{344}=2{,}74\ \text{rad/m},\qquad p_{m\acute ax}=(1{,}42\times10^5)(2{,}74)(2{,}00\times10^{-5})=\mathbf{7{,}78\ Pa}\ <30\ \text{Pa}$$</li>
@@ -1052,9 +1068,9 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Fuente móvil: $\lambda_{delante}=\dfrac{v-v_S}{f_S}$; $\lambda_{detr\acute as}=\dfrac{v+v_S}{f_S}$</li>
+      <li>Base: $f_L=\dfrac{v+v_L}{v+v_S}f_S$ con $v_L=0$ ⇒ fuente móvil: $\lambda_{delante}=\dfrac{v-v_S}{f_S}$; $\lambda_{detr\acute as}=\dfrac{v+v_S}{f_S}$</li>
       <li>Receptor quieto: $f_L=\dfrac{v}{\lambda}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $\lambda$ longitud de onda; $f_{L}$ frecuencia que percibe el receptor (oyente); $v_{S}$ velocidad de la fuente; $f_{S}$ frecuencia emitida por la fuente; $v$ rapidez de propagación del sonido; $\lambda_\text{delante}$ longitud de onda delante de la fuente (en el sentido de su movimiento); $\lambda_\text{detrás}$ longitud de onda detrás de la fuente.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $\lambda$ longitud de onda; $f_{L}$ frecuencia que percibe el receptor (oyente); $v_{S}$ velocidad de la fuente; $f_{S}$ frecuencia emitida por la fuente; $v$ rapidez de propagación del sonido; $v_{L}$ velocidad del receptor (oyente); $\lambda_\text{delante}$ longitud de onda delante de la fuente (en el sentido de su movimiento); $\lambda_\text{detrás}$ longitud de onda detrás de la fuente.</p></div>
   <ol class="steps">
     <li><b>a) Delante</b> (en reposo sería $\lambda=344/400=0{,}860$ m):
       $$\lambda=\frac{344-25{,}0}{400}=\mathbf{0{,}798\ m}$$</li>
@@ -1142,7 +1158,7 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Nivel de intensidad: $\beta=(10\ \text{dB})\log\dfrac{I}{I_0}$, $I_0=10^{-12}$ W/m²</li>
-      <li>Fuentes independientes: se suman las intensidades, no los dB</li>
+      <li>Base: $\beta=(10\ \text{dB})\log\dfrac I{I_0}$; fuentes independientes: se suman las intensidades, no los dB</li>
     </ul>    <p class="donde"><b>Donde:</b> $\beta_{1}$ nivel de intensidad sonora, en decibelios (dB) en el caso 1; $\beta$ nivel de intensidad sonora, en decibelios (dB); $I$ intensidad del sonido (potencia por unidad de área, en W/m²); $I_{0}$ intensidad de referencia, $10^{-12}$ W/m².</p></div>
   <ol class="steps">
     <li>Para fuentes independientes (no coherentes) se <b>suman intensidades</b>, no decibelios. Cada una: $I=I_0\,10^{6}=10^{-6}$ W/m² (16.15).</li>
@@ -1156,21 +1172,32 @@
   <span class="src" data-l="U" data-ref="U §16.1-16.5, ec. 16.1-16.10 y 16.16-16.23, pp. 506-524">U p.506-524</span></div>
 <h2 id="chuleta"><span class="n">11</span>Chuleta, errores frecuentes y lista de comprobación</h2>
 <table>
-<tr><th>Concepto</th><th>Fórmula (ec. de U)</th></tr>
-<tr><td>Onda sonora</td><td>$y=A\cos(kx-\omega t)$; $p=-B\,\partial y/\partial x$; $p_\text{máx}=BkA$; $y$ y $p$ desfasadas $90^\circ$; $k=2\pi/\lambda$, $v=\lambda f=\omega/k$</td></tr>
-<tr><td>Rapidez del sonido</td><td>fluido $v=\sqrt{B/\rho}$; varilla sólida $v=\sqrt{Y/\rho}$; $B=\gamma p_0$; gas ideal $v=\sqrt{\gamma RT/M}$, $T$ en K, $M$ en kg/mol; aire a 20 °C: 344 m/s; $v\propto\sqrt T$</td></tr>
-<tr><td>Intensidad</td><td>$I=\tfrac12\sqrt{\rho B}\,\omega^2A^2$; $I=\dfrac{p_\text{máx}^2}{2\rho v}$; fuente puntual $I=P/4\pi r^2$, $I_1/I_2=r_2^2/r_1^2$</td></tr>
-<tr><td>Decibelios</td><td>$\beta=(10\ \text{dB})\log(I/I_0)$, $I_0=10^{-12}$ W/m²; $\Delta\beta=10\log(I_2/I_1)$; ×2 ⇔ +3 dB; ×10 ⇔ +10 dB; distancia ×2 ⇔ −6 dB; $N$ fuentes independientes ⇔ $10\log N$</td></tr>
-<tr><td>Extremos de un tubo</td><td>abierto: A de desplazamiento (nodo de presión); cerrado: N de desplazamiento (antinodo de presión); N–A $=\lambda/4$; N–N $=\lambda/2$</td></tr>
-<tr><td>Tubo abierto</td><td>$\lambda_n=\dfrac{2L}n$; $f_n=\dfrac{nv}{2L}=nf_1$, $n=1,2,3,\dots$; $f_1=\dfrac v{2L}$</td></tr>
-<tr><td>Tubo cerrado</td><td>$\lambda_n=\dfrac{4L}n$; $f_n=\dfrac{nv}{4L}=nf_1$, $n=1,3,5,\dots$; $f_1=\dfrac v{4L}$; mitad de $f_1$ que un abierto igual</td></tr>
-<tr><td>Resonancia</td><td>amplitud máxima si la frecuencia impulsora $=$ frecuencia de un modo normal; $\lambda$ cambia con el medio, $f$ no</td></tr>
-<tr><td>Interferencia (fuentes en fase)</td><td>constructiva: $\Delta=0,\lambda,2\lambda,\dots$; destructiva: $\Delta=\tfrac\lambda2,\tfrac{3\lambda}2,\dots$; $\Delta\phi=2\pi\Delta/\lambda$; coherentes: suma de amplitudes; independientes: suma de intensidades</td></tr>
+<tr><th colspan="2">Fórmulas base (las del resumen del capítulo)</th></tr>
+<tr><td>Amplitud de presión</td><td>$p_\text{máx}=BkA$</td></tr>
+<tr><td>Rapidez del sonido</td><td>fluido $v=\sqrt{B/\rho}$; varilla sólida $v=\sqrt{Y/\rho}$; gas ideal $v=\sqrt{\gamma RT/M}$, $T$ en K, $M$ en kg/mol</td></tr>
+<tr><td>Intensidad</td><td>$I=\tfrac12\sqrt{\rho B}\,\omega^2A^2=\dfrac{p_\text{máx}^2}{2\rho v}$</td></tr>
+<tr><td>Nivel de intensidad</td><td>$\beta=(10\ \text{dB})\log(I/I_0)$, $I_0=10^{-12}$ W/m²</td></tr>
+<tr><td>Tubo abierto</td><td>$f_n=\dfrac{nv}{2L}=nf_1$, $n=1,2,3,\dots$; $f_1=\dfrac v{2L}$</td></tr>
+<tr><td>Tubo cerrado</td><td>$f_n=\dfrac{nv}{4L}=nf_1$, $n=1,3,5,\dots$; $f_1=\dfrac v{4L}$</td></tr>
 <tr><td>Pulsos</td><td>$f_\text{pulso}=f_a-f_b$; no indica cuál es mayor</td></tr>
-<tr><td>Doppler (sentido + de $L$ a $S$)</td><td>$f_L=\dfrac{v+v_L}{v+v_S}f_S$; receptor móvil $f_L=(1+v_L/v)f_S$; $\lambda_\text{enfrente}=\dfrac{v-v_S}{f_S}$, $\lambda_\text{atrás}=\dfrac{v+v_S}{f_S}$; reflexión: dos pasos; luz $f_R=\sqrt{\tfrac{c-v}{c+v}}f_S$</td></tr>
-<tr><td>Onda de choque</td><td>$\sin\alpha=v/v_S=1/\text{Mach}$; estruendo tras $t$: $\tan\alpha=h/(v_St)$ (ejemplo 16.19)</td></tr>
+<tr><td>Doppler (sentido + de $L$ a $S$)</td><td>$f_L=\dfrac{v+v_L}{v+v_S}f_S$</td></tr>
+<tr><td>Onda de choque</td><td>$\sin\alpha=v/v_S=1/\text{Mach}$</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Onda sonora</td><td>$k=2\pi/\lambda$, $v=\lambda f=\omega/k$ (definiciones de onda), así $k=2\pi f/v$</td></tr>
+<tr><td>Intensidad de una fuente puntual</td><td>$I=P/4\pi r^2$ (la potencia se reparte sobre una esfera); $I_1/I_2=r_2^2/r_1^2$</td></tr>
+<tr><td>Decibelios</td><td>$\Delta\beta=10\log(I_2/I_1)$ ($I_0$ se cancela); ×2 ⇔ +3 dB; ×10 ⇔ +10 dB; distancia ×2 ⇔ −6 dB; $N$ fuentes independientes ⇔ $10\log N$</td></tr>
+<tr><td>Longitudes de onda en un tubo</td><td>abierto $\lambda_n=\dfrac{2L}n$; cerrado $\lambda_n=\dfrac{4L}n$ (de $\lambda=v/f_n$); mitad de $f_1$ que un abierto igual</td></tr>
+<tr><td>Interferencia (fuentes en fase)</td><td>$\Delta\phi=2\pi\Delta/\lambda$; constructiva: $\Delta=0,\lambda,2\lambda,\dots$; destructiva: $\Delta=\tfrac\lambda2,\tfrac{3\lambda}2,\dots$; coherentes: suma de amplitudes; independientes: suma de intensidades</td></tr>
+<tr><td>Doppler particular</td><td>receptor móvil $f_L=(1+v_L/v)f_S$ ($v_S=0$); $\lambda_\text{enfrente}=\dfrac{v-v_S}{f_S}$, $\lambda_\text{atrás}=\dfrac{v+v_S}{f_S}$; reflexión: dos pasos</td></tr>
+<tr><td>Estruendo sónico</td><td>$\tan\alpha=h/(v_St)$ (triángulo del cono)</td></tr>
+<tr><th colspan="2">Extras del libro (no están en el resumen)</th></tr>
+<tr><td>Onda sonora</td><td>$y=A\cos(kx-\omega t)$; $p=-B\,\partial y/\partial x$; $y$ y $p$ desfasadas $90^\circ$</td></tr>
+<tr><td>Rapidez del sonido (datos)</td><td>$B=\gamma p_0$; aire a 20 °C: 344 m/s; $v\propto\sqrt T$</td></tr>
+<tr><td>Extremos de un tubo</td><td>abierto: A de desplazamiento (nodo de presión); cerrado: N de desplazamiento (antinodo de presión); N–A $=\lambda/4$; N–N $=\lambda/2$</td></tr>
+<tr><td>Resonancia</td><td>amplitud máxima si la frecuencia impulsora $=$ frecuencia de un modo normal; $\lambda$ cambia con el medio, $f$ no</td></tr>
+<tr><td>Doppler de la luz</td><td>$f_R=\sqrt{\tfrac{c-v}{c+v}}f_S$</td></tr>
 </table>
-<p class="donde"><b>Símbolos:</b> $y$ desplazamiento de las partículas del medio respecto al equilibrio; $A$ amplitud de desplazamiento de la onda; $k$ número de onda, $k=2\pi/\lambda$; $x$ posición; $\omega$ frecuencia angular, $\omega=2\pi f$; $t$ tiempo; $p$ presión; $B$ módulo de volumen del medio; $p_\text{máx}$ amplitud de presión del sonido; $\pi$ número π (3,1416…); $\lambda$ longitud de onda; $v$ rapidez de propagación del sonido; $f$ frecuencia; $\rho$ densidad del medio; $Y$ módulo de Young; $\gamma$ cociente $C_p/C_V$ del gas; $p_{0}$ presión media (de equilibrio) del gas; $R$ constante de los gases ideales; $T$ temperatura absoluta del gas; $M$ masa molar del gas (kg/mol); $I$ intensidad del sonido (potencia por unidad de área, en W/m²); $P$ potencia; $r$ distancia a la fuente; $I_{1}$ intensidad del sonido (potencia por unidad de área, en W/m²) en el caso 1; $I_{2}$ intensidad del sonido (potencia por unidad de área, en W/m²) en el caso 2; $r_{2}$ distancia a la fuente en el caso 2; $r_{1}$ distancia a la fuente en el caso 1; $\beta$ nivel de intensidad sonora, en decibelios (dB); $I_{0}$ intensidad de referencia, $10^{-12}$ W/m²; $\Delta \beta$ variación de nivel de intensidad sonora, en decibelios (dB); $N$ número de fuentes iguales; $\lambda_{n}$ longitud de onda del armónico $n$; $L$ receptor (oyente, del inglés listener); $n$ número de armónico; $f_{n}$ frecuencia del armónico $n$; $f_{1}$ frecuencia fundamental (primer armónico); $\Delta \phi$ diferencia de fase entre las dos ondas; $f_\text{pulso}$ frecuencia de pulsos (batidos), $|f_a-f_b|$; $f_{a}$ frecuencia del primer sonido; $f_{b}$ frecuencia del segundo sonido; $S$ fuente (del inglés source); $f_{L}$ frecuencia que percibe el receptor (oyente); $v_{L}$ velocidad del receptor (oyente); $v_{S}$ velocidad de la fuente; $f_{S}$ frecuencia emitida por la fuente; $\lambda_\text{enfrente}$ longitud de onda delante de la fuente (en el sentido de su movimiento); $\lambda_\text{atrás}$ longitud de onda detrás de la fuente; $f_{R}$ frecuencia que recibe el observador (Doppler relativista); $c$ rapidez de la luz en el vacío; $\alpha$ semiángulo del cono de Mach; $h$ altura del avión sobre el observador.</p>
+<p class="donde"><b>Símbolos:</b> $p_\text{máx}$ amplitud de presión del sonido; $B$ módulo de volumen del medio; $k$ número de onda, $k=2\pi/\lambda$; $A$ amplitud de desplazamiento de la onda; $v$ rapidez de propagación del sonido; $\rho$ densidad del medio; $Y$ módulo de Young; $\gamma$ cociente $C_p/C_V$ del gas; $R$ constante de los gases ideales; $T$ temperatura absoluta del gas; $M$ masa molar del gas (kg/mol); $I$ intensidad del sonido (potencia por unidad de área, en W/m²); $\omega$ frecuencia angular, $\omega=2\pi f$; $\beta$ nivel de intensidad sonora, en decibelios (dB); $I_{0}$ intensidad de referencia, $10^{-12}$ W/m²; $f_{n}$ frecuencia del armónico $n$; $n$ número de armónico; $L$ receptor (oyente, del inglés listener); $f_{1}$ frecuencia fundamental (primer armónico); $f_\text{pulso}$ frecuencia de pulsos (batidos), $|f_a-f_b|$; $f_{a}$ frecuencia del primer sonido; $f_{b}$ frecuencia del segundo sonido; $S$ fuente (del inglés source); $f_{L}$ frecuencia que percibe el receptor (oyente); $v_{L}$ velocidad del receptor (oyente); $v_{S}$ velocidad de la fuente; $f_{S}$ frecuencia emitida por la fuente; $\alpha$ semiángulo del cono de Mach; $\pi$ número π (3,1416…); $\lambda$ longitud de onda; $f$ frecuencia; $P$ potencia; $r$ distancia a la fuente; $I_{1}$ intensidad del sonido (potencia por unidad de área, en W/m²) en el caso 1; $I_{2}$ intensidad del sonido (potencia por unidad de área, en W/m²) en el caso 2; $r_{2}$ distancia a la fuente en el caso 2; $r_{1}$ distancia a la fuente en el caso 1; $\Delta \beta$ variación de nivel de intensidad sonora, en decibelios (dB); $N$ número de fuentes iguales; $\lambda_{n}$ longitud de onda del armónico $n$; $\Delta \phi$ diferencia de fase entre las dos ondas; $\lambda_\text{enfrente}$ longitud de onda delante de la fuente (en el sentido de su movimiento); $\lambda_\text{atrás}$ longitud de onda detrás de la fuente; $h$ altura del avión sobre el observador; $t$ tiempo; $y$ desplazamiento de las partículas del medio respecto al equilibrio; $x$ posición; $p$ presión; $p_{0}$ presión media (de equilibrio) del gas; $f_{R}$ frecuencia que recibe el observador (Doppler relativista); $c$ rapidez de la luz en el vacío.</p>
 <div class="box warn"><span class="h">Otros errores frecuentes de este tema</span>
 <ul>
     <li>Pensar que $\lambda_n$ depende del gas (solo de la geometría): el gas cambia $v$ y por tanto $f$.</li>

@@ -57,15 +57,33 @@
 </div>
 <p style="font-size:.9rem;color:var(--mut)">Es el planteamiento de las estrategias para resolver problemas del capítulo 14 del libro (identificar, plantear, ejecutar, evaluar) aplicado al MAS. <span class="src" data-l="U" data-ref="U Estrategias 14.1 y 14.2, pp. 441 y 444">U p.441-444</span></p>
 
-<h3>Las 6 fórmulas que hay que saber</h3>
+<h3>Las fórmulas base (son las del resumen del capítulo)</h3>
+<p>Solo hay que memorizar estas. Todas las demás de este tema se <b>deducen</b> de ellas (tabla siguiente).</p>
 <table>
 <tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
-<tr><td>$\omega=2\pi f=\dfrac{2\pi}{T}$, $\ \omega=\sqrt{\dfrac km}$, $\ T=2\pi\sqrt{\dfrac mk}$</td><td>«periodo», «frecuencia», «cuántas oscilaciones», «qué masa hay que colgar», «si se duplica la masa…», «resorte cortado por la mitad».</td></tr>
-<tr><td>$x=A\cos(\omega t+\phi)$, $\ v_x=-\omega A\sin(\omega t+\phi)$, $\ a_x=-\omega^2x$</td><td>«dónde está en $t=\dots$», «en qué sentido se mueve», «escribe $x(t)$», «velocidad y aceleración máximas» ($\omega A$, $\omega^2A$).</td></tr>
-<tr><td>$A=\sqrt{x_0^2+\dfrac{v_{0x}^2}{\omega^2}}$, $\ \tan\phi=-\dfrac{v_{0x}}{\omega x_0}$</td><td>«en $t=0$ está en… y se mueve a…», «amplitud y ángulo de fase», un choque que deja al oscilador fuera de su equilibrio.</td></tr>
-<tr><td>$E=\tfrac12mv_x^2+\tfrac12kx^2=\tfrac12kA^2$, $\ v=\omega\sqrt{A^2-x^2}$</td><td>«energía del MAS» (teoría), «rapidez cuando está en $x$», «¿dónde $E_c=E_p$?», «energía perdida» si baja la amplitud.</td></tr>
-<tr><td>$T=2\pi\sqrt{\dfrac Lg}$, $\ T=2\pi\sqrt{\dfrac{I}{mgd}}$</td><td>«péndulo», «reloj de péndulo en una montaña o en la Luna», «cuerpo que cuelga de un eje», «medir un momento de inercia».</td></tr>
-<tr><td>$k\,\Delta l=mg$ y $T=2\pi\sqrt{\Delta l/g}$; choque: $mv=(m+M)V$</td><td>«resorte vertical», «se cuelga… y se estira…», «cae sobre una bandeja / masilla que se pega», «fuerza que ejerce el resorte».</td></tr>
+<tr><td>$f=\dfrac1T$, $\ \omega=2\pi f=\dfrac{2\pi}{T}$</td><td>«periodo», «frecuencia», «cuántas oscilaciones por segundo».</td></tr>
+<tr><td>$F_x=-kx$, $\ a_x=-\dfrac km\,x$</td><td>Reconocer un MAS: fuerza de recuperación proporcional al desplazamiento.</td></tr>
+<tr><td>$\omega=\sqrt{\dfrac km}$, $\ f=\dfrac1{2\pi}\sqrt{\dfrac km}$, $\ T=2\pi\sqrt{\dfrac mk}$</td><td>«qué masa hay que colgar», «si se duplica la masa…», «resorte cortado por la mitad».</td></tr>
+<tr><td>$x=A\cos(\omega t+\phi)$</td><td>«dónde está en $t=\dots$», «escribe $x(t)$».</td></tr>
+<tr><td>$E=\tfrac12mv_x^2+\tfrac12kx^2=\tfrac12kA^2$</td><td>«energía del MAS» (teoría), «rapidez cuando está en $x$», «¿dónde $E_c=E_p$?».</td></tr>
+<tr><td>$\omega=\sqrt{\dfrac\kappa I}$ (angular)</td><td>rueda de balance, cuerpo que gira sujeto a un resorte de torsión.</td></tr>
+<tr><td>$\omega=\sqrt{\dfrac gL}$, $\ T=2\pi\sqrt{\dfrac Lg}$ (péndulo simple)</td><td>«péndulo», «reloj de péndulo en una montaña o en la Luna».</td></tr>
+<tr><td>$\omega=\sqrt{\dfrac{mgd}{I}}$, $\ T=2\pi\sqrt{\dfrac{I}{mgd}}$ (péndulo físico)</td><td>«cuerpo que cuelga de un eje», «medir un momento de inercia».</td></tr>
+<tr><td>$x=Ae^{-(b/2m)t}\cos(\omega' t+\phi)$, $\ \omega'=\sqrt{\dfrac km-\dfrac{b^2}{4m^2}}$</td><td>oscilación amortiguada ($F_x=-bv_x$).</td></tr>
+<tr><td>$A=\dfrac{F_{máx}}{\sqrt{(k-m\omega_d^2)^2+b^2\omega_d^2}}$</td><td>oscilación forzada y resonancia.</td></tr>
+</table>
+
+<h3>Cómo sacar todas las demás a partir de esas</h3>
+<table>
+<tr><th>Fórmula derivada</th><th>Cómo se obtiene</th></tr>
+<tr><td>$v_x=-\omega A\sin(\omega t+\phi)$, $\ a_x=-\omega^2x$; $\ v_{máx}=\omega A$, $\ a_{máx}=\omega^2A$</td><td>Deriva $x=A\cos(\omega t+\phi)$ una y dos veces; el máximo del seno o coseno es 1.</td></tr>
+<tr><td>$A=\sqrt{x_0^2+\dfrac{v_{0x}^2}{\omega^2}}$, $\ \tan\phi=-\dfrac{v_{0x}}{\omega x_0}$</td><td>En $t=0$: $x_0=A\cos\phi$ y $v_{0x}=-\omega A\sin\phi$; se eleva al cuadrado y se suma (o se divide).</td></tr>
+<tr><td>$v=\omega\sqrt{A^2-x^2}$; $\ E_c=E_p$ en $|x|=A/\sqrt2$</td><td>De $\tfrac12mv^2+\tfrac12kx^2=\tfrac12kA^2$ se despeja $v$ ($\omega^2=k/m$); $E_c=E_p$ ⇒ $\tfrac12kx^2=\tfrac14kA^2$.</td></tr>
+<tr><td>Resorte vertical: $k\,\Delta l=mg$, $\ T=2\pi\sqrt{\Delta l/g}$</td><td>En el equilibrio la fuerza neta es 0; sustituye $k/m=g/\Delta l$ en $T=2\pi\sqrt{m/k}$.</td></tr>
+<tr><td>Choque: $mv=(m+M)V$; $\ A_2=A_1\sqrt{\dfrac{M}{M+m}}$</td><td>Cantidad de movimiento (tema 8) en el choque; después MAS con la masa total: $\tfrac12kA_2^2=\tfrac12(M+m)V^2$.</td></tr>
+<tr><td>Amortiguamiento crítico $b=2\sqrt{km}$; $\ \dfrac{\mathrm dE}{\mathrm dt}=-bv_x^2$</td><td>$\omega'=0$ ⇒ $\dfrac km=\dfrac{b^2}{4m^2}$; potencia de la fuerza $-bv_x$: $F_xv_x$.</td></tr>
+<tr><td>Pico de resonancia en $\omega_d\approx\omega$</td><td>El denominador de $A$ es mínimo cuando $k-m\omega_d^2=0$.</td></tr>
+<tr><td>$\dfrac{\Delta f}{f}\approx\tfrac12\dfrac{\Delta k}{k}-\tfrac12\dfrac{\Delta m}{m}$</td><td>De $f\propto\sqrt{k/m}$: diferencial de $\ln f=\tfrac12\ln k-\tfrac12\ln m$.</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $\omega$ frecuencia angular, $\omega=2\pi f$; $\pi$ número π; $f$ frecuencia (en Hz); $T$ periodo; $k$ constante del resorte; $m$ masa; $x$ desplazamiento respecto al equilibrio; $A$ amplitud; $t$ tiempo; $\phi$ ángulo de fase inicial; $v_{x}$ velocidad (componente $x$); $a_{x}$ aceleración (componente $x$); $x_{0}$ desplazamiento respecto al equilibrio inicial; $v_{0x}$ velocidad inicial (componente $x$); $E$ energía mecánica total; $v$ velocidad; $E_{c}$ energía cinética; $E_{p}$ energía potencial elástica; $L$ longitud del péndulo; $g$ aceleración de la gravedad; $I$ momento de inercia respecto al eje de giro; $d$ distancia del pivote al centro de gravedad; $\Delta l$ alargamiento del resorte en el equilibrio (estiramiento estático); $M$ masa del bloque; $V$ volumen.</p>
 
@@ -407,7 +425,7 @@ $$x=A\cos(\omega t+\phi)\qquad v_x=-\omega A\sin(\omega t+\phi)\qquad a_x=-\omeg
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Frecuencia: $f=\dfrac1{2\pi}\sqrt{\dfrac{k_{ef}}{m}}$, con $k_{ef}=k+k_{sup}$</li>
-      <li>Cambios pequeños: $\dfrac{\Delta f}{f}\approx\dfrac12\dfrac{\Delta k}{k}$</li>
+      <li>Cambios pequeños (de $f\propto\sqrt k$, diferencial de $\ln f$): $\dfrac{\Delta f}{f}\approx\dfrac12\dfrac{\Delta k}{k}$</li>
     </ul>    <p class="donde"><b>Donde:</b> $f$ frecuencia (en Hz); $f_{0}$ frecuencia de resonancia sin muestra; $k$ constante del resorte; $k_\text{sup}$ constante de la fuerza que ejerce la superficie sobre la punta; $\Delta f$ variación de la frecuencia; $F$ fuerza; $x$ desplazamiento respecto al equilibrio; $k_\text{ef}$ constante efectiva (resorte + superficie); $\pi$ número π; $m$ masa; $\Delta k$ variación de la constante del resorte.</p></div>
   <ol class="steps">
     <li><b>Cociente de frecuencias</b> (la masa y el $2\pi$ se cancelan) y cambio relativo:
@@ -572,7 +590,7 @@ $$x=A\cos(\omega t+\phi)\qquad v_x=-\omega A\sin(\omega t+\phi)\qquad a_x=-\omeg
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Energía total: $E=\tfrac12kA^2=E_c+E_p$; $E_p=\tfrac12kx^2$</li>
+      <li>Base: $E=\tfrac12mv^2+\tfrac12kx^2=\tfrac12kA^2$, con $E_p=\tfrac12kx^2$ y $E_c=E-E_p$</li>
       <li>$\dfrac{E_p}{E}=\Big(\dfrac xA\Big)^2$, $\ \dfrac{E_c}{E}=1-\Big(\dfrac xA\Big)^2$; $v_{m\acute ax}=\omega A$</li>
     </ul>    <p class="donde"><b>Donde:</b> $k$ constante del resorte; $x$ desplazamiento respecto al equilibrio; $A$ amplitud; $m$ masa; $v$ velocidad; $\omega$ frecuencia angular, $\omega=2\pi f$; $v_\text{máx}$ rapidez máxima; $t$ tiempo; $\pi$ número π; $\Delta t$ variación de tiempo; $T$ periodo; $E_{p}$ energía potencial elástica; $E$ energía mecánica total; $E_{c}$ energía cinética.</p></div>
   <ol class="steps">
@@ -610,7 +628,7 @@ $$x=A\cos(\omega t+\phi)\qquad v_x=-\omega A\sin(\omega t+\phi)\qquad a_x=-\omeg
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>$\omega=\sqrt{k/m}$; $A=\sqrt{x_0^2+\dfrac{v_{0x}^2}{\omega^2}}$; $\phi=\arctan\Big(-\dfrac{v_{0x}}{\omega\,x_0}\Big)$ (revisar el cuadrante)</li>
+      <li>Base: $\omega=\sqrt{k/m}$ y $x=A\cos(\omega t+\phi)$ en $t=0$ (con su derivada) ⇒ $A=\sqrt{x_0^2+\dfrac{v_{0x}^2}{\omega^2}}$; $\phi=\arctan\Big(-\dfrac{v_{0x}}{\omega\,x_0}\Big)$ (revisar el cuadrante)</li>
       <li>Comprobación: $x(0)=A\cos\phi$, $v_x(0)=-\omega A\sin\phi$</li>
     </ul>    <p class="donde"><b>Donde:</b> $A$ amplitud; $\phi$ ángulo de fase inicial; $x$ desplazamiento respecto al equilibrio; $t$ tiempo; $k$ constante del resorte; $m$ masa; $x_{0}$ desplazamiento respecto al equilibrio inicial; $v_{0x}$ velocidad inicial (componente $x$); $\omega$ frecuencia angular, $\omega=2\pi f$; $v_{x}$ velocidad (componente $x$).</p></div>
   <ol class="steps">
@@ -735,7 +753,7 @@ $$x=A\cos(\omega t+\phi)\qquad v_x=-\omega A\sin(\omega t+\phi)\qquad a_x=-\omeg
       <li>Caída libre: $v_0=\sqrt{2gh}$; choque totalmente inelástico: $m\,v_0=(m+M)\,V$</li>
       <li>MAS vertical: $\omega=\sqrt{\dfrac{k}{m+M}}$, $T=2\pi\sqrt{\dfrac{m+M}{k}}$</li>
       <li>Nuevo equilibrio desplazado: $x_0=\dfrac{m\,g}{k}$ (masa añadida)</li>
-      <li>Amplitud: $A=\sqrt{x_0^2+\dfrac{v_{0x}^2}{\omega^2}}$; fase: $\phi=\arctan\Big(-\dfrac{v_{0x}}{\omega\,x_0}\Big)$</li>
+      <li>Base: $x=A\cos(\omega t+\phi)$ en $t=0$ y su derivada ⇒ amplitud $A=\sqrt{x_0^2+\dfrac{v_{0x}^2}{\omega^2}}$; fase: $\phi=\arctan\Big(-\dfrac{v_{0x}}{\omega\,x_0}\Big)$</li>
     </ul>    <p class="donde"><b>Donde:</b> $v_{0}$ rapidez de la masa justo antes del impacto; $g$ aceleración de la gravedad; $h$ altura de caída; $m$ masa que cae sobre la bandeja; $M$ masa de la bandeja; $V$ velocidad del conjunto justo después del impacto; $k$ constante del resorte; $A$ amplitud; $x_{0}$ desplazamiento respecto al nuevo equilibrio, justo después del impacto; $v_{0x}$ velocidad inicial (componente $x$); $\omega$ frecuencia angular, $\omega=2\pi f$; $T$ periodo; $\pi$ número π; $\phi$ ángulo de fase inicial; $x$ desplazamiento respecto al equilibrio; $t$ tiempo; $a_\text{máx}$ aceleración máxima.</p></div>
   <p>Este ejercicio está resuelto en el <a href="tema_08_momento_colisiones.html#x3">tema 8 (X3)</a> con la energía; aquí con las herramientas del MAS. Los resultados coinciden.</p>
   <ol class="steps">
@@ -823,7 +841,7 @@ $$x=A\cos(\omega t+\phi)\qquad v_x=-\omega A\sin(\omega t+\phi)\qquad a_x=-\omeg
     <ul>
       <li>Péndulo físico: $T=2\pi\sqrt{\dfrac{I}{m\,g\,d}}$</li>
       <li>Péndulo simple: $T=2\pi\sqrt{\dfrac Lg}$</li>
-      <li>Igualando: $L=\dfrac{I}{m\,d}$</li>
+      <li>Base: igualando los dos periodos ⇒ $L=\dfrac{I}{m\,d}$</li>
     </ul>    <p class="donde"><b>Donde:</b> $T$ periodo; $\pi$ número π; $I$ momento de inercia respecto al eje de giro; $m$ masa; $g$ aceleración de la gravedad; $d$ distancia del pivote al centro de gravedad; $L$ longitud del péndulo.</p></div>
   <ol class="steps">
     <li><b>Por qué «en silencio».</b> Si campana y badajo oscilan con el mismo periodo y parten juntos, se mueven a la par y el badajo nunca golpea.</li>
@@ -850,10 +868,10 @@ $$x=A\cos(\omega t+\phi)\qquad v_x=-\omega A\sin(\omega t+\phi)\qquad a_x=-\omeg
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Equilibrio colgado: $k\,\Delta l=m\,g$</li>
+      <li>Equilibrio colgado (fuerza neta cero): $k\,\Delta l=m\,g$</li>
       <li>Periodo: $T=2\pi\sqrt{m/k}$</li>
-      <li>Rapidez máxima: $v_{m\acute ax}=\omega A=\dfrac{2\pi A}{T}$ ($A$ = desplazamiento desde el que se suelta en reposo)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $k$ constante del resorte; $\Delta l$ alargamiento del resorte en el equilibrio (estiramiento estático); $m$ masa; $g$ aceleración de la gravedad; $T$ periodo; $\pi$ número π; $v_\text{máx}$ rapidez máxima; $\omega$ frecuencia angular, $\omega=2\pi f$; $A$ amplitud; $x$ desplazamiento respecto al equilibrio.</p></div>
+      <li>Rapidez máxima (derivando $x=A\cos(\omega t+\phi)$): $v_{m\acute ax}=\omega A=\dfrac{2\pi A}{T}$ ($A$ = desplazamiento desde el que se suelta en reposo)</li>
+    </ul>    <p class="donde"><b>Donde:</b> $k$ constante del resorte; $\Delta l$ alargamiento del resorte en el equilibrio (estiramiento estático); $m$ masa; $g$ aceleración de la gravedad; $T$ periodo; $\pi$ número π; $v_\text{máx}$ rapidez máxima; $\omega$ frecuencia angular, $\omega=2\pi f$; $A$ amplitud; $x$ desplazamiento respecto al equilibrio; $t$ tiempo; $\phi$ ángulo de fase inicial.</p></div>
   <ol class="steps">
     <li><b>a) Constante</b> (en equilibrio el resorte sostiene el peso):
       $$k\,\Delta l=mg\ \Rightarrow\ k=\frac{m\,g}{\Delta l}=\frac{(65{,}0)(9{,}80)}{0{,}180}=\mathbf{3{,}54\times10^3\ N/m}$$</li>
@@ -882,7 +900,7 @@ $$x=A\cos(\omega t+\phi)\qquad v_x=-\omega A\sin(\omega t+\phi)\qquad a_x=-\omeg
     <ul>
       <li>En el equilibrio: $v_1=A_1\sqrt{k/M}$</li>
       <li>Choque (cantidad de movimiento): $M\,v_1=(M+m)\,v_2$</li>
-      <li>Energía del MAS: $E=\tfrac12kA^2=\tfrac12(M+m)v_2^2$</li>
+      <li>Base: energía del MAS $E=\tfrac12kA^2$; en el equilibrio toda es cinética: $E=\tfrac12(M+m)v_2^2$</li>
     </ul>    <p class="donde"><b>Donde:</b> $k$ constante del resorte; $A_{2}$ amplitud final; $M$ masa del bloque; $m$ masa de la masilla; $v_{2}$ rapidez del conjunto justo después del choque; $A_{1}$ amplitud inicial; $E_{2}$ energía mecánica final; $E_{1}$ energía mecánica inicial; $v_{1}$ rapidez del bloque justo antes del choque (en el equilibrio); $E$ energía mecánica total; $A$ amplitud; $x$ desplazamiento respecto al equilibrio; $E_{c,2}$ energía cinética justo después del choque; $E_{c,1}$ energía cinética justo antes del choque.</p></div>
   <ol class="steps">
     <li><b>Amplitud tras el choque</b> (justo después sigue en $x=0$):
@@ -914,8 +932,8 @@ $$x=A\cos(\omega t+\phi)\qquad v_x=-\omega A\sin(\omega t+\phi)\qquad a_x=-\omeg
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>$\omega=\sqrt{\dfrac km}$; $x(t)=A\cos(\omega t+\phi)$; $v_x(t)=-\omega A\sin(\omega t+\phi)$</li>
-      <li>Amplitud: $A=\sqrt{x_0^2+\dfrac{v_{0x}^2}{\omega^2}}$</li>
+      <li>Base: $\omega=\sqrt{\dfrac km}$; $x(t)=A\cos(\omega t+\phi)$ ⇒ derivando, $v_x(t)=-\omega A\sin(\omega t+\phi)$</li>
+      <li>Amplitud (de $x_0=A\cos\phi$ y $v_{0x}=-\omega A\sin\phi$ al cuadrado y sumando): $A=\sqrt{x_0^2+\dfrac{v_{0x}^2}{\omega^2}}$</li>
       <li>Fase: $x_0=A\cos\phi$ y $v_{0x}=-\omega A\sin\phi$ (usar ambas)</li>
     </ul>    <p class="donde"><b>Donde:</b> $\omega$ frecuencia angular, $\omega=2\pi f$; $A$ amplitud; $x_{0}$ desplazamiento respecto al equilibrio inicial; $\phi$ ángulo de fase inicial; $\pi$ número π; $v_{0x}$ velocidad inicial (componente $x$); $x$ desplazamiento respecto al equilibrio; $t$ tiempo; $m$ masa; $k$ constante del resorte; $v_{x}$ velocidad (componente $x$); $v_\text{máx}$ rapidez máxima.</p></div>
   <ol class="steps">
@@ -948,8 +966,8 @@ $$x=A\cos(\omega t+\phi)\qquad v_x=-\omega A\sin(\omega t+\phi)\qquad a_x=-\omeg
     <ul>
       <li>Caída libre: $v_1=\sqrt{2gh}$; choque inelástico: $m\,v_1=(m+M)\,v_2$</li>
       <li>Nuevo equilibrio: $x_0=\dfrac{m\,g}{k}$ (solo el filete); $\omega^2=\dfrac{k}{m+M}$</li>
-      <li>$A=\sqrt{x_0^2+\dfrac{v_2^2}{\omega^2}}$; $T=2\pi\sqrt{\dfrac{m+M}{k}}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $v_{1}$ rapidez del filete justo antes del choque; $g$ aceleración de la gravedad; $h$ altura de caída; $v_{2}$ rapidez del conjunto justo después del choque; $m$ masa del filete que cae; $M$ masa de la bandeja; $x_{0}$ desplazamiento del filete respecto al nuevo equilibrio; $k$ constante del resorte; $A$ amplitud; $m_\text{tot}$ masa total en movimiento (bandeja + filete); $T$ periodo; $\pi$ número π; $\omega$ frecuencia angular, $\omega=2\pi f$; $P_{y}$ cantidad de movimiento (componente vertical); $E_{c}$ energía cinética; $E_{c,2}$ energía cinética justo después del choque; $E_{c,1}$ energía cinética justo antes del choque.</p></div>
+      <li>Base: $x=A\cos(\omega t+\phi)$ en $t=0$ y su derivada ⇒ $A=\sqrt{x_0^2+\dfrac{v_2^2}{\omega^2}}$; $T=2\pi\sqrt{\dfrac{m+M}{k}}$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $v_{1}$ rapidez del filete justo antes del choque; $g$ aceleración de la gravedad; $h$ altura de caída; $v_{2}$ rapidez del conjunto justo después del choque; $m$ masa del filete que cae; $M$ masa de la bandeja; $x_{0}$ desplazamiento del filete respecto al nuevo equilibrio; $k$ constante del resorte; $A$ amplitud; $m_\text{tot}$ masa total en movimiento (bandeja + filete); $T$ periodo; $\pi$ número π; $\omega$ frecuencia angular, $\omega=2\pi f$; $x$ desplazamiento respecto al equilibrio; $t$ tiempo; $\phi$ ángulo de fase inicial; $P_{y}$ cantidad de movimiento (componente vertical); $E_{c}$ energía cinética; $E_{c,2}$ energía cinética justo después del choque; $E_{c,1}$ energía cinética justo antes del choque.</p></div>
   <p>Es el «gemelo de libro» del examen X1: mismo esquema, otros números.</p>
   <ol class="steps">
     <li><b>Caída del filete</b> y <b>a) choque</b> ($P_y$ se conserva):
@@ -1058,7 +1076,7 @@ $$x=A\cos(\omega t+\phi)\qquad v_x=-\omega A\sin(\omega t+\phi)\qquad a_x=-\omeg
     <ul>
       <li>Fuerza de restitución: $F_x=-k\,x$; ecuación: $a_x=-\dfrac km\,x$</li>
       <li>Posición: $x(t)=A\cos(\omega t+\phi)$; $\omega=\sqrt{k/m}$, $T=2\pi/\omega$, $f=1/T$</li>
-      <li>Energía: $E=\tfrac12kA^2=\tfrac12mv^2+\tfrac12kx^2$; $v(x)=\pm\sqrt{\tfrac km(A^2-x^2)}$</li>
+      <li>Energía: $E=\tfrac12kA^2=\tfrac12mv^2+\tfrac12kx^2$ ⇒ despejando $v$: $v(x)=\pm\sqrt{\tfrac km(A^2-x^2)}$</li>
     </ul>    <p class="donde"><b>Donde:</b> $F_{x}$ fuerza (componente $x$; fuerza de restitución); $k$ constante del resorte; $x$ desplazamiento respecto al equilibrio; $a_{x}$ aceleración (componente $x$); $m$ masa; $t$ tiempo; $A$ amplitud; $\omega$ frecuencia angular, $\omega=2\pi f$; $\phi$ ángulo de fase inicial; $T$ periodo; $\pi$ número π; $f$ frecuencia (en Hz); $E$ energía mecánica total; $v$ velocidad; $E_{c}$ energía cinética; $E_{p}$ energía potencial elástica.</p></div>
   <p><b>Qué contestar:</b> usa el <a href="#dm-mas">desarrollo modelo</a> resumiendo los puntos 1-3 en pocas líneas (definición de MAS, $\omega=\sqrt{k/m}$, $x(t)$) y desarrollando a fondo los puntos 5-8: $E=\tfrac12kA^2$ constante, $E_c$ y $E_p$ en función de $x$ y de $t$, $v(x)$, diagrama de energía y casos de aplicación.</p>
   <div class="recipe"><b>Receta:</b> definición → ecuación del movimiento → energía conservada $E=\tfrac12kA^2$ → reparto $E_c/U$ → gráfica $E_p(x)$ con la recta $E$ → fórmulas $v(x)$ y $v_{máx}$.</div>
@@ -1069,7 +1087,7 @@ $$x=A\cos(\omega t+\phi)\qquad v_x=-\omega A\sin(\omega t+\phi)\qquad a_x=-\omeg
     <ul>
       <li>Fuerza de restitución: $F_x=-k\,x$; ecuación: $a_x=-\dfrac km\,x$</li>
       <li>Posición: $x(t)=A\cos(\omega t+\phi)$; $\omega=\sqrt{k/m}$, $T=2\pi/\omega$, $f=1/T$</li>
-      <li>Energía: $E=\tfrac12kA^2=\tfrac12mv^2+\tfrac12kx^2$; $v(x)=\pm\sqrt{\tfrac km(A^2-x^2)}$</li>
+      <li>Energía: $E=\tfrac12kA^2=\tfrac12mv^2+\tfrac12kx^2$ ⇒ despejando $v$: $v(x)=\pm\sqrt{\tfrac km(A^2-x^2)}$</li>
     </ul>    <p class="donde"><b>Donde:</b> $F_{x}$ fuerza (componente $x$; fuerza de restitución); $k$ constante del resorte; $x$ desplazamiento respecto al equilibrio; $a_{x}$ aceleración (componente $x$); $m$ masa; $t$ tiempo; $A$ amplitud; $\omega$ frecuencia angular, $\omega=2\pi f$; $\phi$ ángulo de fase inicial; $T$ periodo; $\pi$ número π; $f$ frecuencia (en Hz); $E$ energía mecánica total; $v$ velocidad; $E_{p}$ energía potencial elástica; $E_{c}$ energía cinética.</p></div>
   <p><b>Qué contestar:</b> igual que X2: el <a href="#dm-mas">desarrollo modelo</a>, con la energía como protagonista. Si te sobra espacio, añade el ejemplo 14.4 (energías en $x=A/2$: $E_p=E/4$, $E_c=3E/4$) y la comparación con el resorte vertical.</p>
   <div class="recipe"><b>Receta:</b> la misma que X2.</div>
@@ -1080,7 +1098,7 @@ $$x=A\cos(\omega t+\phi)\qquad v_x=-\omega A\sin(\omega t+\phi)\qquad a_x=-\omeg
     <ul>
       <li>Fuerza de restitución: $F_x=-k\,x$; ecuación: $a_x=-\dfrac km\,x$</li>
       <li>Posición: $x(t)=A\cos(\omega t+\phi)$; $\omega=\sqrt{k/m}$, $T=2\pi/\omega$, $f=1/T$</li>
-      <li>Energía: $E=\tfrac12kA^2=\tfrac12mv^2+\tfrac12kx^2$; $v(x)=\pm\sqrt{\tfrac km(A^2-x^2)}$</li>
+      <li>Energía: $E=\tfrac12kA^2=\tfrac12mv^2+\tfrac12kx^2$ ⇒ despejando $v$: $v(x)=\pm\sqrt{\tfrac km(A^2-x^2)}$</li>
     </ul>    <p class="donde"><b>Donde:</b> $F_{x}$ fuerza (componente $x$; fuerza de restitución); $k$ constante del resorte; $x$ desplazamiento respecto al equilibrio; $a_{x}$ aceleración (componente $x$); $m$ masa; $t$ tiempo; $A$ amplitud; $\omega$ frecuencia angular, $\omega=2\pi f$; $\phi$ ángulo de fase inicial; $T$ periodo; $\pi$ número π; $f$ frecuencia (en Hz); $E$ energía mecánica total; $v$ velocidad.</p></div>
   <p><b>Qué contestar:</b> igual que X2 y X3. Con tres convocatorias idénticas (2018, 2019 y esta) conviene dominar el desarrollo modelo: es, con diferencia, la pregunta de teoría más repetida.</p>
   <div class="recipe"><b>Receta:</b> la misma que X2.</div>
@@ -1091,7 +1109,7 @@ $$x=A\cos(\omega t+\phi)\qquad v_x=-\omega A\sin(\omega t+\phi)\qquad a_x=-\omeg
     <ul>
       <li>Fuerza de restitución: $F_x=-k\,x$; ecuación: $a_x=-\dfrac km\,x$</li>
       <li>Posición: $x(t)=A\cos(\omega t+\phi)$; $\omega=\sqrt{k/m}$, $T=2\pi/\omega$, $f=1/T$</li>
-      <li>Energía: $E=\tfrac12kA^2=\tfrac12mv^2+\tfrac12kx^2$; $v(x)=\pm\sqrt{\tfrac km(A^2-x^2)}$</li>
+      <li>Energía: $E=\tfrac12kA^2=\tfrac12mv^2+\tfrac12kx^2$ ⇒ despejando $v$: $v(x)=\pm\sqrt{\tfrac km(A^2-x^2)}$</li>
     </ul>    <p class="donde"><b>Donde:</b> $F_{x}$ fuerza (componente $x$; fuerza de restitución); $k$ constante del resorte; $x$ desplazamiento respecto al equilibrio; $a_{x}$ aceleración (componente $x$); $m$ masa; $t$ tiempo; $A$ amplitud; $\omega$ frecuencia angular, $\omega=2\pi f$; $\phi$ ángulo de fase inicial; $T$ periodo; $\pi$ número π; $f$ frecuencia (en Hz); $E$ energía mecánica total; $v$ velocidad; $a$ aceleración.</p></div>
   <p><b>Qué contestar:</b> el <a href="#dm-mas">desarrollo modelo</a>, pero ahora desarrollando a fondo los puntos 1-4 (magnitudes, definición con $F_x=-kx$, ecuación $a_x=-(k/m)x$, círculo de referencia, $x(t)$, $v(t)$, $a(t)$, $\omega$, $T$, $f$, $A$ y $\phi$ con las condiciones iniciales y los ejemplos: resorte vertical, péndulo) y resumiendo la energía en el punto 5.</p>
   <div class="recipe"><b>Receta:</b> fuerza de restitución → ecuación diferencial → solución coseno (con el círculo de referencia) → $\omega$, $T$, $f$ → $A$ y $\phi$ de las condiciones iniciales → ejemplos y energía.</div>
@@ -1102,7 +1120,7 @@ $$x=A\cos(\omega t+\phi)\qquad v_x=-\omega A\sin(\omega t+\phi)\qquad a_x=-\omeg
     <ul>
       <li>Fuerza de restitución: $F_x=-k\,x$; ecuación: $a_x=-\dfrac km\,x$</li>
       <li>Posición: $x(t)=A\cos(\omega t+\phi)$; $\omega=\sqrt{k/m}$, $T=2\pi/\omega$, $f=1/T$</li>
-      <li>Energía: $E=\tfrac12kA^2=\tfrac12mv^2+\tfrac12kx^2$; $v(x)=\pm\sqrt{\tfrac km(A^2-x^2)}$</li>
+      <li>Energía: $E=\tfrac12kA^2=\tfrac12mv^2+\tfrac12kx^2$ ⇒ despejando $v$: $v(x)=\pm\sqrt{\tfrac km(A^2-x^2)}$</li>
     </ul>    <p class="donde"><b>Donde:</b> $F_{x}$ fuerza (componente $x$; fuerza de restitución); $k$ constante del resorte; $x$ desplazamiento respecto al equilibrio; $a_{x}$ aceleración (componente $x$); $m$ masa; $t$ tiempo; $A$ amplitud; $\omega$ frecuencia angular, $\omega=2\pi f$; $\phi$ ángulo de fase inicial; $T$ periodo; $\pi$ número π; $f$ frecuencia (en Hz); $E$ energía mecánica total; $v$ velocidad; $E_{c}$ energía cinética; $E_{p}$ energía potencial elástica.</p></div>
   <p><b>Qué contestar:</b> este enunciado pide <b>las dos cosas</b>: usa el <a href="#dm-mas">desarrollo modelo</a> completo (puntos 1-9), repartiendo la cara a partes iguales entre «el MAS» (definición, ecuaciones, $\omega$, $A$, $\phi$) y «su energía» ($E=\tfrac12kA^2$, $E_c$-$E_p$, $v(x)$ y el diagrama de energía).</p>
   <div class="recipe"><b>Receta:</b> el desarrollo modelo entero; ni más de media cara de cinemática ni menos de media de energía.</div>
@@ -1111,10 +1129,10 @@ $$x=A\cos(\omega t+\phi)\qquad v_x=-\omega A\sin(\omega t+\phi)\qquad a_x=-\omeg
 <p class="enun">Desarrolle el tema: <i>Energía en el movimiento armónico simple (MAS).</i> Además, responda a las siguientes cuestiones: (a) Si un resorte uniforme se corta a la mitad, ¿qué constante de fuerza tendrá cada mitad? Justifique su respuesta. ¿Cómo diferiría la frecuencia del MAS usando la mitad del resorte en comparación con la frecuencia producida usando la misma masa y el resorte completo? (b) Si un reloj de péndulo se sube a la cima de una montaña, ¿se adelanta o se atrasa? Suponga que marca la hora correcta a menor altitud. Explique su respuesta. (4 puntos)</p>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Resorte cortado: misma fuerza $F$, estiramiento $\Delta l/2$ ⇒ $k'=2k$; $f=\dfrac1{2\pi}\sqrt{k/m}$</li>
+      <li>Base: $f=\dfrac1{2\pi}\sqrt{k/m}$. Resorte cortado: misma fuerza $F$, estiramiento $\Delta l/2$ ⇒ $k'=2k$</li>
       <li>Péndulo: $T=2\pi\sqrt{L/g}$; $g=\dfrac{Gm_T}{r^2}$</li>
       <li>Energía del MAS: $E=\tfrac12kA^2$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $F$ peso colgado del resorte; $\Delta l$ alargamiento del resorte en el equilibrio (estiramiento estático); $k$ constante del resorte; $f$ frecuencia (en Hz); $\pi$ número π; $m$ masa que oscila; $T$ periodo; $L$ longitud del péndulo; $g$ aceleración de la gravedad; $G$ constante de gravitación universal; $m_{T}$ masa de la Tierra; $r$ distancia al centro de la Tierra (o entre átomos); $E$ energía mecánica total; $A$ amplitud; $T_\text{cima}$ periodo del péndulo en la cima de la montaña; $T_{0}$ periodo del péndulo a baja altitud; $R_{T}$ radio de la Tierra; $h$ altura de la montaña.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $f$ frecuencia (en Hz); $\pi$ número π; $k$ constante del resorte; $m$ masa que oscila; $F$ peso colgado del resorte; $\Delta l$ alargamiento del resorte en el equilibrio (estiramiento estático); $T$ periodo; $L$ longitud del péndulo; $g$ aceleración de la gravedad; $G$ constante de gravitación universal; $m_{T}$ masa de la Tierra; $r$ distancia al centro de la Tierra (o entre átomos); $E$ energía mecánica total; $A$ amplitud; $T_\text{cima}$ periodo del péndulo en la cima de la montaña; $T_{0}$ periodo del péndulo a baja altitud; $R_{T}$ radio de la Tierra; $h$ altura de la montaña.</p></div>
   <p><b>Tema:</b> usa el <a href="#dm-mas">desarrollo modelo</a> (con la energía como protagonista).</p>
   <p><b>Cuestión (a).</b></p>
   <ol class="steps">
@@ -1173,25 +1191,32 @@ $$x=A\cos(\omega t+\phi)\qquad v_x=-\omega A\sin(\omega t+\phi)\qquad a_x=-\omeg
   <span class="src" data-l="P" data-ref="Explicación propia, sin página en los libros">P</span></div>
 <h2 id="chuleta"><span class="n">10</span>Chuleta, errores frecuentes y lista de comprobación</h2>
 <table>
-<tr><th>Concepto</th><th>Fórmula (ec. de U)</th></tr>
-<tr><td>Magnitudes</td><td>$f=\dfrac1T$; $\omega=2\pi f=\dfrac{2\pi}{T}$; $A$ = desplazamiento máximo</td></tr>
-<tr><td>Definición de MAS</td><td>$F_x=-kx$; $a_x=\dfrac{\mathrm{d}^2x}{\mathrm{d}t^2}=-\dfrac km\,x$</td></tr>
+<tr><th colspan="2">Fórmulas base (las del resumen del capítulo)</th></tr>
+<tr><td>Magnitudes</td><td>$f=\dfrac1T$; $\omega=2\pi f=\dfrac{2\pi}{T}$</td></tr>
+<tr><td>Definición de MAS</td><td>$F_x=-kx$; $a_x=-\dfrac km\,x$</td></tr>
 <tr><td>Resorte (masa $m$)</td><td>$\omega=\sqrt{\dfrac km}$; $f=\dfrac1{2\pi}\sqrt{\dfrac km}$; $T=2\pi\sqrt{\dfrac mk}$; <b>no dependen de $A$</b></td></tr>
-<tr><td>Posición, velocidad, aceleración</td><td>$x=A\cos(\omega t+\phi)$; $v_x=-\omega A\sin(\omega t+\phi)$; $a_x=-\omega^2A\cos(\omega t+\phi)=-\omega^2x$; $v_{máx}=\omega A$, $a_{máx}=\omega^2A$</td></tr>
-<tr><td>Condiciones iniciales</td><td>$x_0=A\cos\phi$; $v_{0x}=-\omega A\sin\phi$; $\phi=\arctan\!\left(-\dfrac{v_{0x}}{\omega x_0}\right)$; $A=\sqrt{x_0^2+\dfrac{v_{0x}^2}{\omega^2}}$; ¡comprueba el cuadrante!</td></tr>
-<tr><td>Energía</td><td>$E=\tfrac12mv_x^2+\tfrac12kx^2=\tfrac12kA^2$; $v_x=\pm\sqrt{\dfrac km}\sqrt{A^2-x^2}$; $E_c=E_p$ en $|x|=A/\sqrt2$; en $A/2$: $E_p=E/4$</td></tr>
+<tr><td>Posición</td><td>$x=A\cos(\omega t+\phi)$</td></tr>
+<tr><td>Energía</td><td>$E=\tfrac12mv_x^2+\tfrac12kx^2=\tfrac12kA^2$</td></tr>
+<tr><td>MAS angular</td><td>$\omega=\sqrt{\dfrac{\kappa}{I}}$, $f=\dfrac1{2\pi}\sqrt{\dfrac{\kappa}{I}}$ ($\tau_z=-\kappa\theta$)</td></tr>
+<tr><td>Péndulo simple</td><td>$\omega=\sqrt{\dfrac gL}$, $f=\dfrac1{2\pi}\sqrt{\dfrac gL}$, $T=2\pi\sqrt{\dfrac Lg}$; no depende de $m$; $\theta$ pequeño ($\lt15^\circ$)</td></tr>
+<tr><td>Péndulo físico</td><td>$\omega=\sqrt{\dfrac{mgd}{I}}$, $T=2\pi\sqrt{\dfrac{I}{mgd}}$</td></tr>
+<tr><td>Amortiguado</td><td>$F_x=-bv_x$; $x=Ae^{-(b/2m)t}\cos(\omega' t+\phi)$; $\omega'=\sqrt{\dfrac km-\dfrac{b^2}{4m^2}}$; crítico $b=2\sqrt{km}$</td></tr>
+<tr><td>Forzado y resonancia</td><td>$A=\dfrac{F_{máx}}{\sqrt{(k-m\omega_d^2)^2+b^2\omega_d^2}}$</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Velocidad y aceleración</td><td>$v_x=-\omega A\sin(\omega t+\phi)$; $a_x=-\omega^2A\cos(\omega t+\phi)=-\omega^2x$; $v_{máx}=\omega A$, $a_{máx}=\omega^2A$ (derivar $x(t)$)</td></tr>
+<tr><td>Condiciones iniciales</td><td>$x_0=A\cos\phi$; $v_{0x}=-\omega A\sin\phi$ ⇒ $\phi=\arctan\!\left(-\dfrac{v_{0x}}{\omega x_0}\right)$; $A=\sqrt{x_0^2+\dfrac{v_{0x}^2}{\omega^2}}$; ¡comprueba el cuadrante!</td></tr>
+<tr><td>Rapidez y reparto de energía</td><td>$v_x=\pm\sqrt{\dfrac km}\sqrt{A^2-x^2}$ (despejar de $E$); $E_c=E_p$ en $|x|=A/\sqrt2$; en $A/2$: $E_p=E/4$</td></tr>
 <tr><td>Resorte vertical</td><td>$k\,\Delta l=mg$ fija el equilibrio ($x=0$); misma $\omega=\sqrt{k/m}$; $T=2\pi\sqrt{\Delta l/g}$; fuerza neta $=-kx$, fuerza del resorte $=mg-kx$</td></tr>
-<tr><td>Choque con un oscilador</td><td>$P$ se conserva en el choque, $E$ no; después, MAS con la masa total: $A_2=A_1\sqrt{\dfrac{M}{M+m}}$ si cae en el equilibrio (Ej. 14.5)</td></tr>
-<tr><td>MAS angular</td><td>$\tau_z=-\kappa\theta$; $\omega=\sqrt{\dfrac{\kappa}{I}}$, $f=\dfrac1{2\pi}\sqrt{\dfrac{\kappa}{I}}$</td></tr>
-<tr><td>Péndulo simple</td><td>$\omega=\sqrt{\dfrac gL}$, $T=2\pi\sqrt{\dfrac Lg}$; no depende de $m$; $\theta$ pequeño ($\lt15^\circ$)</td></tr>
-<tr><td>Péndulo físico</td><td>$\omega=\sqrt{\dfrac{mgd}{I}}$, $T=2\pi\sqrt{\dfrac{I}{mgd}}$; $L_{eq}=I/(md)$; varilla por un extremo: $T=2\pi\sqrt{\dfrac{2L}{3g}}$</td></tr>
-<tr><td>Molécula (Van der Waals)</td><td>$k=\dfrac{72E_{p,0}}{R_0^2}$</td></tr>
-<tr><td>Amortiguado</td><td>$F_x=-bv_x$; $x=Ae^{-(b/2m)t}\cos(\omega' t+\phi)$; $\omega'=\sqrt{\dfrac km-\dfrac{b^2}{4m^2}}$; crítico $b=2\sqrt{km}$; $\dfrac{\mathrm{d}E}{\mathrm{d}t}=-bv_x^2$</td></tr>
-<tr><td>Forzado y resonancia</td><td>$A=\dfrac{F_{máx}}{\sqrt{(k-m\omega_d^2)^2+b^2\omega_d^2}}$; pico en $\omega_d\approx\omega$; el pico desaparece si $b\ge\sqrt{2km}$</td></tr>
-<tr><td>Oscilador que rueda</td><td>$M_{ef}=M+\dfrac{I_{cm}}{R^2}$: cilindro $\tfrac32M$, esfera $\tfrac75M$, aro $2M$; $T=2\pi\sqrt{M_{ef}/k}$ (problema práctico)</td></tr>
+<tr><td>Choque con un oscilador</td><td>$P$ se conserva en el choque, $E$ no; después, MAS con la masa total: $A_2=A_1\sqrt{\dfrac{M}{M+m}}$ si cae en el equilibrio</td></tr>
+<tr><td>Longitud equivalente</td><td>$L_{eq}=I/(md)$ (igualar $T$ del péndulo físico y del simple); varilla por un extremo: $T=2\pi\sqrt{\dfrac{2L}{3g}}$ ($I=\tfrac13mL^2$, $d=L/2$)</td></tr>
+<tr><td>Pérdida de energía</td><td>$\dfrac{\mathrm{d}E}{\mathrm{d}t}=-bv_x^2$ (potencia de $-bv_x$)</td></tr>
+<tr><td>Pico de resonancia</td><td>en $\omega_d\approx\omega$ (denominador mínimo); desaparece si $b\ge\sqrt{2km}$</td></tr>
 <tr><td>Cambios relativos pequeños</td><td>$\dfrac{\Delta f}{f}\approx\tfrac12\dfrac{\Delta k}{k}-\tfrac12\dfrac{\Delta m}{m}$ (por ser $f\propto\sqrt{k/m}$)</td></tr>
+<tr><th colspan="2">Extras del libro (no están en el resumen)</th></tr>
+<tr><td>Molécula (Van der Waals)</td><td>$k=\dfrac{72E_{p,0}}{R_0^2}$</td></tr>
+<tr><td>Oscilador que rueda</td><td>$M_{ef}=M+\dfrac{I_{cm}}{R^2}$: cilindro $\tfrac32M$, esfera $\tfrac75M$, aro $2M$; $T=2\pi\sqrt{M_{ef}/k}$ (problema práctico)</td></tr>
 </table>
-<p class="donde"><b>Símbolos:</b> $f$ frecuencia (en Hz); $T$ periodo; $\omega$ frecuencia angular, $\omega=2\pi f$; $\pi$ número π; $A$ amplitud; $F_{x}$ fuerza (componente $x$; fuerza de restitución); $k$ constante del resorte; $x$ desplazamiento respecto al equilibrio; $a_{x}$ aceleración (componente $x$); $t$ tiempo; $m$ masa; $\phi$ ángulo de fase inicial; $v_{x}$ velocidad (componente $x$); $v_\text{máx}$ rapidez máxima; $a_\text{máx}$ aceleración máxima; $x_{0}$ desplazamiento respecto al equilibrio inicial; $v_{0x}$ velocidad inicial (componente $x$); $E$ energía mecánica total; $E_{c}$ energía cinética; $E_{p}$ energía potencial elástica; $\Delta l$ alargamiento del resorte en el equilibrio (estiramiento estático); $g$ aceleración de la gravedad; $P$ potencia; $A_{2}$ amplitud final; $A_{1}$ amplitud inicial; $M$ masa del bloque; $\tau_{z}$ torca (momento de la fuerza), componente $z$; $\kappa$ constante de torsión; $\theta$ ángulo respecto al equilibrio; $I$ momento de inercia respecto al eje de giro; $L$ longitud del péndulo; $d$ distancia del pivote al centro de gravedad; $L_\text{eq}$ longitud del péndulo simple equivalente; $E_{p,0}$ profundidad del pozo de energía potencial; $R_{0}$ distancia de equilibrio entre los átomos; $b$ constante de amortiguamiento (fuerza $-bv$); $e$ número e (base de los logaritmos naturales); $F_\text{máx}$ fuerza máxima; $\omega_{d}$ frecuencia angular de la fuerza impulsora; $M_\text{ef}$ masa efectiva; $I_\text{cm}$ momento de inercia respecto al eje que pasa por el centro de masa; $R$ radio; $\Delta f$ variación de la frecuencia; $\Delta k$ variación de la constante del resorte; $\Delta m$ variación de masa.</p>
+<p class="donde"><b>Símbolos:</b> $f$ frecuencia (en Hz); $T$ periodo; $\omega$ frecuencia angular, $\omega=2\pi f$; $\pi$ número π; $F_{x}$ fuerza (componente $x$; fuerza de restitución); $k$ constante del resorte; $x$ desplazamiento respecto al equilibrio; $a_{x}$ aceleración (componente $x$); $m$ masa; $A$ amplitud; $t$ tiempo; $\phi$ ángulo de fase inicial; $E$ energía mecánica total; $v_{x}$ velocidad (componente $x$); $\kappa$ constante de torsión; $I$ momento de inercia respecto al eje de giro; $\tau_{z}$ torca (momento de la fuerza), componente $z$; $\theta$ ángulo respecto al equilibrio; $g$ aceleración de la gravedad; $L$ longitud del péndulo; $d$ distancia del pivote al centro de gravedad; $b$ constante de amortiguamiento (fuerza $-bv$); $e$ número e (base de los logaritmos naturales); $F_\text{máx}$ fuerza máxima; $\omega_{d}$ frecuencia angular de la fuerza impulsora; $v_\text{máx}$ rapidez máxima; $a_\text{máx}$ aceleración máxima; $x_{0}$ desplazamiento respecto al equilibrio inicial; $v_{0x}$ velocidad inicial (componente $x$); $E_{c}$ energía cinética; $E_{p}$ energía potencial elástica; $\Delta l$ alargamiento del resorte en el equilibrio (estiramiento estático); $P$ potencia; $A_{2}$ amplitud final; $A_{1}$ amplitud inicial; $M$ masa del bloque; $L_\text{eq}$ longitud del péndulo simple equivalente; $\Delta f$ variación de la frecuencia; $\Delta k$ variación de la constante del resorte; $\Delta m$ variación de masa; $E_{p,0}$ profundidad del pozo de energía potencial; $R_{0}$ distancia de equilibrio entre los átomos; $M_\text{ef}$ masa efectiva; $I_\text{cm}$ momento de inercia respecto al eje que pasa por el centro de masa; $R$ radio.</p>
 <div class="box warn"><span class="h">Errores frecuentes de este tema</span>
 <ul>
     <li>Calculadora en grados en vez de radianes al evaluar $\cos(\omega t+\phi)$.</li>

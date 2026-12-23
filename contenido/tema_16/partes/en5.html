@@ -13,15 +13,31 @@
 </div>
 <p style="font-size:.9rem;color:var(--mut)">Es el planteamiento de las dos estrategias para resolver problemas del capítulo 16 del libro (ondas sonoras y efecto Doppler: identificar, plantear, ejecutar, evaluar). <span class="src" data-l="U" data-ref="U Estrategias para resolver problemas 16.1 y 16.2, pp. 515 y 530">U p.515, 530</span></p>
 
-<h3>Las 6 fórmulas que hay que saber</h3>
+<h3>Las fórmulas base (son las del resumen del capítulo)</h3>
+<p>Solo hay que memorizar estas. Todas las demás de este tema se <b>deducen</b> de ellas (tabla siguiente).</p>
 <table>
 <tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
-<tr><td>$p_\text{máx}=BkA$, $\ k=\dfrac{2\pi f}{v}$</td><td>«amplitud de presión», «desplazamiento máximo de las moléculas», «umbral de dolor (30 Pa)».</td></tr>
-<tr><td>$v=\sqrt{\dfrac B\rho}$, $\ v=\sqrt{\dfrac Y\rho}$, $\ v=\sqrt{\dfrac{\gamma RT}{M}}$</td><td>«rapidez del sonido en el agua, en una barra, en helio a 27 °C», «¿a qué temperatura…?», «módulo volumétrico a partir de $\lambda$».</td></tr>
-<tr><td>$I=\dfrac{p_\text{máx}^2}{2\rho v}$, $\ I=\dfrac{P}{4\pi r^2}$; $\ \beta=(10\ \text{dB})\log\dfrac I{I_0}$</td><td>«intensidad», «potencia del altavoz», «nivel en decibelios», «¿a qué distancia oirás 60 dB?», «varias fuentes a la vez».</td></tr>
+<tr><td>$p_\text{máx}=BkA$ (onda sonora sinusoidal)</td><td>«amplitud de presión», «desplazamiento máximo de las moléculas», «umbral de dolor (30 Pa)».</td></tr>
+<tr><td>$v=\sqrt{\dfrac B\rho}$ (fluido); $\ v=\sqrt{\dfrac Y\rho}$ (varilla); $\ v=\sqrt{\dfrac{\gamma RT}{M}}$ (gas ideal)</td><td>«rapidez del sonido en el agua, en una barra, en helio a 27 °C», «¿a qué temperatura…?», «módulo volumétrico a partir de $\lambda$».</td></tr>
+<tr><td>$I=\tfrac12\sqrt{\rho B}\,\omega^2A^2=\dfrac{p_\text{máx}^2}{2\rho v}$</td><td>«intensidad a partir de la amplitud de desplazamiento o de presión».</td></tr>
+<tr><td>$\beta=(10\ \text{dB})\log\dfrac I{I_0}$, $\ I_0=10^{-12}$ W/m²</td><td>«nivel en decibelios», «¿cuántos dB más?», «¿qué intensidad es 60 dB?».</td></tr>
 <tr><td>Abierto: $f_n=\dfrac{nv}{2L}$ ($n=1,2,3\dots$); cerrado: $f_n=\dfrac{nv}{4L}$ ($n=1,3,5\dots$)</td><td>«tubo de órgano», «flauta», «tubo de ensayo», «dos armónicos sucesivos», «¿abierto o cerrado?», «resonancia».</td></tr>
-<tr><td>Constructiva $\Delta=n\lambda$, destructiva $\Delta=(n+\tfrac12)\lambda$; $\ f_\text{pulso}=f_a-f_b$</td><td>«dos altavoces en fase», «frecuencia más baja con interferencia destructiva», «pulsos por segundo», «afinar».</td></tr>
-<tr><td>$f_L=\dfrac{v+v_L}{v+v_S}\,f_S$ («+» de $L$ a $S$); $\ \sin\alpha=\dfrac v{v_S}$</td><td>«sirena que se acerca», «tren», «eco en un objeto que se mueve», «radar», «Mach», «¿cuándo se oye el estruendo?».</td></tr>
+<tr><td>$f_\text{pulso}=f_a-f_b$</td><td>«pulsos por segundo», «afinar».</td></tr>
+<tr><td>$f_L=\dfrac{v+v_L}{v+v_S}\,f_S$ («+» de $L$ a $S$)</td><td>«sirena que se acerca», «tren», «eco en un objeto que se mueve», «radar».</td></tr>
+<tr><td>$\sin\alpha=\dfrac v{v_S}$ (onda de choque)</td><td>«Mach», «¿cuándo se oye el estruendo?».</td></tr>
+</table>
+
+<h3>Cómo sacar todas las demás a partir de esas</h3>
+<table>
+<tr><th>Fórmula derivada</th><th>Cómo se obtiene</th></tr>
+<tr><td>$k=\dfrac{2\pi f}{v}$; $\ \lambda=\dfrac vf$</td><td>Definición de número de onda $k=2\pi/\lambda$ y relación de toda onda $v=\lambda f$.</td></tr>
+<tr><td>$I=\dfrac{P}{4\pi r^2}$; $\ \dfrac{I_1}{I_2}=\dfrac{r_2^2}{r_1^2}$</td><td>La potencia $P$ de una fuente puntual se reparte sobre una esfera de área $4\pi r^2$.</td></tr>
+<tr><td>$\Delta\beta=(10\ \text{dB})\log\dfrac{I_2}{I_1}$; $\ \dfrac{I_2}{I_1}=10^{\Delta\beta/10}$</td><td>Resta $\beta_2-\beta_1$ en la definición: $I_0$ se cancela. Duplicar $I$ ⇒ +3 dB; ×10 ⇒ +10 dB; distancia ×2 ⇒ −6 dB.</td></tr>
+<tr><td>$N$ fuentes iguales e independientes: $I=NI_1$, $\ \Delta\beta=10\log N$</td><td>Las intensidades se suman; se pone $I_2/I_1=N$ en el anterior.</td></tr>
+<tr><td>$\lambda_n=\dfrac{2L}{n}$ (abierto), $\ \lambda_n=\dfrac{4L}{n}$ (cerrado)</td><td>Se despeja $\lambda=v/f$ en las frecuencias de los modos normales. N–A $=\lambda/4$, N–N $=\lambda/2$.</td></tr>
+<tr><td>Constructiva $\Delta=n\lambda$; destructiva $\Delta=(n+\tfrac12)\lambda$; $\ \Delta\phi=\dfrac{2\pi\Delta}{\lambda}$</td><td>Una diferencia de recorrido $\Delta$ es un desfase $2\pi\Delta/\lambda$; en fase si es $2\pi n$, en oposición si es $\pi(2n+1)$.</td></tr>
+<tr><td>Receptor móvil: $f_L=\Big(1+\dfrac{v_L}{v}\Big)f_S$; $\ \lambda_\text{delante}=\dfrac{v-v_S}{f_S}$, $\ \lambda_\text{detrás}=\dfrac{v+v_S}{f_S}$</td><td>Se pone $v_S=0$ en el Doppler general, o $f_L=v/\lambda$ con la $\lambda$ comprimida o estirada por la fuente. El eco es Doppler dos veces.</td></tr>
+<tr><td>$\tan\alpha=\dfrac{h}{v_St}$ (estruendo tras $t$)</td><td>Triángulo rectángulo del cono de choque: $\alpha$ con $\sin\alpha=v/v_S$ y recorrido $v_St$ en horizontal.</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $p_\text{máx}$ amplitud de presión del sonido; $B$ módulo de volumen del medio; $k$ número de onda, $k=2\pi/\lambda$; $A$ amplitud de desplazamiento de la onda; $\pi$ número π (3,1416…); $f$ frecuencia; $v$ rapidez de propagación del sonido; $\rho$ densidad del medio; $Y$ módulo de Young; $\gamma$ cociente $C_p/C_V$ del gas; $R$ constante de los gases ideales; $T$ temperatura absoluta del gas; $M$ masa molar del gas (kg/mol); $\lambda$ longitud de onda; $I$ intensidad del sonido (potencia por unidad de área, en W/m²); $P$ potencia; $r$ distancia a la fuente; $\beta$ nivel de intensidad sonora, en decibelios (dB); $I_{0}$ intensidad de referencia, $10^{-12}$ W/m²; $f_{n}$ frecuencia del armónico $n$; $n$ número de armónico; $L$ receptor (oyente, del inglés listener); $f_\text{pulso}$ frecuencia de pulsos (batidos), $|f_a-f_b|$; $f_{a}$ frecuencia del primer sonido; $f_{b}$ frecuencia del segundo sonido; $f_{L}$ frecuencia que percibe el receptor (oyente); $v_{L}$ velocidad del receptor (oyente); $v_{S}$ velocidad de la fuente; $S$ fuente (del inglés source); $\alpha$ semiángulo del cono de Mach.</p>
 
