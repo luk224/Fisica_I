@@ -13,15 +13,28 @@
 </div>
 <p style="font-size:.9rem;color:var(--mut)">Es la «Estrategia para resolver problemas 9.1» del libro, precedida de la cinemática de §9.1-9.3. <span class="src" data-l="U" data-ref="U Estrategia para resolver problemas 9.1, p. 286 y §9.1-9.3, pp. 274-282">U p.274-286</span></p>
 
-<h3>Las 6 fórmulas que hay que saber</h3>
+<h3>Las fórmulas base (son las del resumen del capítulo)</h3>
+<p>Solo hay que memorizar estas. Las demás de este tema se <b>deducen</b> de ellas (tabla siguiente).</p>
 <table>
 <tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
 <tr><td>$\omega_z=\dfrac{d\theta}{dt}$, $\ \alpha_z=\dfrac{d\omega_z}{dt}$</td><td>Te dan $\theta(t)$ como función: «velocidad angular máxima», «en qué instante se para».</td></tr>
-<tr><td>$\omega_z=\omega_{0z}+\alpha_zt$, $\ \theta-\theta_0=\omega_{0z}t+\tfrac12\alpha_zt^2$, $\ \omega_z^2=\omega_{0z}^2+2\alpha_z\Delta\theta$</td><td>«Aceleración angular constante», «parte del reposo», «cuántas vueltas da».</td></tr>
-<tr><td>$v=r\omega$, $\ a_{tan}=r\alpha$, $\ a_{rad}=\omega^2r$</td><td>«Punto del borde», «aceleración tangencial/radial/total», cable que no resbala.</td></tr>
-<tr><td>$I=\sum m_ir_i^2$ y tabla 9.2</td><td>«Momento de inercia» de masas puntuales, varillas, discos, aros, esferas o piezas compuestas.</td></tr>
-<tr><td>$E_c=\tfrac12I\omega^2$, $\ mgh=\tfrac12mv^2+\tfrac12I\omega^2$</td><td>«Energía de rotación», «bloque que cuelga de una polea», «¿qué rueda baja más rápido?».</td></tr>
-<tr><td>$I_P=I_{cm}+Md^2$, $\ I=\int r^2\,dm$</td><td>Eje que no es el de la tabla; cuerpo continuo o de densidad variable.</td></tr>
+<tr><td>$\alpha_z$ constante: $\omega_z=\omega_{0z}+\alpha_zt$, $\ \theta=\theta_0+\omega_{0z}t+\tfrac12\alpha_zt^2$, $\ \theta-\theta_0=\tfrac12(\omega_{0z}+\omega_z)t$, $\ \omega_z^2=\omega_{0z}^2+2\alpha_z(\theta-\theta_0)$</td><td>«Aceleración angular constante», «parte del reposo», «cuántas vueltas da».</td></tr>
+<tr><td>$v=r\omega$, $\ a_{tan}=r\alpha$, $\ a_{rad}=\dfrac{v^2}{r}=\omega^2r$</td><td>«Punto del borde», «aceleración tangencial/radial/total», cable que no resbala.</td></tr>
+<tr><td>$I=\sum m_ir_i^2$</td><td>«Momento de inercia» de masas puntuales o de piezas compuestas.</td></tr>
+<tr><td>$E_c=\tfrac12I\omega^2$</td><td>«Energía de rotación», «bloque que cuelga de una polea», «¿qué rueda baja más rápido?».</td></tr>
+<tr><td>$I_P=I_{cm}+Md^2$</td><td>Eje que no pasa por el centro de masas.</td></tr>
+</table>
+
+<h3>Cómo sacar todas las demás a partir de esas</h3>
+<table>
+<tr><th>Fórmula derivada</th><th>Cómo se obtiene</th></tr>
+<tr><td>$\omega_z=\omega_{0z}+\alpha_zt$ y $\theta=\theta_0+\omega_{0z}t+\tfrac12\alpha_zt^2$ (si te dan $\theta(t)$)</td><td>Con $\alpha_z$ constante se integra dos veces $\alpha_z=d\omega_z/dt$ y $\omega_z=d\theta/dt$; es el MRUA con $x\to\theta$, $v\to\omega$, $a\to\alpha$.</td></tr>
+<tr><td>$\theta=s/r$ ⇒ $v=r\omega$, $a_{tan}=r\alpha$</td><td>Deriva $s=r\theta$ una vez ($v=\mathrm ds/\mathrm dt=r\omega$) y otra ($a_{tan}=r\alpha$); $r$ es constante en un cuerpo rígido.</td></tr>
+<tr><td>$a=\sqrt{a_{tan}^2+a_{rad}^2}$</td><td>Las dos componentes son perpendiculares: Pitágoras.</td></tr>
+<tr><td>$I=\int r^2\,\mathrm dm$</td><td>La suma $\sum m_ir_i^2$ con infinitos trozos $\mathrm dm$.</td></tr>
+<tr><td>Tabla 9.2: varilla $\tfrac1{12}ML^2$, por un extremo $\tfrac13ML^2$; cilindro $\tfrac12MR^2$; aro $MR^2$; esfera $\tfrac25MR^2$…</td><td>Se calculan integrando $\int r^2\,\mathrm dm$; la de un extremo sale de la del centro con $I_P=I_{cm}+Md^2$ ($d=L/2$: $\tfrac1{12}+\tfrac14=\tfrac13$).</td></tr>
+<tr><td>$mgh=\tfrac12mv^2+\tfrac12I\omega^2$</td><td>Conservación de la energía con $E_c=\tfrac12mv^2+\tfrac12I\omega^2$ y $v=R\omega$ si el cable no resbala.</td></tr>
+<tr><td>$v=\sqrt{\dfrac{2mgh}{m+I/R^2}}$</td><td>De la anterior con $\omega=v/R$: $mgh=\tfrac12(m+I/R^2)v^2$.</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $\omega_{z}$ componente $z$ de la velocidad angular; $\theta$ ángulo girado; $t$ tiempo; $\alpha_{z}$ componente $z$ de la aceleración angular; $\omega_{0z}$ componente $z$ inicial de la velocidad angular; $\theta_{0}$ ángulo inicial; $\Delta \theta$ variación del ángulo girado; $v$ rapidez; $r$ distancia al eje de giro; $\omega$ velocidad angular; $a_\text{tan}$ aceleración tangencial (cambio de rapidez); $\alpha$ aceleración angular; $a_\text{rad}$ aceleración radial o centrípeta (cambio de dirección); $I$ momento de inercia respecto al eje de giro; $m_{i}$ masa de la partícula $i$; $r_{i}$ distancia perpendicular al eje de la partícula $i$; $E_{c}$ energía cinética; $m$ masa; $g$ aceleración de la gravedad; $h$ altura descendida; $I_{P}$ momento de inercia respecto a un eje paralelo que pasa por el punto $P$; $I_\text{cm}$ momento de inercia respecto a un eje paralelo que pasa por el centro de masas; $M$ masa total del cuerpo; $d$ distancia entre el eje que pasa por el centro de masas y el eje paralelo.</p>
 

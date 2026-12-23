@@ -56,15 +56,30 @@
   <div><b>4 · Recompón y comprueba</b>Módulo $\sqrt{v_x^2+v_y^2}$ y ángulo con el cuadrante bien; ¿signos coherentes con el dibujo? ¿Alcance y alturas razonables? ¿Unidades SI?</div>
 </div>
 
-<h3>Las 6 fórmulas que hay que saber</h3>
+<h3>Las fórmulas base (son las del resumen del capítulo)</h3>
+<p>Solo hay que memorizar estas. Todas las demás de este tema se <b>deducen</b> de ellas (tabla siguiente).</p>
 <table>
 <tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
-<tr><td>$\vec v=\dfrac{d\vec r}{dt},\quad \vec a=\dfrac{d\vec v}{dt}$ (componente a componente)</td><td>Te dan $x(t)$, $y(t)$ y piden velocidad o aceleración en un instante (E1).</td></tr>
-<tr><td>$a_\parallel=\dfrac{\vec a\cdot\vec v}{v},\quad a_\perp=\sqrt{a^2-a_\parallel^2}$</td><td>«¿Acelera, frena o gira?»: $a_\parallel$ cambia la rapidez, $a_\perp$ la dirección (E1).</td></tr>
-<tr><td>$x=x_0+v_{0x}t,\quad y=y_0+v_{0y}t-\tfrac12gt^2$</td><td>Cualquier proyectil: tiempo de vuelo, alcance, posición en un instante (E3, E4, X3).</td></tr>
-<tr><td>$v_x=v_{0x},\quad v_y=v_{0y}-gt$</td><td>Velocidad (módulo y ángulo) en un instante; cima ($v_y=0$) e impacto (E3, E4).</td></tr>
-<tr><td>$a_{\text{rad}}=\dfrac{v^2}{R}=\dfrac{4\pi^2R}{T^2}$</td><td>Movimiento circular: centrifugadora, noria, curva; «cuántas $g$» (E5, X2).</td></tr>
-<tr><td>$\vec v_{P/A}=\vec v_{P/B}+\vec v_{B/A}$</td><td>Río, viento, tren, dos observadores: suma con signo en 1D, vectorial en 2D (E6, X1b).</td></tr>
+<tr><td>$\vec v_\text{med}=\dfrac{\Delta\vec r}{\Delta t}$; $\ \vec v=\dfrac{d\vec r}{dt}$ ($v_x=\dfrac{dx}{dt}$, …)</td><td>Te dan $x(t)$, $y(t)$ y piden velocidad en un instante o la velocidad media (E1).</td></tr>
+<tr><td>$\vec a_\text{med}=\dfrac{\Delta\vec v}{\Delta t}$; $\ \vec a=\dfrac{d\vec v}{dt}$ ($a_x=\dfrac{dv_x}{dt}$, …)</td><td>Aceleración en un instante o media entre dos instantes (E1).</td></tr>
+<tr><td>$x=(v_0\cos\alpha_0)\,t$; $\ y=(v_0\sin\alpha_0)\,t-\tfrac12gt^2$</td><td>Cualquier proyectil: tiempo de vuelo, alcance, posición en un instante (E3, E4, X3).</td></tr>
+<tr><td>$v_x=v_0\cos\alpha_0$; $\ v_y=v_0\sin\alpha_0-gt$</td><td>Velocidad (módulo y ángulo) en un instante; cima ($v_y=0$) e impacto (E3, E4).</td></tr>
+<tr><td>$a_\text{rad}=\dfrac{v^2}{R}=\dfrac{4\pi^2R}{T^2}$</td><td>Movimiento circular: centrifugadora, noria, curva; «cuántas $g$» (E5, X2).</td></tr>
+<tr><td>$v_{P/A,x}=v_{P/B,x}+v_{B/A,x}$ (una línea); $\ \vec v_{P/A}=\vec v_{P/B}+\vec v_{B/A}$ (en el espacio)</td><td>Río, viento, tren, dos observadores: suma con signo en 1D, vectorial en 2D (E6, X1b).</td></tr>
+</table>
+
+<h3>Cómo sacar todas las demás a partir de esas</h3>
+<table>
+<tr><th>Fórmula derivada</th><th>Cómo se obtiene</th></tr>
+<tr><td>$x=x_0+v_{0x}t$; $\ y=y_0+v_{0y}t-\tfrac12gt^2$; $\ v_{0x}=v_0\cos\alpha_0$, $v_{0y}=v_0\sin\alpha_0$</td><td>Son las de proyectil con el origen en otro punto: se suma la posición inicial $x_0$, $y_0$.</td></tr>
+<tr><td>$v_x=v_{0x}$, $\ v_y=v_{0y}-gt$ a partir de $a_x=0$, $a_y=-g$</td><td>$a=\dfrac{dv}{dt}$ se integra con $a$ constante: $v=v_0+at$ en cada eje.</td></tr>
+<tr><td>$a_\parallel=\dfrac{\vec a\cdot\vec v}{v}$; $\ a_\perp=\sqrt{a^2-a_\parallel^2}$</td><td>Se proyecta $\vec a$ sobre la dirección de $\vec v$ (producto escalar entre el módulo $v$); lo que sobra es perpendicular (Pitágoras).</td></tr>
+<tr><td>Cima: $v_y=0$ ⇒ $t_1=\dfrac{v_{0y}}{g}$; $\ h=\dfrac{v_0^2\sin^2\alpha_0}{2g}$</td><td>De $v_y=v_{0y}-gt=0$ se despeja $t_1$ y se sustituye en $y$.</td></tr>
+<tr><td>Alcance a igual nivel: $R=\dfrac{v_0^2\sin2\alpha_0}{g}$</td><td>De $y=0$ ⇒ $t=2v_{0y}/g$; se sustituye en $x$ y se usa $2\sin\alpha\cos\alpha=\sin2\alpha$.</td></tr>
+<tr><td>Lanzamiento horizontal: $t=\sqrt{2h/g}$, $\ x=v_0t$</td><td>Caso $v_{0y}=0$ de $y=y_0-\tfrac12gt^2$ con $y=0$.</td></tr>
+<tr><td>$v=\dfrac{2\pi R}{T}$; $\ T=\dfrac1f$</td><td>En una vuelta se recorre $2\pi R$ en un periodo $T$; en $a_\text{rad}=v^2/R$ da $4\pi^2R/T^2$.</td></tr>
+<tr><td>$a_\text{tan}=\dfrac{d|\vec v|}{dt}$; $\ a=\sqrt{a_\text{rad}^2+a_\text{tan}^2}$</td><td>Circular no uniforme: $a_\text{tan}$ es la componente paralela y $a_\text{rad}$ la perpendicular; se suman por Pitágoras.</td></tr>
+<tr><td>$v_{A/B}=-v_{B/A}$</td><td>De $\vec v_{A/A}=0=\vec v_{A/B}+\vec v_{B/A}$.</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $v$ velocidad (su módulo es la rapidez); $r$ vector de posición (del origen a la partícula); $t$ tiempo; $a$ aceleración (su módulo); $x$ coordenada horizontal $x$ de la posición; $y$ coordenada vertical $y$ de la posición; $a_{\parallel}$ componente de la aceleración paralela a la velocidad (cambia la rapidez); $a_{\perp}$ componente de la aceleración perpendicular a la velocidad (cambia la dirección); $x_{0}$ posición inicial en $x$; $v_{0x}$ componente $x$ de la velocidad inicial; $y_{0}$ posición inicial en $y$; $v_{0y}$ componente $y$ de la velocidad inicial; $g$ aceleración de la gravedad; $v_{x}$ componente $x$ de la velocidad; $v_{y}$ componente $y$ de la velocidad; $a_\text{rad}$ aceleración radial (centrípeta, hacia el centro); $R$ radio de la circunferencia; $\pi$ número π (3,1416…); $T$ periodo (tiempo de una vuelta completa); $v_{P/A}$ velocidad de P respecto de A; $v_{P/B}$ velocidad de P respecto de B; $v_{B/A}$ velocidad de B respecto de A.</p>
 
@@ -303,9 +318,9 @@ $$v_{P/A,x}=v_{P/B,x}+v_{B/A,x}\quad v_{A/B,x}=-v_{B/A,x}\qquad \vec v_{P/A}=\ve
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Periodo: $T=\dfrac1f$</li>
-      <li>Aceleración centrípeta: $a_{rad}=\dfrac{4\pi^2R}{T^2}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $T$ periodo (tiempo de una vuelta completa); $f$ frecuencia (vueltas por segundo); $a_\text{rad}$ aceleración radial (centrípeta, hacia el centro); $\pi$ número π (3,1416…); $R$ radio de la circunferencia; $g$ aceleración de la gravedad.</p></div>
+      <li>Periodo: $T=\dfrac1f$ (una vuelta dura $T$)</li>
+      <li>Base: $a_{rad}=\dfrac{v^2}{R}$ con $v=\dfrac{2\pi R}{T}$ ⇒ $a_{rad}=\dfrac{4\pi^2R}{T^2}$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $T$ periodo (tiempo de una vuelta completa); $f$ frecuencia (vueltas por segundo); $a_\text{rad}$ aceleración radial (centrípeta, hacia el centro); $\pi$ número π (3,1416…); $R$ radio de la circunferencia; $g$ aceleración de la gravedad; $v$ velocidad (su módulo es la rapidez).</p></div>
   <ol class="steps">
     <li><b>Periodo:</b>
       $$T=\frac1f=\frac{1}{3.0}=0.333\ \text{s}$$</li>
@@ -329,9 +344,9 @@ $$v_{P/A,x}=v_{P/B,x}+v_{B/A,x}\quad v_{A/B,x}=-v_{B/A,x}\qquad \vec v_{P/A}=\ve
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Lanzamiento horizontal ($v_{0y}=0$): $h=\tfrac12g\,t^2$; $x=v_0\,t$</li>
+      <li>Base: $y=y_0+v_{0y}t-\tfrac12gt^2$ y $x=v_{0x}t$. Lanzamiento horizontal ($v_{0y}=0$) ⇒ $h=\tfrac12g\,t^2$; $x=v_0\,t$</li>
       <li>Al llegar al suelo: $v_x=v_0$; $v_y=-g\,t$; $v=\sqrt{v_x^2+v_y^2}$; $\theta=\arctan\dfrac{|v_y|}{v_x}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $h$ altura de la mesa; $g$ aceleración de la gravedad; $t$ tiempo; $x$ coordenada horizontal $x$ de la posición; $v_{0}$ rapidez inicial (módulo de la velocidad inicial); $v_{x}$ componente $x$ de la velocidad; $v_{y}$ componente $y$ de la velocidad; $v$ velocidad (su módulo es la rapidez); $\theta$ ángulo de la velocidad respecto al eje $x$ (o a la horizontal); $v_{0y}$ componente $y$ de la velocidad inicial.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $h$ altura de la mesa; $g$ aceleración de la gravedad; $t$ tiempo; $x$ coordenada horizontal $x$ de la posición; $v_{0}$ rapidez inicial (módulo de la velocidad inicial); $v_{x}$ componente $x$ de la velocidad; $v_{y}$ componente $y$ de la velocidad; $v$ velocidad (su módulo es la rapidez); $\theta$ ángulo de la velocidad respecto al eje $x$ (o a la horizontal); $y$ coordenada vertical $y$ de la posición; $y_{0}$ posición inicial en $y$; $v_{0y}$ componente $y$ de la velocidad inicial; $v_{0x}$ componente $x$ de la velocidad inicial.</p></div>
   <ol class="steps">
     <li><b>a) Altura de la mesa:</b>
       $$h=\tfrac12g\,t^2=\tfrac12(9.80)(0.480)^2=\mathbf{1.13\ m}$$</li>
@@ -366,9 +381,9 @@ $$v_{P/A,x}=v_{P/B,x}+v_{B/A,x}\quad v_{A/B,x}=-v_{B/A,x}\qquad \vec v_{P/A}=\ve
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Velocidad relativa: $v_{bote/tierra}=v_{bote/agua}\pm v_{r\acute io}$ (a favor $+$, en contra $-$)</li>
+      <li>Base: $v_{P/A,x}=v_{P/B,x}+v_{B/A,x}$ ⇒ $v_{bote/tierra}=v_{bote/agua}\pm v_{r\acute io}$ (a favor $+$, en contra $-$)</li>
       <li>Tiempo de cada tramo: $t=\dfrac dv$; tiempo total = suma de tiempos (no se promedian velocidades)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $v$ velocidad (su módulo es la rapidez); $t_{1}$ tiempo del tramo río abajo; $t_{2}$ tiempo del tramo río arriba; $t$ tiempo; $A$ marco de referencia A; $B$ marco de referencia B; $v_{bote/agua}$ velocidad del bote respecto del agua; $v_\text{río}$ velocidad de la corriente del río respecto de la tierra; $v_{bote/tierra}$ velocidad del bote respecto de la tierra.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $v$ velocidad (su módulo es la rapidez); $t_{1}$ tiempo del tramo río abajo; $t_{2}$ tiempo del tramo río arriba; $t$ tiempo; $A$ marco de referencia A; $B$ marco de referencia B; $v_{bote/agua}$ velocidad del bote respecto del agua; $v_\text{río}$ velocidad de la corriente del río respecto de la tierra; $v_{P/A,x}$ componente $x$ de la velocidad de P respecto de A; $v_{P/B,x}$ componente $x$ de la velocidad de P respecto de B; $v_{B/A,x}$ componente $x$ de la velocidad de B respecto de A; $v_{bote/tierra}$ velocidad del bote respecto de la tierra.</p></div>
   <ol class="steps">
     <li><b>Remero, río abajo</b> (a favor):
       $$v=4.00+2.80=6.80\ \text{km/h},\qquad t_1=\frac{1.50}{6.80}=0.221\ \text{h}$$</li>
@@ -404,9 +419,9 @@ $$v_{P/A,x}=v_{P/B,x}+v_{B/A,x}\quad v_{A/B,x}=-v_{B/A,x}\qquad \vec v_{P/A}=\ve
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>$v_{0x}=v_0\cos\alpha$; $v_{0y}=v_0\sin\alpha$; $t_1=\dfrac{v_{0y}}{g}$; $h=\dfrac{v_{0y}^2}{2g}$</li>
-      <li>Alcance (misma altura): $R=\dfrac{v_0^2\sin2\alpha}{g}=2\,v_{0x}\,t_1$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $v_{0x}$ componente $x$ de la velocidad inicial; $v_{0y}$ componente $y$ de la velocidad inicial; $t_{1}$ tiempo que tarda en llegar al punto más alto; $h$ altura máxima del proyectil; $R$ alcance horizontal; $v_{x}$ componente $x$ de la velocidad; $v_{y}$ componente $y$ de la velocidad; $a$ aceleración (su módulo); $v_{0}$ rapidez inicial (módulo de la velocidad inicial); $\alpha$ ángulo de lanzamiento; $g$ aceleración de la gravedad; $v$ velocidad (su módulo es la rapidez).</p></div>
+      <li>Base: $v_{0x}=v_0\cos\alpha$, $v_{0y}=v_0\sin\alpha$ y $v_y=v_{0y}-gt$ ⇒ $t_1=\dfrac{v_{0y}}{g}$ ⇒ $h=\dfrac{v_{0y}^2}{2g}$</li>
+      <li>Alcance (misma altura): $y=0$ ⇒ $t=2t_1$ ⇒ $R=2\,v_{0x}\,t_1=\dfrac{v_0^2\sin2\alpha}{g}$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $v_{0x}$ componente $x$ de la velocidad inicial; $v_{0y}$ componente $y$ de la velocidad inicial; $t_{1}$ tiempo que tarda en llegar al punto más alto; $h$ altura máxima del proyectil; $R$ alcance horizontal; $v_{x}$ componente $x$ de la velocidad; $v_{y}$ componente $y$ de la velocidad; $a$ aceleración (su módulo); $v_{0}$ rapidez inicial (módulo de la velocidad inicial); $\alpha$ ángulo de lanzamiento; $g$ aceleración de la gravedad; $v$ velocidad (su módulo es la rapidez); $t$ tiempo; $y$ coordenada vertical $y$ de la posición.</p></div>
   <ol class="steps">
     <li><b>a) Componentes:</b>
       $$v_{0x}=40.0\cos60^\circ=\mathbf{20.0\ m/s},\qquad v_{0y}=40.0\sin60^\circ=\mathbf{34.6\ m/s}$$</li>
@@ -446,7 +461,7 @@ $$v_{P/A,x}=v_{P/B,x}+v_{B/A,x}\quad v_{A/B,x}=-v_{B/A,x}\qquad \vec v_{P/A}=\ve
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>$\vec v=\dfrac{d\vec r}{dt}$; $\vec a=\dfrac{d\vec v}{dt}$ (derivar cada componente)</li>
-      <li>$a_\parallel=\dfrac{\vec a\cdot\vec v}{v}$; $a_\perp=\sqrt{a^2-a_\parallel^2}$; sentido de giro: $(\vec v\times\vec a)_z=v_xa_y-v_ya_x$</li>
+      <li>Base: $\vec a$ y $\vec v$ ⇒ $a_\parallel=\dfrac{\vec a\cdot\vec v}{v}$ (proyección de $\vec a$ sobre $\vec v$); $a_\perp=\sqrt{a^2-a_\parallel^2}$ (Pitágoras); sentido de giro: $(\vec v\times\vec a)_z=v_xa_y-v_ya_x$</li>
     </ul>    <p class="donde"><b>Donde:</b> $y$ coordenada vertical $y$ de la posición; $\beta$ constante del modelo, $y=3.0-\beta t^2$ (1.2 m/s²); $\alpha$ constante del modelo, $x=\alpha t$ (2.4 m/s); $x$ coordenada horizontal $x$ de la posición; $v_{x}$ componente $x$ de la velocidad; $v_{y}$ componente $y$ de la velocidad; $t$ tiempo; $a_{x}$ componente $x$ de la aceleración; $a_{y}$ componente $y$ de la aceleración; $v$ velocidad (su módulo es la rapidez); $\theta$ ángulo de la velocidad respecto al eje $x$ (o a la horizontal); $a$ aceleración (su módulo); $a_{\parallel}$ componente de la aceleración paralela a la velocidad (cambia la rapidez); $a_{\perp}$ componente de la aceleración perpendicular a la velocidad (cambia la dirección); $r$ vector de posición (del origen a la partícula).</p></div>
   <ol class="steps">
     <li><b>a) Trayectoria:</b> de $x=\alpha t$ ⇒ $t=x/\alpha$:
@@ -492,8 +507,8 @@ $$v_{P/A,x}=v_{P/B,x}+v_{B/A,x}\quad v_{A/B,x}=-v_{B/A,x}\qquad \vec v_{P/A}=\ve
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Explosión desde el reposo: $m_Av_A=m_Bv_B$ (tema 8); conservación vertical: $(m_A+m_B)\,v_{0y}=0$</li>
-      <li>Lanzamiento horizontal: $t=\sqrt{\dfrac{2h}{g}}$; alcance $x=v\,t$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $m_{A}$ masa del fragmento A; $v_{0y}$ componente $y$ de la velocidad inicial; $m_{B}$ masa del fragmento B; $t$ tiempo; $x_{A}$ distancia horizontal que recorre el fragmento A hasta caer; $x_{B}$ distancia horizontal que recorre el fragmento B hasta caer; $D$ distancia entre los puntos de caída de los fragmentos; $v_{A}$ rapidez del fragmento A; $v_{B}$ rapidez del fragmento B; $h$ altura de la explosión (80 m); $E_{c}$ energía cinética; $g$ aceleración de la gravedad; $x$ coordenada horizontal $x$ de la posición; $v$ velocidad (su módulo es la rapidez); $P$ cantidad de movimiento total (vector).</p></div>
+      <li>Base: $y=h-\tfrac12gt^2=0$ ⇒ $t=\sqrt{\dfrac{2h}{g}}$; $x=v\,t$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $m_{A}$ masa del fragmento A; $v_{0y}$ componente $y$ de la velocidad inicial; $m_{B}$ masa del fragmento B; $t$ tiempo; $x_{A}$ distancia horizontal que recorre el fragmento A hasta caer; $x_{B}$ distancia horizontal que recorre el fragmento B hasta caer; $D$ distancia entre los puntos de caída de los fragmentos; $v_{A}$ rapidez del fragmento A; $v_{B}$ rapidez del fragmento B; $h$ altura de la explosión (80 m); $E_{c}$ energía cinética; $g$ aceleración de la gravedad; $y$ coordenada vertical $y$ de la posición; $x$ coordenada horizontal $x$ de la posición; $v$ velocidad (su módulo es la rapidez); $P$ cantidad de movimiento total (vector).</p></div>
   <ol class="steps">
     <li><b>Dato del apartado a)</b> (tema 8): $v_A=14.3$ m/s y $v_B=71.5$ m/s (con $m_Av_A=m_Bv_B=20.0$ kg·m/s).</li>
     <li><b>Por qué las velocidades de salida son horizontales.</b> Los dos caen a la vez desde la misma altura ⇒ tienen la misma $v_{0y}$. La conservación vertical da:
@@ -531,9 +546,9 @@ $$v_{P/A,x}=v_{P/B,x}+v_{B/A,x}\quad v_{A/B,x}=-v_{B/A,x}\qquad \vec v_{P/A}=\ve
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Punto más alto: $v_y=0$ ⇒ $t_1=\dfrac{v_{0y}}{g}$; altura: $h=\dfrac{v_{0y}^2}{2g}$</li>
+      <li>Base: $v_y=v_{0y}-gt$ y $y=v_{0y}t-\tfrac12gt^2$. Punto más alto: $v_y=0$ ⇒ $t_1=\dfrac{v_{0y}}{g}$ ⇒ $h=\dfrac{v_{0y}^2}{2g}$</li>
       <li>Vuelta al nivel de salida: $t=2t_1$; alcance: $R=v_{0x}\,t$ ($v_x$ constante)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $t_{1}$ tiempo que tarda en llegar al punto más alto; $v_{0y}$ componente $y$ de la velocidad inicial; $g$ aceleración de la gravedad; $h$ altura máxima del balón; $t$ tiempo; $R$ alcance horizontal; $v_{0x}$ componente $x$ de la velocidad inicial; $v_{y}$ componente $y$ de la velocidad; $v_{x}$ componente $x$ de la velocidad.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $t_{1}$ tiempo que tarda en llegar al punto más alto; $v_{0y}$ componente $y$ de la velocidad inicial; $g$ aceleración de la gravedad; $h$ altura máxima del balón; $t$ tiempo; $R$ alcance horizontal; $v_{0x}$ componente $x$ de la velocidad inicial; $v_{y}$ componente $y$ de la velocidad; $y$ coordenada vertical $y$ de la posición; $v_{x}$ componente $x$ de la velocidad.</p></div>
   <ol class="steps">
     <li><b>a) Tiempo hasta el punto más alto:</b>
       $$t_1=\frac{v_{0y}}{g}=\frac{12.0}{9.80}=\mathbf{1.22\ s}$$</li>
@@ -571,8 +586,8 @@ $$v_{P/A,x}=v_{P/B,x}+v_{B/A,x}\quad v_{A/B,x}=-v_{B/A,x}\qquad \vec v_{P/A}=\ve
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Proyectil: $x=x_0+v_{0x}\,t$; $y=y_0+v_{0y}\,t-\tfrac12g\,t^2$; $v_{0x}=v_0\cos\alpha_0$, $v_{0y}=v_0\sin\alpha_0$</li>
-      <li>Altura máxima: $h=\dfrac{v_0^2\sin^2\alpha_0}{2g}$; alcance (misma altura): $R=\dfrac{v_0^2\sin2\alpha_0}{g}$; velocidad relativa: $\vec v_{A/B}=\vec v_{A/T}-\vec v_{B/T}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $x$ coordenada horizontal $x$ de la posición; $x_{0}$ posición inicial en $x$; $v_{0x}$ componente $x$ de la velocidad inicial; $y$ coordenada vertical $y$ de la posición; $y_{0}$ posición inicial en $y$; $v_{0y}$ componente $y$ de la velocidad inicial; $g$ aceleración de la gravedad; $t$ tiempo; $v_{0}$ rapidez inicial (módulo de la velocidad inicial); $\alpha_{0}$ ángulo de lanzamiento sobre la horizontal; $h$ altura (máxima del proyectil, o desde la que se suelta el cuerpo); $R$ alcance horizontal; $v_{A/B}$ velocidad de A respecto de B; $v_{A/T}$ velocidad de A respecto de la Tierra; $v_{B/T}$ velocidad de B respecto de la Tierra; $a_{x}$ componente $x$ de la aceleración; $a_{y}$ componente $y$ de la aceleración; $v$ velocidad (su módulo es la rapidez); $v_{x}$ componente $x$ de la velocidad; $v_{y}$ componente $y$ de la velocidad; $\alpha$ ángulo de la velocidad con la horizontal (en cada instante); $a$ aceleración (su módulo); $v_\text{pájaro}$ velocidad del pájaro; $v_{semilla/pájaro}$ velocidad de la semilla respecto del pájaro; $v_{semilla/tierra}$ velocidad de la semilla respecto de la Tierra; $v_{pájaro/tierra}$ velocidad del pájaro respecto de la Tierra.</p></div>
+      <li>Base: $v_y=0$ en la cima y $y=0$ al volver al nivel ⇒ altura máxima $h=\dfrac{v_0^2\sin^2\alpha_0}{2g}$; alcance (misma altura): $R=\dfrac{v_0^2\sin2\alpha_0}{g}$; velocidad relativa: $\vec v_{A/B}=\vec v_{A/T}-\vec v_{B/T}$ (de $\vec v_{A/T}=\vec v_{A/B}+\vec v_{B/T}$)</li>
+    </ul>    <p class="donde"><b>Donde:</b> $x$ coordenada horizontal $x$ de la posición; $x_{0}$ posición inicial en $x$; $v_{0x}$ componente $x$ de la velocidad inicial; $y$ coordenada vertical $y$ de la posición; $y_{0}$ posición inicial en $y$; $v_{0y}$ componente $y$ de la velocidad inicial; $g$ aceleración de la gravedad; $t$ tiempo; $v_{0}$ rapidez inicial (módulo de la velocidad inicial); $\alpha_{0}$ ángulo de lanzamiento sobre la horizontal; $v_{y}$ componente $y$ de la velocidad; $h$ altura (máxima del proyectil, o desde la que se suelta el cuerpo); $R$ alcance horizontal; $v_{A/B}$ velocidad de A respecto de B; $v_{A/T}$ velocidad de A respecto de la Tierra; $v_{B/T}$ velocidad de B respecto de la Tierra; $a_{x}$ componente $x$ de la aceleración; $a_{y}$ componente $y$ de la aceleración; $v$ velocidad (su módulo es la rapidez); $v_{x}$ componente $x$ de la velocidad; $\alpha$ ángulo de la velocidad con la horizontal (en cada instante); $a$ aceleración (su módulo); $v_\text{pájaro}$ velocidad del pájaro; $v_{semilla/pájaro}$ velocidad de la semilla respecto del pájaro; $v_{semilla/tierra}$ velocidad de la semilla respecto de la Tierra; $v_{pájaro/tierra}$ velocidad del pájaro respecto de la Tierra.</p></div>
   <ol class="steps">
     <li><b>El modelo.</b> Un proyectil es un cuerpo que se mueve libremente bajo la gravedad, con $a_x=0$, $a_y=-g$, despreciando la resistencia del aire y la curvatura terrestre (sección 3.3).</li>
     <li><b>La idea central.</b> Los movimientos horizontal y vertical son completamente independientes y solo están conectados por compartir el mismo instante $t$: $x=x_0+v_{0x}t$ (velocidad constante) e $y=y_0+v_{0y}t-\tfrac12gt^2$ (caída libre), con $v_{0x}=v_0\cos\alpha_0$, $v_{0y}=v_0\sin\alpha_0$ (ecs. 3.18-3.20).</li>
@@ -598,7 +613,7 @@ $$v_{P/A,x}=v_{P/B,x}+v_{B/A,x}\quad v_{A/B,x}=-v_{B/A,x}\qquad \vec v_{P/A}=\ve
 <p class="enun">Desarrolle el tema: <i>Movimiento en círculo</i>. Además, responda a las siguientes cuestiones: (a) En un movimiento circular uniforme, ¿Cómo varía la aceleración radial cuando la velocidad tangencial aumenta cinco veces? Y ¿Cómo varía la aceleración radial si el radio de curvatura se reduce a un tercio de su valor inicial? (b) ¿Cuánto vale la velocidad tangencial media en un giro completo de un movimiento circular uniforme? Razone la respuesta.</p>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Aceleración radial: $a_{rad}=\dfrac{v^2}{R}=\dfrac{4\pi^2R}{T^2}$; $v=\dfrac{2\pi R}{T}$</li>
+      <li>Base: $a_{rad}=\dfrac{v^2}{R}$; en una vuelta $v=\dfrac{2\pi R}{T}$ ⇒ $a_{rad}=\dfrac{4\pi^2R}{T^2}$</li>
       <li>Velocidad media vectorial: $\vec v_{med}=\dfrac{\Delta{\vec r}}{\Delta t}$; rapidez media: $\dfrac{\text{distancia}}{\Delta t}$</li>
     </ul>    <p class="donde"><b>Donde:</b> $a_\text{rad}$ aceleración radial (centrípeta, hacia el centro); $v$ velocidad (su módulo es la rapidez; $\Delta{\vec v}$, el cambio de velocidad); $R$ radio de la circunferencia; $\pi$ número π (3,1416…); $T$ periodo (tiempo de una vuelta completa); $v_\text{med}$ velocidad media; $r$ vector de posición (del origen a la partícula; $\Delta{\vec r}$, el desplazamiento); $\Delta t$ intervalo de tiempo; $v_{1}$ velocidad en el instante 1; $v_{2}$ velocidad en el instante 2; $\Delta \phi$ ángulo girado; $\Delta s$ longitud de arco recorrida; $a$ aceleración (su módulo); $a_\text{tan}$ aceleración tangencial (cambia la rapidez); $d$ símbolo de diferencial (cambio infinitesimal de la magnitud que sigue); $t$ tiempo.</p></div>
   <ol class="steps">
@@ -624,20 +639,25 @@ $$v_{P/A,x}=v_{P/B,x}+v_{B/A,x}\quad v_{A/B,x}=-v_{B/A,x}\qquad \vec v_{P/A}=\ve
   <span class="src" data-l="P" data-ref="Guion propio basado en U §3.2 y §3.5">P</span></div>
 <h2 id="chuleta"><span class="n">7</span>Chuleta, errores frecuentes y lista de comprobación</h2>
 <table>
-<tr><th>Concepto</th><th>Fórmula o regla (ec. de U)</th></tr>
-<tr><td>Posición y velocidad</td><td>$\vec r=x\hat\imath+y\hat\jmath+z\hat k$; $\vec v_{\text{med}}=\Delta{\vec r}/\Delta t$; $\vec v=d\vec r/dt$, $v_x=dx/dt$; $v=\sqrt{v_x^2+v_y^2}$; $\vec v$ tangente a la trayectoria</td></tr>
+<tr><th colspan="2">Fórmulas base (las del resumen del capítulo)</th></tr>
+<tr><td>Posición y velocidad</td><td>$\vec r=x\hat\imath+y\hat\jmath+z\hat k$; $\vec v_{\text{med}}=\Delta{\vec r}/\Delta t$; $\vec v=d\vec r/dt$, $v_x=dx/dt$; $\vec v$ tangente a la trayectoria</td></tr>
 <tr><td>Aceleración</td><td>$\vec a_{\text{med}}=\Delta{\vec v}/\Delta t$; $\vec a=d\vec v/dt$, $a_x=dv_x/dt$</td></tr>
-<tr><td>Paralela y perpendicular</td><td>$a_\parallel=\vec a\cdot\vec v/v$ (cambia la rapidez: $\gt0$ acelera, $\lt0$ frena); $a_\perp=\sqrt{a^2-a_\parallel^2}$ (cambia la dirección)</td></tr>
-<tr><td>Proyectil (ecuaciones)</td><td>$v_{0x}=v_0\cos\alpha_0$, $v_{0y}=v_0\sin\alpha_0$; $x=x_0+v_{0x}t$; $y=y_0+v_{0y}t-\tfrac12gt^2$; $v_x=v_{0x}$; $v_y=v_{0y}-gt$; trayectoria parábola</td></tr>
-<tr><td>Cima, altura y alcance</td><td>Cima: $v_y=0$, $t_1=v_{0y}/g$. Mismo nivel: $h=v_0^2\sin^2\alpha_0/2g$, $R=v_0^2\sin2\alpha_0/g$, máximo a $45°$; ángulos complementarios, mismo $R$</td></tr>
+<tr><td>Proyectil</td><td>$a_x=0$, $a_y=-g$; $x=(v_0\cos\alpha_0)t$; $y=(v_0\sin\alpha_0)t-\tfrac12gt^2$; $v_x=v_0\cos\alpha_0$; $v_y=v_0\sin\alpha_0-gt$; trayectoria parábola</td></tr>
+<tr><td>Movimiento circular</td><td>$a_{\text{rad}}=v^2/R=4\pi^2R/T^2$, hacia el centro; $v=2\pi R/T$</td></tr>
+<tr><td>Velocidad relativa</td><td>1D: $v_{P/A,x}=v_{P/B,x}+v_{B/A,x}$. 2D: $\vec v_{P/A}=\vec v_{P/B}+\vec v_{B/A}$</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Módulo de la velocidad</td><td>$v=\sqrt{v_x^2+v_y^2}$ (Pitágoras con las componentes)</td></tr>
+<tr><td>Paralela y perpendicular</td><td>$a_\parallel=\vec a\cdot\vec v/v$ (proyección de $\vec a$ sobre $\vec v$: $\gt0$ acelera, $\lt0$ frena); $a_\perp=\sqrt{a^2-a_\parallel^2}$ (cambia la dirección)</td></tr>
+<tr><td>Proyectil con posición inicial</td><td>$v_{0x}=v_0\cos\alpha_0$, $v_{0y}=v_0\sin\alpha_0$; $x=x_0+v_{0x}t$; $y=y_0+v_{0y}t-\tfrac12gt^2$; $v_x=v_{0x}$; $v_y=v_{0y}-gt$ (se integra $a$ constante)</td></tr>
+<tr><td>Cima, altura y alcance</td><td>Cima: $v_y=0$, $t_1=v_{0y}/g$. Mismo nivel ($y=0$): $h=v_0^2\sin^2\alpha_0/2g$, $R=v_0^2\sin2\alpha_0/g$, máximo a $45°$; ángulos complementarios, mismo $R$</td></tr>
 <tr><td>Lanzamiento horizontal</td><td>$v_{0y}=0$: $t=\sqrt{2h/g}$ (solo depende de $h$), $x=v_0t$</td></tr>
-<tr><td>Movimiento circular</td><td>$a_{\text{rad}}=v^2/R$, $v=2\pi R/T$, $a_{\text{rad}}=4\pi^2R/T^2$, hacia el centro; $T=1/f$</td></tr>
+<tr><td>Periodo y frecuencia</td><td>$T=1/f$; en una vuelta $v=2\pi R/T$</td></tr>
 <tr><td>Circular no uniforme</td><td>$a_{\text{tan}}=d|\vec v|/dt$; $a=\sqrt{a_{\text{rad}}^2+a_{\text{tan}}^2}$</td></tr>
-<tr><td>Velocidad relativa</td><td>1D: $v_{P/A,x}=v_{P/B,x}+v_{B/A,x}$, $v_{A/B}=-v_{B/A}$. 2D: $\vec v_{P/A}=\vec v_{P/B}+\vec v_{B/A}$, $\vec v_{A/B}=-\vec v_{B/A}$</td></tr>
+<tr><td>Velocidad relativa inversa</td><td>$\vec v_{A/B}=-\vec v_{B/A}$ (y $v_{A/B}=-v_{B/A}$ en 1D)</td></tr>
 </table>
 <!--def: r = vector de posición (del origen a la partícula; $\Delta{\vec r}$, el desplazamiento)--><!--def: v = velocidad (su módulo es la rapidez; $\Delta{\vec v}$, el cambio de velocidad)-->
 <!--def: R = radio de la circunferencia (MCU) o alcance horizontal (proyectil)-->
-<p class="donde"><b>Símbolos:</b> $r$ vector de posición (del origen a la partícula; $\Delta{\vec r}$, el desplazamiento); $x$ coordenada horizontal $x$ de la posición; $y$ coordenada vertical $y$ de la posición; $z$ coordenada $z$ de la posición; $k$ vector unitario (versor) del eje $z$; $v_\text{med}$ velocidad media; $\Delta t$ intervalo de tiempo; $v$ velocidad (su módulo es la rapidez; $\Delta{\vec v}$, el cambio de velocidad); $t$ tiempo; $v_{x}$ componente $x$ de la velocidad; $v_{y}$ componente $y$ de la velocidad; $a_\text{med}$ aceleración media; $a$ aceleración (su módulo); $a_{x}$ componente $x$ de la aceleración; $a_{\parallel}$ componente de la aceleración paralela a la velocidad (cambia la rapidez); $a_{\perp}$ componente de la aceleración perpendicular a la velocidad (cambia la dirección); $v_{0x}$ componente $x$ de la velocidad inicial; $v_{0}$ rapidez inicial (módulo de la velocidad inicial); $\alpha_{0}$ ángulo de lanzamiento sobre la horizontal; $v_{0y}$ componente $y$ de la velocidad inicial; $x_{0}$ posición inicial en $x$; $y_{0}$ posición inicial en $y$; $g$ aceleración de la gravedad; $t_{1}$ tiempo que tarda en llegar al punto más alto; $h$ altura (máxima del proyectil, o desde la que se suelta el cuerpo); $R$ radio de la circunferencia (MCU) o alcance horizontal (proyectil); $a_\text{rad}$ aceleración radial (centrípeta, hacia el centro); $\pi$ número π (3,1416…); $T$ periodo (tiempo de una vuelta completa); $f$ frecuencia (vueltas por segundo); $a_\text{tan}$ aceleración tangencial (cambia la rapidez); $d$ símbolo de diferencial (cambio infinitesimal de la magnitud que sigue); $v_{P/A,x}$ componente $x$ de la velocidad de P respecto de A; $v_{P/B,x}$ componente $x$ de la velocidad de P respecto de B; $v_{B/A,x}$ componente $x$ de la velocidad de B respecto de A; $v_{A/B}$ velocidad de A respecto de B; $v_{B/A}$ velocidad de B respecto de A; $v_{P/A}$ velocidad de P respecto de A; $v_{P/B}$ velocidad de P respecto de B.</p>
+<p class="donde"><b>Símbolos:</b> $r$ vector de posición (del origen a la partícula; $\Delta{\vec r}$, el desplazamiento); $x$ coordenada horizontal $x$ de la posición; $y$ coordenada vertical $y$ de la posición; $z$ coordenada $z$ de la posición; $k$ vector unitario (versor) del eje $z$; $v_\text{med}$ velocidad media; $\Delta t$ intervalo de tiempo; $v$ velocidad (su módulo es la rapidez; $\Delta{\vec v}$, el cambio de velocidad); $t$ tiempo; $v_{x}$ componente $x$ de la velocidad; $a_\text{med}$ aceleración media; $a$ aceleración (su módulo); $a_{x}$ componente $x$ de la aceleración; $a_{y}$ componente $y$ de la aceleración; $g$ aceleración de la gravedad; $v_{0}$ rapidez inicial (módulo de la velocidad inicial); $\alpha_{0}$ ángulo de lanzamiento sobre la horizontal; $v_{y}$ componente $y$ de la velocidad; $a_\text{rad}$ aceleración radial (centrípeta, hacia el centro); $R$ radio de la circunferencia (MCU) o alcance horizontal (proyectil); $\pi$ número π (3,1416…); $T$ periodo (tiempo de una vuelta completa); $v_{P/A,x}$ componente $x$ de la velocidad de P respecto de A; $v_{P/B,x}$ componente $x$ de la velocidad de P respecto de B; $v_{B/A,x}$ componente $x$ de la velocidad de B respecto de A; $v_{P/A}$ velocidad de P respecto de A; $v_{P/B}$ velocidad de P respecto de B; $v_{B/A}$ velocidad de B respecto de A; $a_{\parallel}$ componente de la aceleración paralela a la velocidad (cambia la rapidez); $a_{\perp}$ componente de la aceleración perpendicular a la velocidad (cambia la dirección); $v_{0x}$ componente $x$ de la velocidad inicial; $v_{0y}$ componente $y$ de la velocidad inicial; $x_{0}$ posición inicial en $x$; $y_{0}$ posición inicial en $y$; $t_{1}$ tiempo que tarda en llegar al punto más alto; $h$ altura (máxima del proyectil, o desde la que se suelta el cuerpo); $f$ frecuencia (vueltas por segundo); $a_\text{tan}$ aceleración tangencial (cambia la rapidez); $d$ símbolo de diferencial (cambio infinitesimal de la magnitud que sigue); $v_{A/B}$ velocidad de A respecto de B.</p>
 <div class="box warn"><span class="h">Otros errores frecuentes de este tema</span>
 <ul>
     <li>No separar los ejes en un proyectil, o usar $v_0$ total en lugar de $v_{0y}$ para la altura máxima.</li>

@@ -13,16 +13,30 @@
 </div>
 <p style="font-size:.9rem;color:var(--mut)">Es la «Estrategia para resolver problemas 11.1» del libro, con el paso de elasticidad añadido. <span class="src" data-l="U" data-ref="U Estrategia para resolver problemas 11.1, p. 344">U p.344</span></p>
 
-<h3>Las 6 fórmulas que hay que saber</h3>
+<h3>Las fórmulas base (son las del resumen del capítulo)</h3>
+<p>Solo hay que memorizar estas. Todas las demás de este tema se <b>deducen</b> de ellas (tabla siguiente).</p>
 <table>
 <tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
-<tr><td>$\sum\vec F=0$, $\ \sum\vec\tau=0$ (en el plano $\sum F_x=\sum F_y=\sum\tau_z=0$)</td><td>Siempre que algo esté «en reposo», «en equilibrio», «sin moverse ni girar».</td></tr>
-<tr><td>$\tau=Fl=rF\,\mathrm{sen}\,\varphi$</td><td>Cada torca: «brazo de palanca», viga inclinada, cable que forma un ángulo.</td></tr>
-<tr><td>$x_{cg}=\dfrac{\sum m_ix_i}{\sum m_i}$</td><td>«¿Dónde pongo el apoyo?», «¿dónde está el centro de gravedad?», «¿hasta dónde puede ir sin que vuelque?».</td></tr>
-<tr><td>$f_s\le\mu_sn$</td><td>Escaleras y apoyos con rozamiento: «¿resbala?», «coeficiente mínimo», «¿hasta dónde sube?».</td></tr>
-<tr><td>$Y=\dfrac{F_\perp/A}{\Delta l/l_0}\ \Rightarrow\ \Delta l=\dfrac{F_\perp l_0}{AY}$</td><td>«Alargamiento», «se estira», «se acorta», alambre, cable o varilla cargados.</td></tr>
-<tr><td>$B=-\dfrac{\Delta p}{\Delta V/V_0}$, $\ S=\dfrac{F_\parallel/A}{x/h}$</td><td>$B$: «presión», «profundidad», «cambio de volumen o densidad». $S$: fuerzas tangentes, «corte», «desplazamiento lateral».</td></tr>
+<tr><td>$\sum\vec F=0$, $\ \sum\vec\tau=0$ (respecto a cualquier punto)</td><td>Siempre que algo esté «en reposo», «en equilibrio», «sin moverse ni girar».</td></tr>
+<tr><td>$\vec r_{cm}=\dfrac{m_1\vec r_1+m_2\vec r_2+\cdots}{m_1+m_2+\cdots}$</td><td>«¿Dónde pongo el apoyo?», «¿dónde está el centro de gravedad?», «¿hasta dónde puede ir sin que vuelque?».</td></tr>
+<tr><td>$\dfrac{\text{esfuerzo}}{\text{deformación}}=\text{módulo de elasticidad}$ (ley de Hooke)</td><td>Cualquier material que se deforma: es la idea de la que salen $Y$, $B$ y $S$.</td></tr>
+<tr><td>$Y=\dfrac{F_\perp/A}{\Delta l/l_0}=\dfrac{F_\perp l_0}{A\,\Delta l}$</td><td>«Alargamiento», «se estira», «se acorta», alambre, cable o varilla cargados.</td></tr>
+<tr><td>$p=\dfrac{F_\perp}{A}$; $\ B=-\dfrac{\Delta p}{\Delta V/V_0}$; $\ k=\dfrac1B$</td><td>«Presión», «profundidad», «cambio de volumen o de densidad».</td></tr>
+<tr><td>$S=\dfrac{F_\parallel/A}{x/h}=\dfrac{F_\parallel h}{A\,x}$</td><td>Fuerzas tangentes, «corte», «desplazamiento lateral».</td></tr>
 </table>
+
+<h3>Cómo sacar todas las demás a partir de esas</h3>
+<table>
+<tr><th>Fórmula derivada</th><th>Cómo se obtiene</th></tr>
+<tr><td>En el plano: $\sum F_x=\sum F_y=\sum\tau_z=0$</td><td>Se escribe $\sum\vec F=0$ y $\sum\vec\tau=0$ por componentes; en el plano solo hay torca según $z$.</td></tr>
+<tr><td>$\tau=Fl=rF\,\mathrm{sen}\,\varphi$</td><td>Es el módulo de $\vec\tau=\vec r\times\vec F$; $l=r\,\mathrm{sen}\,\varphi$ es el brazo de palanca (distancia del punto a la línea de la fuerza).</td></tr>
+<tr><td>$x_{cg}=\dfrac{\sum m_ix_i}{\sum m_i}$</td><td>Es la componente $x$ de $\vec r_{cm}$; con $g$ uniforme el centro de gravedad coincide con el de masa, y una barra uniforme equivale a una partícula en su centro.</td></tr>
+<tr><td>Torca del peso: $\tau=w\,x_{cg}$</td><td>Todo el peso $w=mg$ se concentra en el centro de gravedad.</td></tr>
+<tr><td>$\Delta l=\dfrac{F_\perp l_0}{AY}$; $\ \dfrac{\Delta l}{l_0}=\dfrac{F_\perp}{AY}$</td><td>Se despeja de la definición de $Y$.</td></tr>
+<tr><td>$\dfrac{\Delta V}{V_0}=-k\,\Delta p$</td><td>Se despeja de $B=-\Delta p/(\Delta V/V_0)$ con $k=1/B$.</td></tr>
+<tr><td>$\dfrac xh=\dfrac{F_\parallel}{A\,S}$</td><td>Se despeja de la definición de $S$.</td></tr>
+</table>
+<p>Fuera del resumen del libro, pero necesaria en escaleras y apoyos: la fricción estática $f_s\le\mu_sn$ (tema 5).</p>
 <p class="donde"><b>Símbolos:</b> $F$ fuerza; $\tau$ torca (momento de la fuerza respecto al punto de giro); $F_{x}$ componente $x$ de la fuerza; $F_{y}$ componente $y$ de la fuerza; $\tau_{z}$ componente $z$ de la torca (giro en el plano); $l$ brazo de palanca (distancia perpendicular del eje a la línea de la fuerza); $r$ distancia del eje al punto de aplicación de la fuerza; $\varphi$ ángulo entre $\vec r$ y $\vec F$; $x_\text{cg}$ coordenada $x$ del centro de gravedad; $m_{i}$ masa de la partícula $i$; $x_{i}$ posición de la partícula $i$; $f_{s}$ fuerza de rozamiento estático; $\mu_{s}$ coeficiente de rozamiento estático; $n$ fuerza normal; $Y$ módulo de Young; $F_{\perp}$ fuerza perpendicular a la sección (tracción o compresión); $A$ área; $\Delta l$ variación de longitud (alargamiento); $l_{0}$ longitud inicial; $B$ módulo volumétrico; $\Delta p$ variación de presión; $\Delta V$ variación de volumen; $V_{0}$ volumen inicial; $S$ módulo de corte; $F_{\parallel}$ fuerza paralela a la superficie (corte); $x$ desplazamiento lateral de la cara sometida al corte; $h$ dimensión de la pieza perpendicular a la fuerza de corte.</p>
 
 <h3>Qué cae en examen</h3>

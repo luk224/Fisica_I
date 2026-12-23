@@ -59,15 +59,28 @@
 </div>
 <p style="font-size:.9rem;color:var(--mut)">Es la «Estrategia para resolver problemas 6.1» del libro. <span class="src" data-l="U" data-ref="U Estrategia para resolver problemas 6.1, p. 179">U p.179</span></p>
 
-<h3>Las 6 fórmulas que hay que saber</h3>
+<h3>Las fórmulas base (son las del resumen del capítulo)</h3>
+<p>Solo hay que memorizar estas. Todas las demás de este tema se <b>deducen</b> de ellas (tabla siguiente).</p>
 <table>
 <tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
-<tr><td>$W=Fs\cos\phi=\vec F\cdot\vec s$</td><td>Fuerza constante y camino recto. $\phi$ = ángulo entre la fuerza y el <b>desplazamiento</b>.</td></tr>
+<tr><td>$W=\vec F\cdot\vec s=Fs\cos\phi$</td><td>Fuerza constante y camino recto. $\phi$ = ángulo entre la fuerza y el <b>desplazamiento</b>.</td></tr>
 <tr><td>$E_c=\tfrac12mv^2$</td><td>Siempre que aparezca una rapidez. Nunca es negativa.</td></tr>
-<tr><td>$W_{tot}=E_{c,2}-E_{c,1}$</td><td>El corazón del tema: da rapideces, distancias de frenado, fuerzas medias.</td></tr>
-<tr><td>$W=\int F_x\,dx$ (área bajo $F$–$x$)</td><td>La fuerza cambia con la posición (te dan $F(x)$ o una gráfica).</td></tr>
-<tr><td>$F=kx$, $\;W=\tfrac12kx_2^2-\tfrac12kx_1^2$</td><td>Hay un resorte. Ese es el trabajo <i>sobre</i> el resorte; el resorte hace el contrario.</td></tr>
-<tr><td>$P=\dfrac{dW}{dt}=\vec F\cdot\vec v$</td><td>Piden potencia, «hp», «cuánto puede subir un motor».</td></tr>
+<tr><td>$W_{tot}=E_{c,2}-E_{c,1}=\Delta E_c$</td><td>El corazón del tema: da rapideces, distancias de frenado, fuerzas medias. Vale para $F$ variable y trayectorias curvas.</td></tr>
+<tr><td>$W=\displaystyle\int_{x_1}^{x_2}F_x\,dx$ (área bajo $F$–$x$)</td><td>La fuerza cambia con la posición (te dan $F(x)$ o una gráfica).</td></tr>
+<tr><td>$W=\displaystyle\int_{P_1}^{P_2}\vec F\cdot d\vec l$</td><td>Trayectoria curva.</td></tr>
+<tr><td>$P_{med}=\dfrac{\Delta W}{\Delta t}$; $\ P=\dfrac{dW}{dt}$; $\ P=\vec F\cdot\vec v$</td><td>Piden potencia, «hp», «cuánto puede subir un motor».</td></tr>
+</table>
+
+<h3>Cómo sacar todas las demás a partir de esas</h3>
+<table>
+<tr><th>Fórmula derivada</th><th>Cómo se obtiene</th></tr>
+<tr><td>$W_{tot}=(\sum\vec F)\cdot\vec s$</td><td>El producto escalar es lineal: $\sum(\vec F_i\cdot\vec s)=(\sum\vec F_i)\cdot\vec s$.</td></tr>
+<tr><td>Signo de $W$</td><td>En $W=Fs\cos\phi$: $\phi\lt90^\circ\Rightarrow\cos\phi\gt0$; $\phi=90^\circ\Rightarrow0$; $\phi\gt90^\circ\Rightarrow\lt0$.</td></tr>
+<tr><td>Resorte (Hooke): $W_{sobre\ resorte}=\tfrac12kx_2^2-\tfrac12kx_1^2$</td><td>$F_x=kx$ en $W=\int F_x\,dx$; el resorte hace el trabajo contrario.</td></tr>
+<tr><td>Peso: $W_{peso}=-mg(y_2-y_1)$</td><td>En $\int F_y\,dy$ con $F_y=-mg$ constante; solo cuenta el cambio de altura, no el camino.</td></tr>
+<tr><td>Fricción cinética: $W_f=-f_kd=-\mu_kn\,d$</td><td>$W=Fs\cos180^\circ$ con $F=f_k=\mu_kn$ y $s=d$.</td></tr>
+<tr><td>Frenado hasta parar: $F_{media}\,d=E_{c,1}$; $\ s=\dfrac{v_0^2}{2\mu_kg}$</td><td>Teorema trabajo-energía con $E_{c,2}=0$: $-F_{media}d=0-\tfrac12mv_0^2$; si solo frena la fricción, $F=\mu_kmg$ y $m$ se cancela.</td></tr>
+<tr><td>$P=F_\parallel v$</td><td>En $P=\vec F\cdot\vec v$ solo cuenta la componente de $\vec F$ paralela a $\vec v$.</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $W$ trabajo; $F$ fuerza; $s$ desplazamiento (distancia recorrida en línea recta); $\phi$ ángulo entre la fuerza y el desplazamiento; $E_{c}$ energía cinética; $m$ masa; $v$ rapidez; $W_\text{tot}$ trabajo total (suma de los trabajos de todas las fuerzas); $E_{c,2}$ energía cinética final; $E_{c,1}$ energía cinética inicial; $F_{x}$ componente $x$ de la fuerza; $x$ posición; $k$ constante del resorte (N/m); $x_{2}$ posición final; $x_{1}$ posición inicial; $P$ potencia; $t$ tiempo.</p>
 
@@ -309,9 +322,9 @@ $$P=F_\parallel v\ \text{(6.18)}\qquad P=\vec F\cdot\vec v\ \text{(6.19)}$$
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Trabajo del resorte al comprimir: $W_{res}=-\tfrac12kX^2$</li>
+      <li>Base: $W=\int F_x\,dx$ con $F_x=-kx$ ⇒ trabajo del resorte al comprimir: $W_{res}=-\tfrac12kX^2$</li>
       <li>Teorema: $W_{tot}=E_{c,2}-E_{c,1}$, $E_c=\tfrac12mv^2$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $k$ constante del resorte (N/m); $X$ deformación del resorte respecto a su longitud natural; $m$ masa; $v_{0}$ rapidez inicial; $E_{c,2}$ energía cinética final; $W_\text{res}$ trabajo del resorte; $W_\text{tot}$ trabajo total (suma de los trabajos de todas las fuerzas); $E_{c,1}$ energía cinética inicial; $E_{c}$ energía cinética; $v$ rapidez; $x$ posición.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $k$ constante del resorte (N/m); $X$ deformación del resorte respecto a su longitud natural; $m$ masa; $v_{0}$ rapidez inicial; $E_{c,2}$ energía cinética final; $W$ trabajo; $F_{x}$ componente $x$ de la fuerza; $x$ posición; $W_\text{res}$ trabajo del resorte; $W_\text{tot}$ trabajo total (suma de los trabajos de todas las fuerzas); $E_{c,1}$ energía cinética inicial; $E_{c}$ energía cinética; $v$ rapidez.</p></div>
   <ol class="steps">
     <li><b>Planteamiento.</b> Sin fricción, solo trabaja el resorte, que se opone al movimiento. En la compresión máxima el bloque se detiene: $E_{c,2}=0$.
       <span class="por">La fuerza del resorte varía con $x$: no sirve la cinemática de aceleración constante.</span></li>
@@ -343,10 +356,10 @@ $$P=F_\parallel v\ \text{(6.18)}\qquad P=\vec F\cdot\vec v\ \text{(6.19)}$$
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Potencia media: $P=W/\Delta t$; a rapidez constante, $W=M\,g\,h$</li>
+      <li>Base: $P=W/\Delta t$ y $W=Fs\cos\phi$; a rapidez constante $F=Mg$ ⇒ $W=M\,g\,h$</li>
       <li>Potencia instantánea: $P=F\,v$</li>
       <li>$1\ \text{hp}=746$ W</li>
-    </ul>    <p class="donde"><b>Donde:</b> $P$ potencia; $M$ masa que se eleva; $\Delta t$ intervalo de tiempo; $g$ aceleración de la gravedad; $h$ altura; $F$ fuerza; $v$ rapidez; $M_{0}$ masa que se eleva inicial; $W$ trabajo.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $P$ potencia; $M$ masa que se eleva; $\Delta t$ intervalo de tiempo; $g$ aceleración de la gravedad; $h$ altura; $F$ fuerza; $v$ rapidez; $M_{0}$ masa que se eleva inicial; $W$ trabajo; $s$ desplazamiento (distancia recorrida en línea recta); $\phi$ ángulo entre la fuerza y el desplazamiento.</p></div>
   <ol class="steps">
     <li><b>Masa máxima.</b> A rapidez constante el trabajo del motor en $\Delta t$ es $P\,\Delta t=Mgh$:
       $$P=40(746)=2{,}984\times10^4\ \text{W}\ \Rightarrow\ M=\frac{P\,\Delta t}{g\,h}=\frac{(2{,}984\times10^4)(16{,}0)}{(9{,}80)(20{,}0)}=2436\ \text{kg}$$
@@ -387,8 +400,8 @@ $$P=F_\parallel v\ \text{(6.18)}\qquad P=\vec F\cdot\vec v\ \text{(6.19)}$$
     <ul>
       <li>Teorema trabajo-energía: $W_{tot}=E_{c,2}-E_{c,1}$, con $E_c=\tfrac12mv^2$</li>
       <li>Fricción cinética: $f_k=\mu_k\,n$ ($n=mg$ en el tramo horizontal)</li>
-      <li>Trabajo del peso: $W=m\,g\,h$ ($h$ = descenso vertical)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $\mu_{k}$ coeficiente de rozamiento cinético; $m$ masa; $g$ aceleración de la gravedad; $s$ desplazamiento (distancia recorrida en línea recta); $v_{B}$ rapidez en el punto B; $W_\text{peso}$ trabajo del peso; $R$ radio del cuarto de círculo; $W_{n}$ trabajo de la fuerza normal; $W_{f}$ trabajo de la fuerza de rozamiento; $E_{c,B}$ energía cinética en el punto B; $v_{A}$ rapidez en el punto A; $W_\text{tot}$ trabajo total (suma de los trabajos de todas las fuerzas); $E_{c,2}$ energía cinética final; $E_{c,1}$ energía cinética inicial; $E_{c}$ energía cinética; $v$ rapidez; $f_{k}$ fuerza de rozamiento cinético; $n$ fuerza normal; $W$ trabajo; $h$ altura; $E_{c,A}$ energía cinética en el punto A; $A$ punto de partida de la partícula (cuarto de círculo); $B$ punto final del cuarto de círculo (inicio del tramo horizontal).</p></div>
+      <li>Base: $W=Fs\cos\phi$ / $\int\vec F\cdot d\vec l$ con $F=mg$ ⇒ trabajo del peso: $W=m\,g\,h$ ($h$ = descenso vertical)</li>
+    </ul>    <p class="donde"><b>Donde:</b> $\mu_{k}$ coeficiente de rozamiento cinético; $m$ masa; $g$ aceleración de la gravedad; $s$ desplazamiento (distancia recorrida en línea recta); $v_{B}$ rapidez en el punto B; $W_\text{peso}$ trabajo del peso; $R$ radio del cuarto de círculo; $W_{n}$ trabajo de la fuerza normal; $W_{f}$ trabajo de la fuerza de rozamiento; $E_{c,B}$ energía cinética en el punto B; $v_{A}$ rapidez en el punto A; $W_\text{tot}$ trabajo total (suma de los trabajos de todas las fuerzas); $E_{c,2}$ energía cinética final; $E_{c,1}$ energía cinética inicial; $E_{c}$ energía cinética; $v$ rapidez; $f_{k}$ fuerza de rozamiento cinético; $n$ fuerza normal; $W$ trabajo; $F$ fuerza; $\phi$ ángulo entre la fuerza y el desplazamiento; $l$ posición a lo largo de la trayectoria ($d\vec l$ es un desplazamiento infinitesimal); $h$ altura; $E_{c,A}$ energía cinética en el punto A; $A$ punto de partida de la partícula (cuarto de círculo); $B$ punto final del cuarto de círculo (inicio del tramo horizontal).</p></div>
   <ol class="steps">
     <li><b>(a) Tramo BC</b> (recto). Peso y normal son perpendiculares al desplazamiento ($W=0$); la fricción va en contra ($n=mg$):
       $$-\mu_kmg\,s=0-\tfrac12mv_B^2\ \Rightarrow\ \mu_k=\frac{v_B^2}{2g\,s}=\frac{(5{,}2)^2}{2(9{,}81)(5)}=\frac{27{,}04}{98{,}1}=\mathbf{0{,}276}$$
@@ -646,8 +659,8 @@ $$P=F_\parallel v\ \text{(6.18)}\qquad P=\vec F\cdot\vec v\ \text{(6.19)}$$
     <ul>
       <li>Teorema trabajo-energía del sistema: $W_{tot}=\sum E_{c,2}-\sum E_{c,1}$</li>
       <li>Ligadura de la polea móvil: $s_B=s_A/2$, $v_B=v_A/2$</li>
-      <li>Trabajos: peso en plano inclinado $W=m g\sin\theta\,s$; fricción $W=-\mu\,m g\cos\theta\,s$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $W_{peso,A}$ trabajo del peso del bloque A; $m_{A}$ masa del bloque A; $g$ aceleración de la gravedad; $W_{f}$ trabajo de la fuerza de rozamiento; $\mu$ coeficiente de rozamiento cinético; $W_{peso,B}$ trabajo del peso del bloque B; $m_{B}$ masa del bloque B; $T$ tensión del cable o de la cuerda; $W_\text{tot}$ trabajo total (suma de los trabajos de todas las fuerzas); $E_{c}$ energía cinética; $v_{A}$ rapidez en el punto A; $v_{B}$ rapidez en el punto B; $s_{B}$ desplazamiento del bloque B; $s_{A}$ desplazamiento del bloque A; $E_{c,2}$ energía cinética final; $E_{c,1}$ energía cinética inicial; $W$ trabajo; $m$ masa; $\theta$ ángulo del plano inclinado; $s$ desplazamiento (distancia recorrida en línea recta).</p></div>
+      <li>Base: $W=Fs\cos\phi$ con la componente de cada fuerza a lo largo del plano ⇒ peso en plano inclinado $W=m g\sin\theta\,s$; fricción $W=-\mu\,m g\cos\theta\,s$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $W_{peso,A}$ trabajo del peso del bloque A; $m_{A}$ masa del bloque A; $g$ aceleración de la gravedad; $W_{f}$ trabajo de la fuerza de rozamiento; $\mu$ coeficiente de rozamiento cinético; $W_{peso,B}$ trabajo del peso del bloque B; $m_{B}$ masa del bloque B; $T$ tensión del cable o de la cuerda; $W_\text{tot}$ trabajo total (suma de los trabajos de todas las fuerzas); $E_{c}$ energía cinética; $v_{A}$ rapidez en el punto A; $v_{B}$ rapidez en el punto B; $s_{B}$ desplazamiento del bloque B; $s_{A}$ desplazamiento del bloque A; $E_{c,2}$ energía cinética final; $E_{c,1}$ energía cinética inicial; $W$ trabajo; $F$ fuerza; $s$ desplazamiento (distancia recorrida en línea recta); $\phi$ ángulo entre la fuerza y el desplazamiento; $m$ masa; $\theta$ ángulo del plano inclinado.</p></div>
   <p>Recordatorio del tema 5: A baja por el plano ($m_A=1{,}5$ kg, $30^\circ$, $\mu=0{,}1$) y B ($m_B=1$ kg) sube; $g=9{,}80$.</p>
   <ol class="steps">
     <li><b>Trabajos sobre A</b> (1 m plano abajo):
@@ -732,8 +745,8 @@ $$P=F_\parallel v\ \text{(6.18)}\qquad P=\vec F\cdot\vec v\ \text{(6.19)}$$
 <p class="enun">Explique cuál sería el trabajo resultante para ir desde la playa de la Malvarrosa en Valencia a la Barceloneta en Barcelona. No considere la acción de fuerzas no conservativas. (Convocatoria de Septiembre 2022; tema principal: gravitación, tema 13.)</p>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Trabajo del peso: $W=-mg\,(y_2-y_1)$ (no depende del camino)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $W$ trabajo; $m$ masa; $g$ aceleración de la gravedad; $y_{2}$ altura final; $y_{1}$ altura inicial; $W_\text{peso}$ trabajo del peso; $\Delta E_{c}$ variación de energía cinética.</p></div>
+      <li>Base: $W=\int\vec F\cdot d\vec l$ con $F_y=-mg$ ⇒ trabajo del peso: $W=-mg\,(y_2-y_1)$ (no depende del camino)</li>
+    </ul>    <p class="donde"><b>Donde:</b> $W$ trabajo; $F$ fuerza; $l$ posición a lo largo de la trayectoria ($d\vec l$ es un desplazamiento infinitesimal); $F_{y}$ componente $y$ de la fuerza; $m$ masa; $g$ aceleración de la gravedad; $y_{2}$ altura final; $y_{1}$ altura inicial; $W_\text{peso}$ trabajo del peso; $\Delta E_{c}$ variación de energía cinética.</p></div>
 
   <ol class="steps">
     <li>Sin fuerzas no conservativas, la única fuerza que trabaja es el peso (la normal del suelo es perpendicular al desplazamiento, $W=0$).</li>
@@ -753,8 +766,8 @@ $$P=F_\parallel v\ \text{(6.18)}\qquad P=\vec F\cdot\vec v\ \text{(6.19)}$$
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Eficiencia térmica: $e=W/Q_H$</li>
-      <li>Trabajo para subir a rapidez constante: $W=mg\,h$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $g$ aceleración de la gravedad; $Q_{H}$ calor que absorbe el motor del foco caliente; $e$ eficiencia del motor; $h$ altura; $m$ masa; $W$ trabajo; $W_\text{motor}$ trabajo del motor; $W_\text{peso}$ trabajo del peso; $\Delta E_{c}$ variación de energía cinética.</p></div>
+      <li>Base: $W=Fs\cos\phi$ con $F=mg$ (rapidez constante) ⇒ trabajo para subir: $W=mg\,h$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $g$ aceleración de la gravedad; $Q_{H}$ calor que absorbe el motor del foco caliente; $e$ eficiencia del motor; $h$ altura; $m$ masa; $W$ trabajo; $F$ fuerza; $s$ desplazamiento (distancia recorrida en línea recta); $\phi$ ángulo entre la fuerza y el desplazamiento; $W_\text{motor}$ trabajo del motor; $W_\text{peso}$ trabajo del peso; $\Delta E_{c}$ variación de energía cinética.</p></div>
 
   <ol class="steps">
     <li>Trabajo útil por ciclo: es la definición de eficiencia térmica, $e=W/Q_H$ (U §20.2, ec. 20.4, p.650; tema 20): $W=eQ_H=0{,}23\times400=92$ J.</li>
@@ -809,8 +822,8 @@ $$P=F_\parallel v\ \text{(6.18)}\qquad P=\vec F\cdot\vec v\ \text{(6.19)}$$
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Ley de Hooke: $F=k\,x$</li>
-      <li>Trabajo para deformar un resorte desde $x=0$ hasta $X$: $W=\tfrac12kX^2$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $k$ constante del resorte (N/m); $W$ trabajo; $X$ deformación del resorte respecto a su longitud natural; $F$ fuerza; $x$ posición.</p></div>
+      <li>Base: $W=\int F_x\,dx$ con $F=kx$ ⇒ trabajo para deformar un resorte desde $x=0$ hasta $X$: $W=\tfrac12kX^2$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $k$ constante del resorte (N/m); $W$ trabajo; $X$ deformación del resorte respecto a su longitud natural; $F$ fuerza; $x$ posición; $F_{x}$ componente $x$ de la fuerza.</p></div>
   <ol class="steps">
     <li><b>(a) Constante</b> (de $W=\tfrac12kX^2$, despejamos $k$: el 2 pasa multiplicando y $X^2$ dividiendo):
       $$k=\frac{2W}{X^2}=\frac{2(12{,}0)}{(0{,}0300)^2}=\frac{24{,}0}{9{,}00\times10^{-4}}=\mathbf{2{,}67\times10^4\ N/m}$$</li>
@@ -869,8 +882,8 @@ $$P=F_\parallel v\ \text{(6.18)}\qquad P=\vec F\cdot\vec v\ \text{(6.19)}$$
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Teorema trabajo-energía: $W_{tot}=E_{c,2}-E_{c,1}$, $E_c=\tfrac12mv^2$</li>
-      <li>Fricción cinética: $f_k=\mu_k\,mg$; trabajo: $W=-f_k\,s$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $\mu_{k}$ coeficiente de rozamiento cinético; $m$ masa; $g$ aceleración de la gravedad; $s$ desplazamiento (distancia recorrida en línea recta); $v_{0}$ rapidez inicial; $E_{c,2}$ energía cinética final; $W_\text{tot}$ trabajo total (suma de los trabajos de todas las fuerzas); $E_{c,1}$ energía cinética inicial; $E_{c}$ energía cinética; $v$ rapidez; $f_{k}$ fuerza de rozamiento cinético; $W$ trabajo.</p></div>
+      <li>Base: $W=Fs\cos\phi$ con $\phi=180^\circ$ ⇒ fricción cinética: $f_k=\mu_k\,mg$, $W=-f_k\,s$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $\mu_{k}$ coeficiente de rozamiento cinético; $m$ masa; $g$ aceleración de la gravedad; $s$ desplazamiento (distancia recorrida en línea recta); $v_{0}$ rapidez inicial; $E_{c,2}$ energía cinética final; $W_\text{tot}$ trabajo total (suma de los trabajos de todas las fuerzas); $E_{c,1}$ energía cinética inicial; $E_{c}$ energía cinética; $v$ rapidez; $W$ trabajo; $F$ fuerza; $\phi$ ángulo entre la fuerza y el desplazamiento; $f_{k}$ fuerza de rozamiento cinético.</p></div>
   <ol class="steps">
     <li><b>Trabajo.</b> Solo trabaja la fricción (peso y normal son perpendiculares al desplazamiento): $W_{tot}=-\mu_k\,m\,g\,s$.</li>
     <li><b>(a) Teorema</b> con $E_{c,1}=\tfrac12mv_0^2$, $E_{c,2}=0$:
@@ -899,10 +912,10 @@ $$P=F_\parallel v\ \text{(6.18)}\qquad P=\vec F\cdot\vec v\ \text{(6.19)}$$
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Trabajo del resorte (de $x_1$ a relajado): $W_{res}=+\tfrac12kx_1^2$</li>
-      <li>Fricción cinética: $f_k=\mu_k\,mg$; $W_f=-f_k\,d$</li>
+      <li>Base: $W=\int F_x\,dx$ con $F=kx$ ⇒ trabajo del resorte (de $x_1$ a relajado): $W_{res}=+\tfrac12kx_1^2$</li>
+      <li>Base: $W=Fs\cos180^\circ$ ⇒ fricción cinética: $f_k=\mu_k\,mg$; $W_f=-f_k\,d$</li>
       <li>Teorema: $W_{tot}=E_{c,2}-E_{c,1}=0$ (de reposo a reposo)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $W_\text{res}$ trabajo del resorte; $k$ constante del resorte (N/m); $x_{1}$ compresión inicial del resorte; $f_{k}$ fuerza de rozamiento cinético; $\mu_{k}$ coeficiente de rozamiento cinético; $m$ masa; $g$ aceleración de la gravedad; $W_{f}$ trabajo de la fuerza de rozamiento; $d$ distancia recorrida; $x$ posición; $v_\text{máx}$ rapidez máxima; $E_{c,1}$ energía cinética inicial; $E_{c,2}$ energía cinética final; $W_\text{tot}$ trabajo total (suma de los trabajos de todas las fuerzas).</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $W_\text{res}$ trabajo del resorte; $k$ constante del resorte (N/m); $x_{1}$ compresión inicial del resorte; $f_{k}$ fuerza de rozamiento cinético; $\mu_{k}$ coeficiente de rozamiento cinético; $m$ masa; $g$ aceleración de la gravedad; $W_{f}$ trabajo de la fuerza de rozamiento; $d$ distancia recorrida; $x$ posición; $v_\text{máx}$ rapidez máxima; $E_{c,1}$ energía cinética inicial; $E_{c,2}$ energía cinética final; $W$ trabajo; $F_{x}$ componente $x$ de la fuerza; $F$ fuerza; $s$ desplazamiento (distancia recorrida en línea recta); $W_\text{tot}$ trabajo total (suma de los trabajos de todas las fuerzas).</p></div>
   <ol class="steps">
     <li><b>Puntos:</b> 1 = se suelta (reposo), 2 = se detiene (reposo) ⇒ $W_{tot}=0$.</li>
     <li><b>Trabajos.</b> El resorte empuja a favor del movimiento hasta quedar relajado; la fricción actúa en <b>todo</b> el recorrido $d$:
@@ -932,10 +945,10 @@ $$P=F_\parallel v\ \text{(6.18)}\qquad P=\vec F\cdot\vec v\ \text{(6.19)}$$
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Trabajo del resorte al comprimir: $W_{res}=-\tfrac12kx^2$; fuerza: $F_{res}=kx$</li>
-      <li>Fricción cinética: $f_k=\mu_k\,mg$; $W_f=-f_k\,x$</li>
+      <li>Base: $W=\int F_x\,dx$ con $F=kx$ ⇒ trabajo del resorte al comprimir: $W_{res}=-\tfrac12kx^2$; fuerza: $F_{res}=kx$</li>
+      <li>Base: $W=Fs\cos180^\circ$ ⇒ fricción cinética: $f_k=\mu_k\,mg$; $W_f=-f_k\,x$</li>
       <li>Teorema: $W_{tot}=\tfrac12mv^2-0$; segunda ley: $\sum F=m\,a$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $W_{F}$ trabajo de la fuerza $F$; $W_\text{res}$ trabajo del resorte; $f_{k}$ fuerza de rozamiento cinético; $\mu_{k}$ coeficiente de rozamiento cinético; $m$ masa; $g$ aceleración de la gravedad; $W_{f}$ trabajo de la fuerza de rozamiento; $W_\text{tot}$ trabajo total (suma de los trabajos de todas las fuerzas); $v$ rapidez; $a$ aceleración; $k$ constante del resorte (N/m); $F$ fuerza; $x$ posición; $v_{1}$ rapidez inicial; $F_\text{res}$ fuerza del resorte; $E_{c,1}$ energía cinética inicial.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $W_{F}$ trabajo de la fuerza $F$; $W_\text{res}$ trabajo del resorte; $f_{k}$ fuerza de rozamiento cinético; $\mu_{k}$ coeficiente de rozamiento cinético; $m$ masa; $g$ aceleración de la gravedad; $W_{f}$ trabajo de la fuerza de rozamiento; $W_\text{tot}$ trabajo total (suma de los trabajos de todas las fuerzas); $v$ rapidez; $a$ aceleración; $k$ constante del resorte (N/m); $F$ fuerza; $x$ posición; $v_{1}$ rapidez inicial; $W$ trabajo; $F_{x}$ componente $x$ de la fuerza; $F_\text{res}$ fuerza del resorte; $s$ desplazamiento (distancia recorrida en línea recta); $E_{c,1}$ energía cinética inicial.</p></div>
   <ol class="steps">
     <li><b>(a) Trabajos</b> en los 0,800 m hacia la pared (parte del reposo, resorte relajado):
       $$W_F=(82{,}0)(0{,}800)=+65{,}6\ \text{J}\qquad W_{res}=-\tfrac12(130)(0{,}800)^2=-41{,}6\ \text{J}$$
@@ -1071,21 +1084,25 @@ $$P=F_\parallel v\ \text{(6.18)}\qquad P=\vec F\cdot\vec v\ \text{(6.19)}$$
 </details>
 <h2 id="chuleta"><span class="n">6</span>Chuleta, errores frecuentes y lista de comprobación</h2>
 <table>
-<tr><th>Concepto</th><th>Fórmula (ec. de U)</th></tr>
-<tr><td>Trabajo de fuerza constante</td><td>$W=Fs\cos\phi=\vec F\cdot\vec s$; $1\ \text{J}=1\ \text{N}\cdot\text{m}$</td></tr>
-<tr><td>Signo</td><td>$\phi\lt90^\circ$: $W\gt0$; $\phi=90^\circ$: $W=0$; $\phi\gt90^\circ$: $W\lt0$</td></tr>
-<tr><td>Trabajo total</td><td>$W_{tot}=\sum W_i=(\sum\vec F)\cdot\vec s$</td></tr>
+<tr><th colspan="2">Fórmulas base (las del resumen del capítulo)</th></tr>
+<tr><td>Trabajo de fuerza constante</td><td>$W=\vec F\cdot\vec s=Fs\cos\phi$; $1\ \text{J}=1\ \text{N}\cdot\text{m}$</td></tr>
 <tr><td>Energía cinética</td><td>$E_c=\tfrac12mv^2\ge0$</td></tr>
 <tr><td>Teorema trabajo-energía</td><td>$W_{tot}=E_{c,2}-E_{c,1}=\Delta E_c$, válido también para $F$ variable y trayectoria curva</td></tr>
 <tr><td>Fuerza variable</td><td>$W=\int_{x_1}^{x_2}F_x\,dx$ = área bajo $F_x(x)$; curva: $W=\int\vec F\cdot d\vec l$</td></tr>
-<tr><td>Resorte (Hooke)</td><td>$F_x=kx$; trabajo sobre el resorte $\tfrac12kX^2$, $\tfrac12kx_2^2-\tfrac12kx_1^2$; el resorte hace el <b>negativo</b></td></tr>
-<tr><td>Peso en un camino cualquiera</td><td>$W_{peso}=-mg(y_2-y_1)$ (Ej. 6.8)</td></tr>
-<tr><td>Fricción cinética sobre recorrido $d$</td><td>$W_f=-f_kd=-\mu_kn\,d$</td></tr>
-<tr><td>Frenado hasta parar</td><td>$F_{media}\,d=E_{c,1}$; sin fuerzas motrices $s=v_0^2/(2\mu_kg)$</td></tr>
-<tr><td>Potencia</td><td>$P_{med}=\Delta W/\Delta t$; $P=dW/dt$; $P=\vec F\cdot\vec v=F_\parallel v$</td></tr>
-<tr><td>Unidades</td><td>$1\ \text{W}=1\ \text{J/s}$; $1\ \text{hp}=746\ \text{W}$; $1\ \text{kW}\cdot\text{h}=3{,}6\times10^6\ \text{J}$</td></tr>
+<tr><td>Potencia</td><td>$P_{med}=\Delta W/\Delta t$; $P=dW/dt$; $P=\vec F\cdot\vec v$; $1\ \text{W}=1\ \text{J/s}$</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Signo</td><td>$\phi\lt90^\circ$: $W\gt0$; $\phi=90^\circ$: $W=0$; $\phi\gt90^\circ$: $W\lt0$ (signo de $\cos\phi$)</td></tr>
+<tr><td>Trabajo total</td><td>$W_{tot}=\sum W_i=(\sum\vec F)\cdot\vec s$ (el producto escalar es lineal)</td></tr>
+<tr><td>Resorte (Hooke)</td><td>$F_x=kx$ en $\int F_x\,dx$: trabajo sobre el resorte $\tfrac12kX^2$, $\tfrac12kx_2^2-\tfrac12kx_1^2$; el resorte hace el <b>negativo</b></td></tr>
+<tr><td>Peso en un camino cualquiera</td><td>$W_{peso}=-mg(y_2-y_1)$ (de $\int F_y\,dy$ con $F_y=-mg$)</td></tr>
+<tr><td>Fricción cinética sobre recorrido $d$</td><td>$W_f=-f_kd=-\mu_kn\,d$ ($\cos180^\circ=-1$)</td></tr>
+<tr><td>Frenado hasta parar</td><td>$F_{media}\,d=E_{c,1}$ (trabajo-energía con $E_{c,2}=0$); sin fuerzas motrices $s=v_0^2/(2\mu_kg)$</td></tr>
+<tr><td>Potencia con la componente paralela</td><td>$P=F_\parallel v$ (de $\vec F\cdot\vec v$)</td></tr>
+<tr><th colspan="2">Extras del libro (no están en el resumen)</th></tr>
+<tr><td>Unidades</td><td>$1\ \text{hp}=746\ \text{W}$; $1\ \text{kW}\cdot\text{h}=3{,}6\times10^6\ \text{J}$</td></tr>
 </table>
-<p class="donde"><b>Símbolos:</b> $W$ trabajo; $F$ fuerza; $s$ desplazamiento (distancia recorrida en línea recta); $\phi$ ángulo entre la fuerza y el desplazamiento; $W_\text{tot}$ trabajo total (suma de los trabajos de todas las fuerzas); $W_{i}$ trabajo de la fuerza $i$; $E_{c}$ energía cinética; $m$ masa; $v$ rapidez; $E_{c,2}$ energía cinética final; $E_{c,1}$ energía cinética inicial; $\Delta E_{c}$ variación de energía cinética; $x_{2}$ posición final; $F_{x}$ componente $x$ de la fuerza; $x$ posición; $l$ posición a lo largo de la trayectoria ($d\vec l$ es un desplazamiento infinitesimal); $k$ constante del resorte (N/m); $X$ deformación del resorte respecto a su longitud natural; $x_{1}$ posición inicial; $W_\text{peso}$ trabajo del peso; $g$ aceleración de la gravedad; $y_{2}$ altura final; $y_{1}$ altura inicial; $d$ distancia recorrida; $W_{f}$ trabajo de la fuerza de rozamiento; $f_{k}$ fuerza de rozamiento cinético; $\mu_{k}$ coeficiente de rozamiento cinético; $n$ fuerza normal; $F_\text{media}$ fuerza media; $v_{0}$ rapidez inicial; $P_\text{med}$ potencia media; $\Delta W$ variación de trabajo; $\Delta t$ intervalo de tiempo; $P$ potencia; $t$ tiempo; $F_{\parallel}$ componente de la fuerza paralela a la velocidad.</p>
+<!--def: y = altura (coordenada vertical)-->
+<p class="donde"><b>Símbolos:</b> $W$ trabajo; $F$ fuerza; $s$ desplazamiento (distancia recorrida en línea recta); $\phi$ ángulo entre la fuerza y el desplazamiento; $E_{c}$ energía cinética; $m$ masa; $v$ rapidez; $W_\text{tot}$ trabajo total (suma de los trabajos de todas las fuerzas); $E_{c,2}$ energía cinética final; $E_{c,1}$ energía cinética inicial; $\Delta E_{c}$ variación de energía cinética; $x_{2}$ posición final; $F_{x}$ componente $x$ de la fuerza; $x$ posición; $l$ posición a lo largo de la trayectoria ($d\vec l$ es un desplazamiento infinitesimal); $P_\text{med}$ potencia media; $\Delta W$ variación de trabajo; $\Delta t$ intervalo de tiempo; $P$ potencia; $t$ tiempo; $W_{i}$ trabajo de la fuerza $i$; $k$ constante del resorte (N/m); $X$ deformación del resorte respecto a su longitud natural; $x_{1}$ posición inicial; $W_\text{peso}$ trabajo del peso; $g$ aceleración de la gravedad; $y_{2}$ altura final; $y_{1}$ altura inicial; $F_{y}$ componente $y$ de la fuerza; $y$ altura (coordenada vertical); $d$ distancia recorrida; $W_{f}$ trabajo de la fuerza de rozamiento; $f_{k}$ fuerza de rozamiento cinético; $\mu_{k}$ coeficiente de rozamiento cinético; $n$ fuerza normal; $F_\text{media}$ fuerza media; $v_{0}$ rapidez inicial; $F_{\parallel}$ componente de la fuerza paralela a la velocidad.</p>
 <div class="box warn"><span class="h">Otros errores frecuentes de este tema</span>
 <ul>
     <li>Medir mal el ángulo $\phi$: es el ángulo entre la fuerza y el <i>desplazamiento</i> (no con la horizontal): en una rampa el peso forma $90^\circ+\theta$ con el desplazamiento al subir.</li>

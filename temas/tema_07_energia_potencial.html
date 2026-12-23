@@ -59,15 +59,28 @@
 </div>
 <p style="font-size:.9rem;color:var(--mut)">Son las «Estrategias para resolver problemas 7.1 y 7.2» del libro. <span class="src" data-l="U" data-ref="U Estrategia para resolver problemas 7.1 p. 207 y 7.2 p. 215">U p.207, 215</span></p>
 
-<h3>Las 6 fórmulas que hay que saber</h3>
+<h3>Las fórmulas base (son las del resumen del capítulo)</h3>
+<p>Solo hay que memorizar estas. Todas las demás de este tema se <b>deducen</b> de ellas (tabla siguiente).</p>
 <table>
 <tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
-<tr><td>$E_{pg}=mgy$, $\;W_{grav}=-\Delta E_{pg}$</td><td>Hay alturas. Solo cuenta el <b>desnivel</b>, no la forma del camino.</td></tr>
-<tr><td>$E_{pe}=\tfrac12kx^2$</td><td>Hay un resorte; $x$ desde la longitud natural (estirado o comprimido, igual).</td></tr>
-<tr><td>$E_{c,1}+E_{p,1}+W_{otras}=E_{c,2}+E_{p,2}$</td><td>El corazón del tema: todos los problemas de examen. Sin «otras», $E=E_c+E_p$ constante.</td></tr>
-<tr><td>$W_f=-\mu_kn\,s$ ($n=mg\cos\theta$ en rampa)</td><td>Hay rozamiento: va en $W_{otras}$ y siempre resta.</td></tr>
+<tr><td>$E_{pg}=mgy$, $\;W_{grav}=E_{pg,1}-E_{pg,2}=-\Delta E_{pg}$</td><td>Hay alturas. Solo cuenta el <b>desnivel</b>, no la forma del camino.</td></tr>
+<tr><td>$E_{pe}=\tfrac12kx^2$, $\;W_{el}=E_{pe,1}-E_{pe,2}=-\Delta E_{pe}$</td><td>Hay un resorte; $x$ desde la longitud natural (estirado o comprimido, igual).</td></tr>
+<tr><td>$E_{c,1}+E_{p,1}=E_{c,2}+E_{p,2}$, con $E_p=E_{pg}+E_{pe}$</td><td>Solo trabajan el peso y el resorte: $E=E_c+E_p$ constante.</td></tr>
+<tr><td>$E_{c,1}+E_{p,1}+W_{otras}=E_{c,2}+E_{p,2}$</td><td>El corazón del tema: todos los problemas de examen (fricción, empujes…).</td></tr>
 <tr><td>$\Delta E_c+\Delta E_p+\Delta E_{int}=0$</td><td>Teoría: «fuerzas conservativas y no conservativas», a dónde va la energía perdida.</td></tr>
-<tr><td>$F_x=-\dfrac{dE_p}{dx}$</td><td>Te dan $E_p(x)$ o una gráfica: fuerza, equilibrios (mínimo estable, máximo inestable), puntos de retorno.</td></tr>
+<tr><td>$F_x=-\dfrac{dE_p}{dx}$; $\;\vec F=-\vec\nabla E_p$</td><td>Te dan $E_p(x)$ o una gráfica: fuerza, equilibrios (mínimo estable, máximo inestable), puntos de retorno.</td></tr>
+</table>
+
+<h3>Cómo sacar todas las demás a partir de esas</h3>
+<table>
+<tr><th>Fórmula derivada</th><th>Cómo se obtiene</th></tr>
+<tr><td>$W_f=-\mu_kn\,s$ ($n=mg\cos\theta$ en rampa)</td><td>Es el $W_{otras}$ de la base: la fricción $f_k=\mu_kn$ apunta contra el movimiento, así que $W=-f_ks$.</td></tr>
+<tr><td>$v=\sqrt{2g\Delta h}$ (rampa sin fricción desde el reposo)</td><td>En $E_{c,1}+E_{p,1}=E_{c,2}+E_{p,2}$: $0+mgh_1=\tfrac12mv^2+mgh_2$.</td></tr>
+<tr><td>$E_{pe}=E_{c,2}+mgs\sin\theta+\mu_kmg\cos\theta\,s$ (resorte que lanza por una rampa)</td><td>Balance con $E_{c,1}=0$, $E_{pe,1}$ inicial, $E_{pg}=mgs\sin\theta$ y $W_f=-\mu_kmg\cos\theta\,s$.</td></tr>
+<tr><td>$\Delta E_{int}=-W_{otras}$</td><td>De $\Delta E_c+\Delta E_p=W_{otras}$ (balance) y $\Delta E_c+\Delta E_p+\Delta E_{int}=0$.</td></tr>
+<tr><td>$E_c=E-E_p\ge0$; puntos de retorno donde $E_p=E$</td><td>De la conservación $E=E_c+E_p$ y de que $E_c=\tfrac12mv^2\ge0$.</td></tr>
+<tr><td>Rapidez máxima: $dE_c/dx=0$ ($kx=mg$ en vertical, $kx=f_k$ con fricción)</td><td>$E_c=E-E_p$ ⇒ $\dfrac{dE_c}{dx}=-\dfrac{dE_p}{dx}=F_x=0$: fuerza neta cero.</td></tr>
+<tr><td>En el fondo de una curva: $n-mg=mv^2/R$</td><td>La energía da $v$; en ese punto, segunda ley de Newton radial.</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $E_\text{pg}$ energía potencial gravitatoria; $m$ masa; $g$ aceleración de la gravedad; $y$ altura sobre el origen elegido (positiva hacia arriba); $W_\text{grav}$ trabajo de la fuerza gravitatoria (el peso); $\Delta E_\text{pg}$ variación de la energía potencial gravitatoria; $E_\text{pe}$ energía potencial elástica (del resorte); $k$ constante del resorte; $x$ estiramiento (o compresión) del resorte respecto a su longitud natural; $E_{c,1}$ energía cinética en el punto 1; $E_{p,1}$ energía potencial en el punto 1; $W_\text{otras}$ trabajo de las fuerzas no conservativas (rozamiento, fuerza externa…); $E_{c,2}$ energía cinética en el punto 2; $E_{p,2}$ energía potencial en el punto 2; $E$ energía mecánica total ($E_c+E_p$); $E_{c}$ energía cinética; $E_{p}$ energía potencial; $W_{f}$ trabajo de la fuerza de rozamiento; $\mu_{k}$ coeficiente de rozamiento cinético; $n$ fuerza normal; $s$ distancia recorrida sobre la trayectoria; $\theta$ ángulo con la horizontal; $\Delta E_{c}$ variación de energía cinética; $\Delta E_{p}$ variación de la energía potencial; $\Delta E_\text{int}$ variación de la energía interna; $F_{x}$ componente $x$ de la fuerza.</p>
 
@@ -443,9 +456,9 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>$\tfrac12mv^2=E_{pe,1}-E_{pe,2}-\mu_kmg\,d$ ($d$ = distancia recorrida)</li>
+      <li>Base: $E_{c,1}+E_{p,1}+W_{otras}=E_{c,2}+E_{p,2}$ con $E_{c,1}=0$, $W_{otras}=-\mu_kmg\,d$ ⇒ $\tfrac12mv^2=E_{pe,1}-E_{pe,2}-\mu_kmg\,d$ ($d$ = distancia recorrida)</li>
       <li>Fricción: $f_k=\mu_k\,mg$; máximo de $v$ cuando $k\,x=f_k$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $E_{pe,1}$ energía potencial elástica en el punto 1; $W_{f}$ trabajo de la fuerza de rozamiento; $E_{c}$ energía cinética; $v$ rapidez; $d$ distancia recorrida sobre la superficie horizontal; $m$ masa; $k$ constante del resorte; $x_{0}$ compresión inicial del resorte; $\mu_{k}$ coeficiente de rozamiento cinético; $g$ aceleración de la gravedad; $v_\text{máx}$ rapidez máxima; $E_{pe,2}$ energía potencial elástica en el punto 2; $f_{k}$ fuerza de rozamiento cinético; $x$ estiramiento (o compresión) del resorte respecto a su longitud natural.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $E_{pe,1}$ energía potencial elástica en el punto 1; $W_{f}$ trabajo de la fuerza de rozamiento; $E_{c}$ energía cinética; $v$ rapidez; $d$ distancia recorrida sobre la superficie horizontal; $m$ masa; $k$ constante del resorte; $x_{0}$ compresión inicial del resorte; $\mu_{k}$ coeficiente de rozamiento cinético; $g$ aceleración de la gravedad; $v_\text{máx}$ rapidez máxima; $E_{c,1}$ energía cinética en el punto 1; $E_{p,1}$ energía potencial en el punto 1; $W_\text{otras}$ trabajo de las fuerzas no conservativas (rozamiento, fuerza externa…); $E_{c,2}$ energía cinética en el punto 2; $E_{p,2}$ energía potencial en el punto 2; $E_{pe,2}$ energía potencial elástica en el punto 2; $f_{k}$ fuerza de rozamiento cinético; $x$ estiramiento (o compresión) del resorte respecto a su longitud natural.</p></div>
   <ol class="steps">
     <li><b>(a) Separación del resorte</b> ($d=0{,}280$ m, $E_{pe,2}=0$):
       $$E_{pe,1}=\tfrac12(45{,}0)(0{,}280)^2=1{,}764\ \text{J},\qquad W_f=-(0{,}300)(1{,}60)(9{,}8)(0{,}280)=-1{,}317\ \text{J}$$
@@ -482,10 +495,10 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Conservación: $E_c+E_{pg}+E_{pe}=\text{cte}$</li>
+      <li>Base: sin $W_{otras}$, $E_c+E_{pg}+E_{pe}=\text{cte}$</li>
       <li>Con $y$ = distancia descendida: $E_c(y)=mg\,y-\tfrac12k\,y^2$</li>
       <li>Máximo de $E_c$: $\dfrac{dE_c}{dy}=0\ \Rightarrow\ mg=ky$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $E_{c}$ energía cinética; $y$ altura sobre el origen elegido (positiva hacia arriba); $m$ masa; $g$ aceleración de la gravedad; $k$ constante del resorte; $v$ rapidez; $E_{c,máx}$ energía cinética máxima; $v_\text{máx}$ rapidez máxima; $E_\text{pg}$ energía potencial gravitatoria; $E_\text{pe}$ energía potencial elástica (del resorte); $E_{p}$ energía potencial.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $E_{c}$ energía cinética; $y$ altura sobre el origen elegido (positiva hacia arriba); $m$ masa; $g$ aceleración de la gravedad; $k$ constante del resorte; $v$ rapidez; $E_{c,máx}$ energía cinética máxima; $v_\text{máx}$ rapidez máxima; $W_\text{otras}$ trabajo de las fuerzas no conservativas (rozamiento, fuerza externa…); $E_\text{pg}$ energía potencial gravitatoria; $E_\text{pe}$ energía potencial elástica (del resorte); $E_{p}$ energía potencial.</p></div>
   <ol class="steps">
     <li><b>Energía cinética en función de $y$.</b> Solo trabajan peso y resorte; el peso pierde $mgy$ y el resorte se estira $y$:
       $$E_c(y)=mg\,y-\tfrac12k\,y^2$$</li>
@@ -623,7 +636,7 @@
     <ul>
       <li>$E_{c,1}+E_{p,1}+W_{otras}=E_{c,2}+E_{p,2}$</li>
       <li>$E_c=\tfrac12mv^2$; $E_{pg}=mgy$ con $y=s\sin\theta$</li>
-      <li>Fricción en el plano: $n=mg\cos\theta$, $f_k=\mu_k\,mg\cos\theta$, $W_f=-f_k\,s$</li>
+      <li>Fricción en el plano ($W_{otras}$ de la base): $n=mg\cos\theta$, $f_k=\mu_k\,mg\cos\theta$, $W_f=-f_k\,s$</li>
     </ul>    <p class="donde"><b>Donde:</b> $y_{B}$ altura del punto B; $s$ distancia recorrida sobre la trayectoria; $E_{pe,A}$ energía potencial elástica en el punto A; $W_\text{otras}$ trabajo de las fuerzas no conservativas (rozamiento, fuerza externa…); $E_{c,B}$ energía cinética en el punto B; $E_{pg,B}$ energía potencial gravitatoria en el punto B; $m$ masa; $v_{B}$ rapidez en el punto B; $g$ aceleración de la gravedad; $\theta$ ángulo con la horizontal; $\mu_{k}$ coeficiente de rozamiento cinético; $W_{f}$ trabajo de la fuerza de rozamiento; $E_{c,1}$ energía cinética en el punto 1; $E_{p,1}$ energía potencial en el punto 1; $E_{c,2}$ energía cinética en el punto 2; $E_{p,2}$ energía potencial en el punto 2; $E_{c}$ energía cinética; $v$ rapidez; $E_\text{pg}$ energía potencial gravitatoria; $y$ altura sobre el origen elegido (positiva hacia arriba); $n$ fuerza normal; $f_{k}$ fuerza de rozamiento cinético; $E_{c,A}$ energía cinética en el punto A; $E_{p,A}$ energía potencial en el punto A; $y_{A}$ altura del punto A; $k$ constante del resorte.</p></div>
   <ol class="steps">
     <li><b>Estados.</b> 1 = A (reposo contra el resorte): $E_{c,A}=0$, $E_{p,A}=E_{pe,A}$ (incógnita), $y_A=0$. 2 = B ($s=6{,}0$ m): $v_B=7$ m/s, sin contacto con el resorte:
@@ -696,10 +709,10 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Conservación (sin fricción): $E_{c,1}+E_{p,1}=E_{c,2}+E_{p,2}$</li>
+      <li>Base: $E_{c,1}+E_{p,1}+W_{otras}=E_{c,2}+E_{p,2}$ con $W_{otras}=0$ (sin fricción) ⇒ $E_{c,1}+E_{p,1}=E_{c,2}+E_{p,2}$</li>
       <li>$E_{pe}=\tfrac12kx^2$; $E_{pg}=mgh$; $E_c=\tfrac12mv^2$</li>
       <li>Altura en la rampa: $h=L\sin\theta$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $E_\text{pe}$ energía potencial elástica (del resorte); $k$ constante del resorte; $x$ estiramiento (o compresión) del resorte respecto a su longitud natural; $m$ masa; $v$ rapidez; $g$ aceleración de la gravedad; $h$ altura; $L$ distancia recorrida sobre la rampa; $\theta$ ángulo con la horizontal; $E_{c,1}$ energía cinética en el punto 1; $E_{p,1}$ energía potencial en el punto 1; $E_{c,2}$ energía cinética en el punto 2; $E_{p,2}$ energía potencial en el punto 2; $E_\text{pg}$ energía potencial gravitatoria; $E_{c}$ energía cinética.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $E_\text{pe}$ energía potencial elástica (del resorte); $k$ constante del resorte; $x$ estiramiento (o compresión) del resorte respecto a su longitud natural; $m$ masa; $v$ rapidez; $g$ aceleración de la gravedad; $h$ altura; $L$ distancia recorrida sobre la rampa; $\theta$ ángulo con la horizontal; $E_{c,1}$ energía cinética en el punto 1; $E_{p,1}$ energía potencial en el punto 1; $W_\text{otras}$ trabajo de las fuerzas no conservativas (rozamiento, fuerza externa…); $E_{c,2}$ energía cinética en el punto 2; $E_{p,2}$ energía potencial en el punto 2; $E_\text{pg}$ energía potencial gravitatoria; $E_{c}$ energía cinética.</p></div>
   <ol class="steps">
     <li><b>(a) Del resorte al tramo horizontal</b> (estado 1: reposo y resorte comprimido; estado 2: resorte relajado):
       $$E_{pe}=\tfrac12kx^2=\tfrac12(400)(0{,}220)^2=9{,}68\ \text{J}\ \Rightarrow\ \tfrac12kx^2=\tfrac12mv^2\ \Rightarrow\ v=x\sqrt{\frac km}=0{,}220\sqrt{\frac{400}{2{,}00}}=0{,}220(14{,}14)=\mathbf{3{,}11\ m/s}$$</li>
@@ -914,23 +927,26 @@
 </details>
 <h2 id="chuleta"><span class="n">7</span>Chuleta, errores frecuentes y lista de comprobación</h2>
 <table>
-<tr><th>Concepto</th><th>Fórmula (ec. de U)</th></tr>
+<tr><th colspan="2">Fórmulas base (las del resumen del capítulo)</th></tr>
 <tr><td>Energía potencial gravitatoria</td><td>$E_{pg}=mgy$; $W_{grav}=E_{p,1}-E_{p,2}=-\Delta E_{pg}$; $+y$ hacia arriba, origen a elegir</td></tr>
 <tr><td>Energía potencial elástica</td><td>$E_{pe}=\tfrac12kx^2$, $x=0$ en la longitud natural; $W_{el}=E_{pe,1}-E_{pe,2}$</td></tr>
 <tr><td>Conservación de la energía mecánica</td><td>$E_{c,1}+E_{p,1}=E_{c,2}+E_{p,2}$: solo trabajan fuerzas conservativas; $E=E_c+E_p$ constante</td></tr>
-<tr><td>Con otras fuerzas (fricción, mano…)</td><td>$E_{c,1}+E_{p,1}+W_{otras}=E_{c,2}+E_{p,2}$ (7.6, 7.13, <b>7.14</b>), con $E_p=E_{pg}+E_{pe}$</td></tr>
-<tr><td>Trabajo de la fricción cinética</td><td>$W_f=-f_ks=-\mu_kn\,s$ ($s$ = longitud recorrida; en un plano inclinado $n=mg\cos\theta$)</td></tr>
-<tr><td>Rampa sin fricción desde el reposo</td><td>$v=\sqrt{2g\Delta h}$, independiente de la forma del camino</td></tr>
-<tr><td>Resorte que lanza un bloque por una rampa con fricción</td><td>$E_{pe}=E_{c,2}+mgs\sin\theta+\mu_kmg\cos\theta\,s$</td></tr>
-<tr><td>Fuerza conservativa</td><td>trabajo $=-\Delta E_p$, reversible, independiente de la trayectoria, nulo en trayectoria cerrada</td></tr>
-<tr><td>Ley de conservación de la energía</td><td>$\Delta E_c+\Delta E_p+\Delta E_{int}=0$; $\Delta E_{int}=-W_{otras}$</td></tr>
+<tr><td>Con otras fuerzas (fricción, mano…)</td><td>$E_{c,1}+E_{p,1}+W_{otras}=E_{c,2}+E_{p,2}$, con $E_p=E_{pg}+E_{pe}$</td></tr>
+<tr><td>Ley de conservación de la energía</td><td>$\Delta E_c+\Delta E_p+\Delta E_{int}=0$</td></tr>
 <tr><td>Fuerza a partir de $E_p$</td><td>$F_x=-dE_p/dx$; $\vec F=-\vec\nabla E_p$</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Trabajo de la fricción cinética</td><td>$W_f=-f_ks=-\mu_kn\,s$ (es el $W_{otras}$ del balance; $s$ = longitud recorrida; en un plano inclinado $n=mg\cos\theta$)</td></tr>
+<tr><td>Rampa sin fricción desde el reposo</td><td>$v=\sqrt{2g\Delta h}$ (de $mgh=\tfrac12mv^2$), independiente de la forma del camino</td></tr>
+<tr><td>Resorte que lanza un bloque por una rampa con fricción</td><td>$E_{pe}=E_{c,2}+mgs\sin\theta+\mu_kmg\cos\theta\,s$ (balance con $E_{c,1}=0$)</td></tr>
+<tr><td>Energía interna</td><td>$\Delta E_{int}=-W_{otras}$ (de comparar el balance con la ley de conservación)</td></tr>
 <tr><td>Diagramas de energía</td><td>$E_c=E-E_p\ge0$; puntos de retorno donde $E_p=E$; mínimos de $E_p$ = equilibrio estable, máximos = inestable</td></tr>
 <tr><td>Rapidez máxima</td><td>donde $dE_c/dx=0$, es decir, fuerza neta cero ($kx=mg$ en vertical, $kx=f_k$ con fricción)</td></tr>
 <tr><td>Fuerza en un punto (normal, aceleración)</td><td>energía para $v$; Newton en ese punto: en el fondo de una curva $n-mg=mv^2/R$</td></tr>
+<tr><th colspan="2">Extras del libro (no están en el resumen)</th></tr>
+<tr><td>Fuerza conservativa</td><td>trabajo $=-\Delta E_p$, reversible, independiente de la trayectoria, nulo en trayectoria cerrada</td></tr>
 </table>
 <!--def: R = radio de la trayectoria circular-->
-<p class="donde"><b>Símbolos:</b> $E_\text{pg}$ energía potencial gravitatoria; $m$ masa; $g$ aceleración de la gravedad; $y$ altura sobre el origen elegido (positiva hacia arriba); $W_\text{grav}$ trabajo de la fuerza gravitatoria (el peso); $E_{p,1}$ energía potencial en el punto 1; $E_{p,2}$ energía potencial en el punto 2; $\Delta E_\text{pg}$ variación de la energía potencial gravitatoria; $E_\text{pe}$ energía potencial elástica (del resorte); $k$ constante del resorte; $x$ estiramiento (o compresión) del resorte respecto a su longitud natural; $W_\text{el}$ trabajo de la fuerza elástica del resorte; $E_{pe,1}$ energía potencial elástica en el punto 1; $E_{pe,2}$ energía potencial elástica en el punto 2; $E_{c,1}$ energía cinética en el punto 1; $E_{c,2}$ energía cinética en el punto 2; $E$ energía mecánica total ($E_c+E_p$); $E_{c}$ energía cinética; $E_{p}$ energía potencial; $W_\text{otras}$ trabajo de las fuerzas no conservativas (rozamiento, fuerza externa…); $W_{f}$ trabajo de la fuerza de rozamiento; $f_{k}$ fuerza de rozamiento cinético; $s$ distancia recorrida sobre la trayectoria; $\mu_{k}$ coeficiente de rozamiento cinético; $n$ fuerza normal; $\theta$ ángulo con la horizontal; $v$ rapidez; $\Delta h$ variación de altura; $\Delta E_{p}$ variación de la energía potencial; $\Delta E_{c}$ variación de energía cinética; $\Delta E_\text{int}$ variación de la energía interna; $F_{x}$ componente $x$ de la fuerza; $F$ fuerza; $R$ radio de la trayectoria circular.</p>
+<p class="donde"><b>Símbolos:</b> $E_\text{pg}$ energía potencial gravitatoria; $m$ masa; $g$ aceleración de la gravedad; $y$ altura sobre el origen elegido (positiva hacia arriba); $W_\text{grav}$ trabajo de la fuerza gravitatoria (el peso); $E_{p,1}$ energía potencial en el punto 1; $E_{p,2}$ energía potencial en el punto 2; $\Delta E_\text{pg}$ variación de la energía potencial gravitatoria; $E_\text{pe}$ energía potencial elástica (del resorte); $k$ constante del resorte; $x$ estiramiento (o compresión) del resorte respecto a su longitud natural; $W_\text{el}$ trabajo de la fuerza elástica del resorte; $E_{pe,1}$ energía potencial elástica en el punto 1; $E_{pe,2}$ energía potencial elástica en el punto 2; $E_{c,1}$ energía cinética en el punto 1; $E_{c,2}$ energía cinética en el punto 2; $E$ energía mecánica total ($E_c+E_p$); $E_{c}$ energía cinética; $E_{p}$ energía potencial; $W_\text{otras}$ trabajo de las fuerzas no conservativas (rozamiento, fuerza externa…); $\Delta E_{c}$ variación de energía cinética; $\Delta E_{p}$ variación de la energía potencial; $\Delta E_\text{int}$ variación de la energía interna; $F_{x}$ componente $x$ de la fuerza; $F$ fuerza; $W_{f}$ trabajo de la fuerza de rozamiento; $f_{k}$ fuerza de rozamiento cinético; $s$ distancia recorrida sobre la trayectoria; $\mu_{k}$ coeficiente de rozamiento cinético; $n$ fuerza normal; $\theta$ ángulo con la horizontal; $v$ rapidez; $\Delta h$ variación de altura; $h$ altura; $R$ radio de la trayectoria circular.</p>
 <div class="box warn"><span class="h">Otros errores frecuentes de este tema</span>
 <ul>
     <li>Usar $n=mg$ en un plano inclinado: la fricción vale $\mu_kmg\cos\theta$.</li>

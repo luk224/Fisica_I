@@ -57,16 +57,30 @@
 </div>
 <p style="font-size:.9rem;color:var(--mut)">Es la «Estrategia para resolver problemas 11.1» del libro, con el paso de elasticidad añadido. <span class="src" data-l="U" data-ref="U Estrategia para resolver problemas 11.1, p. 344">U p.344</span></p>
 
-<h3>Las 6 fórmulas que hay que saber</h3>
+<h3>Las fórmulas base (son las del resumen del capítulo)</h3>
+<p>Solo hay que memorizar estas. Todas las demás de este tema se <b>deducen</b> de ellas (tabla siguiente).</p>
 <table>
 <tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
-<tr><td>$\sum\vec F=0$, $\ \sum\vec\tau=0$ (en el plano $\sum F_x=\sum F_y=\sum\tau_z=0$)</td><td>Siempre que algo esté «en reposo», «en equilibrio», «sin moverse ni girar».</td></tr>
-<tr><td>$\tau=Fl=rF\,\mathrm{sen}\,\varphi$</td><td>Cada torca: «brazo de palanca», viga inclinada, cable que forma un ángulo.</td></tr>
-<tr><td>$x_{cg}=\dfrac{\sum m_ix_i}{\sum m_i}$</td><td>«¿Dónde pongo el apoyo?», «¿dónde está el centro de gravedad?», «¿hasta dónde puede ir sin que vuelque?».</td></tr>
-<tr><td>$f_s\le\mu_sn$</td><td>Escaleras y apoyos con rozamiento: «¿resbala?», «coeficiente mínimo», «¿hasta dónde sube?».</td></tr>
-<tr><td>$Y=\dfrac{F_\perp/A}{\Delta l/l_0}\ \Rightarrow\ \Delta l=\dfrac{F_\perp l_0}{AY}$</td><td>«Alargamiento», «se estira», «se acorta», alambre, cable o varilla cargados.</td></tr>
-<tr><td>$B=-\dfrac{\Delta p}{\Delta V/V_0}$, $\ S=\dfrac{F_\parallel/A}{x/h}$</td><td>$B$: «presión», «profundidad», «cambio de volumen o densidad». $S$: fuerzas tangentes, «corte», «desplazamiento lateral».</td></tr>
+<tr><td>$\sum\vec F=0$, $\ \sum\vec\tau=0$ (respecto a cualquier punto)</td><td>Siempre que algo esté «en reposo», «en equilibrio», «sin moverse ni girar».</td></tr>
+<tr><td>$\vec r_{cm}=\dfrac{m_1\vec r_1+m_2\vec r_2+\cdots}{m_1+m_2+\cdots}$</td><td>«¿Dónde pongo el apoyo?», «¿dónde está el centro de gravedad?», «¿hasta dónde puede ir sin que vuelque?».</td></tr>
+<tr><td>$\dfrac{\text{esfuerzo}}{\text{deformación}}=\text{módulo de elasticidad}$ (ley de Hooke)</td><td>Cualquier material que se deforma: es la idea de la que salen $Y$, $B$ y $S$.</td></tr>
+<tr><td>$Y=\dfrac{F_\perp/A}{\Delta l/l_0}=\dfrac{F_\perp l_0}{A\,\Delta l}$</td><td>«Alargamiento», «se estira», «se acorta», alambre, cable o varilla cargados.</td></tr>
+<tr><td>$p=\dfrac{F_\perp}{A}$; $\ B=-\dfrac{\Delta p}{\Delta V/V_0}$; $\ k=\dfrac1B$</td><td>«Presión», «profundidad», «cambio de volumen o de densidad».</td></tr>
+<tr><td>$S=\dfrac{F_\parallel/A}{x/h}=\dfrac{F_\parallel h}{A\,x}$</td><td>Fuerzas tangentes, «corte», «desplazamiento lateral».</td></tr>
 </table>
+
+<h3>Cómo sacar todas las demás a partir de esas</h3>
+<table>
+<tr><th>Fórmula derivada</th><th>Cómo se obtiene</th></tr>
+<tr><td>En el plano: $\sum F_x=\sum F_y=\sum\tau_z=0$</td><td>Se escribe $\sum\vec F=0$ y $\sum\vec\tau=0$ por componentes; en el plano solo hay torca según $z$.</td></tr>
+<tr><td>$\tau=Fl=rF\,\mathrm{sen}\,\varphi$</td><td>Es el módulo de $\vec\tau=\vec r\times\vec F$; $l=r\,\mathrm{sen}\,\varphi$ es el brazo de palanca (distancia del punto a la línea de la fuerza).</td></tr>
+<tr><td>$x_{cg}=\dfrac{\sum m_ix_i}{\sum m_i}$</td><td>Es la componente $x$ de $\vec r_{cm}$; con $g$ uniforme el centro de gravedad coincide con el de masa, y una barra uniforme equivale a una partícula en su centro.</td></tr>
+<tr><td>Torca del peso: $\tau=w\,x_{cg}$</td><td>Todo el peso $w=mg$ se concentra en el centro de gravedad.</td></tr>
+<tr><td>$\Delta l=\dfrac{F_\perp l_0}{AY}$; $\ \dfrac{\Delta l}{l_0}=\dfrac{F_\perp}{AY}$</td><td>Se despeja de la definición de $Y$.</td></tr>
+<tr><td>$\dfrac{\Delta V}{V_0}=-k\,\Delta p$</td><td>Se despeja de $B=-\Delta p/(\Delta V/V_0)$ con $k=1/B$.</td></tr>
+<tr><td>$\dfrac xh=\dfrac{F_\parallel}{A\,S}$</td><td>Se despeja de la definición de $S$.</td></tr>
+</table>
+<p>Fuera del resumen del libro, pero necesaria en escaleras y apoyos: la fricción estática $f_s\le\mu_sn$ (tema 5).</p>
 <p class="donde"><b>Símbolos:</b> $F$ fuerza; $\tau$ torca (momento de la fuerza respecto al punto de giro); $F_{x}$ componente $x$ de la fuerza; $F_{y}$ componente $y$ de la fuerza; $\tau_{z}$ componente $z$ de la torca (giro en el plano); $l$ brazo de palanca (distancia perpendicular del eje a la línea de la fuerza); $r$ distancia del eje al punto de aplicación de la fuerza; $\varphi$ ángulo entre $\vec r$ y $\vec F$; $x_\text{cg}$ coordenada $x$ del centro de gravedad; $m_{i}$ masa de la partícula $i$; $x_{i}$ posición de la partícula $i$; $f_{s}$ fuerza de rozamiento estático; $\mu_{s}$ coeficiente de rozamiento estático; $n$ fuerza normal; $Y$ módulo de Young; $F_{\perp}$ fuerza perpendicular a la sección (tracción o compresión); $A$ área; $\Delta l$ variación de longitud (alargamiento); $l_{0}$ longitud inicial; $B$ módulo volumétrico; $\Delta p$ variación de presión; $\Delta V$ variación de volumen; $V_{0}$ volumen inicial; $S$ módulo de corte; $F_{\parallel}$ fuerza paralela a la superficie (corte); $x$ desplazamiento lateral de la cara sometida al corte; $h$ dimensión de la pieza perpendicular a la fuerza de corte.</p>
 
 <h3>Qué cae en examen</h3>
@@ -335,9 +349,9 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Centro de gravedad (= centro de masa con $g$ uniforme): $x_{cm}=\dfrac{\sum m_i\,x_i}{\sum m_i}$</li>
+      <li>Base: $\vec r_{cm}=\dfrac{\sum m_i\vec r_i}{\sum m_i}$ ⇒ en una dimensión, $x_{cm}=\dfrac{\sum m_i\,x_i}{\sum m_i}$ (centro de gravedad = centro de masa con $g$ uniforme)</li>
       <li>Una barra uniforme equivale a una partícula en su centro</li>
-    </ul>    <p class="donde"><b>Donde:</b> $x_\text{cm}$ coordenada $x$ del centro de masa; $L$ longitud de la barra; $m_{b}$ masa en el estado b; $m_{1}$ masa 1; $x$ posición; $m_{2}$ masa 2; $g$ aceleración de la gravedad; $m_{i}$ masa de la partícula $i$; $x_{i}$ posición de la partícula $i$.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $x_\text{cm}$ coordenada $x$ del centro de masa; $L$ longitud de la barra; $m_{b}$ masa en el estado b; $m_{1}$ masa 1; $x$ posición; $m_{2}$ masa 2; $r_\text{cm}$ vector de posición del centro de masa; $m_{i}$ masa de la partícula $i$; $r_{i}$ distancia del eje al punto de aplicación de la fuerza de la partícula $i$; $x_{i}$ posición de la partícula $i$; $g$ aceleración de la gravedad.</p></div>
   <ol class="steps">
     <li><b>Idea.</b> Con un solo apoyo hay equilibrio si el apoyo está bajo el cg (la torca del peso respecto a él es cero). Basta calcular $x_{cm}$.</li>
     <li><b>Posiciones</b> (origen en el extremo izquierdo): barra 0,120 kg en el centro, $x=0{,}250$ m; masa 0,055 kg en $x=0$; masa 0,110 kg en $x=0{,}500$ m.</li>
@@ -372,7 +386,7 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Esfuerzo de tensión: $\dfrac{F_\perp}{A}$; área circular: $A=\dfrac{\pi d^2}{4}$</li>
-      <li>Módulo de Young: $Y=\dfrac{F_\perp/A}{\Delta l/l_0}$ ⇒ deformación $=\dfrac{\text{esfuerzo}}{Y}$; alargamiento $\Delta l=\text{deformación}\times l_0$</li>
+      <li>Base: $Y=\dfrac{F_\perp/A}{\Delta l/l_0}$ ⇒ deformación $=\dfrac{\text{esfuerzo}}{Y}$; alargamiento $\Delta l=\text{deformación}\times l_0$</li>
       <li>Tabla 11.1: acero $Y=2{,}0\times10^{11}$ Pa; cobre $Y=1{,}1\times10^{11}$ Pa</li>
     </ul>    <p class="donde"><b>Donde:</b> $A$ área; $\pi$ número π (3,1416…); $F_{\perp}$ fuerza perpendicular a la sección (tracción o compresión); $\Delta l$ variación de longitud (alargamiento); $l_{0}$ longitud inicial; $d$ diámetro; $Y$ módulo de Young; $F$ fuerza.</p></div>
   <ol class="steps">
@@ -408,8 +422,8 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Equilibrio de la varilla: $\sum\tau=0$ (respecto al punto del peso) y $T_A+T_B=w$</li>
-      <li>Esfuerzo: $\dfrac{T}{A}$; deformación: $\dfrac{T}{A\,Y}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $T_{B}$ tensión del alambre B; $x$ distancia del peso al alambre A; $T_{A}$ tensión del alambre A; $A_{A}$ área del alambre A; $A_{B}$ área del alambre B; $w$ peso; $Y_{A}$ módulo de Young del alambre A; $Y_{B}$ módulo de Young del alambre B; $L$ longitud de la varilla; $\tau$ torca (momento de la fuerza respecto al punto de giro); $T$ tensión de la cuerda o del cable; $A$ área; $Y$ módulo de Young.</p></div>
+      <li>Base: $Y=\dfrac{T/A}{\Delta l/l_0}$ ⇒ esfuerzo $\dfrac{T}{A}$; deformación $\dfrac{\Delta l}{l_0}=\dfrac{T}{A\,Y}$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $T_{B}$ tensión del alambre B; $x$ distancia del peso al alambre A; $T_{A}$ tensión del alambre A; $A_{A}$ área del alambre A; $A_{B}$ área del alambre B; $w$ peso; $Y_{A}$ módulo de Young del alambre A; $Y_{B}$ módulo de Young del alambre B; $L$ longitud de la varilla; $\tau$ torca (momento de la fuerza respecto al punto de giro); $Y$ módulo de Young; $T$ tensión de la cuerda o del cable; $A$ área; $\Delta l$ variación de longitud (alargamiento); $l_{0}$ longitud inicial.</p></div>
   <ol class="steps">
     <li><b>Equilibrio.</b> Peso $w$ a distancia $x$ de A. Torcas respecto al punto del peso (así $w$ no aparece):
       $$T_B(1{,}05-x)-T_A\,x=0\ \Rightarrow\ \frac{T_B}{T_A}=\frac{x}{1{,}05-x}$$</li>
@@ -448,9 +462,9 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>$\sum\tau=0$ respecto a la bisagra; $\sum F_x=0$; $\sum F_y=0$</li>
-      <li>Torca: $\tau=F_\perp\cdot r$ (solo cuenta la componente perpendicular a la viga)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $\theta$ ángulo del cable con la viga horizontal; $T$ tensión del cable; $H_{h}$ componente horizontal de la fuerza de la bisagra; $H_{v}$ componente vertical de la fuerza de la bisagra; $L$ longitud de la viga; $\tau$ torca (momento de la fuerza respecto al punto de giro); $F_{x}$ componente $x$ de la fuerza; $F_{y}$ componente $y$ de la fuerza; $F_{\perp}$ componente de la fuerza perpendicular a $\vec r$; $r$ distancia del eje al punto de aplicación de la fuerza.</p></div>
+      <li>Base: $\sum\vec F=0$ y $\sum\vec\tau=0$ ⇒ en el plano, $\sum F_x=0$, $\sum F_y=0$ y $\sum\tau=0$ respecto a la bisagra</li>
+      <li>Torca: $\tau=F_\perp\cdot r$ (módulo de $\vec r\times\vec F$: solo cuenta la componente perpendicular a la viga)</li>
+    </ul>    <p class="donde"><b>Donde:</b> $\theta$ ángulo del cable con la viga horizontal; $T$ tensión del cable; $H_{h}$ componente horizontal de la fuerza de la bisagra; $H_{v}$ componente vertical de la fuerza de la bisagra; $L$ longitud de la viga; $F$ fuerza; $\tau$ torca (momento de la fuerza respecto al punto de giro); $F_{x}$ componente $x$ de la fuerza; $F_{y}$ componente $y$ de la fuerza; $F_{\perp}$ componente de la fuerza perpendicular a $\vec r$; $r$ distancia del eje al punto de aplicación de la fuerza.</p></div>
   <ol class="steps">
     <li><b>Geometría del cable</b> (triángulo 3-4-5; $\theta$ = ángulo del cable con la viga):
       $$\sin\theta=\frac35=0{,}600,\qquad\cos\theta=\frac45=0{,}800$$</li>
@@ -492,7 +506,7 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Esfuerzo de corte: $\dfrac{F_\parallel}{A}$ ($A$ = cara paralela a la fuerza)</li>
-      <li>Módulo de corte: $S=\dfrac{F_\parallel/A}{x/h}$ ⇒ deformación por corte $=\dfrac xh=\dfrac{F_\parallel}{A\,S}$</li>
+      <li>Base: $S=\dfrac{F_\parallel/A}{x/h}$ ⇒ deformación por corte $=\dfrac xh=\dfrac{F_\parallel}{A\,S}$</li>
       <li>Acero: $S=7{,}5\times10^{10}$ Pa</li>
     </ul>    <p class="donde"><b>Donde:</b> $A$ área; $x$ desplazamiento lateral de la cara sometida al corte; $h$ dimensión de la pieza perpendicular a la fuerza de corte; $F_{\parallel}$ fuerza paralela a la superficie (corte); $S$ módulo de corte.</p></div>
   <ol class="steps">
@@ -530,7 +544,7 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Esfuerzo volumétrico: $\Delta p$ (aumento de presión)</li>
-      <li>Compresibilidad: $\dfrac{\Delta V}{V_0}=-k\,\Delta p$, con $k=1/B$</li>
+      <li>Base: $B=-\dfrac{\Delta p}{\Delta V/V_0}$ y $k=1/B$ ⇒ $\dfrac{\Delta V}{V_0}=-k\,\Delta p$</li>
       <li>Densidad: $\rho=\dfrac mV$ (misma masa)</li>
       <li>$1\ \text{atm}=1{,}013\times10^5$ Pa; agua: $k=46{,}4\times10^{-6}\ \text{atm}^{-1}$</li>
     </ul>    <p class="donde"><b>Donde:</b> $\Delta p$ variación de presión; $k$ compresibilidad ($k=1/B$); $B$ módulo volumétrico; $\Delta V$ variación de volumen; $V_{0}$ volumen inicial; $\rho$ densidad; $m$ masa; $V$ volumen.</p></div>
@@ -614,8 +628,8 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Equilibrio de fuerzas: $\sum F_y=0$</li>
-      <li>Equilibrio de torcas: $\sum\tau_z=0$ (respecto a cualquier punto); $\tau=F\cdot\text{brazo}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $F_{1}$ fuerza hacia arriba de la primera persona; $F_{2}$ fuerza hacia arriba de la segunda persona; $w$ peso de la tabla; $x$ posición; $L$ longitud de la tabla; $F_{y}$ componente $y$ de la fuerza; $\tau_{z}$ componente $z$ de la torca (giro en el plano); $\tau$ torca (momento de la fuerza respecto al punto de giro); $F$ fuerza.</p></div>
+      <li>Base: $\sum\vec\tau=0$ (respecto a cualquier punto) ⇒ en el plano $\sum\tau_z=0$, con $\tau=F\cdot\text{brazo}$ (módulo de $\vec r\times\vec F$)</li>
+    </ul>    <p class="donde"><b>Donde:</b> $F_{1}$ fuerza hacia arriba de la primera persona; $F_{2}$ fuerza hacia arriba de la segunda persona; $w$ peso de la tabla; $x$ posición; $L$ longitud de la tabla; $F_{y}$ componente $y$ de la fuerza; $\tau$ torca (momento de la fuerza respecto al punto de giro); $\tau_{z}$ componente $z$ de la torca (giro en el plano); $F$ fuerza; $r$ distancia del eje al punto de aplicación de la fuerza.</p></div>
   <ol class="steps">
     <li><b>DCL.</b> Fuerzas verticales: $F_1=60$ N en el extremo izquierdo ($x=0$), peso $w=160$ N en el centro ($x=1{,}50$ m) y $F_2$ a una distancia $x$ (ambas desconocidas).</li>
     <li><b>Fuerzas:</b>
@@ -649,10 +663,10 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>$\sum\tau=0$ respecto a la bisagra; $\sum F_x=0$; $\sum F_y=0$</li>
-      <li>Torca: $\tau=r\,F\sin\varphi$ ($\varphi$ = ángulo entre $\vec r$ y $\vec F$)</li>
+      <li>Base: $\sum\vec F=0$ y $\sum\vec\tau=0$ ⇒ en el plano, $\sum F_x=0$, $\sum F_y=0$ y $\sum\tau=0$ respecto a la bisagra</li>
+      <li>Torca: $\tau=r\,F\sin\varphi$ (módulo de $\vec r\times\vec F$; $\varphi$ = ángulo entre $\vec r$ y $\vec F$)</li>
       <li>Peso: $w=mg$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $T$ tensión del cable; $w$ peso de la viga; $H_{h}$ componente horizontal de la fuerza de la bisagra; $H_{v}$ componente vertical de la fuerza de la bisagra; $L$ longitud de la viga; $m$ masa; $\tau$ torca (momento de la fuerza respecto al punto de giro); $F_{x}$ componente $x$ de la fuerza; $F_{y}$ componente $y$ de la fuerza; $r$ distancia de la bisagra al punto donde actúa la fuerza; $F$ fuerza; $\varphi$ ángulo entre $\vec r$ y $\vec F$; $g$ aceleración de la gravedad.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $T$ tensión del cable; $w$ peso de la viga; $H_{h}$ componente horizontal de la fuerza de la bisagra; $H_{v}$ componente vertical de la fuerza de la bisagra; $L$ longitud de la viga; $m$ masa; $F$ fuerza; $\tau$ torca (momento de la fuerza respecto al punto de giro); $F_{x}$ componente $x$ de la fuerza; $F_{y}$ componente $y$ de la fuerza; $r$ distancia de la bisagra al punto donde actúa la fuerza; $\varphi$ ángulo entre $\vec r$ y $\vec F$; $g$ aceleración de la gravedad.</p></div>
   <ol class="steps">
     <li><b>Ángulo del cable con la horizontal:</b>
       $$40{,}0^\circ-30{,}0^\circ=10{,}0^\circ$$
@@ -691,7 +705,7 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Equilibrio: $\sum F_x=0$, $\sum F_y=0$, $\sum\tau=0$ (respecto al pivote)</li>
-      <li>Deformación por tensión/compresión: $\Delta l=\dfrac{F_\perp\,l}{A\,Y}$</li>
+      <li>Base: $Y=\dfrac{F_\perp l_0}{A\,\Delta l}$ ⇒ $\Delta l=\dfrac{F_\perp\,l}{A\,Y}$ (tensión o compresión)</li>
     </ul>    <p class="donde"><b>Donde:</b> $T$ tensión del cable; $\theta$ ángulo del cable con la varilla; $l_{0}$ longitud inicial; $m$ masa; $g$ aceleración de la gravedad; $P_{x}$ componente horizontal de la fuerza del pivote; $P_{y}$ componente vertical de la fuerza del pivote; $P$ fuerza del pivote sobre la varilla; $\phi$ ángulo de la fuerza del pivote con la horizontal; $F_{\perp}$ fuerza de compresión sobre la varilla; $\Delta l$ variación de longitud (alargamiento); $A$ área; $Y$ módulo de Young; $B$ módulo volumétrico; $S$ módulo de corte; $x$ posición; $F_{x}$ componente $x$ de la fuerza; $F_{y}$ componente $y$ de la fuerza; $\tau$ torca (momento de la fuerza respecto al punto de giro); $l$ longitud de la varilla; $y$ eje vertical, positivo hacia arriba.</p></div>
   <ol class="steps">
     <li><b>DCL.</b> Eje $x$ a lo largo de la varilla hacia la pared, $y$ hacia arriba, origen en el extremo izquierdo. Fuerzas: peso $mg$ en $x=l_0/2$; tensión $T$ en $x=l_0/4$ con componentes $(T\cos\theta,\ T\sin\theta)$; pivote $(P_x,P_y)$ en $x=l_0$.</li>
@@ -779,22 +793,29 @@
 </details>
 <h2 id="chuleta"><span class="n">7</span>Chuleta, errores frecuentes y lista de comprobación</h2>
 <table>
-<tr><th>Concepto</th><th>Fórmula (ec. de U)</th></tr>
-<tr><td>Condiciones de equilibrio</td><td>$\sum\vec F=0$; $\sum\vec\tau=0$ respecto a cualquier punto. En el plano: $\sum F_x=\sum F_y=\sum\tau_z=0$</td></tr>
-<tr><td>Centro de masa / gravedad</td><td>$x_{cm}=\sum m_ix_i/\sum m_i$; $\vec\tau_{peso}=\vec r_{cm}\times\vec w$; con $g$ uniforme cg = cm</td></tr>
-<tr><td>Torca</td><td>$\tau=Fl=rF\,\mathrm{sen}\,\varphi$; antihoraria $+$</td></tr>
-<tr><td>Estabilidad</td><td>la vertical del cg cae dentro del área de apoyo</td></tr>
-<tr><td>Fricción estática</td><td>$f_s\le\mu_sn$; $\mu_{\text{s,mín}}=f_s/n$</td></tr>
-<tr><td>Ley de Hooke</td><td>esfuerzo / deformación = módulo</td></tr>
-<tr><td>Tensión / compresión</td><td>$\sigma=F_\perp/A$; $\varepsilon=\Delta l/l_0$; $Y=\dfrac{F_\perp l_0}{A\,\Delta l}$; $\Delta l=\dfrac{F_\perp l_0}{AY}$</td></tr>
+<tr><th colspan="2">Fórmulas base (las del resumen del capítulo)</th></tr>
+<tr><td>Condiciones de equilibrio</td><td>$\sum\vec F=0$; $\sum\vec\tau=0$ respecto a cualquier punto</td></tr>
+<tr><td>Centro de masa / gravedad</td><td>$\vec r_{cm}=\dfrac{m_1\vec r_1+m_2\vec r_2+\cdots}{m_1+m_2+\cdots}$; con $g$ uniforme cg = cm</td></tr>
+<tr><td>Ley de Hooke</td><td>esfuerzo / deformación = módulo de elasticidad</td></tr>
+<tr><td>Tensión / compresión</td><td>$Y=\dfrac{F_\perp/A}{\Delta l/l_0}=\dfrac{F_\perp l_0}{A\,\Delta l}$</td></tr>
 <tr><td>Volumétrico</td><td>$p=F_\perp/A$; $B=-\dfrac{\Delta p}{\Delta V/V_0}$; $k=1/B$</td></tr>
 <tr><td>Corte</td><td>$S=\dfrac{F_\parallel/A}{x/h}=\dfrac{F_\parallel h}{A\,x}$</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Equilibrio en el plano</td><td>$\sum F_x=\sum F_y=\sum\tau_z=0$ (componentes de las dos condiciones)</td></tr>
+<tr><td>Torca</td><td>$\tau=Fl=rF\,\mathrm{sen}\,\varphi$: módulo de $\vec r\times\vec F$; antihoraria $+$</td></tr>
+<tr><td>Centro de gravedad</td><td>$x_{cm}=\sum m_ix_i/\sum m_i$ (componente $x$); $\vec\tau_{peso}=\vec r_{cm}\times\vec w$</td></tr>
+<tr><td>Esfuerzo y deformación</td><td>$\sigma=F_\perp/A$; $\varepsilon=\Delta l/l_0$; $\Delta l=\dfrac{F_\perp l_0}{AY}$ (se despeja de $Y$)</td></tr>
+<tr><td>Compresibilidad</td><td>$\Delta V/V_0=-k\,\Delta p$ (se despeja de $B$)</td></tr>
+<tr><td>Deformación por corte</td><td>$x/h=F_\parallel/(AS)$ (se despeja de $S$)</td></tr>
+<tr><td>Estabilidad</td><td>la vertical del cg cae dentro del área de apoyo</td></tr>
+<tr><th colspan="2">Extras del libro (no están en el resumen)</th></tr>
+<tr><td>Fricción estática</td><td>$f_s\le\mu_sn$; $\mu_{\text{s,mín}}=f_s/n$ (tema 5)</td></tr>
 <tr><td>Límites</td><td>proporcional $a$ (Hooke) → elástico $b$ (reversible) → plástico (deformación permanente) → fractura $d$ (esfuerzo de ruptura)</td></tr>
 <tr><td>Valores útiles</td><td>acero $Y=20\times10^{10}$ Pa, $B=16\times10^{10}$, $S=7{,}5\times10^{10}$; cobre $Y=11\times10^{10}$; agua $k=46{,}4\times10^{-6}$ atm$^{-1}$; 1 atm $=1{,}013\times10^5$ Pa</td></tr>
 </table>
 <!--def: a = límite proporcional-->
 <!--def: b = límite elástico-->
-<p class="donde"><b>Símbolos:</b> $F$ fuerza; $\tau$ torca (momento de la fuerza respecto al punto de giro); $F_{x}$ componente $x$ de la fuerza; $F_{y}$ componente $y$ de la fuerza; $\tau_{z}$ componente $z$ de la torca (giro en el plano); $x_\text{cm}$ coordenada $x$ del centro de masa; $m_{i}$ masa de la partícula $i$; $x_{i}$ posición de la partícula $i$; $\tau_\text{peso}$ torca del peso respecto al punto de giro; $r_\text{cm}$ vector de posición del centro de masa; $w$ peso; $g$ aceleración de la gravedad; $l$ brazo de palanca (distancia perpendicular del eje a la línea de la fuerza); $r$ distancia del eje al punto de aplicación de la fuerza; $\varphi$ ángulo entre $\vec r$ y $\vec F$; $f_{s}$ fuerza de rozamiento estático; $\mu_{s}$ coeficiente de rozamiento estático; $n$ fuerza normal; $\mu_{s,mín}$ coeficiente de rozamiento estático mínimo necesario; $\sigma$ esfuerzo (fuerza por unidad de área); $F_{\perp}$ fuerza perpendicular a la sección (tracción o compresión); $A$ área; $\varepsilon$ deformación unitaria; $\Delta l$ variación de longitud (alargamiento); $l_{0}$ longitud inicial; $Y$ módulo de Young; $p$ presión; $B$ módulo volumétrico; $\Delta p$ variación de presión; $\Delta V$ variación de volumen; $V_{0}$ volumen inicial; $k$ compresibilidad ($k=1/B$); $S$ módulo de corte; $F_{\parallel}$ fuerza paralela a la superficie (corte); $x$ desplazamiento lateral de la cara sometida al corte; $h$ dimensión de la pieza perpendicular a la fuerza de corte; $a$ límite proporcional; $b$ límite elástico; $d$ diámetro.</p>
+<p class="donde"><b>Símbolos:</b> $F$ fuerza; $\tau$ torca (momento de la fuerza respecto al punto de giro); $r_\text{cm}$ vector de posición del centro de masa; $m_{1}$ masa 1; $r_{1}$ distancia del eje al punto de aplicación de la fuerza del cuerpo 1; $m_{2}$ masa 2; $r_{2}$ distancia del eje al punto de aplicación de la fuerza del cuerpo 2; $g$ aceleración de la gravedad; $Y$ módulo de Young; $F_{\perp}$ fuerza perpendicular a la sección (tracción o compresión); $A$ área; $\Delta l$ variación de longitud (alargamiento); $l_{0}$ longitud inicial; $p$ presión; $B$ módulo volumétrico; $\Delta p$ variación de presión; $\Delta V$ variación de volumen; $V_{0}$ volumen inicial; $k$ compresibilidad ($k=1/B$); $S$ módulo de corte; $F_{\parallel}$ fuerza paralela a la superficie (corte); $x$ desplazamiento lateral de la cara sometida al corte; $h$ dimensión de la pieza perpendicular a la fuerza de corte; $F_{x}$ componente $x$ de la fuerza; $F_{y}$ componente $y$ de la fuerza; $\tau_{z}$ componente $z$ de la torca (giro en el plano); $l$ brazo de palanca (distancia perpendicular del eje a la línea de la fuerza); $r$ distancia del eje al punto de aplicación de la fuerza; $\varphi$ ángulo entre $\vec r$ y $\vec F$; $x_\text{cm}$ coordenada $x$ del centro de masa; $m_{i}$ masa de la partícula $i$; $x_{i}$ posición de la partícula $i$; $\tau_\text{peso}$ torca del peso respecto al punto de giro; $w$ peso; $\sigma$ esfuerzo (fuerza por unidad de área); $\varepsilon$ deformación unitaria; $f_{s}$ fuerza de rozamiento estático; $\mu_{s}$ coeficiente de rozamiento estático; $n$ fuerza normal; $\mu_{s,mín}$ coeficiente de rozamiento estático mínimo necesario; $a$ límite proporcional; $b$ límite elástico; $d$ diámetro.</p>
 <div class="box warn"><span class="h">Otros errores frecuentes de este tema</span>
 <ul>
     <li>Poner fricción en una pared «lisa» o olvidar que $f_s\le\mu_sn$ es una desigualdad (la fricción vale lo que haga falta, hasta el máximo).</li>

@@ -13,15 +13,30 @@
 </div>
 <p style="font-size:.9rem;color:var(--mut)">Es la «Estrategia para resolver problemas 2.1» del libro. <span class="src" data-l="U" data-ref="U Estrategia para resolver problemas 2.1, p. 48">U p.48</span></p>
 
-<h3>Las 6 fórmulas que hay que saber</h3>
+<h3>Las fórmulas base (son las del resumen del capítulo)</h3>
+<p>Solo hay que memorizar estas. Todas las demás se <b>deducen</b> de ellas (tabla siguiente).</p>
 <table>
 <tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
-<tr><td>$v_{\text{med-}x}=\dfrac{\Delta x}{\Delta t},\qquad v_x=\dfrac{dx}{dt}$</td><td>Te dan posiciones, o $x(t)$ como fórmula: «velocidad media», «velocidad en $t=…$», «¿cuándo se para?» ($v_x=0$).</td></tr>
-<tr><td>$a_x=\dfrac{dv_x}{dt}=\dfrac{d^2x}{dt^2}$</td><td>Te dan $v_x(t)$ o $x(t)$ y piden la aceleración; el máximo de $v_x$ está donde $a_x=0$.</td></tr>
+<tr><td>$v_{\text{med-}x}=\dfrac{\Delta x}{\Delta t}=\dfrac{x_2-x_1}{t_2-t_1},\qquad v_x=\dfrac{dx}{dt}$</td><td>Te dan posiciones, o $x(t)$ como fórmula: «velocidad media», «velocidad en $t=…$», «¿cuándo se para?» ($v_x=0$).</td></tr>
+<tr><td>$a_{\text{med-}x}=\dfrac{\Delta v_x}{\Delta t},\qquad a_x=\dfrac{dv_x}{dt}$</td><td>Te dan $v_x(t)$ o velocidades en dos instantes y piden la aceleración; el máximo de $v_x$ está donde $a_x=0$.</td></tr>
 <tr><td>$v_x=v_{0x}+a_xt$</td><td>$a$ constante y <b>no</b> interviene la distancia: tiempos de frenado, velocidad al cabo de $t$.</td></tr>
 <tr><td>$x=x_0+v_{0x}t+\tfrac12a_xt^2$</td><td>$a$ constante y <b>no</b> interviene $v_x$ final: posición en un instante, persecuciones (igualar dos $x(t)$), caída desde una altura.</td></tr>
 <tr><td>$v_x^2=v_{0x}^2+2a_x(x-x_0)$</td><td>$a$ constante y <b>no</b> interviene el tiempo: frenar en una distancia, altura máxima, velocidad al llegar al suelo.</td></tr>
+<tr><td>$x-x_0=\tfrac12(v_{0x}+v_x)\,t$</td><td>$a$ constante y <b>no</b> interviene $a_x$: distancia de frenado dados $v_0$ y $t$.</td></tr>
+<tr><td>Caída libre: $a_y=-g=-9{,}80\ \text{m/s}^2$ (con $+y$ hacia arriba)</td><td>Todo lo que cae o se lanza en vertical sin rozamiento: se usan las anteriores con $a_y=-g$.</td></tr>
 <tr><td>$v_x=v_{0x}+\displaystyle\int_0^t a_x\,dt',\quad x=x_0+\int_0^t v_x\,dt'$</td><td>La aceleración <b>depende del tiempo</b> ($a(t)$, $g(t)$, fuerza que cambia por tramos).</td></tr>
+</table>
+
+<h3>Cómo sacar todas las demás a partir de esas</h3>
+<table>
+<tr><th>Fórmula derivada</th><th>Cómo se obtiene</th></tr>
+<tr><td>$a_x=\dfrac{d^2x}{dt^2}$</td><td>Es $a_x=dv_x/dt$ con $v_x=dx/dt$: se deriva dos veces.</td></tr>
+<tr><td>$v_{\text{med-}x}=\tfrac12(v_{0x}+v_x)$ con $a$ constante</td><td>Divide $x-x_0=\tfrac12(v_{0x}+v_x)t$ entre $t$ (y esa, a su vez, es la media de $v_{0x}$ y $v_x$ porque $v_x$ crece linealmente).</td></tr>
+<tr><td>$v_x=v_{0x}+a_xt$, $x=x_0+v_{0x}t+\tfrac12a_xt^2$ con $a_x$ constante</td><td>Son las integrales del último renglón con $a_x$ constante: $\int_0^ta_x\,dt'=a_xt$ y $\int_0^t(v_{0x}+a_xt')\,dt'=v_{0x}t+\tfrac12a_xt^2$.</td></tr>
+<tr><td>$v_x^2=v_{0x}^2+2a_x(x-x_0)$</td><td>Se despeja $t=(v_x-v_{0x})/a_x$ de $v_x=v_{0x}+a_xt$ y se sustituye en $x-x_0=\tfrac12(v_{0x}+v_x)t$.</td></tr>
+<tr><td>Frenar hasta parar en $d$: $|a|=\dfrac{v_0^2}{2d}$, $\ t=\dfrac{2d}{v_0}=\dfrac{v_0}{|a|}$</td><td>Pon $v_x=0$ en $v_x^2=v_{0x}^2+2a_x(x-x_0)$ y en $x-x_0=\tfrac12(v_{0x}+v_x)t$ (o en $v_x=v_{0x}+a_xt$).</td></tr>
+<tr><td>Altura máxima $h=\dfrac{v_0^2}{2g}$ en $t=\dfrac{v_0}{g}$</td><td>Lanzado hacia arriba: $v_y=0$ arriba y $a_y=-g$ en las ecuaciones de aceleración constante.</td></tr>
+<tr><td>Persecución: $x_1(t)=x_2(t)$</td><td>Escribe $x=x_0+v_{0x}t+\tfrac12a_xt^2$ para cada móvil con su origen y su $a_x$; se iguala y se descarta la raíz $t=0$.</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $v_{x}$ velocidad (componente $x$); $\Delta x$ desplazamiento (variación de la posición $x$); $\Delta t$ intervalo de tiempo; $x$ posición (coordenada sobre el eje $x$); $t$ tiempo; $a_{x}$ aceleración (componente $x$); $d$ distancia recorrida; $v_{0x}$ velocidad inicial (componente $x$); $a$ aceleración; $x_{0}$ posición inicial; $g$ aceleración de la gravedad.</p>
 

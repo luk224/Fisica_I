@@ -14,15 +14,28 @@
 </div>
 <p style="font-size:.9rem;color:var(--mut)">Es la «Estrategia para resolver problemas 8.1» del libro más la regla de los choques. <span class="src" data-l="U" data-ref="U Estrategia para resolver problemas 8.1, p. 244 y regla de los choques, p. 248">U p.244, 248</span></p>
 
-<h3>Las 6 fórmulas que hay que saber</h3>
+<h3>Las fórmulas base (son las del resumen del capítulo)</h3>
+<p>Solo hay que memorizar estas. Todas las demás de este tema se <b>deducen</b> de ellas (tabla siguiente).</p>
 <table>
 <tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
-<tr><td>$\vec J=\vec F_{med}\,\Delta t=\Delta{\vec p}$</td><td>«Fuerza media», «tiempo de contacto», «rebota o se queda pegada».</td></tr>
-<tr><td>$\sum m\vec v$ antes $=\sum m\vec v$ después</td><td>Todo choque, explosión o empujón con fuerzas externas nulas o despreciables. Por componentes.</td></tr>
-<tr><td>$m_A\vec v_{A1}+m_B\vec v_{B1}=(m_A+m_B)\vec v_2$</td><td>«Quedan unidos», «se incrusta», «queda pegada»: choque totalmente inelástico.</td></tr>
-<tr><td>$v_{B2x}-v_{A2x}=-(v_{B1x}-v_{A1x})$</td><td>«Choque elástico» en línea recta, junto con $P$ (sistema lineal).</td></tr>
-<tr><td>$\vec r_{cm}=\dfrac{\sum m_i\vec r_i}{M}$, $\ \sum\vec F_{ext}=M\vec a_{cm}$</td><td>Centro de masa: canoa, explosión en vuelo, teoría «centro de masa y su movimiento».</td></tr>
-<tr><td>$M\dfrac{dv}{dt}=F_{empuje}-Mg$, $\ F=-v_{esc}\dfrac{dm}{dt}$</td><td>Cohete. Sin gravedad y con $v_{esc}$ constante, $v-v_0=v_{esc}\ln\dfrac{m_0}{m}$.</td></tr>
+<tr><td>$\vec p=m\vec v$; $\ \sum\vec F=\dfrac{d\vec p}{dt}$</td><td>Definición de cantidad de movimiento y segunda ley de Newton en su forma general.</td></tr>
+<tr><td>$\vec J=\sum\vec F\,\Delta t=\int_{t_1}^{t_2}\sum\vec F\,dt$; $\ \vec J=\vec p_2-\vec p_1$</td><td>«Fuerza media», «tiempo de contacto», «rebota o se queda pegada».</td></tr>
+<tr><td>$\vec P=\vec p_A+\vec p_B+\dots$; si $\sum\vec F_{ext}=0$, $\ \vec P$ constante</td><td>Todo choque, explosión o empujón con fuerzas externas nulas o despreciables. Por componentes.</td></tr>
+<tr><td>Choque elástico: $E_c$ se conserva y las velocidades relativas inicial y final tienen la misma magnitud; inelástico: $E_c$ final menor; totalmente inelástico: misma $\vec v$ final</td><td>Decide qué ecuación se añade a la de $\vec P$: «quedan unidos», «elástico», «pierde energía».</td></tr>
+<tr><td>$\vec r_{cm}=\dfrac{\sum m_i\vec r_i}{\sum m_i}$; $\ \vec P=M\vec v_{cm}$; $\ \sum\vec F_{ext}=M\vec a_{cm}$</td><td>Centro de masa: canoa, explosión en vuelo, teoría «centro de masa y su movimiento».</td></tr>
+</table>
+
+<h3>Cómo sacar todas las demás a partir de esas</h3>
+<table>
+<tr><th>Fórmula derivada</th><th>Cómo se obtiene</th></tr>
+<tr><td>$\vec J=\vec F_{med}\,\Delta t=\Delta{\vec p}$</td><td>Con $\vec F_{med}$ constante, $\int\vec F\,dt=\vec F_{med}\Delta t$; el teorema es $\vec J=\vec p_2-\vec p_1$.</td></tr>
+<tr><td>$m_A\vec v_{A1}+m_B\vec v_{B1}=(m_A+m_B)\vec v_2$</td><td>$\vec P$ conservada y, al quedar unidos, los dos tienen la misma velocidad final.</td></tr>
+<tr><td>$v_{B2x}-v_{A2x}=-(v_{B1x}-v_{A1x})$</td><td>Es la regla de «misma magnitud de la velocidad relativa»; sale de combinar $P$ y $E_c$ conservadas.</td></tr>
+<tr><td>B en reposo: $v_{A2}=\dfrac{m_A-m_B}{m_A+m_B}v_{A1}$, $v_{B2}=\dfrac{2m_A}{m_A+m_B}v_{A1}$</td><td>Resuelve el sistema $P$ + velocidad relativa con $v_{B1}=0$.</td></tr>
+<tr><td>$\vec v_{cm}=\dfrac{\sum m_i\vec v_i}{M}$</td><td>Se deriva $\vec r_{cm}$ respecto al tiempo; equivale a $\vec P=M\vec v_{cm}$.</td></tr>
+<tr><td>Sin $F_{ext}$ y desde el reposo: $\sum m_i\Delta x_i=0$</td><td>$\vec a_{cm}=0$ y $\vec v_{cm}=0$ ⇒ $x_{cm}$ no cambia.</td></tr>
+<tr><td>Explosión desde el reposo: $\vec P=0$ y $E_c=\dfrac{p^2}{2m}$</td><td>$\vec P_{antes}=0$ ⇒ fragmentos con $p$ igual y opuesta; $E_c=\tfrac12mv^2$ con $p=mv$.</td></tr>
+<tr><td>Cohete: $m\,dv=-v_{esc}\,dm$; $\ F=-v_{esc}\dfrac{dm}{dt}$; $\ v-v_0=v_{esc}\ln\dfrac{m_0}{m}$</td><td>$\vec P$ conservada entre el cohete y el combustible expulsado; se integra y, con gravedad, se añade $-Mg$ ($\sum F=dp/dt$).</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $J$ impulso; $F_\text{med}$ fuerza media durante el choque; $\Delta t$ intervalo de tiempo; $p$ cantidad de movimiento (momento lineal); $m$ masa; $v$ velocidad; $m_{A}$ masa del cuerpo A; $v_{A1}$ velocidad de A antes del choque; $m_{B}$ masa del cuerpo B; $v_{B1}$ velocidad de B antes del choque; $v_{2}$ velocidad después del choque; $v_{B2x}$ componente $x$ de la velocidad de B después del choque; $v_{A2x}$ componente $x$ de la velocidad de A después del choque; $v_{B1x}$ componente $x$ de la velocidad de B antes del choque; $v_{A1x}$ componente $x$ de la velocidad de A antes del choque; $P$ cantidad de movimiento total del sistema; $r_\text{cm}$ posición del centro de masa; $m_{i}$ masa de la partícula $i$; $r_{i}$ posición de la partícula $i$; $M$ masa del cuerpo mayor o masa total del sistema; $F_\text{ext}$ fuerza exterior resultante sobre el sistema; $a_\text{cm}$ aceleración del centro de masa; $t$ tiempo; $F_\text{empuje}$ fuerza de empuje del cohete; $g$ aceleración de la gravedad; $F$ fuerza; $v_\text{esc}$ velocidad de escape de los gases (relativa al cohete); $v_{0}$ velocidad inicial; $m_{0}$ masa inicial.</p>
 

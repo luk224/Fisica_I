@@ -13,15 +13,29 @@
 </div>
 <p style="font-size:.9rem;color:var(--mut)">Es la «Estrategia para resolver problemas 10.1» del libro, ampliada con la rodadura (§10.3) y el momento angular (§10.6). <span class="src" data-l="U" data-ref="U Estrategia para resolver problemas 10.1, p. 308; §10.3, pp. 313-314; §10.6, p. 320">U p.308-320</span></p>
 
-<h3>Las 6 fórmulas que hay que saber</h3>
+<h3>Las fórmulas base (son las del resumen del capítulo)</h3>
+<p>Solo hay que memorizar estas. Las demás de este tema se <b>deducen</b> de ellas (tabla siguiente).</p>
 <table>
 <tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
 <tr><td>$\tau=Fl=rF\sin\phi$, $\ \vec\tau=\vec r\times\vec F$</td><td>«Torca de la fuerza respecto a O», «brazo de palanca», «sentido de giro».</td></tr>
 <tr><td>$\sum\tau_z=I\alpha_z$</td><td>Eje fijo: polea, rueda con cojinetes, piedra de afilar, «fuerza que ejerce el eje».</td></tr>
-<tr><td>$\sum\vec F=M\vec a_{cm}$, $\ \sum\tau_{cm}=I_{cm}\alpha$, $\ a_{cm}=R\alpha$</td><td>«Rueda sin deslizar», «yoyó», «cilindro en una rampa», «coeficiente mínimo de fricción».</td></tr>
-<tr><td>$E_c=\tfrac12Mv_{cm}^2+\tfrac12I_{cm}\omega^2$, $\ v_{cm}=R\omega$</td><td>«Velocidad tras bajar una altura $h$», «¿qué cuerpo llega antes?».</td></tr>
-<tr><td>$W=\tau\,\Delta\theta$, $\ W_{tot}=\Delta E_{c,rot}$, $\ P=\tau\omega$</td><td>«Trabajo de un motor», «potencia», teoría «Trabajo y potencia en rotación».</td></tr>
-<tr><td>$L=I\omega$, $\ L=mvl$, $\ \sum\tau_{ext}=0\Rightarrow L_1=L_2$</td><td>«Se incrusta», «salta del extremo», «encoge los brazos», «se acoplan», «pivote».</td></tr>
+<tr><td>$\sum\vec F_{ext}=M\vec a_{cm}$, $\ \sum\tau_{cm}=I_{cm}\alpha_z$, $\ v_{cm}=R\omega$ (rodar sin resbalar)</td><td>«Rueda sin deslizar», «yoyó», «cilindro en una rampa», «coeficiente mínimo de fricción».</td></tr>
+<tr><td>$E_c=\tfrac12Mv_{cm}^2+\tfrac12I_{cm}\omega^2$</td><td>«Velocidad tras bajar una altura $h$», «¿qué cuerpo llega antes?».</td></tr>
+<tr><td>$W=\int\tau_z\,\mathrm d\theta$, $\ W=\tau_z\Delta\theta$ (torca constante), $\ W_{tot}=\tfrac12I\omega_2^2-\tfrac12I\omega_1^2$, $\ P=\tau_z\omega_z$</td><td>«Trabajo de un motor», «potencia», teoría «Trabajo y potencia en rotación».</td></tr>
+<tr><td>$\vec L=\vec r\times m\vec v$, $\ L=I\omega$, $\ \sum\vec\tau_{ext}=\dfrac{\mathrm d\vec L}{\mathrm dt}$</td><td>«Se incrusta», «salta del extremo», «encoge los brazos», «se acoplan», «pivote».</td></tr>
+</table>
+
+<h3>Cómo sacar todas las demás a partir de esas</h3>
+<table>
+<tr><th>Fórmula derivada</th><th>Cómo se obtiene</th></tr>
+<tr><td>$a_{cm}=R\alpha$ (rodar sin resbalar); $a_{cuerda}=R\alpha$</td><td>Se deriva en el tiempo $v_{cm}=R\omega$ (o $v_{cuerda}=R\omega$).</td></tr>
+<tr><td>$L=mvl$ (partícula)</td><td>De $\vec L=\vec r\times m\vec v$: $|\vec r\times\vec v|=v\,r\sin\phi=v\,l$. Si $\vec v\perp\vec r$ (círculo): $L=mvr$.</td></tr>
+<tr><td>$\sum\tau_{ext}=0\Rightarrow L_1=L_2$; $\ I_1\omega_1=I_2\omega_2$</td><td>De $\sum\vec\tau_{ext}=\mathrm d\vec L/\mathrm dt$: si es cero, $\vec L$ no cambia; en un rígido, $L=I\omega$.</td></tr>
+<tr><td>$E_c=\tfrac12I\omega^2=\dfrac{L^2}{2I}$</td><td>Se sustituye $\omega=L/I$ en $\tfrac12I\omega^2$.</td></tr>
+<tr><td>$a_{cm}=\dfrac{g\sin\beta}{1+c}$, $\ f=\dfrac{c}{1+c}Mg\sin\beta$, $\ \mu_{s,min}=\dfrac{c}{1+c}\tan\beta$ (con $I_{cm}=cMR^2$)</td><td>Se escriben $Mg\sin\beta-f=Ma_{cm}$ y $fR=I_{cm}\alpha$ con $\alpha=a_{cm}/R$; se despejan $a_{cm}$ y $f$; $\mu_{s,min}=f/n$ con $n=Mg\cos\beta$.</td></tr>
+<tr><td>$v=\sqrt{\dfrac{2gh}{1+c}}$ (rueda por una rampa)</td><td>$Mgh=\tfrac12Mv^2+\tfrac12cMR^2\omega^2$ con $\omega=v/R$.</td></tr>
+<tr><td>Yoyó: $a_{cm}=\dfrac{g}{1+I_{cm}/(Mb^2)}$</td><td>$Mg-T=Ma_{cm}$ y $Tb=I_{cm}\alpha$ con $a_{cm}=b\alpha$; se despeja $a_{cm}$.</td></tr>
+<tr><td>Torca de una fuerza tangente: $\tau=FR$</td><td>De $\tau=Fl$ con $l=R$ (la fuerza es perpendicular al radio).</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $\tau$ torca (momento de una fuerza) respecto al punto o eje indicado; $F$ fuerza; $l$ brazo de palanca (distancia perpendicular del punto a la recta de acción de la fuerza); $r$ distancia al eje de giro o al punto considerado (radio); $\phi$ ángulo entre $\vec r$ y la fuerza $\vec F$; $\tau_{z}$ componente de la torca a lo largo del eje de giro $z$; $I$ momento de inercia respecto al eje de giro; $\alpha_{z}$ componente z de la aceleración angular; $M$ masa total del cuerpo; $a_\text{cm}$ aceleración del centro de masa; $\tau_\text{cm}$ torca respecto al centro de masa; $I_\text{cm}$ momento de inercia respecto al eje que pasa por el centro de masa; $\alpha$ aceleración angular; $R$ radio del cuerpo (disco, rueda, aro…); $E_{c}$ energía cinética; $v_\text{cm}$ rapidez del centro de masa; $\omega$ velocidad angular; $h$ altura; $W$ trabajo; $\Delta \theta$ ángulo girado (variación del ángulo, en rad); $W_\text{tot}$ trabajo total; $\Delta E_{c,rot}$ variación de la energía cinética de rotación; $P$ potencia; $L$ momento angular; $m$ masa; $v$ rapidez; $\tau_\text{ext}$ torca externa; $L_{1}$ momento angular inicial; $L_{2}$ momento angular final.</p>
 

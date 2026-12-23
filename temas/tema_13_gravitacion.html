@@ -57,15 +57,27 @@
 </div>
 <p style="font-size:.9rem;color:var(--mut)">Es el planteamiento de los ejemplos resueltos del capítulo 13 del libro (identificar, plantear, ejecutar, evaluar) aplicado a la gravitación. <span class="src" data-l="U" data-ref="U §13.2-13.5, ejemplos 13.4-13.9, pp. 404-413">U p.404-413</span></p>
 
-<h3>Las 6 fórmulas que hay que saber</h3>
+<h3>Las fórmulas base (son las del resumen del capítulo)</h3>
+<p>Solo hay que memorizar estas. Todas las demás de este tema se <b>deducen</b> de ellas (tabla siguiente).</p>
 <table>
 <tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
 <tr><td>$F_g=\dfrac{Gm_1m_2}{r^2}$</td><td>«fuerza entre dos masas», «fuerza neta sobre A», «¿cuándo atraigo más al Sol?», «si la distancia se duplica…».</td></tr>
-<tr><td>$g=\dfrac{GM}{R^2}$, $\ g(r)=\dfrac{GM}{r^2}$, $\ g=\tfrac43\pi G\rho R$</td><td>«gravedad en la superficie de un planeta», «a qué altura $g$ vale…», «con la misma densidad, ¿cómo depende $g$ de $R$?».</td></tr>
-<tr><td>$E_{pg}=-\dfrac{GMm}{r}$, $\ v_{esc}=\sqrt{\dfrac{2GM}{R}}$</td><td>«rapidez de escape», «altura máxima», «se deja caer desde muy alto», «energía mecánica mayor o menor que cero», «$mgh$ frente a $GMm/r$».</td></tr>
-<tr><td>$v=\sqrt{\dfrac{GM}{r}}$, $\ T=\dfrac{2\pi r^{3/2}}{\sqrt{GM}}$, $\ E=-\dfrac{GMm}{2r}$</td><td>«satélite en órbita circular», «geoestacionario», «trabajo para cambiar de órbita».</td></tr>
-<tr><td>$T^2=\dfrac{4\pi^2a^3}{GM}$, $\ r_{p,a}=a(1\mp e)$, $\ v_pr_p=v_ar_a$</td><td>«leyes de Kepler», «periodo de un planeta o cometa», «perihelio y afelio», «¿cuándo va más rápido?», «masa del cuerpo central».</td></tr>
-<tr><td>$g_{ec}=g_0-\omega^2R=g_0-\dfrac{4\pi^2R}{T^2}$</td><td>«gravedad en el polo y en el ecuador», «peso aparente», «cuerda de la que cuelga… en el ecuador».</td></tr>
+<tr><td>$w=F_g=\dfrac{Gm_Tm}{R_T^2}$; $\ g=\dfrac{Gm_T}{R_T^2}$ (en la superficie)</td><td>«gravedad en la superficie de un planeta», «peso en otro planeta».</td></tr>
+<tr><td>$U=-\dfrac{Gm_Tm}{r}$</td><td>«rapidez de escape», «altura máxima», «se deja caer desde muy alto», «energía mecánica mayor o menor que cero».</td></tr>
+<tr><td>$v=\sqrt{\dfrac{Gm_T}{r}}$; $\ T=\dfrac{2\pi r}{v}=\dfrac{2\pi r^{3/2}}{\sqrt{Gm_T}}$</td><td>«satélite en órbita circular», «geoestacionario», «masa del cuerpo central».</td></tr>
+<tr><td>$R_S=\dfrac{2GM}{c^2}$</td><td>«agujero negro», «radio de Schwarzschild».</td></tr>
+</table>
+
+<h3>Cómo sacar todas las demás a partir de esas</h3>
+<table>
+<tr><th>Fórmula derivada</th><th>Cómo se obtiene</th></tr>
+<tr><td>$g(r)=\dfrac{GM}{r^2}$; $\ g=\tfrac43\pi G\rho R$</td><td>$g=F_g/m$ a la distancia $r$ del centro; con $M=\rho\cdot\tfrac43\pi R^3$ en $g=GM/R^2$.</td></tr>
+<tr><td>$E_c+U$ constante; $\ W_{grav}=GMm\Big(\dfrac1{r_2}-\dfrac1{r_1}\Big)$</td><td>La gravedad es conservativa: $W=U_1-U_2$ con $U=-GMm/r$.</td></tr>
+<tr><td>$v_{esc}=\sqrt{\dfrac{2GM}{R}}$</td><td>Llegar al infinito con $v=0$: $\tfrac12mv^2-\dfrac{GMm}{R}=0$.</td></tr>
+<tr><td>$E=-\dfrac{GMm}{2r}$; $\ E_c=-E$; $\ v_{esc}=\sqrt2\,v$</td><td>En la órbita circular $E_c=\tfrac12mv^2=\dfrac{GMm}{2r}$ (usa $v^2=GM/r$); suma con $U=-GMm/r$.</td></tr>
+<tr><td>$T^2=\dfrac{4\pi^2a^3}{GM}$ (Kepler 3, con $a$ en la elipse)</td><td>Es el cuadrado de $T=2\pi r^{3/2}/\sqrt{GM}$ con $r\to a$.</td></tr>
+<tr><td>$r_{p,a}=a(1\mp e)$; $\ v_pr_p=v_ar_a$</td><td>Geometría de la elipse ($r_p+r_a=2a$); la gravedad es central, así que $L=mrv$ se conserva en los ápsides (Kepler 2).</td></tr>
+<tr><td>$g_{ec}=g_0-\omega^2R=g_0-\dfrac{4\pi^2R}{T^2}$</td><td>Segunda ley en el ecuador, hacia el centro: $mg_0-mg_{ec}=m\,\omega^2R$.</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $F_{g}$ fuerza gravitatoria; $G$ constante de gravitación universal (6,67·10⁻¹¹ N·m²/kg²); $m_{1}$ masa del cuerpo 1; $m_{2}$ masa del cuerpo 2; $r$ distancia al centro del astro; $g$ aceleración de la gravedad (intensidad del campo gravitatorio); $M$ masa del astro que crea el campo gravitatorio; $R$ radio del astro; $\pi$ número π (3,1416…); $\rho$ densidad; $E_\text{pg}$ energía potencial gravitatoria; $m$ masa del cuerpo (de prueba); $v_\text{esc}$ rapidez de escape; $h$ altura sobre la superficie; $v$ rapidez; $T$ periodo de la órbita; $E$ energía mecánica total ($E_c+E_{pg}$); $a$ semieje mayor de la elipse; $r_{p,a}$ distancia al Sol en el perihelio ($r_p$) o en el afelio ($r_a$); $e$ excentricidad de la elipse; $v_{p}$ rapidez en el perihelio (punto más cercano); $r_{p}$ distancia al Sol en el perihelio (punto más cercano); $v_{a}$ rapidez en el afelio (punto más lejano); $r_{a}$ distancia al Sol en el afelio (punto más lejano); $g_\text{ec}$ aceleración de la gravedad aparente en el ecuador; $g_{0}$ aceleración de la gravedad en la superficie sin rotación terrestre; $\omega$ velocidad angular.</p>
 
@@ -437,9 +449,9 @@ $$E_c=\tfrac12mv^2=\frac{Gm_Tm}{2r},\qquad E_{pg}=-\frac{Gm_Tm}{r},\qquad\boxed{
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Gravedad fuera de la Tierra: $g(r)=\dfrac{G\,m_T}{r^2}$ ($r$ medido desde el centro)</li>
+      <li>Base: $F_g=\dfrac{Gm_Tm}{r^2}$ y $g=F_g/m$ ⇒ gravedad fuera de la Tierra: $g(r)=\dfrac{G\,m_T}{r^2}$ ($r$ medido desde el centro)</li>
       <li>Altura sobre la superficie: $h=r-R_T$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $g$ aceleración de la gravedad (intensidad del campo gravitatorio); $r$ distancia al centro del astro; $R_{T}$ radio de la Tierra; $h$ altura sobre la superficie; $G$ constante de gravitación universal (6,67·10⁻¹¹ N·m²/kg²); $m_{T}$ masa de la Tierra.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $g$ aceleración de la gravedad (intensidad del campo gravitatorio); $r$ distancia al centro del astro; $R_{T}$ radio de la Tierra; $h$ altura sobre la superficie; $F_{g}$ fuerza gravitatoria; $G$ constante de gravitación universal (6,67·10⁻¹¹ N·m²/kg²); $m_{T}$ masa de la Tierra; $m$ masa del cuerpo (de prueba).</p></div>
   <ol class="steps">
     <li><b>Cociente</b> (no hacen falta $G$ ni $m_T$):
       $$\frac{g(r)}{g(R_T)}=\Big(\frac{R_T}{r}\Big)^2=\frac{0{,}980}{9{,}80}=\frac1{10}\ \Rightarrow\ r=\sqrt{10}\,R_T=3{,}16\,R_T$$</li>
@@ -533,9 +545,9 @@ $$E_c=\tfrac12mv^2=\frac{Gm_Tm}{2r},\qquad E_{pg}=-\frac{Gm_Tm}{r},\qquad\boxed{
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Tercera ley de Kepler: $T=\dfrac{2\pi\,a^{3/2}}{\sqrt{G\,m_S}}$ (con el semieje mayor $a$)</li>
+      <li>Base: $T=\dfrac{2\pi r^{3/2}}{\sqrt{Gm_S}}$ con $r\to a$ ⇒ tercera ley de Kepler: $T=\dfrac{2\pi\,a^{3/2}}{\sqrt{G\,m_S}}$ (con el semieje mayor $a$)</li>
       <li>Perihelio y afelio: $r_{m\acute in}=a(1-e)$, $r_{m\acute ax}=a(1+e)$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $T$ periodo de la órbita; $\pi$ número π (3,1416…); $r_\text{mín}$ distancia mínima al centro; $r_\text{máx}$ distancia máxima al centro; $a$ semieje mayor de la elipse; $e$ excentricidad de la elipse; $m_{S}$ masa del Sol; $G$ constante de gravitación universal (6,67·10⁻¹¹ N·m²/kg²).</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $T$ periodo de la órbita; $\pi$ número π (3,1416…); $r_\text{mín}$ distancia mínima al centro; $r_\text{máx}$ distancia máxima al centro; $a$ semieje mayor de la elipse; $e$ excentricidad de la elipse; $m_{S}$ masa del Sol; $r$ distancia al centro del astro; $G$ constante de gravitación universal (6,67·10⁻¹¹ N·m²/kg²).</p></div>
   <ol class="steps">
     <li><b>a) Periodo</b> (la excentricidad no interviene):
       $$T=\frac{2\pi(5{,}91\times10^{12})^{3/2}}{\sqrt{(6{,}67\times10^{-11})(1{,}99\times10^{30})}}=\mathbf{7{,}84\times10^9\ s}$$
@@ -718,7 +730,7 @@ $$E_c=\tfrac12mv^2=\frac{Gm_Tm}{2r},\qquad E_{pg}=-\frac{Gm_Tm}{r},\qquad\boxed{
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Órbita circular: $v=\dfrac{2\pi r}{T}$; $T^2=\dfrac{4\pi^2r^3}{GM}$ (o $M=\dfrac{v^2r}{G}$)</li>
+      <li>Base: $v=\sqrt{\dfrac{GM}{r}}$ y $T=\dfrac{2\pi r}{v}$ ⇒ $T^2=\dfrac{4\pi^2r^3}{GM}$ (o $M=\dfrac{v^2r}{G}$)</li>
       <li>Radio de Schwarzschild: $R_S=\dfrac{2GM}{c^2}$</li>
     </ul>    <p class="donde"><b>Donde:</b> $r$ distancia al centro del astro; $v$ rapidez; $T$ periodo de la órbita; $\pi$ número π (3,1416…); $M$ masa del astro que crea el campo gravitatorio; $G$ constante de gravitación universal (6,67·10⁻¹¹ N·m²/kg²); $R_{S}$ radio de Schwarzschild (horizonte de eventos); $c$ velocidad de la luz (3,00·10⁸ m/s); $m_{S}$ masa del Sol.</p></div>
   <ol class="steps">
@@ -759,7 +771,7 @@ $$E_c=\tfrac12mv^2=\frac{Gm_Tm}{2r},\qquad E_{pg}=-\frac{Gm_Tm}{r},\qquad\boxed{
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Gravedad en el polo (esfera): $g_{polo}=g_0=\dfrac{GM}{R^2}$</li>
-      <li>Gravedad en el ecuador (cuerpo que gira): $g_{ec}=g_0-\omega^2R$, con $\omega=\dfrac{2\pi}{T}$</li>
+      <li>Base: $g_0=\dfrac{GM}{R^2}$ y segunda ley en el ecuador (hacia el centro) ⇒ gravedad en el ecuador (cuerpo que gira): $g_{ec}=g_0-\omega^2R$, con $\omega=\dfrac{2\pi}{T}$</li>
       <li>Diferencia relativa: $\dfrac{\Delta g}{g_0}=\dfrac{\omega^2R^3}{GM}$</li>
     </ul>    <p class="donde"><b>Donde:</b> $g_{0}$ aceleración de la gravedad en la superficie sin rotación terrestre; $G$ constante de gravitación universal (6,67·10⁻¹¹ N·m²/kg²); $M$ masa del astro que crea el campo gravitatorio; $R$ radio del astro; $\omega$ velocidad angular; $\pi$ número π (3,1416…); $T$ periodo de la órbita; $g_\text{ec}$ aceleración de la gravedad aparente en el ecuador; $\Delta g$ variación de aceleración de la gravedad (intensidad del campo gravitatorio); $g_\text{polo}$ aceleración de la gravedad en el polo; $g$ aceleración de la gravedad (intensidad del campo gravitatorio); $w$ peso; $m$ masa del cuerpo (de prueba); $w_{0}$ peso verdadero (sin rotación); $a_\text{rad}$ aceleración centrípeta debida a la rotación de la Tierra; $v$ rapidez.</p></div>
   <ol class="steps">
@@ -832,9 +844,9 @@ $$E_c=\tfrac12mv^2=\frac{Gm_Tm}{2r},\qquad E_{pg}=-\frac{Gm_Tm}{r},\qquad\boxed{
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Escape: $\tfrac12mv^2=\dfrac{GMm}{R}\ \Rightarrow\ GM=\tfrac12Rv^2$</li>
+      <li>Base: $U=-\dfrac{GMm}{R}$ ⇒ escape ($E=0$): $\tfrac12mv^2=\dfrac{GMm}{R}\ \Rightarrow\ GM=\tfrac12Rv^2$</li>
       <li>Gravedad superficial: $g=\dfrac{GM}{R^2}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $g$ aceleración de la gravedad (intensidad del campo gravitatorio); $R$ radio del astro; $v$ rapidez; $M$ masa del astro que crea el campo gravitatorio; $G$ constante de gravitación universal (6,67·10⁻¹¹ N·m²/kg²); $v_\text{esc}$ rapidez de escape; $m$ masa del cuerpo (de prueba).</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $g$ aceleración de la gravedad (intensidad del campo gravitatorio); $R$ radio del astro; $v$ rapidez; $M$ masa del astro que crea el campo gravitatorio; $G$ constante de gravitación universal (6,67·10⁻¹¹ N·m²/kg²); $v_\text{esc}$ rapidez de escape; $U$ energía potencial gravitatoria; $m$ masa del cuerpo (de prueba); $E$ energía mecánica total ($E_c+E_{pg}$).</p></div>
   <ol class="steps">
     <li><b>Eliminar $GM$</b> (no hace falta conocer $G$ ni $M$ por separado):
       $$g=\frac{\tfrac12Rv^2}{R^2}=\frac{v^2}{2R}$$</li>
@@ -856,10 +868,10 @@ $$E_c=\tfrac12mv^2=\frac{Gm_Tm}{2r},\qquad E_{pg}=-\frac{Gm_Tm}{r},\qquad\boxed{
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Peso verdadero: $w_0=m\,g_0$, $g_0=\dfrac{Gm_T}{R_T^2}$</li>
+      <li>Base: $w=\dfrac{Gm_Tm}{R_T^2}$ ⇒ peso verdadero: $w_0=m\,g_0$, $g_0=\dfrac{Gm_T}{R_T^2}$</li>
       <li>Segunda ley en el ecuador (hacia el centro +): $w_0-T=m\,a_{rad}$</li>
       <li>Aceleración centrípeta: $a_{rad}=\dfrac{4\pi^2R_T}{T_{d\acute ia}^2}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $T_\text{polo}$ tensión de la cuerda en el polo; $w_{0}$ peso verdadero (sin rotación); $m$ masa del cuerpo (de prueba); $g_{0}$ aceleración de la gravedad en la superficie sin rotación terrestre; $a_\text{rad}$ aceleración centrípeta debida a la rotación de la Tierra; $\pi$ número π (3,1416…); $R_{T}$ radio de la Tierra; $T_\text{día}$ periodo de rotación de la Tierra (un día); $v$ rapidez; $T$ tensión de la cuerda en el ecuador; $G$ constante de gravitación universal (6,67·10⁻¹¹ N·m²/kg²); $m_{T}$ masa de la Tierra; $a$ aceleración de Sneezy en el polo (nula); $g$ aceleración de la gravedad (intensidad del campo gravitatorio).</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $T_\text{polo}$ tensión de la cuerda en el polo; $w_{0}$ peso verdadero (sin rotación); $m$ masa del cuerpo (de prueba); $g_{0}$ aceleración de la gravedad en la superficie sin rotación terrestre; $a_\text{rad}$ aceleración centrípeta debida a la rotación de la Tierra; $\pi$ número π (3,1416…); $R_{T}$ radio de la Tierra; $T_\text{día}$ periodo de rotación de la Tierra (un día); $v$ rapidez; $T$ tensión de la cuerda en el ecuador; $w$ peso; $G$ constante de gravitación universal (6,67·10⁻¹¹ N·m²/kg²); $m_{T}$ masa de la Tierra; $a$ aceleración de Sneezy en el polo (nula); $g$ aceleración de la gravedad (intensidad del campo gravitatorio).</p></div>
   <ol class="steps">
     <li><b>Polo</b> (sobre el eje no gira, $a=0$):
       $$T_{polo}=w_0=395{,}0\ \text{N}\ \Rightarrow\ m=\frac{w_0}{g_0}=\frac{395{,}0}{9{,}81}=40{,}3\ \text{kg}$$</li>
@@ -887,7 +899,7 @@ $$E_c=\tfrac12mv^2=\frac{Gm_Tm}{2r},\qquad E_{pg}=-\frac{Gm_Tm}{r},\qquad\boxed{
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Periodo (órbita circular): $T^2=\dfrac{4\pi^2r^3}{Gm_T}$ ⇒ $r=\Big(\dfrac{Gm_TT^2}{4\pi^2}\Big)^{1/3}$</li>
+      <li>Base: $T=\dfrac{2\pi r^{3/2}}{\sqrt{Gm_T}}$ ⇒ al cuadrado, $T^2=\dfrac{4\pi^2r^3}{Gm_T}$ ⇒ $r=\Big(\dfrac{Gm_TT^2}{4\pi^2}\Big)^{1/3}$</li>
       <li>Altitud: $h=r-R_T$; rapidez: $v=\dfrac{2\pi r}{T}$</li>
       <li>Visibilidad: $\cos\theta=\dfrac{R_T}{r}$</li>
     </ul>    <p class="donde"><b>Donde:</b> $T$ periodo de la órbita; $r$ distancia al centro del astro; $\pi$ número π (3,1416…); $h$ altura sobre la superficie; $R_{T}$ radio de la Tierra; $\theta$ ángulo; $m_{T}$ masa de la Tierra; $G$ constante de gravitación universal (6,67·10⁻¹¹ N·m²/kg²); $v$ rapidez.</p></div>
@@ -1030,7 +1042,7 @@ $$E_c=\tfrac12mv^2=\frac{Gm_Tm}{2r},\qquad E_{pg}=-\frac{Gm_Tm}{r},\qquad\boxed{
     <ul>
       <li>Energía cinética: $E_c=\tfrac12mv^2$; energía potencial gravitatoria (cero en el infinito): $E_{pg}=-\dfrac{GMm}{r}$</li>
       <li>Energía mecánica: $E=E_c+E_{pg}=\tfrac12mv^2-\dfrac{GMm}{r}$ (constante, solo gravedad)</li>
-      <li>$E<0$: ligado, $r_{m\acute ax}=\dfrac{GMm}{|E|}$; $E\ge0$: escapa; rapidez de escape $v_{esc}=\sqrt{\dfrac{2GM}{R}}$</li>
+      <li>$E<0$: ligado, $r_{m\acute ax}=\dfrac{GMm}{|E|}$ (con $v=0$ en $E=-GMm/r$); $E\ge0$: escapa; rapidez de escape $v_{esc}=\sqrt{\dfrac{2GM}{R}}$ (de $E=0$)</li>
       <li>Gravedad a distancia $r$: $g=g_0\Big(\dfrac{R_T}{r}\Big)^2$</li>
     </ul>    <p class="donde"><b>Donde:</b> $E_{c}$ energía cinética; $m$ masa del cuerpo (de prueba); $v$ rapidez; $E_\text{pg}$ energía potencial gravitatoria; $G$ constante de gravitación universal (6,67·10⁻¹¹ N·m²/kg²); $M$ masa del astro que crea el campo gravitatorio; $r$ distancia al centro del astro; $E$ energía mecánica total ($E_c+E_{pg}$); $r_\text{máx}$ distancia máxima al centro; $v_\text{esc}$ rapidez de escape; $R$ radio del astro; $g$ aceleración de la gravedad (intensidad del campo gravitatorio); $g_{0}$ aceleración de la gravedad en la superficie sin rotación terrestre; $R_{T}$ radio de la Tierra; $F_{g}$ fuerza gravitatoria; $m_{T}$ masa de la Tierra; $g_{T}$ aceleración de la gravedad en la superficie de la Tierra; $v_{0}$ rapidez inicial de lanzamiento; $h$ altura sobre la superficie.</p></div>
   <p><b>Tema:</b> usa el desarrollo modelo de «Energía potencial gravitacional» (caja anterior). Véase también el tema 7 (conservación de la energía).</p>
@@ -1099,9 +1111,9 @@ $$E_c=\tfrac12mv^2=\frac{Gm_Tm}{2r},\qquad E_{pg}=-\frac{Gm_Tm}{r},\qquad\boxed{
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Segunda ley de Kepler: $L=m\,r\,v\sin\phi$ constante (áreas iguales en tiempos iguales)</li>
-      <li>Energía: $E=\tfrac12mv^2-\dfrac{GMm}{r}$; rapidez de escape $v_{esc}=\sqrt{\dfrac{2GM}{R}}$</li>
+      <li>Base: $U=-\dfrac{GMm}{r}$ ⇒ energía: $E=\tfrac12mv^2-\dfrac{GMm}{r}$; rapidez de escape ($E=0$): $v_{esc}=\sqrt{\dfrac{2GM}{R}}$</li>
       <li>Perihelio y afelio: $\dfrac{v_p}{v_a}=\dfrac{r_a}{r_p}=\dfrac{1+e}{1-e}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $L$ momento angular; $m$ masa del cuerpo (de prueba); $r$ distancia al centro del astro; $v$ rapidez; $\phi$ ángulo entre $\vec r$ y $\vec v$; $E$ energía mecánica total ($E_c+E_{pg}$); $G$ constante de gravitación universal (6,67·10⁻¹¹ N·m²/kg²); $M$ masa del astro que crea el campo gravitatorio; $v_\text{esc}$ rapidez de escape; $R$ radio del astro; $v_{p}$ rapidez en el perihelio (punto más cercano); $v_{a}$ rapidez en el afelio (punto más lejano); $r_{a}$ distancia al Sol en el afelio (punto más lejano); $r_{p}$ distancia al Sol en el perihelio (punto más cercano); $e$ excentricidad de la elipse; $d$ distancia Tierra-Luna; $E_\text{pg}$ energía potencial gravitatoria; $m_{S}$ masa del Sol; $E_{c}$ energía cinética.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $L$ momento angular; $m$ masa del cuerpo (de prueba); $r$ distancia al centro del astro; $v$ rapidez; $\phi$ ángulo entre $\vec r$ y $\vec v$; $U$ energía potencial gravitatoria; $G$ constante de gravitación universal (6,67·10⁻¹¹ N·m²/kg²); $M$ masa del astro que crea el campo gravitatorio; $E$ energía mecánica total ($E_c+E_{pg}$); $v_\text{esc}$ rapidez de escape; $R$ radio del astro; $v_{p}$ rapidez en el perihelio (punto más cercano); $v_{a}$ rapidez en el afelio (punto más lejano); $r_{a}$ distancia al Sol en el afelio (punto más lejano); $r_{p}$ distancia al Sol en el perihelio (punto más cercano); $e$ excentricidad de la elipse; $d$ distancia Tierra-Luna; $E_\text{pg}$ energía potencial gravitatoria; $m_{S}$ masa del Sol; $E_{c}$ energía cinética.</p></div>
   <p><b>Tema:</b> desarrollo modelo de Kepler (caja anterior).</p>
   <p><b>Cuestión (a).</b></p>
   <ol class="steps">
@@ -1138,20 +1150,26 @@ $$E_c=\tfrac12mv^2=\frac{Gm_Tm}{2r},\qquad E_{pg}=-\frac{Gm_Tm}{r},\qquad\boxed{
   <span class="src" data-l="P" data-ref="Explicación propia, sin página en los libros">P</span></div>
 <h2 id="chuleta"><span class="n">10</span>Chuleta, errores frecuentes y lista de comprobación</h2>
 <table>
-<tr><th>Concepto</th><th>Fórmula (ec. de U)</th></tr>
+<tr><th colspan="2">Fórmulas base (las del resumen del capítulo)</th></tr>
 <tr><td>Ley de gravitación</td><td>$F_g=\dfrac{Gm_1m_2}{r^2}$; $G=6{,}67\times10^{-11}$ N·m²/kg²; esferas: masa en el centro</td></tr>
-<tr><td>Peso y $g$</td><td>$w=\dfrac{Gm_Tm}{r^2}$; $g=\dfrac{GM}{R^2}$; $m_T=gR_T^2/G=5{,}96\times10^{24}$ kg; $\rho=M/(\tfrac43\pi R^3)$; a igual densidad $g=\tfrac43\pi G\rho R\propto R$</td></tr>
-<tr><td>Energía potencial</td><td>$E_{pg}=-\dfrac{GMm}{r}$, $E_{pg}=0$ en $\infty$; $W_{grav}=GMm\left(\dfrac1{r_2}-\dfrac1{r_1}\right)$; cerca del suelo $E_{pg}\approx mgy$</td></tr>
-<tr><td>Conservación y escape</td><td>$E_{c,1}+E_{pg,1}=E_{c,2}+E_{pg,2}$; $v_{esc}=\sqrt{2GM/R}$ (Tierra: 11,2 km/s); $E\lt0$ ligado, $E\ge0$ escapa; $r_{máx}=GMm/|E|$</td></tr>
-<tr><td>Órbita circular</td><td>$v=\sqrt{GM/r}$; $T=2\pi r/v=2\pi r^{3/2}/\sqrt{GM}$; $E=-\dfrac{GMm}{2r}$, $E_c=-E$, $E_{pg}=2E$; $v_{esc}=\sqrt2\,v_{circ}$</td></tr>
-<tr><td>Elipse</td><td>$r_p=a(1-e)$, $r_a=a(1+e)$, $r_p+r_a=2a$; en los ápsides $v_pr_p=v_ar_a$; $E=-\dfrac{GMm}{2a}$</td></tr>
-<tr><td>Kepler</td><td>1.ª elipse con el Sol en un foco; 2.ª $\dfrac{dA}{dt}=\dfrac{L}{2m}=\text{cte}$; 3.ª $T^2=\dfrac{4\pi^2}{Gm_S}a^3$; masa central $M=\dfrac{4\pi^2a^3}{GT^2}$</td></tr>
-<tr><td>Dentro de esferas</td><td>cascarón: $F=0$ dentro; esfera uniforme: $g=g_0\,r/R$ dentro, $g_0(R/r)^2$ fuera; en general solo cuenta $M(r)$</td></tr>
-<tr><td>Peso aparente</td><td>ecuador $g=g_0-\omega^2R=g_0-4\pi^2R/T^2$; polo $g=g_0$; latitud intermedia $\vec g=\vec g_0-\vec a_{rad}$; Tierra: $\omega^2R=0{,}0339$ m/s²</td></tr>
-<tr><td>Agujeros negros</td><td>$v_{esc}=\sqrt{2GM/R}=\sqrt{8\pi G\rho/3}\,R$; $R_S=2GM/c^2$</td></tr>
+<tr><td>Peso y $g$</td><td>$w=F_g=\dfrac{Gm_Tm}{R_T^2}$; $g=\dfrac{Gm_T}{R_T^2}$</td></tr>
+<tr><td>Energía potencial</td><td>$U=-\dfrac{Gm_Tm}{r}$, $U=0$ en $\infty$</td></tr>
+<tr><td>Órbita circular</td><td>$v=\sqrt{Gm_T/r}$; $T=2\pi r/v=2\pi r^{3/2}/\sqrt{Gm_T}$</td></tr>
+<tr><td>Agujeros negros</td><td>$R_S=2GM/c^2$</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Peso y $g$ de cualquier astro</td><td>$g=\dfrac{GM}{R^2}$ y $g(r)=\dfrac{GM}{r^2}$ ($g=F_g/m$); $m_T=gR_T^2/G=5{,}96\times10^{24}$ kg; $\rho=M/(\tfrac43\pi R^3)$; a igual densidad $g=\tfrac43\pi G\rho R\propto R$</td></tr>
+<tr><td>Energía potencial</td><td>$W_{grav}=GMm\left(\dfrac1{r_2}-\dfrac1{r_1}\right)=U_1-U_2$; cerca del suelo $U\approx mgy$ (con $r=R+y$ y $y\ll R$)</td></tr>
+<tr><td>Conservación y escape</td><td>$E_{c,1}+E_{pg,1}=E_{c,2}+E_{pg,2}$ (gravedad conservativa); $v_{esc}=\sqrt{2GM/R}$ (de $\tfrac12mv^2-GMm/R=0$; Tierra: 11,2 km/s); $E\lt0$ ligado, $E\ge0$ escapa; $r_{máx}=GMm/|E|$ (con $v=0$)</td></tr>
+<tr><td>Energía en órbita circular</td><td>$E=-\dfrac{GMm}{2r}$, $E_c=-E$, $E_{pg}=2E$ (de $v^2=GM/r$); $v_{esc}=\sqrt2\,v_{circ}$</td></tr>
+<tr><td>Elipse</td><td>$r_p=a(1-e)$, $r_a=a(1+e)$, $r_p+r_a=2a$; en los ápsides $v_pr_p=v_ar_a$ ($L$ constante); $E=-\dfrac{GMm}{2a}$ (la circular con $r\to a$)</td></tr>
+<tr><td>Kepler</td><td>1.ª elipse con el Sol en un foco; 2.ª $\dfrac{dA}{dt}=\dfrac{L}{2m}=\text{cte}$; 3.ª $T^2=\dfrac{4\pi^2}{Gm_S}a^3$ (de $T$ circular con $r\to a$); masa central $M=\dfrac{4\pi^2a^3}{GT^2}$</td></tr>
+<tr><td>Dentro de esferas</td><td>cascarón: $F=0$ dentro; esfera uniforme: $g=g_0\,r/R$ dentro (solo cuenta $M(r)$), $g_0(R/r)^2$ fuera</td></tr>
+<tr><td>Peso aparente</td><td>ecuador $g=g_0-\omega^2R=g_0-4\pi^2R/T^2$ (segunda ley hacia el centro); polo $g=g_0$; latitud intermedia $\vec g=\vec g_0-\vec a_{rad}$; Tierra: $\omega^2R=0{,}0339$ m/s²</td></tr>
+<tr><td>Agujeros negros</td><td>$v_{esc}=\sqrt{2GM/R}=\sqrt{8\pi G\rho/3}\,R$ y $v_{esc}=c$ da $R_S$</td></tr>
+<tr><th colspan="2">Extras del libro (no están en el resumen)</th></tr>
 <tr><td>Datos útiles</td><td>$m_T=5{,}97\times10^{24}$ kg; $R_T=6{,}37\times10^6$ m; $g_0=9{,}81$ m/s²; $m_S=1{,}99\times10^{30}$ kg; $c=3{,}00\times10^8$ m/s; 1 año $=3{,}156\times10^7$ s; día sidéreo 86 164 s</td></tr>
 </table>
-<p class="donde"><b>Símbolos:</b> $F_{g}$ fuerza gravitatoria; $G$ constante de gravitación universal (6,67·10⁻¹¹ N·m²/kg²); $m_{1}$ masa del cuerpo 1; $m_{2}$ masa del cuerpo 2; $r$ distancia al centro del astro; $g$ aceleración de la gravedad (intensidad del campo gravitatorio); $w$ peso; $m_{T}$ masa de la Tierra; $m$ masa del cuerpo (de prueba); $M$ masa del astro que crea el campo gravitatorio; $R$ radio del astro; $R_{T}$ radio de la Tierra; $\rho$ densidad; $\pi$ número π (3,1416…); $E_\text{pg}$ energía potencial gravitatoria; $W_\text{grav}$ trabajo de la fuerza gravitatoria; $r_{2}$ distancia al centro en el punto 2; $r_{1}$ distancia al centro en el punto 1; $y$ altura; $E_{c,1}$ energía cinética en el punto 1; $E_{pg,1}$ energía potencial gravitatoria en el punto 1; $E_{c,2}$ energía cinética en el punto 2; $E_{pg,2}$ energía potencial gravitatoria en el punto 2; $v_\text{esc}$ rapidez de escape; $E$ energía mecánica total ($E_c+E_{pg}$); $r_\text{máx}$ distancia máxima al centro; $v$ rapidez; $T$ periodo de la órbita; $E_{c}$ energía cinética; $r_{p}$ distancia al Sol en el perihelio (punto más cercano); $a$ semieje mayor de la elipse; $e$ excentricidad de la elipse; $r_{a}$ distancia al Sol en el afelio (punto más lejano); $v_{p}$ rapidez en el perihelio (punto más cercano); $v_{a}$ rapidez en el afelio (punto más lejano); $A$ área barrida por el radio vector; $t$ tiempo; $L$ momento angular; $m_{S}$ masa del Sol; $F$ fuerza gravitatoria; $g_{0}$ aceleración de la gravedad en la superficie sin rotación terrestre; $\omega$ velocidad angular; $a_\text{rad}$ aceleración centrípeta debida a la rotación de la Tierra; $R_{S}$ radio de Schwarzschild (horizonte de eventos); $c$ velocidad de la luz (3,00·10⁸ m/s).</p>
+<p class="donde"><b>Símbolos:</b> $F_{g}$ fuerza gravitatoria; $G$ constante de gravitación universal (6,67·10⁻¹¹ N·m²/kg²); $m_{1}$ masa del cuerpo 1; $m_{2}$ masa del cuerpo 2; $r$ distancia al centro del astro; $g$ aceleración de la gravedad (intensidad del campo gravitatorio); $w$ peso; $m_{T}$ masa de la Tierra; $m$ masa del cuerpo (de prueba); $R_{T}$ radio de la Tierra; $U$ energía potencial gravitatoria; $v$ rapidez; $T$ periodo de la órbita; $\pi$ número π (3,1416…); $R_{S}$ radio de Schwarzschild (horizonte de eventos); $M$ masa del astro que crea el campo gravitatorio; $c$ velocidad de la luz (3,00·10⁸ m/s); $R$ radio del astro; $\rho$ densidad; $W_\text{grav}$ trabajo de la fuerza gravitatoria; $r_{2}$ distancia al centro en el punto 2; $r_{1}$ distancia al centro en el punto 1; $U_{1}$ energía potencial gravitatoria en el punto 1; $U_{2}$ energía potencial gravitatoria en el punto 2; $y$ altura; $E_{c,1}$ energía cinética en el punto 1; $E_{pg,1}$ energía potencial gravitatoria en el punto 1; $E_{c,2}$ energía cinética en el punto 2; $E_{pg,2}$ energía potencial gravitatoria en el punto 2; $v_\text{esc}$ rapidez de escape; $E$ energía mecánica total ($E_c+E_{pg}$); $r_\text{máx}$ distancia máxima al centro; $E_{c}$ energía cinética; $E_\text{pg}$ energía potencial gravitatoria; $r_{p}$ distancia al Sol en el perihelio (punto más cercano); $a$ semieje mayor de la elipse; $e$ excentricidad de la elipse; $r_{a}$ distancia al Sol en el afelio (punto más lejano); $v_{p}$ rapidez en el perihelio (punto más cercano); $v_{a}$ rapidez en el afelio (punto más lejano); $L$ momento angular; $A$ área barrida por el radio vector; $t$ tiempo; $m_{S}$ masa del Sol; $F$ fuerza gravitatoria; $g_{0}$ aceleración de la gravedad en la superficie sin rotación terrestre; $\omega$ velocidad angular; $a_\text{rad}$ aceleración centrípeta debida a la rotación de la Tierra.</p>
 <div class="box warn"><span class="h">Otros errores frecuentes de este tema</span>
 <ul>
     <li>Medir $r$ desde la superficie en lugar de desde el <b>centro</b> ($r=R+h$).</li>

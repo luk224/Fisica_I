@@ -13,15 +13,31 @@
 </div>
 <p style="font-size:.9rem;color:var(--mut)">Es la «Estrategia para resolver problemas 12.1» del libro (Bernoulli), ampliada al fluido en reposo. <span class="src" data-l="U" data-ref="U Estrategia para resolver problemas 12.1, p. 382">U p.382</span></p>
 
-<h3>Las 6 fórmulas que hay que saber</h3>
+<h3>Las fórmulas base (son las del resumen del capítulo)</h3>
+<p>Solo hay que memorizar estas. Todas las demás de este tema se <b>deducen</b> de ellas (tabla siguiente).</p>
 <table>
 <tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
 <tr><td>$\rho=\dfrac mV$, $\ p=\dfrac{F_\perp}{A}$</td><td>«densidad», «¿de qué material es?», «fuerza sobre el fondo, la tapa o el pistón».</td></tr>
-<tr><td>$p=p_0+\rho gh$ $\ $(manométrica: $\rho gh$)</td><td>«a una profundidad», «en el fondo», «¿a qué altura hay que poner el depósito?», tubo en U, manómetro, barómetro.</td></tr>
-<tr><td>$\dfrac{F_1}{A_1}=\dfrac{F_2}{A_2}$</td><td>«elevador / prensa hidráulica», «dos pistones», «¿qué fuerza hay que aplicar?».</td></tr>
-<tr><td>$B=\rho_{fluido}V_{sum}g$; flota si $\rho_{cuerpo}\le\rho_{fluido}$</td><td>«sumergido», «flota», «fracción sumergida», «tensión del hilo bajo el agua», «pesa menos en el agua».</td></tr>
-<tr><td>$A_1v_1=A_2v_2$, $\ Q=Av$</td><td>«tubo que se estrecha», «caudal», «litros por segundo», «volumen descargado en una hora».</td></tr>
-<tr><td>$p_1+\rho gy_1+\tfrac12\rho v_1^2=p_2+\rho gy_2+\tfrac12\rho v_2^2$ $\ $(Torricelli: $v=\sqrt{2gh}$)</td><td>«presión en otro punto de la tubería», «rapidez de salida por un orificio», «Venturi», «sustentación».</td></tr>
+<tr><td>$p_2-p_1=-\rho g(y_2-y_1)$; $\ p=p_0+\rho gh$</td><td>«a una profundidad», «en el fondo», tubo en U, manómetro, barómetro.</td></tr>
+<tr><td>Pascal: la presión aplicada a un fluido encerrado se transmite sin disminución</td><td>«elevador / prensa hidráulica», «dos pistones».</td></tr>
+<tr><td>Arquímedes: $B=$ peso del fluido desplazado</td><td>«sumergido», «flota», «tensión del hilo bajo el agua».</td></tr>
+<tr><td>$A_1v_1=A_2v_2$, $\ Q=\dfrac{\mathrm dV}{\mathrm dt}=Av$</td><td>«tubo que se estrecha», «caudal», «litros por segundo».</td></tr>
+<tr><td>$p+\rho gy+\tfrac12\rho v^2=\text{cte}$ (Bernoulli)</td><td>«presión en otro punto de la tubería», «rapidez de salida por un orificio», «Venturi».</td></tr>
+</table>
+
+<h3>Cómo sacar todas las demás a partir de esas</h3>
+<table>
+<tr><th>Fórmula derivada</th><th>Cómo se obtiene</th></tr>
+<tr><td>$p_{man}=p-p_{atm}=\rho gh$</td><td>Es $p=p_0+\rho gh$ con $p_0=p_{atm}$, pasando $p_{atm}$ al otro lado.</td></tr>
+<tr><td>$\dfrac{F_1}{A_1}=\dfrac{F_2}{A_2}$; $\ \dfrac{A_2}{A_1}=\Big(\dfrac{D_2}{D_1}\Big)^2$</td><td>Pascal: la presión es la misma en los dos pistones, $p=F/A$ en cada uno; y $A=\pi D^2/4$.</td></tr>
+<tr><td>$B=\rho_{fluido}V_{sum}g$</td><td>Arquímedes: peso del fluido desplazado, de masa $\rho_{fluido}V_{sum}$, es $\rho_{fluido}V_{sum}g$.</td></tr>
+<tr><td>Flota si $\rho_{cuerpo}\le\rho_{fluido}$; fracción sumergida $f=\rho_{cuerpo}/\rho_{fluido}$</td><td>Equilibrio $B=mg$ con $B=\rho_{fluido}V_{sum}g$ y $m=\rho_{cuerpo}V$: se cancelan $g$ y $V$.</td></tr>
+<tr><td>Colgado y sumergido: $T=mg-B$</td><td>$\sum F_y=0$ con tensión hacia arriba, empuje hacia arriba y peso hacia abajo.</td></tr>
+<tr><td>Torricelli: $v=\sqrt{2gh}$</td><td>Bernoulli entre la superficie ($p_{atm}$, $v\approx0$) y el chorro ($p_{atm}$): $\rho gh=\tfrac12\rho v^2$.</td></tr>
+<tr><td>Con presión extra: $v=\sqrt{\dfrac{2(p_0-p_{atm})}{\rho}+2gh}$</td><td>Mismo Bernoulli pero con $p_0\ne p_{atm}$ en la superficie.</td></tr>
+<tr><td>Alcance del chorro $x=v\sqrt{2y_0/g}$</td><td>Torricelli da $v$; luego tiro horizontal (tema 3): $y_0=\tfrac12gt^2$, $x=vt$.</td></tr>
+<tr><td>Venturi: $v_1=\sqrt{\dfrac{2gh}{(A_1/A_2)^2-1}}$</td><td>Continuidad para $v_2=v_1A_1/A_2$, Bernoulli a la misma altura da $p_1-p_2=\tfrac12\rho(v_2^2-v_1^2)$ y la hidrostática da $p_1-p_2$ con $h$.</td></tr>
+<tr><td>Compresible: $\rho_1A_1v_1=\rho_2A_2v_2$</td><td>La continuidad es conservación de la masa: sin suponer $\rho$ constante.</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $\rho$ densidad; $m$ masa; $V$ volumen; $p$ presión; $F_{\perp}$ fuerza perpendicular a la superficie; $A$ área; $p_{0}$ presión en la superficie del fluido; $g$ aceleración de la gravedad; $h$ profundidad bajo la superficie (o altura sobre el nivel de referencia); $F_{1}$ fuerza en el punto 1; $A_{1}$ área en el punto 1; $F_{2}$ fuerza en el punto 2; $A_{2}$ área en el punto 2; $B$ empuje (fuerza de flotación); $\rho_\text{fluido}$ densidad del fluido; $V_\text{sum}$ volumen sumergido; $\rho_\text{cuerpo}$ densidad del cuerpo; $v_{1}$ rapidez del fluido en el punto 1; $v_{2}$ rapidez del fluido en el punto 2; $Q$ caudal (volumen de fluido por unidad de tiempo); $v$ rapidez del fluido; $p_{1}$ presión en el punto 1; $y_{1}$ altura del punto 1; $p_{2}$ presión en el punto 2; $y_{2}$ altura del punto 2.</p>
 

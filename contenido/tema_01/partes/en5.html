@@ -15,15 +15,29 @@
 </div>
 <p style="font-size:.9rem;color:var(--mut)">Es la «Estrategia para resolver problemas 1.1» del libro (IPEE: Identificar, Plantear, Ejecutar, Evaluar). <span class="src" data-l="U" data-ref="U §1.2, Estrategia para resolver problemas 1.1, p. 3">U p.3</span></p>
 
-<h3>Las 6 reglas y fórmulas que hay que saber</h3>
+<h3>Las fórmulas base (son las del resumen del capítulo)</h3>
+<p>Solo hay que memorizar estas. Las demás se <b>deducen</b> de ellas (tabla siguiente).</p>
 <table>
 <tr><th>Regla o fórmula</th><th>Cuándo se usa</th></tr>
-<tr><td>Factor unitario: $\dfrac{1\ \text{km}}{1000\ \text{m}}=1$; en áreas y volúmenes el factor va <b>al cuadrado o al cubo</b></td><td>«exprese en m/s», «en kg/m³», datos en km/h, g/cm³, cm², litros, millas…</td></tr>
+<tr><td>Ecuaciones dimensionalmente congruentes: solo se suman términos con las mismas unidades; unidades SI básicas: m, kg, s</td><td>«comprueba que la fórmula es coherente», «exprese en unidades del SI».</td></tr>
 <tr><td>Cifras significativas: en $\times\div$ manda el dato con <b>menos cifras</b>; en $+-$ manda el <b>decimal</b> menos preciso</td><td>«con el número correcto de cifras significativas», y al dar cualquier resultado final.</td></tr>
-<tr><td>$A_x=A\cos\theta,\quad A_y=A\sin\theta$ $\ $($\theta$ desde $+x$, antihorario)</td><td>Te dan un vector como «módulo y ángulo» y tienes que sumarlo o restarlo.</td></tr>
-<tr><td>$A=\sqrt{A_x^2+A_y^2},\quad\tan\theta=\dfrac{A_y}{A_x}$ $\ $(si $A_x\lt 0$, suma 180°)</td><td>Tienes las componentes y te piden «magnitud y dirección».</td></tr>
+<tr><td>$R_x=A_x+B_x,\quad R_y=A_y+B_y,\quad R_z=A_z+B_z$</td><td>suma de vectores dados por componentes.</td></tr>
+<tr><td>$\vec A=A_x\hat\imath+A_y\hat\jmath+A_z\hat k$</td><td>escribir un vector con vectores unitarios.</td></tr>
 <tr><td>$\vec A\cdot\vec B=AB\cos\phi=A_xB_x+A_yB_y+A_zB_z$</td><td>«producto escalar», «ángulo entre dos vectores», «¿son perpendiculares?» (y en el tema 6: trabajo).</td></tr>
-<tr><td>$|\vec A\times\vec B|=AB\sin\phi$; $\ C_z=A_xB_y-A_yB_x$; dirección: mano derecha</td><td>«producto vectorial», «vector perpendicular a ambos», «área del paralelogramo» (y en el tema 10: momento de una fuerza).</td></tr>
+<tr><td>$|\vec A\times\vec B|=AB\sin\phi$; $\ C_x=A_yB_z-A_zB_y$, $C_y=A_zB_x-A_xB_z$, $C_z=A_xB_y-A_yB_x$; dirección: mano derecha</td><td>«producto vectorial», «vector perpendicular a ambos», «área del paralelogramo» (y en el tema 10: momento de una fuerza).</td></tr>
+</table>
+
+<h3>Cómo sacar todas las demás a partir de esas</h3>
+<table>
+<tr><th>Fórmula derivada</th><th>Cómo se obtiene</th></tr>
+<tr><td>Factor unitario $\dfrac{1\ \text{km}}{1000\ \text{m}}=1$; en áreas y volúmenes, al cuadrado o al cubo</td><td>Multiplicar por 1 no cambia la cantidad; si la unidad está al cuadrado, el factor también.</td></tr>
+<tr><td>$A_x=A\cos\theta,\quad A_y=A\sin\theta$ ($\theta$ desde $+x$, antihorario)</td><td>Triángulo rectángulo formado por el vector y sus componentes (trigonometría).</td></tr>
+<tr><td>$A=\sqrt{A_x^2+A_y^2},\quad\tan\theta=\dfrac{A_y}{A_x}$ (si $A_x\lt 0$, suma 180°)</td><td>Pitágoras en ese mismo triángulo; la tangente es cateto opuesto entre contiguo.</td></tr>
+<tr><td>$\vec A-\vec B=(A_x-B_x)\hat\imath+(A_y-B_y)\hat\jmath$</td><td>$\vec A+(-\vec B)$ con la suma por componentes.</td></tr>
+<tr><td>$\cos\phi=\dfrac{\vec A\cdot\vec B}{AB}$; $\vec A\cdot\vec B=0$ si son perpendiculares</td><td>Se despeja $\cos\phi$ de $\vec A\cdot\vec B=AB\cos\phi$ (con $\phi=90^\circ$, $\cos\phi=0$).</td></tr>
+<tr><td>$\hat\imath\cdot\hat\imath=1$, $\hat\imath\cdot\hat\jmath=0$; $\ \hat\imath\times\hat\jmath=\hat k$, $\hat\jmath\times\hat\imath=-\hat k$, $\hat\imath\times\hat\imath=0$</td><td>Del producto escalar y del vectorial con $\phi=0^\circ$ o $90^\circ$ entre unitarios (módulo 1); la mano derecha da el signo.</td></tr>
+<tr><td>$\vec B\times\vec A=-\vec A\times\vec B$</td><td>Al cambiar el orden, la regla de la mano derecha invierte el sentido.</td></tr>
+<tr><td>En el plano $xy$: $C_z=A_xB_y-A_yB_x$</td><td>Con $A_z=B_z=0$, las componentes $C_x$ y $C_y$ del producto vectorial se anulan.</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $A_{x}$ componente x del vector $\vec A$; $A$ vector $\vec A$; $\theta$ ángulo (medido desde el eje que indica el enunciado); $A_{y}$ componente y del vector $\vec A$; $x$ coordenada $x$ (eje horizontal); $B$ vector $\vec B$; $\phi$ ángulo (medido desde el eje que indica el enunciado); $B_{x}$ componente x del vector $\vec B$; $B_{y}$ componente y del vector $\vec B$; $A_{z}$ componente z del vector $\vec A$; $B_{z}$ componente z del vector $\vec B$; $C_{z}$ componente z del vector $\vec C$.</p>
 

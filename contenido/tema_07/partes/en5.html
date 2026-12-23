@@ -14,15 +14,28 @@
 </div>
 <p style="font-size:.9rem;color:var(--mut)">Son las «Estrategias para resolver problemas 7.1 y 7.2» del libro. <span class="src" data-l="U" data-ref="U Estrategia para resolver problemas 7.1 p. 207 y 7.2 p. 215">U p.207, 215</span></p>
 
-<h3>Las 6 fórmulas que hay que saber</h3>
+<h3>Las fórmulas base (son las del resumen del capítulo)</h3>
+<p>Solo hay que memorizar estas. Todas las demás de este tema se <b>deducen</b> de ellas (tabla siguiente).</p>
 <table>
 <tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
-<tr><td>$E_{pg}=mgy$, $\;W_{grav}=-\Delta E_{pg}$</td><td>Hay alturas. Solo cuenta el <b>desnivel</b>, no la forma del camino.</td></tr>
-<tr><td>$E_{pe}=\tfrac12kx^2$</td><td>Hay un resorte; $x$ desde la longitud natural (estirado o comprimido, igual).</td></tr>
-<tr><td>$E_{c,1}+E_{p,1}+W_{otras}=E_{c,2}+E_{p,2}$</td><td>El corazón del tema: todos los problemas de examen. Sin «otras», $E=E_c+E_p$ constante.</td></tr>
-<tr><td>$W_f=-\mu_kn\,s$ ($n=mg\cos\theta$ en rampa)</td><td>Hay rozamiento: va en $W_{otras}$ y siempre resta.</td></tr>
+<tr><td>$E_{pg}=mgy$, $\;W_{grav}=E_{pg,1}-E_{pg,2}=-\Delta E_{pg}$</td><td>Hay alturas. Solo cuenta el <b>desnivel</b>, no la forma del camino.</td></tr>
+<tr><td>$E_{pe}=\tfrac12kx^2$, $\;W_{el}=E_{pe,1}-E_{pe,2}=-\Delta E_{pe}$</td><td>Hay un resorte; $x$ desde la longitud natural (estirado o comprimido, igual).</td></tr>
+<tr><td>$E_{c,1}+E_{p,1}=E_{c,2}+E_{p,2}$, con $E_p=E_{pg}+E_{pe}$</td><td>Solo trabajan el peso y el resorte: $E=E_c+E_p$ constante.</td></tr>
+<tr><td>$E_{c,1}+E_{p,1}+W_{otras}=E_{c,2}+E_{p,2}$</td><td>El corazón del tema: todos los problemas de examen (fricción, empujes…).</td></tr>
 <tr><td>$\Delta E_c+\Delta E_p+\Delta E_{int}=0$</td><td>Teoría: «fuerzas conservativas y no conservativas», a dónde va la energía perdida.</td></tr>
-<tr><td>$F_x=-\dfrac{dE_p}{dx}$</td><td>Te dan $E_p(x)$ o una gráfica: fuerza, equilibrios (mínimo estable, máximo inestable), puntos de retorno.</td></tr>
+<tr><td>$F_x=-\dfrac{dE_p}{dx}$; $\;\vec F=-\vec\nabla E_p$</td><td>Te dan $E_p(x)$ o una gráfica: fuerza, equilibrios (mínimo estable, máximo inestable), puntos de retorno.</td></tr>
+</table>
+
+<h3>Cómo sacar todas las demás a partir de esas</h3>
+<table>
+<tr><th>Fórmula derivada</th><th>Cómo se obtiene</th></tr>
+<tr><td>$W_f=-\mu_kn\,s$ ($n=mg\cos\theta$ en rampa)</td><td>Es el $W_{otras}$ de la base: la fricción $f_k=\mu_kn$ apunta contra el movimiento, así que $W=-f_ks$.</td></tr>
+<tr><td>$v=\sqrt{2g\Delta h}$ (rampa sin fricción desde el reposo)</td><td>En $E_{c,1}+E_{p,1}=E_{c,2}+E_{p,2}$: $0+mgh_1=\tfrac12mv^2+mgh_2$.</td></tr>
+<tr><td>$E_{pe}=E_{c,2}+mgs\sin\theta+\mu_kmg\cos\theta\,s$ (resorte que lanza por una rampa)</td><td>Balance con $E_{c,1}=0$, $E_{pe,1}$ inicial, $E_{pg}=mgs\sin\theta$ y $W_f=-\mu_kmg\cos\theta\,s$.</td></tr>
+<tr><td>$\Delta E_{int}=-W_{otras}$</td><td>De $\Delta E_c+\Delta E_p=W_{otras}$ (balance) y $\Delta E_c+\Delta E_p+\Delta E_{int}=0$.</td></tr>
+<tr><td>$E_c=E-E_p\ge0$; puntos de retorno donde $E_p=E$</td><td>De la conservación $E=E_c+E_p$ y de que $E_c=\tfrac12mv^2\ge0$.</td></tr>
+<tr><td>Rapidez máxima: $dE_c/dx=0$ ($kx=mg$ en vertical, $kx=f_k$ con fricción)</td><td>$E_c=E-E_p$ ⇒ $\dfrac{dE_c}{dx}=-\dfrac{dE_p}{dx}=F_x=0$: fuerza neta cero.</td></tr>
+<tr><td>En el fondo de una curva: $n-mg=mv^2/R$</td><td>La energía da $v$; en ese punto, segunda ley de Newton radial.</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $E_\text{pg}$ energía potencial gravitatoria; $m$ masa; $g$ aceleración de la gravedad; $y$ altura sobre el origen elegido (positiva hacia arriba); $W_\text{grav}$ trabajo de la fuerza gravitatoria (el peso); $\Delta E_\text{pg}$ variación de la energía potencial gravitatoria; $E_\text{pe}$ energía potencial elástica (del resorte); $k$ constante del resorte; $x$ estiramiento (o compresión) del resorte respecto a su longitud natural; $E_{c,1}$ energía cinética en el punto 1; $E_{p,1}$ energía potencial en el punto 1; $W_\text{otras}$ trabajo de las fuerzas no conservativas (rozamiento, fuerza externa…); $E_{c,2}$ energía cinética en el punto 2; $E_{p,2}$ energía potencial en el punto 2; $E$ energía mecánica total ($E_c+E_p$); $E_{c}$ energía cinética; $E_{p}$ energía potencial; $W_{f}$ trabajo de la fuerza de rozamiento; $\mu_{k}$ coeficiente de rozamiento cinético; $n$ fuerza normal; $s$ distancia recorrida sobre la trayectoria; $\theta$ ángulo con la horizontal; $\Delta E_{c}$ variación de energía cinética; $\Delta E_{p}$ variación de la energía potencial; $\Delta E_\text{int}$ variación de la energía interna; $F_{x}$ componente $x$ de la fuerza.</p>
 

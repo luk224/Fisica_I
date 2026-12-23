@@ -58,15 +58,28 @@
 </div>
 <p style="font-size:.9rem;color:var(--mut)">Es la «Estrategia para resolver problemas 8.1» del libro más la regla de los choques. <span class="src" data-l="U" data-ref="U Estrategia para resolver problemas 8.1, p. 244 y regla de los choques, p. 248">U p.244, 248</span></p>
 
-<h3>Las 6 fórmulas que hay que saber</h3>
+<h3>Las fórmulas base (son las del resumen del capítulo)</h3>
+<p>Solo hay que memorizar estas. Todas las demás de este tema se <b>deducen</b> de ellas (tabla siguiente).</p>
 <table>
 <tr><th>Fórmula</th><th>Cuándo se usa</th></tr>
-<tr><td>$\vec J=\vec F_{med}\,\Delta t=\Delta{\vec p}$</td><td>«Fuerza media», «tiempo de contacto», «rebota o se queda pegada».</td></tr>
-<tr><td>$\sum m\vec v$ antes $=\sum m\vec v$ después</td><td>Todo choque, explosión o empujón con fuerzas externas nulas o despreciables. Por componentes.</td></tr>
-<tr><td>$m_A\vec v_{A1}+m_B\vec v_{B1}=(m_A+m_B)\vec v_2$</td><td>«Quedan unidos», «se incrusta», «queda pegada»: choque totalmente inelástico.</td></tr>
-<tr><td>$v_{B2x}-v_{A2x}=-(v_{B1x}-v_{A1x})$</td><td>«Choque elástico» en línea recta, junto con $P$ (sistema lineal).</td></tr>
-<tr><td>$\vec r_{cm}=\dfrac{\sum m_i\vec r_i}{M}$, $\ \sum\vec F_{ext}=M\vec a_{cm}$</td><td>Centro de masa: canoa, explosión en vuelo, teoría «centro de masa y su movimiento».</td></tr>
-<tr><td>$M\dfrac{dv}{dt}=F_{empuje}-Mg$, $\ F=-v_{esc}\dfrac{dm}{dt}$</td><td>Cohete. Sin gravedad y con $v_{esc}$ constante, $v-v_0=v_{esc}\ln\dfrac{m_0}{m}$.</td></tr>
+<tr><td>$\vec p=m\vec v$; $\ \sum\vec F=\dfrac{d\vec p}{dt}$</td><td>Definición de cantidad de movimiento y segunda ley de Newton en su forma general.</td></tr>
+<tr><td>$\vec J=\sum\vec F\,\Delta t=\int_{t_1}^{t_2}\sum\vec F\,dt$; $\ \vec J=\vec p_2-\vec p_1$</td><td>«Fuerza media», «tiempo de contacto», «rebota o se queda pegada».</td></tr>
+<tr><td>$\vec P=\vec p_A+\vec p_B+\dots$; si $\sum\vec F_{ext}=0$, $\ \vec P$ constante</td><td>Todo choque, explosión o empujón con fuerzas externas nulas o despreciables. Por componentes.</td></tr>
+<tr><td>Choque elástico: $E_c$ se conserva y las velocidades relativas inicial y final tienen la misma magnitud; inelástico: $E_c$ final menor; totalmente inelástico: misma $\vec v$ final</td><td>Decide qué ecuación se añade a la de $\vec P$: «quedan unidos», «elástico», «pierde energía».</td></tr>
+<tr><td>$\vec r_{cm}=\dfrac{\sum m_i\vec r_i}{\sum m_i}$; $\ \vec P=M\vec v_{cm}$; $\ \sum\vec F_{ext}=M\vec a_{cm}$</td><td>Centro de masa: canoa, explosión en vuelo, teoría «centro de masa y su movimiento».</td></tr>
+</table>
+
+<h3>Cómo sacar todas las demás a partir de esas</h3>
+<table>
+<tr><th>Fórmula derivada</th><th>Cómo se obtiene</th></tr>
+<tr><td>$\vec J=\vec F_{med}\,\Delta t=\Delta{\vec p}$</td><td>Con $\vec F_{med}$ constante, $\int\vec F\,dt=\vec F_{med}\Delta t$; el teorema es $\vec J=\vec p_2-\vec p_1$.</td></tr>
+<tr><td>$m_A\vec v_{A1}+m_B\vec v_{B1}=(m_A+m_B)\vec v_2$</td><td>$\vec P$ conservada y, al quedar unidos, los dos tienen la misma velocidad final.</td></tr>
+<tr><td>$v_{B2x}-v_{A2x}=-(v_{B1x}-v_{A1x})$</td><td>Es la regla de «misma magnitud de la velocidad relativa»; sale de combinar $P$ y $E_c$ conservadas.</td></tr>
+<tr><td>B en reposo: $v_{A2}=\dfrac{m_A-m_B}{m_A+m_B}v_{A1}$, $v_{B2}=\dfrac{2m_A}{m_A+m_B}v_{A1}$</td><td>Resuelve el sistema $P$ + velocidad relativa con $v_{B1}=0$.</td></tr>
+<tr><td>$\vec v_{cm}=\dfrac{\sum m_i\vec v_i}{M}$</td><td>Se deriva $\vec r_{cm}$ respecto al tiempo; equivale a $\vec P=M\vec v_{cm}$.</td></tr>
+<tr><td>Sin $F_{ext}$ y desde el reposo: $\sum m_i\Delta x_i=0$</td><td>$\vec a_{cm}=0$ y $\vec v_{cm}=0$ ⇒ $x_{cm}$ no cambia.</td></tr>
+<tr><td>Explosión desde el reposo: $\vec P=0$ y $E_c=\dfrac{p^2}{2m}$</td><td>$\vec P_{antes}=0$ ⇒ fragmentos con $p$ igual y opuesta; $E_c=\tfrac12mv^2$ con $p=mv$.</td></tr>
+<tr><td>Cohete: $m\,dv=-v_{esc}\,dm$; $\ F=-v_{esc}\dfrac{dm}{dt}$; $\ v-v_0=v_{esc}\ln\dfrac{m_0}{m}$</td><td>$\vec P$ conservada entre el cohete y el combustible expulsado; se integra y, con gravedad, se añade $-Mg$ ($\sum F=dp/dt$).</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $J$ impulso; $F_\text{med}$ fuerza media durante el choque; $\Delta t$ intervalo de tiempo; $p$ cantidad de movimiento (momento lineal); $m$ masa; $v$ velocidad; $m_{A}$ masa del cuerpo A; $v_{A1}$ velocidad de A antes del choque; $m_{B}$ masa del cuerpo B; $v_{B1}$ velocidad de B antes del choque; $v_{2}$ velocidad después del choque; $v_{B2x}$ componente $x$ de la velocidad de B después del choque; $v_{A2x}$ componente $x$ de la velocidad de A después del choque; $v_{B1x}$ componente $x$ de la velocidad de B antes del choque; $v_{A1x}$ componente $x$ de la velocidad de A antes del choque; $P$ cantidad de movimiento total del sistema; $r_\text{cm}$ posición del centro de masa; $m_{i}$ masa de la partícula $i$; $r_{i}$ posición de la partícula $i$; $M$ masa del cuerpo mayor o masa total del sistema; $F_\text{ext}$ fuerza exterior resultante sobre el sistema; $a_\text{cm}$ aceleración del centro de masa; $t$ tiempo; $F_\text{empuje}$ fuerza de empuje del cohete; $g$ aceleración de la gravedad; $F$ fuerza; $v_\text{esc}$ velocidad de escape de los gases (relativa al cohete); $v_{0}$ velocidad inicial; $m_{0}$ masa inicial.</p>
 
@@ -397,7 +410,7 @@
     <ul>
       <li>Ley de Hooke: $k=F/x$</li>
       <li>Energía tras el choque: $\tfrac12MV^2=\tfrac12kx^2$</li>
-      <li>Choque totalmente inelástico: $m\,v_1=M\,V$</li>
+      <li>Choque totalmente inelástico (base: $\vec P$ conservada con los dos cuerpos unidos ⇒) $m\,v_1=M\,V$</li>
     </ul>    <p class="donde"><b>Donde:</b> $k$ constante del resorte; $F$ fuerza usada para calibrar el resorte; $x$ compresión del resorte; $V$ velocidad del conjunto bala+bloque justo después del impacto; $M$ masa del bloque; $v_{1}$ rapidez de la bala antes del impacto; $m$ masa de la bala; $P$ cantidad de movimiento total del sistema; $E_{c}$ energía cinética.</p></div>
   <ol class="steps">
     <li><b>Constante del resorte:</b>
@@ -439,8 +452,8 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Centro de masa: $x_{cm}=\dfrac{\sum m_ix_i}{\sum m_i}$</li>
-      <li>Sin fuerza horizontal externa y partiendo del reposo, $x_{cm}$ no cambia: $\sum m_i\,\Delta x_i=0$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $x$ posición horizontal medida desde el extremo izquierdo inicial de la canoa; $x_{c}$ posición final del extremo izquierdo de la canoa; $x_\text{cm}$ posición $x$ del centro de masa; $m_{i}$ masa de la partícula $i$; $x_{i}$ posición horizontal de la partícula $i$ (mujer o canoa); $\Delta x_{i}$ variación de posición horizontal de la partícula $i$ (mujer o canoa); $P_{x}$ componente $x$ de la cantidad de movimiento total; $v_\text{cm}$ velocidad del centro de masa.</p></div>
+      <li>Base: $\sum\vec F_{ext}=M\vec a_{cm}$. Sin fuerza horizontal externa y partiendo del reposo, $x_{cm}$ no cambia: $\sum m_i\,\Delta x_i=0$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $x$ posición horizontal medida desde el extremo izquierdo inicial de la canoa; $x_{c}$ posición final del extremo izquierdo de la canoa; $x_\text{cm}$ posición $x$ del centro de masa; $m_{i}$ masa de la partícula $i$; $x_{i}$ posición horizontal de la partícula $i$ (mujer o canoa); $F_\text{ext}$ fuerza exterior resultante sobre el sistema; $M$ masa del cuerpo mayor o masa total del sistema; $a_\text{cm}$ aceleración del centro de masa; $\Delta x_{i}$ variación de posición horizontal de la partícula $i$ (mujer o canoa); $P_{x}$ componente $x$ de la cantidad de movimiento total; $v_\text{cm}$ velocidad del centro de masa.</p></div>
   <ol class="steps">
     <li><b>Ley.</b> Se conserva $P_x$ y todo parte del reposo ⇒ $v_{cm}=0$.
       <span class="por">La posición horizontal del centro de masa no cambia. Las posiciones se miden respecto al agua.</span></li>
@@ -485,10 +498,10 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Cantidad de movimiento: $\vec P=\sum m_i\vec v_i$; explosión desde el reposo: $m_A\vec v_A+m_B\vec v_B=0$</li>
+      <li>Cantidad de movimiento: $\vec P=\sum m_i\vec v_i$; explosión desde el reposo (base: $\vec P$ conservada con $\vec P_{antes}=0$ ⇒) $m_A\vec v_A+m_B\vec v_B=0$</li>
       <li>Energía liberada: $\tfrac12m_Av_A^2+\tfrac12m_Bv_B^2=860$ J</li>
       <li>Caída desde el reposo vertical: $h=\tfrac12g\,t^2$; alcance: $x=v\,t$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $m_{A}$ masa del fragmento A (1,40 kg); $v_{A}$ velocidad del fragmento A justo después de la explosión; $m_{B}$ masa del fragmento B (0,28 kg); $v_{B}$ velocidad del fragmento B justo después de la explosión; $t$ tiempo; $x_{A}$ distancia horizontal recorrida por A hasta caer; $x_{B}$ distancia horizontal recorrida por B hasta caer; $d$ distancia entre los puntos de caída; $h$ altura de la explosión (80 m); $v$ velocidad; $g$ aceleración de la gravedad; $P$ cantidad de movimiento total del sistema; $m_{i}$ masa de la partícula $i$; $v_{i}$ velocidad del fragmento $i$; $x$ distancia horizontal recorrida; $A$ fragmento de 1,40 kg; $B$ fragmento de 0,28 kg; $E_{c,A}$ energía cinética del cuerpo A; $E_{c,B}$ energía cinética del cuerpo B; $p$ cantidad de movimiento (momento lineal); $E_{c}$ energía cinética; $m$ masa.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $m_{A}$ masa del fragmento A (1,40 kg); $v_{A}$ velocidad del fragmento A justo después de la explosión; $m_{B}$ masa del fragmento B (0,28 kg); $v_{B}$ velocidad del fragmento B justo después de la explosión; $t$ tiempo; $x_{A}$ distancia horizontal recorrida por A hasta caer; $x_{B}$ distancia horizontal recorrida por B hasta caer; $d$ distancia entre los puntos de caída; $h$ altura de la explosión (80 m); $v$ velocidad; $g$ aceleración de la gravedad; $P$ cantidad de movimiento total del sistema; $m_{i}$ masa de la partícula $i$; $v_{i}$ velocidad del fragmento $i$; $P_\text{antes}$ cantidad de movimiento total antes del choque; $x$ distancia horizontal recorrida; $A$ fragmento de 1,40 kg; $B$ fragmento de 0,28 kg; $E_{c,A}$ energía cinética del cuerpo A; $E_{c,B}$ energía cinética del cuerpo B; $p$ cantidad de movimiento (momento lineal); $E_{c}$ energía cinética; $m$ masa.</p></div>
   <ol class="steps">
     <li><b>Antes de estallar</b> (altura máxima de un tiro vertical): $\vec v=0$ ⇒ $\vec P=0$.
       <span class="por">El peso es externo y finito: su impulso en una explosión brevísima es despreciable, así que $\vec P$ se conserva y vale 0 después.</span></li>
@@ -546,9 +559,9 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Conservación de la cantidad de movimiento: $m_Av_{A1}+m_Bv_{B1}=m_Av_{A2}+m_Bv_{B2}$</li>
-      <li>Choque elástico: la velocidad relativa invierte el sentido, $v_{B2}-v_{A2}=-(v_{B1}-v_{A1})$</li>
+      <li>Choque elástico (base: $\vec P$ y $E_c$ se conservan ⇒): la velocidad relativa invierte el sentido, $v_{B2}-v_{A2}=-(v_{B1}-v_{A1})$</li>
       <li>$\Delta p=m(v_2-v_1)$; $\Delta E_c=\tfrac12m(v_2^2-v_1^2)$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $v_{A2}$ velocidad de A después del choque; $v_{B2}$ velocidad de B después del choque; $\Delta p_{A}$ variación de cantidad de movimiento (momento lineal) del cuerpo A; $\Delta p_{B}$ variación de cantidad de movimiento (momento lineal) del cuerpo B; $\Delta E_{c,A}$ variación de la energía cinética de A; $\Delta E_{c,B}$ variación de la energía cinética de B; $m_{A}$ masa del cuerpo A; $v_{A1}$ velocidad de A antes del choque; $x$ sentido positivo del eje $x$ (hacia la derecha); $m_{B}$ masa del cuerpo B; $v_{B1}$ velocidad de B antes del choque; $\Delta p$ variación de la cantidad de movimiento; $\Delta E_{c}$ variación de la energía cinética (energía ganada o perdida); $m$ masa; $v_{2}$ velocidad después del choque; $v_{1}$ velocidad antes del choque; $E_{c}$ energía cinética.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $v_{A2}$ velocidad de A después del choque; $v_{B2}$ velocidad de B después del choque; $\Delta p_{A}$ variación de cantidad de movimiento (momento lineal) del cuerpo A; $\Delta p_{B}$ variación de cantidad de movimiento (momento lineal) del cuerpo B; $\Delta E_{c,A}$ variación de la energía cinética de A; $\Delta E_{c,B}$ variación de la energía cinética de B; $m_{A}$ masa del cuerpo A; $v_{A1}$ velocidad de A antes del choque; $x$ sentido positivo del eje $x$ (hacia la derecha); $m_{B}$ masa del cuerpo B; $v_{B1}$ velocidad de B antes del choque; $\Delta p$ variación de la cantidad de movimiento; $\Delta E_{c}$ variación de la energía cinética (energía ganada o perdida); $P$ cantidad de movimiento total del sistema; $E_{c}$ energía cinética; $m$ masa; $v_{2}$ velocidad después del choque; $v_{1}$ velocidad antes del choque.</p></div>
   <ol class="steps">
     <li><b>Cantidad de movimiento:</b>
       $$0{,}010(-0{,}400)+0{,}030(0{,}200)=0{,}010\,v_{A2}+0{,}030\,v_{B2}\ \Rightarrow\ v_{A2}+3\,v_{B2}=0{,}200\qquad(1)$$</li>
@@ -804,10 +817,10 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Caída libre (energía): $mgh=\tfrac12mv_0^2$</li>
-      <li>Choque totalmente inelástico: $m\,v_0=(m+M)\,V$</li>
+      <li>Choque totalmente inelástico (base: $\vec P$ conservada con los dos cuerpos unidos ⇒) $m\,v_0=(m+M)\,V$</li>
       <li>Energía con resorte vertical: $\tfrac12(m+M)V^2+(m+M)g\,d=\tfrac12k\big[(y_0+d)^2-y_0^2\big]$</li>
       <li>Equilibrio del resorte: $y_e=\dfrac{(\text{masa})\,g}{k}$; MAS: $T=2\pi\sqrt{\dfrac{m+M}{k}}$, $\omega=\sqrt{\dfrac{k}{m+M}}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $m$ masa que cae (1 kg); $g$ aceleración de la gravedad; $h$ altura de caída (0,5 m); $v_{0}$ rapidez de la masa justo antes del choque; $M$ masa de la bandeja (0,5 kg); $V$ velocidad del conjunto justo después del choque; $y_{0}$ estiramiento del resorte con solo la bandeja; $k$ constante del resorte; $y_{e}$ estiramiento de equilibrio con bandeja y masa; $x_{0}$ distancia entre la posición tras el choque y el nuevo equilibrio; $d$ distancia que baja desde el impacto hasta el punto más bajo; $A$ amplitud del movimiento; $\omega$ velocidad angular; $T$ periodo; $\pi$ número π (3,1416…); $v$ velocidad.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $m$ masa que cae (1 kg); $g$ aceleración de la gravedad; $h$ altura de caída (0,5 m); $v_{0}$ rapidez de la masa justo antes del choque; $M$ masa de la bandeja (0,5 kg); $V$ velocidad del conjunto justo después del choque; $y_{0}$ estiramiento del resorte con solo la bandeja; $k$ constante del resorte; $y_{e}$ estiramiento de equilibrio con bandeja y masa; $x_{0}$ distancia entre la posición tras el choque y el nuevo equilibrio; $d$ distancia que baja desde el impacto hasta el punto más bajo; $A$ amplitud del movimiento; $\omega$ velocidad angular; $T$ periodo; $\pi$ número π (3,1416…); $P$ cantidad de movimiento total del sistema; $v$ velocidad.</p></div>
   <ol class="steps">
     <li><b>Tres etapas, tres leyes.</b> Caída libre ⇒ energía; choque instantáneo ⇒ cantidad de movimiento; oscilación posterior ⇒ energía (o MAS). 
       <span class="por">No se puede usar la energía a través del choque: en un choque totalmente inelástico se pierde energía cinética.</span></li>
@@ -866,8 +879,8 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Explosión desde el reposo: $\vec P=0$ ⇒ mismo módulo $p$ en ambos fragmentos</li>
-      <li>$E_c=\dfrac{p^2}{2m}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $E_{c,2}$ energía cinética del fragmento de 2 kg; $E_{c,5}$ energía cinética del fragmento de 5 kg; $p$ cantidad de movimiento (momento lineal); $P$ cantidad de movimiento total del sistema; $E_{c}$ energía cinética; $m$ masa.</p></div>
+      <li>Base: $E_c=\tfrac12mv^2$ y $p=mv$ ⇒ $E_c=\dfrac{p^2}{2m}$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $E_{c,2}$ energía cinética del fragmento de 2 kg; $E_{c,5}$ energía cinética del fragmento de 5 kg; $p$ cantidad de movimiento (momento lineal); $P$ cantidad de movimiento total del sistema; $E_{c}$ energía cinética; $m$ masa; $v$ velocidad.</p></div>
   <ol class="steps">
     <li><b>Cantidad de movimiento.</b> Parte del reposo ⇒ los fragmentos tienen igual $p$ y sentidos opuestos.</li>
     <li><b>Cociente de energías</b> (mismo $p$):
@@ -929,7 +942,7 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Conservación de $\vec P$ por componentes (una ecuación por eje)</li>
-      <li>Choque totalmente inelástico: $(m_A+m_B)\vec V=m_A\vec v_A+m_B\vec v_B$</li>
+      <li>Choque totalmente inelástico (base: $\vec P$ conservada con los dos cuerpos unidos ⇒) $(m_A+m_B)\vec V=m_A\vec v_A+m_B\vec v_B$</li>
       <li>Componentes con el ángulo medido desde el norte: $V_x=V\sin\theta$, $V_y=V\cos\theta$</li>
     </ul>    <p class="donde"><b>Donde:</b> $V_{x}$ componente $x$ de la velocidad; $V_{y}$ componente $y$ de la velocidad; $v_{A}$ velocidad del cuerpo A; $v_{B}$ velocidad del cuerpo B; $m_{A}$ masa del cuerpo A; $x$ eje $x$ (positivo hacia el este); $m_{B}$ masa del cuerpo B; $y$ eje $y$ (positivo hacia el norte); $V$ módulo de la velocidad del conjunto tras el choque; $P$ cantidad de movimiento total del sistema; $\theta$ ángulo medido desde el norte hacia el este; $v_\text{Ax}$ componente $x$ de la velocidad de A; $v_\text{By}$ componente $y$ de la velocidad de B; $M$ masa del conjunto unido (950 + 1900 kg).</p></div>
   <ol class="steps">
@@ -961,9 +974,9 @@
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Aceleración de un cohete: $a=-\dfrac{v_{esc}}{m}\dfrac{dm}{dt}$</li>
+      <li>Base: $\vec P$ conservada entre el cohete y el combustible expulsado ⇒ aceleración de un cohete: $a=-\dfrac{v_{esc}}{m}\dfrac{dm}{dt}$</li>
       <li>Empuje: $F=-v_{esc}\dfrac{dm}{dt}=m\,a$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $m$ masa del astronauta con su equipo (180 kg); $t$ tiempo; $a$ aceleración; $v_\text{esc}$ velocidad de escape de los gases (relativa al cohete); $F$ empuje del impulsor.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $m$ masa del astronauta con su equipo (180 kg); $t$ tiempo; $a$ aceleración; $v_\text{esc}$ velocidad de escape de los gases (relativa al cohete); $F$ empuje del impulsor; $P$ cantidad de movimiento total del sistema.</p></div>
   <ol class="steps">
     <li><b>Masa que se acelera:</b> astronauta + MMU:
       $$m=70+110=180\ \text{kg}$$
@@ -1000,9 +1013,9 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Proyectil: $v_x=v_0\cos\alpha$; tiempo de subida $t_s=\dfrac{v_0\sin\alpha}{g}$; alcance $R=\dfrac{v_0^2\sin2\alpha}{g}$</li>
-      <li>Conservación de $P_x$ en la explosión: $M\,v_x=m_Av_{Ax}+m_Bv_{Bx}$</li>
+      <li>Base: $\vec P$ conservada por componentes ⇒ en la explosión: $M\,v_x=m_Av_{Ax}+m_Bv_{Bx}$</li>
       <li>Energía liberada: $\Delta E_c=E_{c,despu\acute es}-E_{c,antes}$; centro de masa: $\sum m_ix_i=M\,x_{cm}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $m_{A}$ masa del fragmento pesado (9,00 kg); $m_{B}$ masa del fragmento ligero (3,00 kg); $v_{x}$ componente $x$ de la velocidad; $t_{s}$ tiempo de subida hasta el punto más alto; $R$ alcance horizontal del obús entero; $v_\text{Ax}$ componente $x$ de la velocidad del fragmento pesado; $v_\text{Bx}$ componente $x$ de la velocidad del fragmento ligero; $x$ distancia horizontal desde el punto de lanzamiento; $\Delta E_{c}$ variación de la energía cinética (energía ganada o perdida); $M$ masa del obús (12,0 kg); $v_{0}$ velocidad inicial; $\alpha$ ángulo; $g$ aceleración de la gravedad; $P_{x}$ componente $x$ de la cantidad de movimiento total; $E_{c,después}$ energía cinética de los dos fragmentos justo después; $E_{c,antes}$ energía cinética del obús justo antes de estallar; $m_{i}$ masa de la partícula $i$; $x_{i}$ posición horizontal del fragmento $i$; $x_\text{cm}$ posición $x$ del centro de masa; $v_{y}$ componente $y$ de la velocidad; $x_{B}$ punto de caída del fragmento ligero (desde el lanzamiento).</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $m_{A}$ masa del fragmento pesado (9,00 kg); $m_{B}$ masa del fragmento ligero (3,00 kg); $v_{x}$ componente $x$ de la velocidad; $t_{s}$ tiempo de subida hasta el punto más alto; $R$ alcance horizontal del obús entero; $v_\text{Ax}$ componente $x$ de la velocidad del fragmento pesado; $v_\text{Bx}$ componente $x$ de la velocidad del fragmento ligero; $x$ distancia horizontal desde el punto de lanzamiento; $\Delta E_{c}$ variación de la energía cinética (energía ganada o perdida); $M$ masa del obús (12,0 kg); $v_{0}$ velocidad inicial; $\alpha$ ángulo; $g$ aceleración de la gravedad; $P$ cantidad de movimiento total del sistema; $E_{c,después}$ energía cinética de los dos fragmentos justo después; $E_{c,antes}$ energía cinética del obús justo antes de estallar; $m_{i}$ masa de la partícula $i$; $x_{i}$ posición horizontal del fragmento $i$; $x_\text{cm}$ posición $x$ del centro de masa; $v_{y}$ componente $y$ de la velocidad; $P_{x}$ componente $x$ de la cantidad de movimiento total; $x_{B}$ punto de caída del fragmento ligero (desde el lanzamiento).</p></div>
   <ol class="steps">
     <li><b>Masas:</b>
       $$m_A+m_B=12{,}0,\quad m_A=3\,m_B\ \Rightarrow\ m_A=9{,}00\ \text{kg (pesado)},\quad m_B=3{,}00\ \text{kg (ligero)}$$</li>
@@ -1079,9 +1092,9 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Conservación: $\vec P_{antes}=\vec P_{despu\acute es}$ y (elástico) $E_{c,antes}=E_{c,despu\acute es}$</li>
-      <li>B en reposo: $v_{A2}=\dfrac{m_A-m_B}{m_A+m_B}v_{A1}$, $v_{B2}=\dfrac{2m_A}{m_A+m_B}v_{A1}$</li>
+      <li>Base: $\vec P$ y $E_c$ conservadas ⇒ con B en reposo: $v_{A2}=\dfrac{m_A-m_B}{m_A+m_B}v_{A1}$, $v_{B2}=\dfrac{2m_A}{m_A+m_B}v_{A1}$</li>
       <li>Velocidad relativa: $v_{B2}-v_{A2}=-(v_{B1}-v_{A1})$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $P_\text{antes}$ cantidad de movimiento total antes del choque; $P_\text{después}$ cantidad de movimiento total después del choque; $E_{c,antes}$ energía cinética total antes del choque; $E_{c,después}$ energía cinética total después del choque; $v_{A2}$ velocidad de A después del choque; $m_{A}$ masa del cuerpo A; $m_{B}$ masa del cuerpo B; $v_{A1}$ velocidad de A antes del choque; $v_{B2}$ velocidad de B después del choque; $v_{B1}$ velocidad de B antes del choque; $P$ cantidad de movimiento total del sistema; $E_{c}$ energía cinética; $E_{c,f}$ energía cinética final; $E_{c,i}$ energía cinética inicial; $a$ número cualquiera (identidad algebraica $a^2-b^2=(a+b)(a-b)$); $b$ número cualquiera (identidad algebraica $a^2-b^2=(a+b)(a-b)$).</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $P_\text{antes}$ cantidad de movimiento total antes del choque; $P_\text{después}$ cantidad de movimiento total después del choque; $E_{c,antes}$ energía cinética total antes del choque; $E_{c,después}$ energía cinética total después del choque; $P$ cantidad de movimiento total del sistema; $E_{c}$ energía cinética; $v_{A2}$ velocidad de A después del choque; $m_{A}$ masa del cuerpo A; $m_{B}$ masa del cuerpo B; $v_{A1}$ velocidad de A antes del choque; $v_{B2}$ velocidad de B después del choque; $v_{B1}$ velocidad de B antes del choque; $E_{c,f}$ energía cinética final; $E_{c,i}$ energía cinética inicial; $a$ número cualquiera (identidad algebraica $a^2-b^2=(a+b)(a-b)$); $b$ número cualquiera (identidad algebraica $a^2-b^2=(a+b)(a-b)$).</p></div>
   <ol class="steps">
     <li><b>Choque y por qué se conserva $\vec P$.</b> Las fuerzas de interacción son internas, grandes y breves; las externas, si existen, tienen impulso despreciable en ese intervalo: $\vec P$ antes $=\vec P$ después.</li>
     <li><b>Clasificación.</b> Elástico: fuerzas de interacción conservativas y $E_c$ total final igual a la inicial. Inelástico: $E_{c,f}\lt E_{c,i}$. Totalmente inelástico: quedan unidos con la misma velocidad.</li>
@@ -1100,9 +1113,9 @@
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Conservación: $\sum\vec F_{ext}=0\Rightarrow\vec P$ constante; $\vec P=M\vec v_{cm}$</li>
-      <li>Impulso: $\vec F_{med}=\Delta{\vec p}/\Delta t$</li>
+      <li>Base: $\vec J=\vec F_{med}\Delta t=\Delta\vec p$ ⇒ $\vec F_{med}=\Delta{\vec p}/\Delta t$</li>
       <li>Reposo inicial: $\sum m_i\vec v_i=0$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $x$ eje $x$ de la figura; $y$ eje $y$ de la figura; $F_\text{ext}$ fuerza exterior resultante sobre el sistema; $P$ cantidad de movimiento total del sistema; $M$ masa del cuerpo mayor o masa total del sistema; $v_\text{cm}$ velocidad del centro de masa; $F_\text{med}$ fuerza media durante el choque; $p$ cantidad de movimiento (momento lineal); $\Delta t$ intervalo de tiempo; $m_{i}$ masa de la partícula $i$; $v_{i}$ velocidad de la partícula $i$; $m$ masa; $v$ velocidad; $F$ fuerza; $t$ tiempo; $v_{A}$ velocidad de la pieza A; $v_{B}$ velocidad de la pieza B; $v_{C}$ velocidad de la pieza C; $\Delta p$ variación de la cantidad de movimiento.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $x$ eje $x$ de la figura; $y$ eje $y$ de la figura; $F_\text{ext}$ fuerza exterior resultante sobre el sistema; $P$ cantidad de movimiento total del sistema; $M$ masa del cuerpo mayor o masa total del sistema; $v_\text{cm}$ velocidad del centro de masa; $J$ impulso; $F_\text{med}$ fuerza media durante el choque; $\Delta t$ intervalo de tiempo; $\Delta \vec$ variación de; $p$ cantidad de movimiento (momento lineal); $m_{i}$ masa de la partícula $i$; $v_{i}$ velocidad de la partícula $i$; $m$ masa; $v$ velocidad; $F$ fuerza; $t$ tiempo; $v_{A}$ velocidad de la pieza A; $v_{B}$ velocidad de la pieza B; $v_{C}$ velocidad de la pieza C; $\Delta p$ variación de la cantidad de movimiento.</p></div>
   <ol class="steps">
     <li><b>Desarrollo del tema.</b> $\vec p=m\vec v$; $\sum\vec F=d\vec p/dt$ (8.4); en un sistema de partículas las fuerzas internas forman pares acción-reacción que se anulan, $d\vec P/dt=\sum\vec F_{ext}$ (8.13); si $\sum\vec F_{ext}=0$, $\vec P$ es constante y se conserva <b>cada componente</b>. Es válido aunque haya fuerzas internas no conservativas (choques inelásticos, explosiones) y se relaciona con el centro de masa por $\vec P=M\vec v_{cm}$. Ejemplos: retroceso de un rifle, choques, cohetes.</li>
     <li><b>Cuestión 3.1a.</b> Las fuerzas externas (peso y normal) son verticales y se anulan, y no hay fricción: la cantidad de movimiento horizontal se conserva y era cero (reposo). Con masas iguales $m$: $m\vec v_A+m\vec v_B+m\vec v_C=0\Rightarrow\vec v_C=-(\vec v_A+\vec v_B)$. Con $\vec v_A=(-v_A,0)$ y $\vec v_B=(0,-v_B)$ resulta $\vec v_C=(+v_A,+v_B)$: <b>las dos componentes de C son positivas</b> (sale hacia el primer cuadrante). Además $|\vec v_C|=\sqrt{v_A^2+v_B^2}$ es mayor que $v_A$ y que $v_B$: <b>C es la más rápida</b>.</li>
@@ -1172,23 +1185,27 @@
 </details>
 <h2 id="chuleta"><span class="n">8</span>Chuleta, errores frecuentes y lista de comprobación</h2>
 <table>
-<tr><th>Concepto</th><th>Fórmula (ec. de U)</th></tr>
+<tr><th colspan="2">Fórmulas base (las del resumen del capítulo)</th></tr>
 <tr><td>Cantidad de movimiento</td><td>$\vec p=m\vec v$, $p_x=mv_x$; unidad kg·m/s; $\sum\vec F=d\vec p/dt$</td></tr>
-<tr><td>Impulso</td><td>$\vec J=\sum\vec F\Delta t$, $\vec J=\int\sum\vec F\,dt$, $\vec J=\vec F_{med}\Delta t$; unidad N·s; área bajo la gráfica $F$–$t$</td></tr>
+<tr><td>Impulso</td><td>$\vec J=\sum\vec F\Delta t$, $\vec J=\int\sum\vec F\,dt$; unidad N·s; área bajo la gráfica $F$–$t$</td></tr>
 <tr><td>Teorema impulso–cantidad de movimiento</td><td>$\vec J=\vec p_2-\vec p_1=\Delta{\vec p}$; por componentes</td></tr>
 <tr><td>Sistema de partículas</td><td>$\vec P=\sum m_i\vec v_i$; $d\vec P/dt=\sum\vec F_{ext}$</td></tr>
 <tr><td>Conservación de $\vec P$</td><td>si $\sum\vec F_{ext}=0$ (o es despreciable durante el choque): $\vec P$ antes $=\vec P$ después, por componentes</td></tr>
-<tr><td>Choque totalmente inelástico</td><td>$m_A\vec v_{A1}+m_B\vec v_{B1}=(m_A+m_B)\vec v_2$; con B en reposo, $E_{c,2}/E_{c,1}=m_A/(m_A+m_B)$</td></tr>
-<tr><td>Choque elástico 1D, B en reposo</td><td>$v_{A2}=\dfrac{m_A-m_B}{m_A+m_B}v_{A1}$, $v_{B2}=\dfrac{2m_A}{m_A+m_B}v_{A1}$</td></tr>
-<tr><td>Choque elástico 1D, caso general</td><td>$P$ se conserva y $v_{B2}-v_{A2}=-(v_{B1}-v_{A1})$</td></tr>
+<tr><td>Tipos de choque</td><td>elástico: $E_c$ conservada, velocidades relativas de igual magnitud; inelástico: $E_c$ final menor; totalmente inelástico: misma $\vec v$ final</td></tr>
+<tr><td>Centro de masa</td><td>$\vec r_{cm}=\dfrac{\sum m_i\vec r_i}{\sum m_i}$; $\vec P=M\vec v_{cm}$; $\sum\vec F_{ext}=M\vec a_{cm}$</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Impulso con fuerza media</td><td>$\vec J=\vec F_{med}\Delta t$ (fuerza constante en $\int\vec F\,dt$)</td></tr>
+<tr><td>Choque totalmente inelástico</td><td>$m_A\vec v_{A1}+m_B\vec v_{B1}=(m_A+m_B)\vec v_2$ ($\vec P$ y misma velocidad final); con B en reposo, $E_{c,2}/E_{c,1}=m_A/(m_A+m_B)$</td></tr>
+<tr><td>Choque elástico 1D, caso general</td><td>$P$ se conserva y $v_{B2}-v_{A2}=-(v_{B1}-v_{A1})$ (de $P$ y $E_c$)</td></tr>
+<tr><td>Choque elástico 1D, B en reposo</td><td>$v_{A2}=\dfrac{m_A-m_B}{m_A+m_B}v_{A1}$, $v_{B2}=\dfrac{2m_A}{m_A+m_B}v_{A1}$ (resolver el sistema anterior con $v_{B1}=0$)</td></tr>
 <tr><td>Coeficiente de restitución (propio)</td><td>$e=-\dfrac{v_{B2x}-v_{A2x}}{v_{B1x}-v_{A1x}}$; $\Delta E_c=-\tfrac12\mu(1-e^2)(v_{A1x}-v_{B1x})^2$</td></tr>
-<tr><td>Centro de masa</td><td>$\vec r_{cm}=\dfrac{\sum m_i\vec r_i}{\sum m_i}$; $M\vec v_{cm}=\vec P$</td></tr>
-<tr><td>Movimiento del centro de masa</td><td>$\sum\vec F_{ext}=M\vec a_{cm}$; sin fuerzas externas, $\vec v_{cm}$ constante y $\sum m_i\Delta x_i=0$ si parte del reposo</td></tr>
-<tr><td>Cohete</td><td>$m\,dv=-v_{esc}\,dm$; empuje $F=-v_{esc}\,dm/dt$; $a=-\dfrac{v_{esc}}{m}\dfrac{dm}{dt}$; $v-v_0=v_{esc}\ln\dfrac{m_0}{m}$; con gravedad, $m\,dv/dt=F-mg$</td></tr>
+<tr><td>Movimiento del centro de masa</td><td>$\vec v_{cm}=\sum m_i\vec v_i/M$ (derivando $\vec r_{cm}$); sin fuerzas externas, $\vec v_{cm}$ constante y $\sum m_i\Delta x_i=0$ si parte del reposo</td></tr>
+<tr><td>Cohete</td><td>$m\,dv=-v_{esc}\,dm$ ($\vec P$ cohete + gases); empuje $F=-v_{esc}\,dm/dt$; $a=-\dfrac{v_{esc}}{m}\dfrac{dm}{dt}$; $v-v_0=v_{esc}\ln\dfrac{m_0}{m}$; con gravedad, $m\,dv/dt=F-mg$</td></tr>
 <tr><td>Explosión desde el reposo</td><td>$\vec P=0$: $p$ igual y opuesta; $E_c=p^2/2m$ (energía en razón inversa a la masa); el centro de masa sigue su trayectoria</td></tr>
+<tr><th colspan="2">Extras del libro (no están en el resumen)</th></tr>
 <tr><td>Choque + algo después</td><td>$P$ en el choque; <b>energía</b> (resorte, péndulo) o cinemática (proyectil, MAS) <i>después</i>; nunca energía a través de un choque inelástico</td></tr>
 </table>
-<p class="donde"><b>Símbolos:</b> $p$ cantidad de movimiento (momento lineal); $m$ masa; $v$ velocidad; $p_{x}$ componente $x$ de la cantidad de movimiento; $v_{x}$ componente $x$ de la velocidad; $F$ fuerza; $t$ tiempo; $J$ impulso; $\Delta t$ intervalo de tiempo; $F_\text{med}$ fuerza media durante el choque; $p_{2}$ cantidad de movimiento final; $p_{1}$ cantidad de movimiento inicial; $P$ cantidad de movimiento total del sistema; $m_{i}$ masa de la partícula $i$; $v_{i}$ velocidad de la partícula $i$; $F_\text{ext}$ fuerza exterior resultante sobre el sistema; $m_{A}$ masa del cuerpo A; $v_{A1}$ velocidad de A antes del choque; $m_{B}$ masa del cuerpo B; $v_{B1}$ velocidad de B antes del choque; $v_{2}$ velocidad después del choque; $E_{c,2}$ energía cinética después del choque; $E_{c,1}$ energía cinética antes del choque; $v_{A2}$ velocidad de A después del choque; $v_{B2}$ velocidad de B después del choque; $e$ coeficiente de restitución; $v_{B2x}$ componente $x$ de la velocidad de B después del choque; $v_{A2x}$ componente $x$ de la velocidad de A después del choque; $v_{B1x}$ componente $x$ de la velocidad de B antes del choque; $v_{A1x}$ componente $x$ de la velocidad de A antes del choque; $\Delta E_{c}$ variación de la energía cinética (energía ganada o perdida); $\mu$ masa reducida, $\mu=\dfrac{m_Am_B}{m_A+m_B}$; $r_\text{cm}$ posición del centro de masa; $r_{i}$ posición de la partícula $i$; $M$ masa del cuerpo mayor o masa total del sistema; $v_\text{cm}$ velocidad del centro de masa; $a_\text{cm}$ aceleración del centro de masa; $\Delta x_{i}$ variación de posición en el eje $x$ de la partícula $i$; $v_\text{esc}$ velocidad de escape de los gases (relativa al cohete); $a$ aceleración; $v_{0}$ velocidad inicial; $m_{0}$ masa inicial; $g$ aceleración de la gravedad; $E_{c}$ energía cinética.</p>
+<p class="donde"><b>Símbolos:</b> $p$ cantidad de movimiento (momento lineal); $m$ masa; $v$ velocidad; $p_{x}$ componente $x$ de la cantidad de movimiento; $v_{x}$ componente $x$ de la velocidad; $F$ fuerza; $t$ tiempo; $J$ impulso; $\Delta t$ intervalo de tiempo; $p_{2}$ cantidad de movimiento final; $p_{1}$ cantidad de movimiento inicial; $P$ cantidad de movimiento total del sistema; $m_{i}$ masa de la partícula $i$; $v_{i}$ velocidad de la partícula $i$; $F_\text{ext}$ fuerza exterior resultante sobre el sistema; $E_{c}$ energía cinética; $r_\text{cm}$ posición del centro de masa; $r_{i}$ posición de la partícula $i$; $M$ masa del cuerpo mayor o masa total del sistema; $v_\text{cm}$ velocidad del centro de masa; $a_\text{cm}$ aceleración del centro de masa; $F_\text{med}$ fuerza media durante el choque; $m_{A}$ masa del cuerpo A; $v_{A1}$ velocidad de A antes del choque; $m_{B}$ masa del cuerpo B; $v_{B1}$ velocidad de B antes del choque; $v_{2}$ velocidad después del choque; $E_{c,2}$ energía cinética después del choque; $E_{c,1}$ energía cinética antes del choque; $v_{B2}$ velocidad de B después del choque; $v_{A2}$ velocidad de A después del choque; $e$ coeficiente de restitución; $v_{B2x}$ componente $x$ de la velocidad de B después del choque; $v_{A2x}$ componente $x$ de la velocidad de A después del choque; $v_{B1x}$ componente $x$ de la velocidad de B antes del choque; $v_{A1x}$ componente $x$ de la velocidad de A antes del choque; $\Delta E_{c}$ variación de la energía cinética (energía ganada o perdida); $\mu$ masa reducida, $\mu=\dfrac{m_Am_B}{m_A+m_B}$; $\Delta x_{i}$ variación de posición en el eje $x$ de la partícula $i$; $v_\text{esc}$ velocidad de escape de los gases (relativa al cohete); $a$ aceleración; $v_{0}$ velocidad inicial; $m_{0}$ masa inicial; $g$ aceleración de la gravedad.</p>
 <div class="box warn"><span class="h">Otros errores frecuentes de este tema</span>
 <ul>
     <li>Imponer la conservación de la energía cinética en un choque que no es elástico (o a través de un choque inelástico, p. ej. bala-bloque-resorte).</li>

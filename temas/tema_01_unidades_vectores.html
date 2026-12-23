@@ -59,15 +59,29 @@
 </div>
 <p style="font-size:.9rem;color:var(--mut)">Es la «Estrategia para resolver problemas 1.1» del libro (IPEE: Identificar, Plantear, Ejecutar, Evaluar). <span class="src" data-l="U" data-ref="U §1.2, Estrategia para resolver problemas 1.1, p. 3">U p.3</span></p>
 
-<h3>Las 6 reglas y fórmulas que hay que saber</h3>
+<h3>Las fórmulas base (son las del resumen del capítulo)</h3>
+<p>Solo hay que memorizar estas. Las demás se <b>deducen</b> de ellas (tabla siguiente).</p>
 <table>
 <tr><th>Regla o fórmula</th><th>Cuándo se usa</th></tr>
-<tr><td>Factor unitario: $\dfrac{1\ \text{km}}{1000\ \text{m}}=1$; en áreas y volúmenes el factor va <b>al cuadrado o al cubo</b></td><td>«exprese en m/s», «en kg/m³», datos en km/h, g/cm³, cm², litros, millas…</td></tr>
+<tr><td>Ecuaciones dimensionalmente congruentes: solo se suman términos con las mismas unidades; unidades SI básicas: m, kg, s</td><td>«comprueba que la fórmula es coherente», «exprese en unidades del SI».</td></tr>
 <tr><td>Cifras significativas: en $\times\div$ manda el dato con <b>menos cifras</b>; en $+-$ manda el <b>decimal</b> menos preciso</td><td>«con el número correcto de cifras significativas», y al dar cualquier resultado final.</td></tr>
-<tr><td>$A_x=A\cos\theta,\quad A_y=A\sin\theta$ $\ $($\theta$ desde $+x$, antihorario)</td><td>Te dan un vector como «módulo y ángulo» y tienes que sumarlo o restarlo.</td></tr>
-<tr><td>$A=\sqrt{A_x^2+A_y^2},\quad\tan\theta=\dfrac{A_y}{A_x}$ $\ $(si $A_x\lt 0$, suma 180°)</td><td>Tienes las componentes y te piden «magnitud y dirección».</td></tr>
+<tr><td>$R_x=A_x+B_x,\quad R_y=A_y+B_y,\quad R_z=A_z+B_z$</td><td>suma de vectores dados por componentes.</td></tr>
+<tr><td>$\vec A=A_x\hat\imath+A_y\hat\jmath+A_z\hat k$</td><td>escribir un vector con vectores unitarios.</td></tr>
 <tr><td>$\vec A\cdot\vec B=AB\cos\phi=A_xB_x+A_yB_y+A_zB_z$</td><td>«producto escalar», «ángulo entre dos vectores», «¿son perpendiculares?» (y en el tema 6: trabajo).</td></tr>
-<tr><td>$|\vec A\times\vec B|=AB\sin\phi$; $\ C_z=A_xB_y-A_yB_x$; dirección: mano derecha</td><td>«producto vectorial», «vector perpendicular a ambos», «área del paralelogramo» (y en el tema 10: momento de una fuerza).</td></tr>
+<tr><td>$|\vec A\times\vec B|=AB\sin\phi$; $\ C_x=A_yB_z-A_zB_y$, $C_y=A_zB_x-A_xB_z$, $C_z=A_xB_y-A_yB_x$; dirección: mano derecha</td><td>«producto vectorial», «vector perpendicular a ambos», «área del paralelogramo» (y en el tema 10: momento de una fuerza).</td></tr>
+</table>
+
+<h3>Cómo sacar todas las demás a partir de esas</h3>
+<table>
+<tr><th>Fórmula derivada</th><th>Cómo se obtiene</th></tr>
+<tr><td>Factor unitario $\dfrac{1\ \text{km}}{1000\ \text{m}}=1$; en áreas y volúmenes, al cuadrado o al cubo</td><td>Multiplicar por 1 no cambia la cantidad; si la unidad está al cuadrado, el factor también.</td></tr>
+<tr><td>$A_x=A\cos\theta,\quad A_y=A\sin\theta$ ($\theta$ desde $+x$, antihorario)</td><td>Triángulo rectángulo formado por el vector y sus componentes (trigonometría).</td></tr>
+<tr><td>$A=\sqrt{A_x^2+A_y^2},\quad\tan\theta=\dfrac{A_y}{A_x}$ (si $A_x\lt 0$, suma 180°)</td><td>Pitágoras en ese mismo triángulo; la tangente es cateto opuesto entre contiguo.</td></tr>
+<tr><td>$\vec A-\vec B=(A_x-B_x)\hat\imath+(A_y-B_y)\hat\jmath$</td><td>$\vec A+(-\vec B)$ con la suma por componentes.</td></tr>
+<tr><td>$\cos\phi=\dfrac{\vec A\cdot\vec B}{AB}$; $\vec A\cdot\vec B=0$ si son perpendiculares</td><td>Se despeja $\cos\phi$ de $\vec A\cdot\vec B=AB\cos\phi$ (con $\phi=90^\circ$, $\cos\phi=0$).</td></tr>
+<tr><td>$\hat\imath\cdot\hat\imath=1$, $\hat\imath\cdot\hat\jmath=0$; $\ \hat\imath\times\hat\jmath=\hat k$, $\hat\jmath\times\hat\imath=-\hat k$, $\hat\imath\times\hat\imath=0$</td><td>Del producto escalar y del vectorial con $\phi=0^\circ$ o $90^\circ$ entre unitarios (módulo 1); la mano derecha da el signo.</td></tr>
+<tr><td>$\vec B\times\vec A=-\vec A\times\vec B$</td><td>Al cambiar el orden, la regla de la mano derecha invierte el sentido.</td></tr>
+<tr><td>En el plano $xy$: $C_z=A_xB_y-A_yB_x$</td><td>Con $A_z=B_z=0$, las componentes $C_x$ y $C_y$ del producto vectorial se anulan.</td></tr>
 </table>
 <p class="donde"><b>Símbolos:</b> $A_{x}$ componente x del vector $\vec A$; $A$ vector $\vec A$; $\theta$ ángulo (medido desde el eje que indica el enunciado); $A_{y}$ componente y del vector $\vec A$; $x$ coordenada $x$ (eje horizontal); $B$ vector $\vec B$; $\phi$ ángulo (medido desde el eje que indica el enunciado); $B_{x}$ componente x del vector $\vec B$; $B_{y}$ componente y del vector $\vec B$; $A_{z}$ componente z del vector $\vec A$; $B_{z}$ componente z del vector $\vec B$; $C_{z}$ componente z del vector $\vec C$.</p>
 
@@ -397,7 +411,7 @@ $$\vec A\cdot\vec B=AB\cos\phi\quad(1.16)\qquad\vec A\cdot\vec B=A_xB_x+A_yB_y+A
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Producto escalar por componentes: $\vec A\cdot\vec B=A_xB_x+A_yB_y$ (un número)</li>
-      <li>Ángulo entre vectores: $\cos\phi=\dfrac{\vec A\cdot\vec B}{A\,B}$</li>
+      <li>Base: $\vec A\cdot\vec B=AB\cos\phi$ ⇒ ángulo entre vectores: $\cos\phi=\dfrac{\vec A\cdot\vec B}{A\,B}$</li>
     </ul>    <p class="donde"><b>Donde:</b> $A$ vector $\vec A$; $B$ vector $\vec B$; $\phi$ ángulo (medido desde el eje que indica el enunciado); $A_{x}$ componente x del vector $\vec A$; $B_{x}$ componente x del vector $\vec B$; $A_{y}$ componente y del vector $\vec A$; $B_{y}$ componente y del vector $\vec B$.</p></div>
   <ol class="steps">
     <li><b>Módulos:</b>
@@ -455,7 +469,7 @@ $$\vec A\cdot\vec B=AB\cos\phi\quad(1.16)\qquad\vec A\cdot\vec B=A_xB_x+A_yB_y+A
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Componentes: ángulo desde $+x$: $B_x=B\cos\theta$, $B_y=B\sin\theta$; ángulo desde $+y$: $B_x=B\sin\theta$, $B_y=B\cos\theta$</li>
+      <li>Base: $\vec A=A_x\hat\imath+A_y\hat\jmath$ y la suma por componentes. Las componentes salen del triángulo rectángulo: ángulo desde $+x$: $B_x=B\cos\theta$, $B_y=B\sin\theta$; ángulo desde $+y$: $B_x=B\sin\theta$, $B_y=B\cos\theta$</li>
       <li>Suma/resta por componentes; magnitud $R=\sqrt{R_x^2+R_y^2}$; ángulo $\theta=\arctan\dfrac{R_y}{R_x}$ (corregir el cuadrante)</li>
     </ul>    <p class="donde"><b>Donde:</b> $A_{x}$ componente x del vector $\vec A$; $A_{y}$ componente y del vector $\vec A$; $B_{x}$ componente x del vector $\vec B$; $B_{y}$ componente y del vector $\vec B$; $C_{x}$ componente x del vector $\vec C$; $C_{y}$ componente y del vector $\vec C$; $C$ vector $\vec C$; $\theta$ ángulo (medido desde el eje que indica el enunciado); $D_{x}$ componente x del vector $\vec D$; $D_{y}$ componente y del vector $\vec D$; $D$ vector $\vec D$; $A$ vector $\vec A$; $y$ posición en el eje $y$; $B$ vector $\vec B$; $x$ coordenada $x$ (eje horizontal); $R$ vector resultante (suma de vectores); $R_{x}$ componente x del vector resultante; $R_{y}$ componente y del vector resultante.</p></div>
   <ol class="steps">
@@ -491,7 +505,7 @@ $$\vec A\cdot\vec B=AB\cos\phi\quad(1.16)\qquad\vec A\cdot\vec B=A_xB_x+A_yB_y+A
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
       <li>Magnitud del producto vectorial: $|\vec A\times\vec B|=A\,B\sin\phi$ ($\phi$ = ángulo entre los vectores)</li>
-      <li>Dirección: regla de la mano derecha; $C_z=A_xB_y-A_yB_x$; $\vec B\times\vec A=-\vec A\times\vec B$</li>
+      <li>Dirección: regla de la mano derecha; base: $C_z=A_xB_y-A_yB_x$; al cambiar el orden, la mano derecha invierte el sentido ⇒ $\vec B\times\vec A=-\vec A\times\vec B$</li>
     </ul>    <p class="donde"><b>Donde:</b> $\phi$ ángulo (medido desde el eje que indica el enunciado); $A$ vector $\vec A$; $B$ vector $\vec B$; $A_{x}$ componente x del vector $\vec A$; $A_{y}$ componente y del vector $\vec A$; $B_{x}$ componente x del vector $\vec B$; $B_{y}$ componente y del vector $\vec B$; $C_{z}$ componente z del vector $\vec C$; $z$ posición en el eje $z$; $x$ coordenada $x$ (eje horizontal).</p></div>
   <ol class="steps">
     <li><b>Ángulo entre los vectores</b> (uno por encima del eje $x$, otro por debajo):
@@ -557,9 +571,9 @@ $$\vec A\cdot\vec B=AB\cos\phi\quad(1.16)\qquad\vec A\cdot\vec B=A_xB_x+A_yB_y+A
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>$\hat\imath\times\hat\jmath=\hat k$, $\hat\jmath\times\hat\imath=-\hat k$, $\hat\imath\times\hat\imath=\hat\jmath\times\hat\jmath=0$</li>
-      <li>Por componentes (plano $xy$): $C_z=A_xB_y-A_yB_x$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $A$ vector $\vec A$; $B$ vector $\vec B$; $k$ vector unitario $\hat k$ (eje $z$); $C_{z}$ componente z del vector $\vec C$; $A_{x}$ componente x del vector $\vec A$; $B_{y}$ componente y del vector $\vec B$; $A_{y}$ componente y del vector $\vec A$; $B_{x}$ componente x del vector $\vec B$; $x$ coordenada $x$ (eje horizontal); $y$ posición en el eje $y$.</p></div>
+      <li>Base: $|\vec A\times\vec B|=AB\sin\phi$ con módulo 1 y mano derecha ⇒ $\hat\imath\times\hat\jmath=\hat k$, $\hat\jmath\times\hat\imath=-\hat k$, $\hat\imath\times\hat\imath=\hat\jmath\times\hat\jmath=0$</li>
+      <li>Base: componentes del producto vectorial; con $A_z=B_z=0$, solo queda $C_z=A_xB_y-A_yB_x$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $A$ vector $\vec A$; $B$ vector $\vec B$; $k$ vector unitario $\hat k$ (eje $z$); $C_{z}$ componente z del vector $\vec C$; $A_{x}$ componente x del vector $\vec A$; $B_{y}$ componente y del vector $\vec B$; $A_{y}$ componente y del vector $\vec A$; $B_{x}$ componente x del vector $\vec B$; $\phi$ ángulo (medido desde el eje que indica el enunciado); $A_{z}$ componente z del vector $\vec A$; $B_{z}$ componente z del vector $\vec B$.</p></div>
   <ol class="steps">
     <li><b>Desarrollo término a término</b> (solo sobreviven los productos $\hat\imath\times\hat\jmath$ y $\hat\jmath\times\hat\imath$):
       $$\vec A\times\vec B=(4\hat\imath+7\hat\jmath)\times(5\hat\imath-2\hat\jmath)=4(-2)(\hat\imath\times\hat\jmath)+7(5)(\hat\jmath\times\hat\imath)=-8\hat k-35\hat k=\mathbf{-43.0\,\hat k}$$</li>
@@ -577,7 +591,7 @@ $$\vec A\cdot\vec B=AB\cos\phi\quad(1.16)\qquad\vec A\cdot\vec B=A_xB_x+A_yB_y+A
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>$|\vec A|=\sqrt{A_x^2+A_y^2}$; resta por componentes: $\vec A-\vec B=(A_x-B_x)\hat\imath+(A_y-B_y)\hat\jmath$</li>
+      <li>Base: suma por componentes con $-\vec B$ ⇒ resta por componentes (Pitágoras para el módulo, $|\vec A|=\sqrt{A_x^2+A_y^2}$): $\vec A-\vec B=(A_x-B_x)\hat\imath+(A_y-B_y)\hat\jmath$</li>
       <li>Ángulo: $\theta=\arctan\dfrac{R_y}{R_x}$ (corregir el cuadrante)</li>
     </ul>    <p class="donde"><b>Donde:</b> $A$ vector $\vec A$; $B$ vector $\vec B$; $R$ vector resultante (suma de vectores); $\theta$ ángulo (medido desde el eje que indica el enunciado); $A_{x}$ componente x del vector $\vec A$; $A_{y}$ componente y del vector $\vec A$; $B_{x}$ componente x del vector $\vec B$; $B_{y}$ componente y del vector $\vec B$; $R_{y}$ componente y del vector resultante; $R_{x}$ componente x del vector resultante.</p></div>
   <ol class="steps">
@@ -648,22 +662,25 @@ $$\vec A\cdot\vec B=AB\cos\phi\quad(1.16)\qquad\vec A\cdot\vec B=A_xB_x+A_yB_y+A
   <span class="src" data-l="P" data-ref="Guion propio basado en U cap. 1, §1.3-1.10">P</span></div>
 <h2 id="chuleta"><span class="n">10</span>Chuleta, errores frecuentes y lista de comprobación</h2>
 <table>
-<tr><th>Concepto</th><th>Fórmula o regla (ec. de U)</th></tr>
-<tr><td>Unidades SI básicas (mecánica)</td><td>metro (m), kilogramo (kg), segundo (s); prefijos: n $10^{-9}$, µ $10^{-6}$, m $10^{-3}$, c $10^{-2}$, k $10^{3}$, M $10^{6}$, G $10^{9}$</td></tr>
-<tr><td>Conversión</td><td>multiplicar por factores que valen 1; $1\ \text{cm}^3=10^{-6}\ \text{m}^3$; $1\ \text{g/cm}^3=10^3\ \text{kg/m}^3$; $1\ \text{km/h}=\tfrac{1}{3.6}\ \text{m/s}$</td></tr>
-<tr><td>Equivalencias útiles</td><td>1 in = 2.54 cm (exacta); 1 ft = 0.3048 m; 1 mi = 1.609 km; 1 h = 3600 s</td></tr>
+<tr><th colspan="2">Fórmulas base (las del resumen del capítulo)</th></tr>
+<tr><td>Unidades SI básicas (mecánica)</td><td>metro (m), kilogramo (kg), segundo (s); prefijos: n $10^{-9}$, µ $10^{-6}$, m $10^{-3}$, c $10^{-2}$, k $10^{3}$, M $10^{6}$, G $10^{9}$; solo se suman términos con las mismas unidades</td></tr>
 <tr><td>Cifras significativas</td><td>$\times\div$: tantas como el dato con menos cifras. $+-$: hasta el decimal del dato menos preciso. Redondear (no truncar) y solo al final</td></tr>
-<tr><td>Estimación</td><td>datos redondos, factores encadenados, resultado con 1 cifra o como potencia de 10</td></tr>
-<tr><td>Vectores</td><td>$\vec A-\vec B=\vec A+(-\vec B)$; $|\vec A+\vec B|=A+B$ solo si son paralelos</td></tr>
-<tr><td>Componentes</td><td>$A_x=A\cos\theta,\ A_y=A\sin\theta$, $\theta$ desde $+x$ antihorario</td></tr>
-<tr><td>Módulo y dirección</td><td>$A=\sqrt{A_x^2+A_y^2}$; $\tan\theta=A_y/A_x$: si $A_x\lt 0$, sumar 180°</td></tr>
 <tr><td>Suma por componentes</td><td>$R_x=A_x+B_x,\ R_y=A_y+B_y,\ R_z=A_z+B_z$</td></tr>
-<tr><td>Vectores unitarios</td><td>$\vec A=A_x\hat\imath+A_y\hat\jmath+A_z\hat k$; $A=\sqrt{A_x^2+A_y^2+A_z^2}$</td></tr>
-<tr><td>Producto escalar</td><td>$\vec A\cdot\vec B=AB\cos\phi$ $=A_xB_x+A_yB_y+A_zB_z$; $\hat\imath\cdot\hat\imath=1$, $\hat\imath\cdot\hat\jmath=0$; $=0$ si son perpendiculares</td></tr>
-<tr><td>Producto vectorial</td><td>$|\vec A\times\vec B|=AB\sin\phi$, mano derecha; $\vec B\times\vec A=-\vec A\times\vec B$; $\hat\imath\times\hat\jmath=\hat k$, $\hat\jmath\times\hat k=\hat\imath$, $\hat k\times\hat\imath=\hat\jmath$</td></tr>
-<tr><td>Producto vectorial (componentes)</td><td>$C_x=A_yB_z-A_zB_y,\ C_y=A_zB_x-A_xB_z,\ C_z=A_xB_y-A_yB_x$</td></tr>
+<tr><td>Vectores unitarios</td><td>$\vec A=A_x\hat\imath+A_y\hat\jmath+A_z\hat k$</td></tr>
+<tr><td>Producto escalar</td><td>$\vec A\cdot\vec B=AB\cos\phi$ $=A_xB_x+A_yB_y+A_zB_z$</td></tr>
+<tr><td>Producto vectorial</td><td>$|\vec A\times\vec B|=AB\sin\phi$, mano derecha; $C_x=A_yB_z-A_zB_y,\ C_y=A_zB_x-A_xB_z,\ C_z=A_xB_y-A_yB_x$</td></tr>
+<tr><th colspan="2">Se deducen de las anteriores (cómo sale cada una)</th></tr>
+<tr><td>Conversión</td><td>multiplicar por factores que valen 1 (en áreas y volúmenes, al cuadrado o al cubo); $1\ \text{cm}^3=10^{-6}\ \text{m}^3$; $1\ \text{g/cm}^3=10^3\ \text{kg/m}^3$; $1\ \text{km/h}=\tfrac{1}{3.6}\ \text{m/s}$</td></tr>
+<tr><td>Resta de vectores</td><td>$\vec A-\vec B=\vec A+(-\vec B)$ (suma por componentes con $-\vec B$); $|\vec A+\vec B|=A+B$ solo si son paralelos</td></tr>
+<tr><td>Componentes</td><td>$A_x=A\cos\theta,\ A_y=A\sin\theta$, $\theta$ desde $+x$ antihorario (triángulo rectángulo)</td></tr>
+<tr><td>Módulo y dirección</td><td>$A=\sqrt{A_x^2+A_y^2}$ (Pitágoras; en 3D $\sqrt{A_x^2+A_y^2+A_z^2}$); $\tan\theta=A_y/A_x$: si $A_x\lt 0$, sumar 180°</td></tr>
+<tr><td>Ángulo entre vectores</td><td>$\cos\phi=\dfrac{\vec A\cdot\vec B}{AB}$; producto escalar $=0$ si son perpendiculares</td></tr>
+<tr><td>Unitarios entre sí</td><td>$\hat\imath\cdot\hat\imath=1$, $\hat\imath\cdot\hat\jmath=0$; $\hat\imath\times\hat\jmath=\hat k$, $\hat\jmath\times\hat k=\hat\imath$, $\hat k\times\hat\imath=\hat\jmath$; $\vec B\times\vec A=-\vec A\times\vec B$</td></tr>
+<tr><th colspan="2">Extras del libro (no están en el resumen)</th></tr>
+<tr><td>Equivalencias útiles</td><td>1 in = 2.54 cm (exacta); 1 ft = 0.3048 m; 1 mi = 1.609 km; 1 h = 3600 s</td></tr>
+<tr><td>Estimación</td><td>datos redondos, factores encadenados, resultado con 1 cifra o como potencia de 10</td></tr>
 </table>
-<p class="donde"><b>Símbolos:</b> $A$ vector $\vec A$; $B$ vector $\vec B$; $A_{x}$ componente x del vector $\vec A$; $\theta$ ángulo (medido desde el eje que indica el enunciado); $A_{y}$ componente y del vector $\vec A$; $x$ coordenada $x$ (eje horizontal); $R_{x}$ componente x del vector resultante; $B_{x}$ componente x del vector $\vec B$; $R_{y}$ componente y del vector resultante; $B_{y}$ componente y del vector $\vec B$; $R_{z}$ componente z del vector resultante; $A_{z}$ componente z del vector $\vec A$; $B_{z}$ componente z del vector $\vec B$; $k$ vector unitario $\hat k$ (eje $z$); $\phi$ ángulo (medido desde el eje que indica el enunciado); $C_{x}$ componente x del vector $\vec C$; $C_{y}$ componente y del vector $\vec C$; $C_{z}$ componente z del vector $\vec C$.</p>
+<p class="donde"><b>Símbolos:</b> $R_{x}$ componente x del vector resultante; $A_{x}$ componente x del vector $\vec A$; $B_{x}$ componente x del vector $\vec B$; $R_{y}$ componente y del vector resultante; $A_{y}$ componente y del vector $\vec A$; $B_{y}$ componente y del vector $\vec B$; $R_{z}$ componente z del vector resultante; $A_{z}$ componente z del vector $\vec A$; $B_{z}$ componente z del vector $\vec B$; $A$ vector $\vec A$; $k$ vector unitario $\hat k$ (eje $z$); $B$ vector $\vec B$; $\phi$ ángulo (medido desde el eje que indica el enunciado); $C_{x}$ componente x del vector $\vec C$; $C_{y}$ componente y del vector $\vec C$; $C_{z}$ componente z del vector $\vec C$; $\theta$ ángulo (medido desde el eje que indica el enunciado); $x$ coordenada $x$ (eje horizontal).</p>
 <ul class="checklist">
   <li>Sé aplicar los cuatro pasos IPEE y explicar qué es un modelo idealizado (§1).</li>
   <li>Sé las unidades básicas del SI y los prefijos más usados (§2).</li>
