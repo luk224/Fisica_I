@@ -1,5 +1,15 @@
 <p class="enun">Para probar una protección antibalas, se dispara una bala de 10 g de masa contra una pieza de un nuevo material que se encuentra en el suelo, de forma que la trayectoria de la bala es perpendicular sobre el material. La bala queda incrustada en el material penetrando 2 m de profundidad. Si la bala se disparó a 100 m/s y se supone que la aceleración de la bala al incrustarse es constante, calcular: (a) el valor de la deceleración de la bala; (b) ¿qué fuerza ejerció el material sobre la bala para frenarla?; (c) ¿qué tiempo tardó la bala hasta pararse desde que entró en contacto con el material? Considere $g=9{,}81$ m/s². (3 puntos.) <span class="src" data-l="P" data-ref="Este mismo problema ya se resolvió por cinemática en el tema 2">→ tema 2</span></p>
 {{fig:x5-planteamiento}}
+  <div class="box intu"><span class="h">Idea física</span>
+    <p>Nos dan una distancia y dos velocidades, pero no tiempos: es un problema de <b>trabajo y energía</b>. La bala llega con $50$ J de energía cinética y la pierde toda al empujar el material a lo largo de $2$ m; la fuerza media que la frena es esa energía dividida por la distancia (más una pequeña corrección por el peso, que va a favor del movimiento).</p>
+    <p>El tiempo no sale del teorema: para él hace falta la cinemática de la aceleración constante.</p> <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X5">P</span></div>
+  <div class="box def"><span class="h">Repaso exprés (por si hace años que no lo ves)</span>
+    <ul>
+      <li><b>Energía cinética:</b> $E_c=\tfrac12mv^2$ (con la masa en kg: $10\ \text{g}=0{,}010$ kg).</li>
+      <li><b>Trabajo de una fuerza constante:</b> $W=F\,s\cos\phi$, con $\phi$ el ángulo entre la fuerza y el desplazamiento: positivo a favor ($\phi=0$) y negativo en contra ($\phi=180^\circ$).</li>
+      <li><b>Aceleración constante:</b> la velocidad media es $(v_1+v_2)/2$; por tanto $d=\bar v\,t$.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X5">P</span></div>
 {{fig:bala-que-penetra-2-m-en-un-material-balance-de-t}}
 
   <p>Este problema ya está resuelto por cinemática en el <a href="tema_02_movimiento_rectilineo.html">tema 2</a>. Aquí, <b>el mismo por trabajo-energía</b>: nos dan distancia y rapideces, no tiempos (Estrategia 6.1).</p>
@@ -15,7 +25,7 @@
       <li>Trabajo de una fuerza constante: $W=F\,s\cos\phi$</li>
       <li>Teorema trabajo-energía: $W_{tot}=E_{c,2}-E_{c,1}$</li>
       <li>Segunda ley: $\sum F=m\,a$; velocidad media (a constante): $\bar v=\dfrac{v_1+v_2}{2}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $E_{c,1}$ energía cinética inicial; $E_{c,2}$ energía cinética final; $W_\text{peso}$ trabajo del peso; $m$ masa; $g$ aceleración de la gravedad; $d$ distancia recorrida; $W_{F}$ trabajo de la fuerza $F$; $F$ fuerza; $a$ aceleración; $t$ tiempo; $v$ rapidez; $v_{1}$ rapidez inicial; $v_{2}$ rapidez final; $E_{c}$ energía cinética; $W$ trabajo; $s$ desplazamiento (distancia recorrida en línea recta); $\phi$ ángulo entre la fuerza y el desplazamiento; $W_\text{tot}$ trabajo total (suma de los trabajos de todas las fuerzas).</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $E_{c,1}$ energía cinética inicial; $E_{c,2}$ energía cinética final; $W_\text{peso}$ trabajo del peso; $m$ masa; $g$ aceleración de la gravedad; $d$ distancia recorrida; $W_{F}$ trabajo de la fuerza $F$; $F$ fuerza; $a$ aceleración; $t$ tiempo; $v$ rapidez; $v_{1}$ rapidez inicial; $E_{c}$ energía cinética; $W$ trabajo; $s$ desplazamiento (distancia recorrida en línea recta); $\phi$ ángulo entre la fuerza y el desplazamiento; $v_{2}$ rapidez final; $W_\text{tot}$ trabajo total (suma de los trabajos de todas las fuerzas).</p></div>
   <ol class="steps">
     <li><b>Energías y trabajos</b> ($m=0{,}010$ kg, $v_1=100$ m/s, $v_2=0$, la bala cae vertical, $d=2$ m):
       $$E_{c,1}=\tfrac12(0{,}010)(100)^2=50{,}0\ \text{J},\ E_{c,2}=0\qquad W_{peso}=+mgd=(0{,}010)(9{,}81)(2)=+0{,}196\ \text{J},\ W_F=-F\,d$$
@@ -29,8 +39,22 @@
       $$t=\frac{d}{\bar v}=\frac{2d}{v_1}=\frac{2(2)}{100}=\mathbf{0{,}040\ s}$$</li>
   </ol>
   <p><b>Resultado:</b> $a=2{,}50\times10^3$ m/s²; $F=25{,}1$ N (25,0 N sin el peso); $t=0{,}040$ s.</p>
+  <p><b>Resultado:</b> $a=2{,}50\times10^3$ m/s²; $F=25{,}1$ N (25,0 N sin el peso); $t=0{,}040$ s.</p>
+  <div class="box tip"><span class="h">Comprobación</span>
+    <ul>
+      <li><b>Unidades:</b> $F=E_c/d$ es J/m $=$ N.</li>
+      <li><b>Cinemática:</b> $v_1^2=2ad\Rightarrow100^2=2(2500)(2)=10\,000$ ✓ y $t=v_1/a=100/2500=0{,}040$ s ✓.</li>
+      <li><b>Segunda ley:</b> $F=m(a+g)=0{,}010(2500+9{,}81)=25{,}1$ N ✓.</li>
+      <li><b>Orden de magnitud:</b> $25{,}1$ N es unas $256$ veces el peso de la bala ($0{,}098$ N): el peso es despreciable, pero se incluye.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X5">P</span></div>
   <div class="recipe"><b>Receta:</b> «fuerza media que frena un cuerpo en una distancia $d$»: $F\,d=E_{c,1}$ (más el trabajo del peso si el movimiento es vertical), como en el martinete del Ej. 6.4.</div>
-  <div class="recipe"><b>Error típico:</b> intentar sacar el tiempo del teorema; olvidar que el peso también trabaja si el movimiento es vertical.</div>
+  <div class="box warn"><span class="h">Error típico</span>
+    <ul>
+      <li>Intentar sacar el tiempo del teorema trabajo-energía.</li>
+      <li>Olvidar que el peso también trabaja si el movimiento es vertical.</li>
+      <li>No pasar los 10 g a kg (la energía saldría 1000 veces mayor).</li>
+    </ul></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): a) deceleración (1) · b) fuerza (1) · c) tiempo (1). Dentro de cada apartado suele valorarse en este orden:</p>
