@@ -1,32 +1,46 @@
-<p class="enun">Sistema de poleas de masa despreciable: $m_A=1{,}5$ kg sobre un plano inclinado $30^\circ$ con $\mu=0{,}1$; $m_B=1$ kg cuelga de una polea móvil. (c) Calcular la velocidad de A después de haber recorrido un metro sobre el plano inclinado, suponiendo que el sistema parte del reposo. (3 puntos en total; la figura y los apartados (a)-(b) están en el <a href="tema_05_aplicacion_newton.html">tema 5</a>.) $g=9{,}80$ (no indicada).</p>
+<p class="enun">Sea el sistema de poleas de la figura, en el que tanto las poleas como las cuerdas se pueden considerar de masa despreciable. Sabiendo que el coeficiente de fricción dinámico y estático entre la masa A y la superficie inclinada es el mismo y vale 0,1, determinar: a) la aceleración de las masas A, de 1,5 kg, y B, de 1 kg; b) la tensión en las cuerdas; c) la velocidad de A después de haber recorrido un metro sobre el plano inclinado, suponiendo que el sistema parte del reposo. (3 puntos.)</p>
 {{fig:x4-planteamiento}}
   <div class="box intu"><span class="h">Idea física</span>
-    <p>Dos cuerpos unidos por una cuerda y una polea móvil. Como piden una velocidad después de un recorrido (no una aceleración ni una tensión), conviene aplicar el teorema trabajo-energía a <b>todo el sistema</b>: las tensiones son fuerzas internas y su trabajo total es cero, así que no hace falta calcularlas.</p>
-    <p>Lo único que se necesita es la <b>ligadura</b>: con una polea móvil, B sube la mitad de lo que A baja y va a la mitad de velocidad.</p> <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X8">P</span></div>
+    <p>Una polea <b>móvil</b> cambia dos cosas: la cuerda se reparte en dos ramales (la polea y B suben la <i>mitad</i> de lo que baja A) y la fuerza sobre la polea es <b>$2T$</b>. Primero se escribe esa ligadura; después se decide el sentido del movimiento y solo entonces se orienta la fricción.</p>
+    <p>Como A y B tienen aceleraciones distintas ($a_B=a_A/2$), no se puede tratar el sistema como una sola masa.</p> <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X8">P</span></div>
   <div class="box def"><span class="h">Repaso exprés (por si hace años que no lo ves)</span>
     <ul>
-      <li><b>Plano inclinado:</b> la componente del peso a lo largo del plano es $mg\sin\theta$; la normal es $mg\cos\theta$ y la fricción $\mu\,mg\cos\theta$.</li>
-      <li><b>Polea móvil:</b> la cuerda se reparte en dos ramales: si A recorre $s$, B recorre $s/2$ ($v_B=v_A/2$) y la polea tira de B con $2T$.</li>
-      <li><b>Cuerda ideal:</b> la tensión saca energía de un cuerpo y se la da exactamente al otro: trabajo neto nulo.</li>
+      <li><b>Ligadura de la polea móvil:</b> si A recorre $s$, B recorre $s/2$; $a_B=a_A/2$.</li>
+      <li><b>Fuerzas:</b> sobre A, la componente del peso $m_Ag\sin30^\circ$ y la fricción $\mu\,m_Ag\cos30^\circ$ opuesta al movimiento; sobre la polea móvil y B, $2T$ hacia arriba y $m_Bg$ hacia abajo.</li>
+      <li><b>Poleas sin masa:</b> la tensión es la misma a lo largo de toda la cuerda.</li>
     </ul>
     <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X8">P</span></div>
-{{fig:balance-de-trabajos-en-el-sistema-a-b-con-polea-}}
-
-  <p>Recordatorio del tema 5: A baja por el plano y B sube; por la ligadura de la polea móvil $s_B=s_A/2$ y $v_B=v_A/2$.</p>
+    <p>La figura del examen (plano inclinado de 30°): A sobre el plano; la cuerda sube paralela al plano hasta una polea <b>fija</b> en el vértice, baja vertical, rodea por debajo una polea <b>móvil</b> de la que cuelga B, y sube hasta un soporte fijo en el techo. g no está indicada: se usa 9,80.</p>
+  {{fig:plano-inclinado-con-polea-fija-y-polea-movil}}
   <div class="box def datos"><span class="h">Datos</span>
     <ul>
-      <li>$m_A=1{,}5\ \text{kg}$ en plano de $30^\circ$ con $\mu=0{,}1$; $m_B=1\ \text{kg}$ en polea móvil; $g=9{,}80\ \text{m/s}^2$</li>
-      <li>Parte del reposo; A recorre $s_A=1\ \text{m}$ plano abajo, luego $s_B=s_A/2=0{,}50\ \text{m}$ (B sube)</li>
-      <li>Incógnita: $v_A$ tras recorrer $1\ \text{m}$</li>
+      <li>$m_A=1{,}5\ \text{kg}$, $m_B=1\ \text{kg}$; plano de $30^\circ$; $\mu=0{,}1$; $g=9{,}80\ \text{m/s}^2$</li>
+      <li>Poleas y cuerdas sin masa; parte del reposo; recorrido de A: $1\ \text{m}$</li>
+      <li>Incógnitas: $a_A$, $a_B$, tensiones y $v_A$</li>
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Teorema trabajo-energía del sistema: $W_{tot}=\sum E_{c,2}-\sum E_{c,1}$</li>
-      <li>Ligadura de la polea móvil: $s_B=s_A/2$, $v_B=v_A/2$</li>
-      <li>Base: $W=Fs\cos\phi$ con la componente de cada fuerza a lo largo del plano ⇒ peso en plano inclinado $W=m g\sin\theta\,s$; fricción $W=-\mu\,m g\cos\theta\,s$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $W_{peso,A}$ trabajo del peso del bloque A; $m_{A}$ masa del bloque A; $g$ aceleración de la gravedad; $W_{f}$ trabajo de la fuerza de rozamiento; $\mu$ coeficiente de rozamiento cinético; $W_{peso,B}$ trabajo del peso del bloque B; $m_{B}$ masa del bloque B; $T$ tensión del cable o de la cuerda; $W_\text{tot}$ trabajo total (suma de los trabajos de todas las fuerzas); $E_{c}$ energía cinética; $v_{A}$ rapidez en el punto A; $v_{B}$ rapidez en el punto B; $m$ masa; $\theta$ ángulo del plano inclinado; $s$ desplazamiento (distancia recorrida en línea recta); $s_{B}$ desplazamiento del bloque B; $s_{A}$ desplazamiento del bloque A; $E_{c,2}$ energía cinética final; $E_{c,1}$ energía cinética inicial; $W$ trabajo; $F$ fuerza; $\phi$ ángulo entre la fuerza y el desplazamiento; $a_{A}$ aceleración en el punto A; $v$ rapidez.</p></div>
-  <p>Recordatorio del tema 5: A baja por el plano ($m_A=1{,}5$ kg, $30^\circ$, $\mu=0{,}1$) y B ($m_B=1$ kg) sube; $g=9{,}80$.</p>
-  <ol class="steps">
+      <li>Ligadura de la polea móvil: $s_B=\dfrac{s_A}{2}$ ⇒ $a_B=\dfrac{a_A}{2}$; fuerza sobre la polea móvil y B: $2T$</li>
+      <li>A (plano abajo): $m_Ag\sin30^\circ-\mu\,m_Ag\cos30^\circ-T=m_Aa_A$</li>
+      <li>Polea móvil y B (arriba): $2T-m_Bg=m_B\,a_B=m_B\,\dfrac{a_A}{2}$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $m_{A}$ masa del bloque A; $g$ aceleración de la gravedad; $\mu$ coeficiente de fricción (estático y dinámico) entre A y el plano; $T$ tensión de la cuerda (en cada tramo que sostiene la polea móvil); $a_{A}$ aceleración en el punto A; $m_{B}$ masa del bloque B; $a_{B}$ aceleración en el punto B; $v_{A}$ rapidez en el punto A; $W_{peso,A}$ trabajo del peso del bloque A; $W_{f}$ trabajo de la fuerza de rozamiento; $W_{peso,B}$ trabajo del peso del bloque B; $W_\text{tot}$ trabajo total (suma de los trabajos de todas las fuerzas); $E_{c}$ energía cinética; $v_{B}$ rapidez en el punto B; $s$ desplazamiento (distancia recorrida en línea recta); $s_{B}$ desplazamiento del bloque B; $s_{A}$ desplazamiento del bloque A; $E_{c,1}$ energía cinética inicial; $f$ fuerza de rozamiento sobre A; $n$ fuerza normal.</p></div>
+    <ol class="steps">
+    <li><b>¿Hacia dónde se mueve?</b> Para sostener B bastaría $T=m_Bg/2=4{,}90$ N; la componente del peso de A es $m_Ag\sin30^\circ=7{,}35$ N y la fricción máxima es $\mu\,m_Ag\cos30^\circ=1{,}27$ N:
+      $$7{,}35>4{,}90+1{,}27=6{,}17\ \text{N}\ \Rightarrow\ \text{A baja y B sube}$$
+      <span class="por">La polea móvil «multiplica por dos» la fuerza del lado de A.</span></li>
+    <li><b>Segunda ley:</b>
+      $$m_Ag\sin30^\circ-\mu\,m_Ag\cos30^\circ-T=m_Aa_A\qquad(1)$$
+      $$2T-m_Bg=m_B\frac{a_A}{2}\ \Rightarrow\ T=\tfrac12m_B\Big(g+\frac{a_A}{2}\Big)\qquad(2)$$</li>
+    <li><b>a) Aceleraciones</b> (sustituir (2) en (1)):
+      $$a_A=\frac{g\,[\,2m_A(\sin30^\circ-\mu\cos30^\circ)-m_B\,]}{2m_A+m_B/2}=\frac{9{,}80\,(1{,}2402-1)}{3{,}5}=\mathbf{0{,}673\ m/s^2}\ \text{(plano abajo)}$$
+      $$a_B=\frac{a_A}{2}=\mathbf{0{,}336\ m/s^2}\ \text{(hacia arriba)}$$</li>
+    <li><b>b) Tensiones:</b>
+      $$T=m_A[g(\sin30^\circ-\mu\cos30^\circ)-a_A]=1{,}5(4{,}051-0{,}673)=\mathbf{5{,}07\ N},\qquad2T=\mathbf{10{,}1\ N}\ \text{(tirante de B)}$$</li>
+    <li><b>c) Velocidad de A tras 1 m:</b>
+      $$v_A=\sqrt{2a_A(1\ \text{m})}=\sqrt{2(0{,}673)}=\mathbf{1{,}16\ m/s}$$</li>
+  </ol>
+  <div class="box tip"><span class="h">Apartado c) por trabajo-energía (sin calcular la tensión)</span><p>Como piden una velocidad tras un recorrido, también sale aplicando el teorema trabajo-energía a todo el sistema: las tensiones son fuerzas internas y su trabajo total es cero; solo hace falta la ligadura $v_B=v_A/2$.</p></div>
+  <ol class="steps" style="counter-reset:s 0">
     <li><b>Trabajos sobre A</b> (1 m plano abajo):
       $$W_{peso,A}=m_Ag\sin30^\circ(1)=1{,}5(9{,}80)(0{,}5)=+7{,}35\ \text{J}\qquad W_f=-\mu\,m_Ag\cos30^\circ(1)=-0{,}1(1{,}5)(9{,}80)(0{,}866)=-1{,}27\ \text{J}$$</li>
     <li><b>Trabajo del peso de B</b> (sube $0{,}50$ m):
@@ -39,23 +53,28 @@
     <li><b>Teorema</b> ($E_{c,1}=0$):
       $$1{,}18=0{,}875\,v_A^2\ \Rightarrow\ v_A=\sqrt{\frac{2(1{,}177)}{1{,}75}}=\mathbf{1{,}16\ m/s}\qquad(v_B=0{,}580\ \text{m/s})$$</li>
   </ol>
-  <p><b>Resultado:</b> $v_A=1{,}16$ m/s (y $v_B=0{,}580$ m/s).</p>
+  {{fig:balance-de-trabajos-en-el-sistema-a-b-con-polea-}}
+
+  <p><b>Resultado:</b> $a_A=0{,}673\ \text{m/s}^2$ (baja), $a_B=0{,}336\ \text{m/s}^2$ (sube); $T=5{,}07$ N y $10{,}1$ N en el tirante de B; $v_A=1{,}16$ m/s. (Con $g=9{,}81$: $0{,}673$; $0{,}337$; $5{,}07$ N; $1{,}16$ m/s.)</p>
   <div class="box tip"><span class="h">Comprobación</span>
     <ul>
-      <li><b>Por dinámica</b> (tema 5): $a_A=\dfrac{7{,}35-1{,}27-T}{1{,}5}$ y $T=\dfrac{m_B(g+a_A/2)}{2}$ dan $a_A=0{,}673$ m/s², y $v=\sqrt{2(0{,}673)(1)}=1{,}16$ m/s ✓.</li>
-      <li><b>Signos:</b> $W_{tot}\gt0$: A baja y el sistema acelera ✓ (el peso de A vence al de B y a la fricción).</li>
-      <li><b>Unidades:</b> todo en julios; $v$ en m/s.</li>
+      <li><b>B:</b> $2T-m_Bg=10{,}14-9{,}80=0{,}34$ N $\approx m_Ba_B=1(0{,}336)$ ✓.</li>
+      <li><b>Por energía</b> (apartado c, segunda vía): $v_A=1{,}16$ m/s ✓ (mismo resultado por el teorema trabajo-energía).</li>
+      <li><b>Sentido:</b> $7{,}35\gt6{,}17$ N: A baja y B sube ✓.</li>
     </ul>
     <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X8">P</span></div>
-  <div class="recipe"><b>Receta:</b> en sistemas unidos por cuerdas ideales, suma el teorema de todos los cuerpos: las tensiones no aparecen y basta la ligadura entre velocidades.</div>
+  <div class="recipe"><b>Receta:</b> con una polea móvil escribe primero la ligadura geométrica ($a_B=a_A/2$ y fuerza $2T$ sobre la polea); después decide el sentido comparando fuerzas en la situación de equilibrio estático y solo entonces orienta la fricción.</div>
   <div class="box warn"><span class="h">Error típico</span>
     <ul>
-      <li>Poner $E_c=\tfrac12(m_A+m_B)v_A^2$: B va a la mitad de velocidad.</li>
-      <li>Contar el trabajo de la tensión solo sobre uno de los cuerpos.</li>
-      <li>Usar $\mu\,m_Ag$ como fricción (la normal en el plano es $m_Ag\cos30^\circ$).</li>
+      <li>Suponer que B baja «porque cuelga» y orientar la fricción al revés.</li>
+      <li>Usar $a_A=a_B$ o una sola $T$ sobre B (son $2T$).</li>
+      <li>Leer la figura como una polea simple: el resultado cambiaría.</li>
     </ul></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
-    <p>Reparto orientativo (el enunciado solo fija 3 puntos): solo el apartado (c) (la figura y los apartados (a)-(b) están en el tema 5). Dentro de cada apartado suele valorarse en este orden:</p>
-    <ul><li><b>Planteamiento (≈30 %):</b> dibujo de los dos cuerpos con sus desplazamientos y la ligadura $s_B=s_A/2$.</li><li><b>Ecuaciones (≈40 %):</b> teorema trabajo-energía de cada cuerpo, suma (la tensión se cancela) y $E_c=\tfrac12m_Av_A^2+\tfrac12m_B(v_A/2)^2$.</li><li><b>Resultado y unidades (≈30 %):</b> $v_A=1{,}16$ m/s (y $v_B=0{,}580$ m/s) con unidades.</li></ul>
+    <p>Reparto orientativo (el enunciado solo fija 3 puntos): a) aceleraciones (1,2) · b) tensiones (1,0) · c) velocidad (0,8). Dentro de cada apartado suele valorarse en este orden:</p>
+    <ul><li><b>Planteamiento (≈30 %):</b> Sentido del movimiento comprobado antes de la fricción; ligadura $a_B=a_A/2$ y fuerza $2T$ en la polea móvil.</li><li><b>Ecuaciones (≈40 %):</b> Ecuación de A (con $f=\mu n$) y de B; despeje de $a_A$, $a_B$, $T$.</li><li><b>Resultado y unidades (≈30 %):</b> $0{,}673$ y $0{,}336\ \text{m/s}^2$, $T=5{,}07$ N y $10{,}1$ N, $v_A=1{,}16$ m/s.</li></ul>
     <p>Un resultado numérico sin planteamiento rara vez puntúa; un planteamiento correcto con un fallo de cuentas sí suele puntuar la mayor parte.</p></div>
+<!--def: \mu = coeficiente de fricción (estático y dinámico) entre A y el plano-->
+<!--def: f = fuerza de rozamiento sobre A-->
+<!--def: T = tensión de la cuerda (en cada tramo que sostiene la polea móvil)-->

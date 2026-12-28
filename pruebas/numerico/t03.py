@@ -6,6 +6,11 @@ cos = lambda g: sp.cos(sp.rad(g))
 
 
 def comprobaciones(c):
+    _c = c
+    # ejercicios de examen que ahora están en otro tema (cada problema aparece una sola vez, en el tema mayor)
+    REDIR = {'x3': 'tema_08/x2'}
+    BAJA = set()   # sin resultados que comprobar en este tema
+    c = lambda ej, desc, val, dec: None if ej in BAJA else _c(REDIR.get(ej, ej), desc, val, dec)
     """c(ejercicio, descripcion, valor, decimales) registra una comprobación."""
     g = 9.80
     # ---- E1: ave

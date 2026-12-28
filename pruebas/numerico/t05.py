@@ -7,6 +7,11 @@ tan = lambda g: sp.tan(sp.rad(g))
 
 
 def comprobaciones(c):
+    _c = c
+    # ejercicios de examen que ahora están en otro tema (cada problema aparece una sola vez, en el tema mayor)
+    REDIR = {'x3': 'tema_06/x7', 'x4': 'tema_06/x8'}
+    BAJA = set()   # sin resultados que comprobar en este tema
+    c = lambda ej, desc, val, dec: None if ej in BAJA else _c(REDIR.get(ej, ej), desc, val, dec)
     """c(ejercicio, descripcion, valor, decimales[, mant_exp]) registra una comprobación."""
     # ---- X1 (Febrero 2022): dos bloques en planos de 25° y 60°, sin fricción
     for g, da, dT in ((9.80, 2, 0), (9.81, 3, 1)):

@@ -5,7 +5,7 @@
  "descripcion": "El movimiento sobre una sola recta: dónde está algo (posición), qué tan rápido y hacia dónde va (velocidad) y cómo cambia esa velocidad (aceleración). El caso estrella es la <b>aceleración constante</b> —frenados, arranques, persecuciones y caída libre— con sus cuatro ecuaciones; cuando la aceleración cambia con el tiempo, se integra. Es la base de toda la cinemática que viene después.",
  "chips": [
   "Libro oficial: Sears-Zemansky, cap. 2 (pp. 34-56; ejercicios y problemas, pp. 57-65)",
-  "Preguntas de examen real: 4 (todas conservadas)",
+  "Preguntas de examen real: 1 de teoría (los 3 problemas de cinemática con fuerza están en los temas 6 y 8)",
   "Ejercicios del solucionario: 6",
   "1 ejemplo interactivo (dos vistas)",
   "⏱ ruta rápida ~2 h · completa ~3 h y media"
@@ -14,10 +14,7 @@
  "titulo_pagina": "Física I · Tema 2 Movimiento rectilíneo",
  "archivo": "tema_02_movimiento_rectilineo.html",
  "examenes_requeridos": [
-  "Examen Febrero 2024 (1ª semana) P-3 Opción A",
-  "Examen Febrero 2023 (1ª semana) P-1",
-  "Examen Febrero 2024 (1ª semana) P-1",
-  "Examen Febrero 2019 (2ª semana) P-1"
+  "Examen Febrero 2024 (1ª semana) P-3 Opción A"
  ],
  "figuras": {
   "ida-de-60-m-y-vuelta-de-40-m-en-una-recta": {
@@ -50,39 +47,6 @@
    "src": {
     "l": "P",
     "ref": "Diagrama propio de la ec. 2.12 como área",
-    "txt": "P"
-   }
-  },
-  "satelite-frenado-por-el-suelo": {
-   "w": "320",
-   "h": "160",
-   "label": "Satélite frenado por el suelo",
-   "pie": "Frenado en una distancia d: a la izquierda, la entrada a v₀ = 86.4 m/s y la penetración d = 0.81 m hasta pararse (a = v₀²/2d hacia arriba); a la derecha, el DCL del satélite parado en el instante del choque: N (9.69·10⁵ N) hacia arriba y mg (2060 N) hacia abajo; la fuerza neta apunta hacia arriba.",
-   "src": {
-    "l": "P",
-    "ref": "Diagrama propio del ejercicio X2",
-    "txt": "P"
-   }
-  },
-  "bala-frenada-por-el-material": {
-   "w": "320",
-   "h": "160",
-   "label": "Bala frenada por el material",
-   "pie": "Misma situación con la bala: v₀ = 100 m/s, d = 2 m. DCL: la fuerza del material F = 25.1 N hacia arriba y el peso mg = 0.098 N hacia abajo (a escala, mg sería invisible frente a F).",
-   "src": {
-    "l": "P",
-    "ref": "Diagrama propio del ejercicio X3",
-    "txt": "P"
-   }
-  },
-  "aceleracion-del-cohete-por-tramos": {
-   "w": "320",
-   "h": "200",
-   "label": "Aceleración del cohete por tramos",
-   "pie": "a(t) por tramos: en el primer tramo el área bajo la curva es Δv = 105 m/s; en el segundo, 425 m/s, así que v(60 s) = 105 + 425 = 530 m/s. La aceleración salta en t = 10 s, pero v y x son continuas (por eso se arrastran las condiciones iniciales).",
-   "src": {
-    "l": "P",
-    "ref": "Diagrama propio del ejercicio X4",
     "txt": "P"
    }
   },
@@ -127,39 +91,6 @@
    "src": {
     "l": "P",
     "ref": "Diagrama propio del problema 2.38",
-    "txt": "P"
-   }
-  },
-  "x6-planteamiento": {
-   "w": "360",
-   "h": "318",
-   "label": "Planteamiento del satélite que se estrella: esquema y diagrama de cuerpo libre",
-   "pie": "Planteamiento: esquema del impacto con los datos y DCL durante el choque (sin resultados). El suelo o el material empuja hacia arriba; el peso, hacia abajo.",
-   "src": {
-    "l": "P",
-    "ref": "Esquema de planteamiento propio, como se haría en el examen",
-    "txt": "P"
-   }
-  },
-  "x5-planteamiento": {
-   "w": "360",
-   "h": "318",
-   "label": "Planteamiento de la bala que penetra el material: esquema y diagrama de cuerpo libre",
-   "pie": "Planteamiento: esquema del impacto con los datos y DCL durante el choque (sin resultados). El suelo o el material empuja hacia arriba; el peso, hacia abajo.",
-   "src": {
-    "l": "P",
-    "ref": "Esquema de planteamiento propio, como se haría en el examen",
-    "txt": "P"
-   }
-  },
-  "x4-planteamiento": {
-   "w": "360",
-   "h": "472",
-   "label": "Planteamiento del cohete: dos tramos con su diagrama de cuerpo libre",
-   "pie": "Planteamiento como en el examen: tramos de empuje y DCL de cada uno (sin resultados). F₁ = k₁M y F₂ = k₂M; el peso es Mg(t) con g decreciente.",
-   "src": {
-    "l": "P",
-    "ref": "Esquema de planteamiento propio, como se haría en el examen",
     "txt": "P"
    }
   }
@@ -526,10 +457,10 @@
    "t": "caja",
    "k": "tip",
    "h": "Truco de examen: la señal para integrar",
-   "html": "<p>Si el enunciado da $a$ (o $g$, o una fuerza) <b>como función de $t$</b>, o la cambia de valor a mitad del movimiento, integra; no uses $y=\\tfrac12at^2$ con una «aceleración media» inventada. Con varios tramos, el valor <b>final</b> de $v$ y $x$ en un tramo es el valor <b>inicial</b> del siguiente: $v$ y $x$ son continuas aunque $a$ salte. Es el método del cohete de examen (X4).</p>\n<p class=\"donde\"><b>Donde:</b> $a$ aceleración; $g$ aceleración de la gravedad; $t$ tiempo; $y$ posición (coordenada sobre el eje vertical $y$); $v$ velocidad (su módulo es la rapidez); $x$ posición (coordenada sobre el eje $x$).</p>",
+   "html": "<p>Si el enunciado da $a$ (o $g$, o una fuerza) <b>como función de $t$</b>, o la cambia de valor a mitad del movimiento, integra; no uses $y=\\tfrac12at^2$ con una «aceleración media» inventada. Con varios tramos, el valor <b>final</b> de $v$ y $x$ en un tramo es el valor <b>inicial</b> del siguiente: $v$ y $x$ son continuas aunque $a$ salte. Es el método del cohete de examen (problema X4 del tema 8).</p>\n<p class=\"donde\"><b>Donde:</b> $a$ aceleración; $g$ aceleración de la gravedad; $t$ tiempo; $y$ posición (coordenada sobre el eje vertical $y$); $v$ velocidad (su módulo es la rapidez); $x$ posición (coordenada sobre el eje $x$).</p>",
    "src": {
     "l": "P",
-    "ref": "Explicación propia basada en U §2.6 y en el ejercicio X4",
+    "ref": "Explicación propia basada en U §2.6 y en el problema X4 del tema 8",
     "txt": "P"
    }
   },
@@ -585,18 +516,6 @@
   {
    "t": "ej",
    "ref": "e5"
-  },
-  {
-   "t": "ej",
-   "ref": "x3"
-  },
-  {
-   "t": "ej",
-   "ref": "x2"
-  },
-  {
-   "t": "ej",
-   "ref": "x4"
   },
   {
    "t": "parte",

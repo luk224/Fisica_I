@@ -6,6 +6,11 @@ cos = lambda g: sp.cos(sp.rad(g))
 
 
 def comprobaciones(c):
+    _c = c
+    # ejercicios de examen que ahora están en otro tema (cada problema aparece una sola vez, en el tema mayor)
+    REDIR = {'x3': 'tema_14/x1', 'x9': 'tema_10/x6'}
+    BAJA = {('x3', 'K después'), ('x9', 'Q fórmula'), ('x9', 'Q'), ('x3', 'ymax'), ('x9', 'P después'), ('x9', 'I'), ('x9', 'omega'), ('x3', 'd'), ('x3', 'y0'), ('x9', 'Q %'), ('x3', 'K antes'), ('x3', 'perdida'), ('x3', 'ye'), ('x3', 'fuerza abajo')}   # sin resultados que comprobar en este tema
+    c = lambda ej, desc, val, dec: None if ej in BAJA or (ej, desc) in BAJA else _c(REDIR.get(ej, ej), desc, val, dec)
     """c(ejercicio, descripcion, valor, decimales) registra una comprobación."""
     # ---- E1: choque elástico 1D, ambas canicas en movimiento
     mA, mB, vA, vB = sp.Rational(10, 1000), sp.Rational(30, 1000), -sp.Rational(4, 10), sp.Rational(2, 10)

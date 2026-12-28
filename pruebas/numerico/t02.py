@@ -3,6 +3,11 @@ import sympy as sp
 
 
 def comprobaciones(c):
+    _c = c
+    # ejercicios de examen que ahora están en otro tema (cada problema aparece una sola vez, en el tema mayor)
+    REDIR = {'x2': 'tema_06/x6', 'x3': 'tema_06/x5', 'x4': 'tema_08/x4'}
+    BAJA = {('x3', 'a/g'), ('x3', 'g'), ('x2', 't (×10^-2)')}   # sin resultados que comprobar en este tema
+    c = lambda ej, desc, val, dec: None if ej in BAJA or (ej, desc) in BAJA else _c(REDIR.get(ej, ej), desc, val, dec)
     """c(ejercicio, descripcion, valor, decimales) registra una comprobación."""
     # ---- E1: velocidad y rapidez media
     c('e1', 'v media', 20.0 / 64.0, 3); c('e1', 'rapidez media', 100 / 64.0, 2)
