@@ -1,5 +1,15 @@
 <p class="enun">Un cohete se lanza verticalmente. La aceleración de la gravedad efectiva decrece con el tiempo, $g(t)=g_0-k_3t$ con $g_0=10\ \text{m/s}^2$ y $k_3=0.1\ \text{m/s}^3$. Durante los primeros 10 s el motor ejerce una fuerza $F_1=k_1M$ (con $k_1=20\ \text{m/s}^2$); de $t=10$ s a $t=60$ s, una fuerza menor $F_2=k_2M$ (con $k_2=15\ \text{m/s}^2$). Calcula la altura alcanzada tras 60 s de ascenso.</p>
 {{fig:x4-planteamiento}}
+  <div class="box intu"><span class="h">Idea física</span>
+    <p>El empuje del cohete es proporcional a su masa ($F=kM$), así que en la segunda ley la masa, aunque cambie, se <b>cancela</b>: la aceleración es $a=k-g(t)$ y solo depende del tiempo. Con $a(t)$ conocida, la cinemática es integrar dos veces.</p>
+    <p>Como el empuje cambia a los $10$ s, se hace por tramos y se <b>empalman</b> velocidad y posición: no saltan al cambiar la aceleración.</p> <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X4">P</span></div>
+  <div class="box def"><span class="h">Repaso exprés (por si hace años que no lo ves)</span>
+    <ul>
+      <li><b>Integrar la aceleración:</b> $v=v_0+\int a\,dt$ y $y=y_0+\int v\,dt$, con las condiciones iniciales de cada tramo.</li>
+      <li><b>Gravedad variable:</b> $g(t)=g_0-k_3t$, que a los $60$ s vale $10-6=4$ m/s².</li>
+      <li><b>Integral de potencias:</b> $\int t\,dt=t^2/2$ y $\int t^2dt=t^3/3$.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X4">P</span></div>
   <div class="box def datos"><span class="h">Datos</span>
     <ul>
       <li>$g(t)=g_0-k_3t$, con $g_0=10\ \text{m/s}^2$ y $k_3=0.1\ \text{m/s}^3$</li>
@@ -11,7 +21,7 @@
     <ul>
       <li>Segunda ley con $F=kM$: $M\,a=kM-Mg(t)$ ⇒ $a(t)=k-g_0+k_3\,t$ (la masa se cancela)</li>
       <li>Base: $v_x=v_{0x}+\int_0^t a_x\,dt'$ y $x=x_0+\int_0^t v_x\,dt'$ ⇒ $v=\int a\,dt$; $y=\int v\,dt$; en el cambio de tramo, $v$ e $y$ son continuas</li>
-    </ul>    <p class="donde"><b>Donde:</b> $a_{1}$ aceleración en el tramo 1 (0-10 s); $v_{1}$ velocidad en el tramo 1; $y_{1}$ altura en el tramo 1; $t$ tiempo; $a_{2}$ aceleración en el tramo 2 (10-60 s); $v_{2}$ velocidad en el tramo 2; $y_{2}$ altura en el tramo 2; $g$ aceleración de la gravedad; $g_{0}$ aceleración de la gravedad efectiva en $t=0$; $k_{3}$ ritmo con que decrece la gravedad efectiva, en m/s³; $F_{1}$ fuerza del motor en el primer tramo; $k_{1}$ constante del empuje en el primer tramo (0-10 s), en m/s²; $M$ masa del cohete; $F_{2}$ fuerza del motor en el segundo tramo; $k_{2}$ constante del empuje en el segundo tramo (10-60 s), en m/s²; $v$ velocidad (su módulo es la rapidez); $y$ altura del cohete; $F$ fuerza; $k$ constante del empuje ($k_1$ o $k_2$ según el tramo); $a$ aceleración; $v_{x}$ velocidad (componente $x$); $v_{0x}$ velocidad inicial (componente $x$); $a_{x}$ aceleración (componente $x$); $x$ posición (coordenada sobre el eje $x$); $x_{0}$ posición inicial.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $a_{1}$ aceleración en el tramo 1 (0-10 s); $v_{1}$ velocidad en el tramo 1; $y_{1}$ altura en el tramo 1; $t$ tiempo; $a_{2}$ aceleración en el tramo 2 (10-60 s); $v_{2}$ velocidad en el tramo 2; $y_{2}$ altura en el tramo 2; $g$ aceleración de la gravedad; $g_{0}$ aceleración de la gravedad efectiva en $t=0$; $k_{3}$ ritmo con que decrece la gravedad efectiva, en m/s³; $F_{1}$ fuerza del motor en el primer tramo; $k_{1}$ constante del empuje en el primer tramo (0-10 s), en m/s²; $M$ masa del cohete; $F_{2}$ fuerza del motor en el segundo tramo; $k_{2}$ constante del empuje en el segundo tramo (10-60 s), en m/s²; $F$ fuerza; $k$ constante del empuje ($k_1$ o $k_2$ según el tramo); $a$ aceleración; $v$ velocidad (su módulo es la rapidez); $v_{0}$ velocidad inicial (módulo); $y$ altura del cohete; $y_{0}$ posición inicial sobre el eje $y$; $v_{x}$ velocidad (componente $x$); $v_{0x}$ velocidad inicial (componente $x$); $a_{x}$ aceleración (componente $x$); $x$ posición (coordenada sobre el eje $x$); $x_{0}$ posición inicial.</p></div>
   <ol class="steps">
     <li><b>Tramo 1</b> (0-10 s; $k_1=20$), integrando dos veces con $v(0)=0$, $y(0)=0$:
       $$a_1=20-10+0.1\,t=10+0.1\,t\ \Rightarrow\ v_1=10\,t+0.05\,t^2\ \Rightarrow\ y_1=5\,t^2+\frac{t^3}{60}$$</li>
@@ -25,8 +35,21 @@
   </ol>
   {{fig:aceleracion-del-cohete-por-tramos}}
 
+  <p><b>Resultado:</b> $y(60\ \text{s})=15\,350$ m $\approx15{,}4$ km, con $v(60)=530$ m/s.</p>
+  <div class="box tip"><span class="h">Comprobación</span>
+    <ul>
+      <li><b>Continuidad en $t=10$ s:</b> $v_2(10)=50+50+5=105$ m/s $=v_1(10)$ ✓ y $y_2(10)=16{,}7+250+500-250=516{,}7$ m $=y_1(10)$ ✓.</li>
+      <li><b>Signo de $a$:</b> $a\gt0$ en todo el intervalo: el cohete siempre acelera hacia arriba ✓.</li>
+      <li><b>Orden de magnitud:</b> velocidad media $15\,350/60=256$ m/s, algo menor que $v(60)/2=265$ m/s porque la aceleración crece ✓.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X4">P</span></div>
   <div class="recipe"><b>Receta:</b> si $a$ depende de $t$, intégrala dos veces (primero para $v(t)$, luego para $x(t)$); si cambia de expresión por tramos, resuelve tramo a tramo usando el valor final de un tramo como condición inicial del siguiente (por continuidad de $v$ y $x$).</div>
-  <div class="recipe"><b>Error típico:</b> usar $y=\tfrac12at^2$ con una "aceleración media" inventada, o reiniciar $v=0,\ y=0$ en $t=10$ s en vez de arrastrar los valores finales del tramo anterior. Nota: la masa $M$ del cohete varía al consumir combustible, pero como $F=kM$ también es proporcional a $M$, la masa se cancela en $a=F/M-g$ — es el propio diseño del enunciado el que permite ignorar la variación de masa.</div>
+  <div class="box warn"><span class="h">Error típico</span>
+    <ul>
+      <li>Usar $y=\tfrac12at^2$ con una «aceleración media» inventada.</li>
+      <li>Reiniciar $v=0$ e $y=0$ en $t=10$ s en vez de arrastrar los valores finales del tramo anterior.</li>
+      <li>Olvidar el peso (saldría $a=k$) o tratar $g$ como constante.</li>
+    </ul></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): una sola pregunta: altura a los 60 s. Dentro de cada apartado suele valorarse en este orden:</p>

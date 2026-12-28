@@ -1,5 +1,15 @@
 <p class="enun">Para probar una protección antibalas, se dispara una bala de 10 g de masa contra una pieza de un nuevo material que se encuentra en el suelo, de forma que la trayectoria de la bala es perpendicular sobre el material (es decir, vertical hacia abajo). La bala queda incrustada en el material penetrando 2 m de profundidad. Si se disparó a 100 m/s y se supone que la aceleración al incrustarse es constante: a) el valor de la deceleración; b) ¿qué fuerza ejerció el material sobre la bala para frenarla? c) ¿qué tiempo tardó la bala hasta pararse? (Considere $g=9.81$ m/s².)</p>
 {{fig:x5-planteamiento}}
+  <div class="box intu"><span class="h">Idea física</span>
+    <p>Es el mismo esquema que el del satélite: una bala que frena con aceleración constante desde $100$ m/s hasta cero a lo largo de $2$ m. Distancia y velocidades, sin tiempo ⇒ $v^2=v_0^2+2a\Delta x$; el tiempo, después.</p>
+    <p>El enunciado aclara que el impacto es vertical: por eso el peso de la bala cuenta en la fuerza (muy poco, pero hay que escribirlo).</p> <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X3">P</span></div>
+  <div class="box def"><span class="h">Repaso exprés (por si hace años que no lo ves)</span>
+    <ul>
+      <li><b>MRUA:</b> $v^2=v_0^2+2a\,\Delta x$ y $\Delta x=\tfrac12(v_0+v)t$.</li>
+      <li><b>Unidades:</b> $10\ \text{g}=0{,}010$ kg.</li>
+      <li><b>Segunda ley en vertical:</b> el material empuja hacia arriba con $F$ y el peso tira hacia abajo: $F-mg=m|a|$.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X3">P</span></div>
   <div class="box def datos"><span class="h">Datos</span>
     <ul>
       <li>$m=10\ \text{g}=0.010\ \text{kg}$; $v_0=100\ \text{m/s}$; $v=0$</li>
@@ -10,7 +20,7 @@
     <ul>
       <li>Base: $v_x^2=v_{0x}^2+2a_x(x-x_0)$ y $x-x_0=\tfrac12(v_{0x}+v_x)t$. Hasta parar ($v=0$): $|a|=\dfrac{v_0^2}{2d}$; $t=\dfrac{2d}{v_0}$ (comprobación: $t=v_0/|a|$ de $v_x=v_{0x}+a_xt$)</li>
       <li>Segunda ley ($+x$ hacia abajo, en el avance): $m\,g-F=m(-|a|)$ ⇒ $F=m(g+|a|)$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $v$ velocidad (su módulo es la rapidez); $v_{0}$ velocidad inicial (módulo); $a$ aceleración; $d$ distancia recorrida; $m$ masa; $g$ aceleración de la gravedad; $F$ fuerza; $t$ tiempo; $v_{x}$ velocidad (componente $x$); $v_{0x}$ velocidad inicial (componente $x$); $a_{x}$ aceleración (componente $x$); $x$ posición (coordenada sobre el eje $x$); $x_{0}$ posición inicial.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $v$ velocidad (su módulo es la rapidez); $v_{0}$ velocidad inicial (módulo); $a$ aceleración; $d$ distancia recorrida; $m$ masa; $g$ aceleración de la gravedad; $F$ fuerza; $t$ tiempo; $\Delta x$ desplazamiento (variación de la posición $x$); $v_{x}$ velocidad (componente $x$); $v_{0x}$ velocidad inicial (componente $x$); $a_{x}$ aceleración (componente $x$); $x$ posición (coordenada sobre el eje $x$); $x_{0}$ posición inicial.</p></div>
   <ol class="steps">
     <li><b>a) Deceleración:</b>
       $$v^2=v_0^2-2|a|d=0\ \Rightarrow\ |a|=\frac{v_0^2}{2d}=\frac{100^2}{2(2)}=\mathbf{2500\ m/s^2}\ \ (\approx255\,g)$$</li>
@@ -22,8 +32,21 @@
   </ol>
   {{fig:bala-frenada-por-el-material}}
 
+  <p><b>Resultado:</b> a) $|a|=2500$ m/s²; b) $F=25{,}1$ N; c) $t=0{,}040$ s.</p>
+  <div class="box tip"><span class="h">Comprobación</span>
+    <ul>
+      <li><b>Con otra ecuación:</b> $t=v_0/|a|=100/2500=0{,}040$ s ✓.</li>
+      <li><b>Por energía:</b> $(F-mg)\,d=25{,}0(2)=50$ J $=\tfrac12mv_0^2$ ✓.</li>
+      <li><b>Orden de magnitud:</b> $255\,g$ y $25$ N sobre una bala de $10$ g: coherente con $50$ J disipados en $2$ m.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X3">P</span></div>
   <div class="recipe"><b>Receta:</b> idéntica a la del satélite (X2): frenado hasta parar en $d$ conocida → $|a|=v_0^2/(2d)$, $t=2d/v_0$; para la fuerza de contacto en un impacto vertical, plantea la 2ª ley completa con el peso.</div>
-  <div class="recipe"><b>Error típico:</b> olvidar que el enunciado especifica impacto vertical (perpendicular, sobre una pieza en el suelo) — si fuera horizontal, no habría que sumar el peso en absoluto.</div>
+  <div class="box warn"><span class="h">Error típico</span>
+    <ul>
+      <li>Olvidar que el impacto es vertical (si fuera horizontal no habría que sumar el peso).</li>
+      <li>No pasar los 10 g a kg.</li>
+      <li>Confundir la deceleración (positiva, $2500$ m/s²) con una aceleración negativa en la fórmula.</li>
+    </ul></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): a) deceleración (1) · b) fuerza (1) · c) tiempo (1). Dentro de cada apartado suele valorarse en este orden:</p>
