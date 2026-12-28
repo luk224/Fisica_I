@@ -62,3 +62,7 @@ def comprobaciones(c):
     c('pagina', 'error 2: del fallo', 1.13 / 1.10, 2); c('pagina', 'error 2: t', sp.sqrt(2 * 1.13 / 9.80), 3)
     c('pagina', 'error 3: del fallo', 4 * sp.pi**2 * 0.070 / 3.0**2, 2); c('pagina', 'error 3: a', 4 * sp.pi**2 * 0.070 / (1 / 3.0)**2, 1)
     c('pagina', 'error 4: t', 1.50 / 6.80 + 1.50 / 1.20, 2)
+    # ---- cierre de los ejercicios reescritos (comprobaciones)
+    c('x3', 'mAxA', 1.40 * 57.8, 1)
+    c('x3', 'razon', 71.5 / 14.3, 0)
+    c('x3', 'D', (14.31 + 71.55) * 4.04, 0)
