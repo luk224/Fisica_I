@@ -735,6 +735,22 @@
 <div class="figph" role="img" aria-label="Planteamiento: cilindro que sube rodando por una rampa de 35° tirado por una fuerza, con su diagrama de cuerpo libre" style="aspect-ratio:360/500"></div>
 <figcaption>Planteamiento como en el examen: esquema con los datos y DCL del cilindro (sin resultados). F está en el centro: no hace giro; el giro lo produce f<sub>s</sub> en el punto de contacto. <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
 </figure>
+  <div class="box intu"><span class="h">Idea física</span>
+    <p>«Sin ningún momento» quiere decir que $F$ se aplica en el eje: empuja el cilindro rampa arriba, pero <b>no lo hace girar</b>. Lo único que puede hacerlo girar es el rozamiento con la rampa, en el punto de contacto.</p>
+    <p>Piensa qué pasaría sobre hielo: al tirar, el cilindro subiría resbalando, sin girar, y su punto de contacto patinaría rampa <i>arriba</i>. El rozamiento se opone a ese patinar, así que apunta <b>rampa abajo</b>; como actúa en el borde, gira el cilindro justo en el sentido de la rodadura.</p>
+    <p>Cuanto más fuerte se tira, más se acelera y más rozamiento hace falta para girarlo a ese ritmo. Pero el rozamiento estático tiene un tope, $\mu_sn$. De ahí salen las dos preguntas: una $F$ máxima (a) y, con ella, una aceleración máxima y un tiempo mínimo de subida (b). <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X3">P</span></p></div>
+  <div class="box def"><span class="h">Repaso exprés (por si hace años que no lo ves)</span>
+    <ul>
+      <li><b>Peso en una rampa.</b> Eje $x$ paralelo a la rampa y eje $y$ perpendicular. El peso se reparte en $mg\sin\theta$ a lo largo de la rampa (hacia abajo) y $mg\cos\theta$ contra ella. Truco: con la rampa horizontal ($\theta=0$) nada tira a lo largo, y $\sin0=0$.</li>
+      <li><b>Momento (torca) de una fuerza.</b> $\tau=F\cdot$ brazo, con el brazo la distancia perpendicular del eje a la línea de la fuerza. Una fuerza que pasa por el eje tiene brazo 0 y no gira. La ley es $\tau=I\alpha$, gemela de $F=ma$.</li>
+      <li><b>Rodar sin deslizar.</b> El punto de contacto no patina: $v=\omega R$ y $a=\alpha R$. Ejemplo: una rueda de $R=0{,}25$ m que avanza a 5 m/s gira a $5/0{,}25=20$ rad/s.</li>
+      <li><b>Calculadora en grados (DEG):</b> $\sin35^\circ=0{,}5736$ y $\cos35^\circ=0{,}8192$.</li>
+    </ul>
+    <figure class="fig" data-svg="../assets/figs/t10/x3-peso-rampa.svg">
+<div class="figph" role="img" aria-label="El peso en una rampa de ángulo theta se reparte en mg sen theta a lo largo de la rampa, hacia abajo, y mg cos theta perpendicular, hacia la rampa" style="aspect-ratio:340/185"></div>
+<figcaption>El peso se descompone en dos fuerzas: $mg\sin\theta$ a lo largo de la rampa (hacia abajo) y $mg\cos\theta$ perpendicular a ella. Ejes: $x$ rampa arriba, $y$ perpendicular. <span class="src" data-l="P" data-ref="Diagrama propio de la descomposición del peso en un plano inclinado">P</span></figcaption>
+</figure>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X3">P</span></div>
   <div class="box def datos"><span class="h">Datos</span>
     <ul>
       <li>Cilindro macizo: $m=490\ \text{kg}$, $R=0{,}25\ \text{m}$; rampa de $\theta=35^\circ$ y $L=6{,}5\ \text{m}$</li>
@@ -747,34 +763,75 @@
       <li>Rotación respecto al cm: $\sum\tau_{cm}=I_{cm}\,\alpha$, con $I_{cm}=\tfrac12mR^2$ (cilindro macizo)</li>
       <li>Rodar sin deslizar: $a_{cm}=R\,\alpha$</li>
       <li>Fricción estática: $f\le\mu_s\,n$</li>
-      <li>MRUA desde el reposo: $L=\tfrac12a\,t^2$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $n$ fuerza normal; $m$ masa; $g$ aceleración de la gravedad; $\theta$ ángulo de la rampa con la horizontal (35°); $F$ fuerza aplicada en el eje, paralela a la rampa; $f$ fuerza de fricción (en el punto de contacto); $a_\text{cm}$ aceleración del centro de masa; $R$ radio del cilindro; $\mu_{s}$ coeficiente de fricción estática; $F_\text{máx}$ fuerza máxima aplicable sin que resbale; $f_\text{máx}$ fuerza de fricción estática máxima; $a_\text{máx}$ aceleración máxima; $L$ longitud de la rampa (6,5 m); $t_\text{mín}$ tiempo mínimo; $v$ rapidez; $\omega$ velocidad angular; $F_{x}$ componente x de la fuerza; $\tau_\text{cm}$ torca respecto al centro de masa; $I_\text{cm}$ momento de inercia respecto al eje que pasa por el centro de masa; $\alpha$ aceleración angular; $a$ aceleración; $t$ tiempo; $x$ eje paralelo a la rampa, positivo rampa arriba.</p></div>
+      <li>MRUA desde el reposo: $L=\tfrac12a\,t^2$, $v=a\,t$</li>
+      <li>Energía (para comprobar): $W_F=\Delta K+\Delta U$, con $K=\tfrac12mv^2+\tfrac12I\omega^2$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $n$ fuerza normal; $m$ masa; $g$ aceleración de la gravedad; $\theta$ ángulo de la rampa con la horizontal (35°); $F$ fuerza aplicada en el eje, paralela a la rampa; $f$ fuerza de fricción (en el punto de contacto); $a_\text{cm}$ aceleración del centro de masa; $R$ radio del cilindro; $I_\text{cm}$ momento de inercia respecto al eje que pasa por el centro de masa; $\alpha$ aceleración angular; $\mu_{s}$ coeficiente de fricción estática; $F_\text{máx}$ fuerza máxima aplicable sin que resbale; $f_\text{máx}$ fuerza de fricción estática máxima; $a_\text{máx}$ aceleración máxima; $L$ longitud de la rampa (6,5 m); $t_\text{mín}$ tiempo mínimo; $v$ rapidez; $\omega$ velocidad angular; $x$ eje paralelo a la rampa, positivo rampa arriba; $y$ coordenada vertical; $\tau$ torca (momento de una fuerza) respecto al punto o eje indicado; $I$ momento de inercia respecto al eje de giro; $a$ aceleración; $F_{x}$ componente x de la fuerza; $\tau_\text{cm}$ torca respecto al centro de masa; $t$ tiempo; $W_{F}$ trabajo de la fuerza $F$ al subir los 6,5 m; $\Delta K$ variación de la energía cinética total (traslación más rotación); $\Delta U$ variación de la energía potencial gravitatoria del cilindro; $K$ energía cinética total del cilindro (traslación más rotación); $N$ fuerza normal de la rampa (la misma que $n$).</p></div>
   <ol class="steps">
-    <li><b>Qué fuerza da torca.</b> $F$ va en el eje, paralela a la rampa; el peso actúa en el cm; la normal pasa por el cm.
-      <span class="por">Ninguna de las tres da torca respecto al cm. La única es la fricción: es ella la que hace girar al cilindro, y apunta <b>rampa abajo</b> (produce el giro «rodando hacia arriba»; no se opone «al movimiento» sino al deslizamiento que habría sin ella).</span></li>
-    <li><b>Ecuaciones</b> (eje $x$ rampa arriba; $\alpha=a_{cm}/R$):
-      $$n=mg\cos\theta\qquad\quad F-mg\sin\theta-f=m\,a_{cm}\qquad(1)\qquad\quad f\,R=\tfrac12mR^2\,\frac{a_{cm}}{R}\ \Rightarrow\ f=\tfrac12m\,a_{cm}\qquad(2)$$</li>
-    <li><b>Resolver en función de $F$.</b> (2) en (1):
-      $$F-mg\sin\theta=\tfrac32m\,a_{cm}\ \Rightarrow\ a_{cm}=\frac{2(F-mg\sin\theta)}{3m},\qquad f=\frac{F-mg\sin\theta}{3}$$</li>
-    <li><b>(a) Condición de no deslizar:</b>
-      $$f\le\mu_s\,n\ \Rightarrow\ \frac{F-mg\sin\theta}{3}\le\mu_s\,mg\cos\theta\ \Rightarrow\ F_{m\acute ax}=mg\,(\sin\theta+3\mu_s\cos\theta)$$
-      $$F_{m\acute ax}=490(9{,}81)\,[\sin35^\circ+3(0{,}12)\cos35^\circ]=4806{,}9\,(0{,}5736+0{,}2949)\approx\mathbf{4{,}17\times10^{3}\ N}$$
-      <span class="por">Para que suba hace falta además $F>mg\sin\theta=2757$ N.</span></li>
-    <li><b>(b) Tiempo mínimo ⇒ aceleración máxima ⇒ $F=F_{m\acute ax}$ ⇒ $f=\mu_sn$:</b>
-      $$f_{m\acute ax}=\mu_s\,mg\cos\theta=0{,}12(4806{,}9)(0{,}8192)=472{,}5\ \text{N}\ \Rightarrow\ a_{m\acute ax}=\frac{2f_{m\acute ax}}{m}=2\mu_sg\cos\theta=2(0{,}12)(9{,}81)(0{,}8192)=1{,}93\ \text{m/s}^2$$
-      <span class="por">De (2): $a_{cm}=2f/m$. La masa se simplifica. ($f_{m\acute ax}\approx473$ N.)</span></li>
-    <li><b>Cinemática</b> (aceleración constante, parte del reposo):
+    <li><b>Dibujar las fuerzas y elegir ejes.</b> Sobre el cilindro actúan: $F$ en el eje (rampa arriba), $mg$ en el centro (vertical abajo), $n$ en el contacto (perpendicular a la rampa) y $f$ en el contacto (paralela a la rampa, <b>hacia abajo</b>). Eje $x$ rampa arriba, eje $y$ perpendicular; giro positivo: el de rodar rampa arriba.
+      <span class="por">Solo $f$ tiene brazo respecto al eje: $F$, $mg$ y $n$ pasan por el centro.</span></li>
+    <li><b>Newton en la traslación</b> (ejes $y$ y $x$):
+      $$n-mg\cos\theta=0\ \Rightarrow\ n=mg\cos\theta\qquad\quad F-mg\sin\theta-f=m\,a_{cm}\qquad(1)$$
+      <span class="por">En $y$ no hay movimiento: las fuerzas se compensan. En $x$, $F$ empuja arriba; el peso y el rozamiento tiran abajo.</span></li>
+    <li><b>Segunda ley para la rotación</b> respecto al eje del cilindro (solo $f$ da torca):
+      $$f\,R=I_{cm}\,\alpha=\tfrac12mR^2\,\alpha\qquad(2)$$</li>
+    <li><b>Condición de rodar:</b> $a_{cm}=R\alpha$, es decir $\alpha=a_{cm}/R$. Sustituida en (2):
+      $$f\,R=\tfrac12mR^2\,\frac{a_{cm}}{R}\ \Rightarrow\ f=\tfrac12m\,a_{cm}\qquad(3)$$
+      <span class="por">El radio se simplifica: el rozamiento necesario no depende de $R$.</span></li>
+    <li><b>Resolver en función de $F$.</b> (3) en (1):
+      $$F-mg\sin\theta=\tfrac32m\,a_{cm}\ \Rightarrow\ a_{cm}=\frac{2(F-mg\sin\theta)}{3m},\qquad f=\tfrac12m\,a_{cm}=\frac{F-mg\sin\theta}{3}$$
+      <span class="por">Lectura: de la fuerza que «sobra» tras vencer el peso, dos tercios aceleran el centro y un tercio lo reparte el rozamiento para hacer girar el cilindro.</span></li>
+    <li><b>(a) Condición de no deslizar:</b> el rozamiento necesario no puede superar su máximo.
+      $$f\le\mu_s\,n\ \Rightarrow\ \frac{F-mg\sin\theta}{3}\le\mu_s\,mg\cos\theta\ \Rightarrow\ F\le F_{m\acute ax}=mg\,(\sin\theta+3\mu_s\cos\theta)$$
+      $$F_{m\acute ax}=490(9{,}81)\,[\sin35^\circ+3(0{,}12)\cos35^\circ]=4806{,}9\,(0{,}5736+0{,}2949)=4806{,}9\,(0{,}8685)\approx\mathbf{4{,}17\times10^{3}\ N}$$
+      <span class="por">Para que además suba hace falta $F>mg\sin\theta=2757$ N.</span></li>
+    <li><b>Desglose de $F_{m\acute ax}$</b> (para entender qué hace cada parte): <table>
+      <tr><th>Destino de la fuerza</th><th>Valor</th></tr>
+      <tr><td>Compensar la componente del peso, $mg\sin\theta$</td><td>2757 N</td></tr>
+      <tr><td>Compensar el rozamiento, que tira rampa abajo, $f_{m\acute ax}=\mu_sn=0{,}12\cdot3938$</td><td>473 N</td></tr>
+      <tr><td>Acelerar el centro del cilindro, $m\,a_{m\acute ax}$</td><td>945 N</td></tr>
+      <tr><td><b>Total</b></td><td><b>4175 N</b></td></tr></table>
+      <span class="por">Se ve el «dos tercios y un tercio»: de los $1418$ N que sobran tras el peso, $945$ N aceleran y $473$ N hacen girar.</span></li>
+    <li><b>(b) Tiempo mínimo ⇒ aceleración máxima ⇒ $F=F_{m\acute ax}$ ⇒ $f=\mu_sn$.</b> De (3), $a_{cm}=2f/m$:
+      $$f_{m\acute ax}=\mu_s\,mg\cos\theta=0{,}12(4806{,}9)(0{,}8192)=472{,}5\ \text{N}$$
+      $$a_{m\acute ax}=\frac{2f_{m\acute ax}}{m}=2\mu_sg\cos\theta=2(0{,}12)(9{,}81)(0{,}8192)=\mathbf{1{,}93\ m/s^2}$$
+      <span class="por">La masa se simplifica: $a_{m\acute ax}$ solo depende de $\mu_s$, $g$ y $\theta$.</span></li>
+    <li><b>Cinemática</b> (aceleración constante, parte del reposo; recorre $x=L$):
       $$L=\tfrac12a_{m\acute ax}\,t^2\ \Rightarrow\ t_{m\acute in}=\sqrt{\frac{2L}{a_{m\acute ax}}}=\sqrt{\frac{2(6{,}5)}{1{,}929}}=\sqrt{6{,}74}=\mathbf{2{,}60\ s}$$</li>
-    <li><b>Comprobación</b> al llegar arriba:
+    <li><b>Velocidad al llegar arriba:</b>
       $$v=a_{m\acute ax}\,t=1{,}929(2{,}60)=5{,}01\ \text{m/s}\ \Rightarrow\ \omega=\frac vR=\frac{5{,}01}{0{,}25}=20{,}0\ \text{rad/s}$$</li>
   </ol>
+  <figure class="fig" data-svg="../assets/figs/t10/x3-antes-despues.svg">
+<div class="figph" role="img" aria-label="El cilindro parte del reposo al pie de la rampa de 6,5 metros y llega arriba a 5 metros por segundo con aceleración constante de 1,93 metros por segundo al cuadrado" style="aspect-ratio:340/236"></div>
+<figcaption>Apartado (b): el cilindro parte del reposo abajo y recorre los $6{,}5$ m de rampa con la aceleración máxima que permite el rozamiento (cilindro y rampa no están a escala). <span class="src" data-l="P" data-ref="Diagrama propio del examen Febrero 2025 (1ª semana) P-1">P</span></figcaption>
+</figure>
+  <figure class="fig" data-svg="../assets/figs/t10/x3-vt.svg">
+<div class="figph" role="img" aria-label="Gráfica velocidad tiempo de la subida: recta desde el origen hasta 5 metros por segundo en 2,6 segundos; el área bajo ella son los 6,5 metros de la rampa" style="aspect-ratio:340/215"></div>
+<figcaption>Gráfica $v$-$t$ de la subida: la velocidad crece en línea recta (aceleración constante); la pendiente es $a<sub>máx</sub>$ y el área bajo la recta es la distancia recorrida, que debe ser la longitud de la rampa. <span class="src" data-l="P" data-ref="Diagrama propio del examen Febrero 2025 (1ª semana) P-1">P</span></figcaption>
+</figure>
   <figure class="fig" data-svg="../assets/figs/t10/cilindro-que-sube-rodando-por-una-rampa-de-35-gr.svg">
 <div class="figph" role="img" aria-label="Cilindro que sube rodando por una rampa de 35 grados empujado por una fuerza paralela aplicada en su eje; la fricción apunta hacia abajo de la rampa" style="aspect-ratio:360/232"></div>
 <figcaption>Examen 2025: $F$ pasa por el eje (no da torca); la torca la da la fricción, que por eso apunta <i>hacia abajo</i> de la rampa. (Longitudes de $mg$, $n$ y $F$ a escala; $f$ no, porque es unas diez veces menor.) <span class="src" data-l="P" data-ref="Diagrama propio del examen Febrero 2025 (1ª semana) P-1">P</span></figcaption>
 </figure>
-  <p><b>Resultado:</b> (a) $F_{máx}=mg(\sin35^\circ+3\mu_s\cos35^\circ)\approx4{,}17$ kN; (b) $t_{mín}=\sqrt{L/(\mu_sg\cos35^\circ)}=2{,}60$ s.</p>
+  <p><b>Resultado:</b> (a) $F_{máx}=mg(\sin35^\circ+3\mu_s\cos35^\circ)\approx4{,}17$ kN; (b) $a_{máx}=2\mu_sg\cos35^\circ=1{,}93$ m/s² y $t_{mín}=\sqrt{2L/a_{máx}}=2{,}60$ s (llega arriba a $5{,}0$ m/s, $20$ rad/s).</p>
+  <div class="box tip"><span class="h">Comprobación</span>
+    <ul>
+      <li><b>Unidades:</b> $mg(\ldots)$ es masa por aceleración por un número sin unidades: newtons. $\sqrt{\text{m}/(\text{m/s}^2)}=\sqrt{\text{s}^2}=\text{s}$.</li>
+      <li><b>Sentido común:</b> $F_{máx}=4175$ N debe ser mayor que la componente del peso ($2757$ N), o el cilindro no subiría, y del orden del peso ($4807$ N). Lo es.</li>
+      <li><b>Energía:</b> el rozamiento estático no hace trabajo (su punto de contacto está en reposo), así que el trabajo de $F$ debe ser energía cinética más potencial. $W_F=F_{máx}L=4175(6{,}5)=27\,135$ J; $\Delta U=mgL\sin\theta=4806{,}9(6{,}5)(0{,}5736)=17\,921$ J; $K=\tfrac12mv^2+\tfrac12I\omega^2=\tfrac34mv^2=\tfrac34(490)(5{,}01)^2=9214$ J. Suma: $17\,921+9214=27\,135$ J ✓.</li>
+      <li><b>Caso límite $\mu_s=0$ (hielo):</b> $a_{máx}=0$ y $F_{máx}=mg\sin\theta$: sin rozamiento no hay torca, no se puede acelerar rodando.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X3">P</span></div>
+  <div class="box intu"><span class="h">Para nota: ¿y si $F\lt mg\sin\theta$?</span>
+    <p>Si la fuerza no vence al peso, el cilindro frena al subir y el rozamiento cambia de sentido (rampa <i>arriba</i>). El mismo razonamiento da $|f|\le\mu_sn$, es decir, $F\ge mg(\sin\theta-3\mu_s\cos\theta)=1340$ N para no resbalar. Con $F=0$ el cilindro solo rodaría si $\tan\theta\le3\mu_s$; aquí $\tan35^\circ=0{,}70>0{,}36$, así que sin la fuerza resbalaría. Por eso el enunciado necesita la fuerza $F$. <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X3">P</span></p></div>
   <div class="recipe"><b>Receta:</b> cuando la fuerza motriz no da torca, la <b>fricción es la que hace girar</b>: su sentido es el que produce la $\alpha$ necesaria. Escribe las dos ecuaciones (cm y rotación) + $a=R\alpha$, despeja $f$ en función de la fuerza aplicada y aplica $f\le\mu_sn$: eso da la fuerza máxima y, con ella, la aceleración y el tiempo mínimos.</div>
-  <div class="box warn"><span class="h">Error típico</span><p>Poner la fricción rampa arriba «porque se opone al movimiento de subida»; olvidar el término $mg\sin\theta$; calcular el tiempo mínimo con una $F$ cualquiera en lugar de $F_{máx}$.</p></div>
+  <div class="box warn"><span class="h">Error típico</span>
+    <ul>
+      <li>Dibujar el rozamiento rampa arriba «porque ayuda a subir» o rampa abajo «porque el cilindro sube» sin pensar. El criterio correcto: ¿hacia dónde patinaría el punto de contacto si no hubiera rozamiento? Hacia arriba de la rampa; el rozamiento se opone, luego apunta <b>rampa abajo</b>.</li>
+      <li>Escribir directamente $f=\mu_sN$. Eso solo es cierto <i>en el límite</i>; en general $f$ es una incógnita que sale de las ecuaciones y $\mu_sN$ es su tope.</li>
+      <li>Olvidar la ecuación de rotación y usar $F-mg\sin\theta-\mu_sN=ma$ como si fuera un bloque: se pierde el factor $3$ y la relación $f=\tfrac12ma$.</li>
+      <li>Usar el momento de inercia de un aro ($mR^2$) o de una esfera ($\tfrac25mR^2$) en lugar del cilindro macizo ($\tfrac12mR^2$).</li>
+      <li>Calcular el tiempo con una $F$ cualquiera en lugar de $F_{máx}$; usar la calculadora en radianes.</li>
+    </ul></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): a) fuerza máxima (1,5) · b) tiempo mínimo (1,5). Dentro de cada apartado suele valorarse en este orden:</p>
@@ -785,6 +842,11 @@
 <!--def: x = eje paralelo a la rampa, positivo rampa arriba-->
 <!--def: F = fuerza aplicada en el eje, paralela a la rampa-->
 <!--def: R = radio del cilindro-->
+<!--def: W_F = trabajo de la fuerza $F$ al subir los 6,5 m-->
+<!--def: ΔK = variación de la energía cinética total (traslación más rotación)-->
+<!--def: ΔU = variación de la energía potencial gravitatoria del cilindro-->
+<!--def: K = energía cinética total del cilindro (traslación más rotación)-->
+<!--def: N = fuerza normal de la rampa (la misma que $n$)-->
 </details>
 </details>
 <details class="sol" id="x1"><summary>X1 — Cilindro macizo (y hueco) que baja rodando por una rampa de 50° <span class="src" data-l="X" data-ref="Examen Febrero 2023 (1ª semana) P-2">X</span> <span class="prio p1">🔴 examen real</span> <span class="src" data-l="U" data-ref="U §10.3, ecs. 10.11-10.13 y ejemplo 10.7, pp. 311-314; Tabla 9.2, p. 286">U p.311-314</span></summary>

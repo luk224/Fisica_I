@@ -125,6 +125,17 @@ def comprobaciones(c):
     c('x3', 'omega', amax * sp.sqrt(2 * Lr / amax) / 0.25, 1)
     c('x3', 'sin35', sin(th), 4)
     c('x3', 'cos35', cos(th), 4)
+    # desglose, energía y caso límite del X3
+    c('x3', 'desglose peso', m * g * sin(th), 0)
+    c('x3', 'desglose rozamiento', mu * m * g * cos(th), 0)
+    c('x3', 'desglose acelerar', m * amax, 0)
+    c('x3', 'sobra tras el peso', Fmax - m * g * sin(th), 0)
+    c('x3', 'W_F', Fmax * Lr, 0)
+    c('x3', 'dU', m * g * Lr * sin(th), 0)
+    c('x3', 'K', sp.Rational(3, 4) * m * (amax * sp.sqrt(2 * Lr / amax))**2, 0)
+    c('x3', 'F min rodando', m * g * (sin(th) - 3 * mu * cos(th)), 0)
+    c('x3', 'tan35', sp.tan(sp.rad(35)), 2)
+    c('x3', '3mu', 3 * mu, 2)
     # ---- X4: cilindro con fuerza t^2/2
     m, mu, g = 30, 0.3, 9.8
     Fc = 3 * mu * m * g

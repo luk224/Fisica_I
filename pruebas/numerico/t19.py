@@ -365,6 +365,11 @@ def comprobaciones(c):
     c('x9', 'Wneto', abs(Wn), 0)
     c('x9', 'Qc', Qc, 0)
     c('x9', 'K', Qc / abs(Wn), 2)
+    c('x9', 'ln(Vb/Va)', ln(sp.Rational(10, 3)), 3)
+    c('x9', 'Qced', abs(Qca), 0)
+    c('x9', 'Qabs+W', Qc + abs(Wn), 0)
+    c('x9', 'K solo isoterma', Wab / abs(Wn), 2)
+    c('x9', 'Qca 7/2', sp.Rational(7, 2) * Wca, 0)
     # ---- X10
     m = 1000.0
     cp = 0.25 * 4.18 * 1000
