@@ -1,5 +1,15 @@
 <p class="enun">Sea un bloque de 5 kg de masa que se deja deslizar, partiendo del reposo, desde el punto A de un carril a una altura $h=4$ m según la figura. El carril consta de tres tramos de los cuales sólo existe rozamiento en el tramo BC de 5 m de longitud. Al final del trayecto, en el tramo CD se encuentra un resorte cuya constante elástica es $k=400$ N/m. Cuando el bloque alcance el punto D, el resorte se ha comprimido 25 cm. Suponiendo que el choque entre la masa y el resorte es perfectamente elástico, calcular el coeficiente de rozamiento dinámico en el tramo BC. (3 puntos.)</p>
 {{fig:x1-planteamiento}}
+  <div class="box intu"><span class="h">Idea física</span>
+    <p>Es un problema de <b>balance de energía</b> con una fuerza no conservativa: la energía potencial inicial del bloque (por estar a $4$ m) se reparte al final entre lo que se disipa por fricción en el tramo rugoso BC y lo que queda almacenado en el resorte.</p>
+    <p>Hay que leer bien el enunciado: «el resorte se ha comprimido $25$ cm cuando el bloque alcanza D» significa que D es la compresión <b>máxima</b>, donde el bloque se detiene un instante ($v_D=0$).</p> <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X1">P</span></div>
+  <div class="box def"><span class="h">Repaso exprés (por si hace años que no lo ves)</span>
+    <ul>
+      <li><b>Energías:</b> potencial gravitatoria $mgh$, elástica $\tfrac12kx^2$ (con $x$ en metros: $25\ \text{cm}=0{,}25$ m) y cinética $\tfrac12mv^2$.</li>
+      <li><b>Fricción en un tramo horizontal:</b> $f_k=\mu\,mg$ y $W_f=-\mu\,mg\,L$, solo en el tramo donde hay rozamiento.</li>
+      <li><b>Balance:</b> $E_{c,1}+E_{p,1}+W_{otras}=E_{c,2}+E_{p,2}$; el enunciado no da $g$ y se usa $9{,}8\ \text{m/s}^2$.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X1">P</span></div>
 {{fig:carril-con-tramo-rugoso-bc-y-resorte-al-final-re}}
 
   <div class="box def datos"><span class="h">Datos</span>
@@ -13,7 +23,7 @@
       <li>Conservación con fuerzas no conservativas: $E_{c,1}+E_{p,1}+W_{otras}=E_{c,2}+E_{p,2}$</li>
       <li>$E_{pg}=mgy$; $E_{pe}=\tfrac12kx^2$; $E_c=\tfrac12mv^2$</li>
       <li>Fricción cinética (tramo horizontal): $f_k=\mu\,mg$; $W_f=-\mu\,mg\,L$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $m$ masa; $g$ aceleración de la gravedad; $h$ altura; $\mu$ coeficiente de rozamiento; $L$ longitud del tramo rugoso BC; $k$ constante del resorte; $x$ estiramiento (o compresión) del resorte respecto a su longitud natural; $v_{A}$ rapidez en el punto A; $v_{D}$ rapidez en el punto D; $E_{c,1}$ energía cinética en el punto 1; $E_{p,1}$ energía potencial en el punto 1; $W_\text{otras}$ trabajo de las fuerzas no conservativas (rozamiento, fuerza externa…); $E_{c,2}$ energía cinética en el punto 2; $E_{p,2}$ energía potencial en el punto 2; $E_\text{pg}$ energía potencial gravitatoria; $y$ altura sobre el origen elegido (positiva hacia arriba); $E_\text{pe}$ energía potencial elástica (del resorte); $E_{c}$ energía cinética; $v$ rapidez; $f_{k}$ fuerza de rozamiento cinético; $W_{f}$ trabajo de la fuerza de rozamiento; $y_{A}$ altura del punto A.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $m$ masa; $g$ aceleración de la gravedad; $h$ altura; $\mu$ coeficiente de rozamiento; $L$ longitud del tramo rugoso BC; $k$ constante del resorte; $x$ estiramiento (o compresión) del resorte respecto a su longitud natural; $v_{D}$ rapidez en el punto D; $v$ rapidez; $f_{k}$ fuerza de rozamiento cinético; $W_{f}$ trabajo de la fuerza de rozamiento; $E_{c,1}$ energía cinética en el punto 1; $E_{p,1}$ energía potencial en el punto 1; $W_\text{otras}$ trabajo de las fuerzas no conservativas (rozamiento, fuerza externa…); $E_{c,2}$ energía cinética en el punto 2; $E_{p,2}$ energía potencial en el punto 2; $v_{A}$ rapidez en el punto A; $E_\text{pg}$ energía potencial gravitatoria; $y$ altura sobre el origen elegido (positiva hacia arriba); $E_\text{pe}$ energía potencial elástica (del resorte); $E_{c}$ energía cinética; $y_{A}$ altura del punto A.</p></div>
   <ol class="steps">
     <li><b>Cómo leer el enunciado.</b> «El resorte se ha comprimido 25 cm cuando el bloque alcanza D» ⇒ D es la compresión máxima: $v_D=0$. «Choque elástico»: no se pierde energía al tocar el resorte. No dan $g$: se usa 9,8 m/s².
       <span class="por">Estado 1 = A (reposo, $y_A=h=4$ m); estado 2 = D (reposo, resorte comprimido $x=0{,}25$ m). Origen de alturas en el tramo horizontal. La fricción solo actúa en BC ($L=5$ m) y la normal no trabaja.</span></li>
@@ -22,8 +32,22 @@
       <span class="por">Con $g=9{,}81$ sale lo mismo (0,749). Casi toda la energía (183,5 de 196 J) se disipa en BC.</span></li>
   </ol>
   <p><b>Resultado:</b> $\mu\approx0{,}75$.</p>
+  {{fig:x1-reparto}}
+  <p><b>Resultado:</b> $\mu\approx0{,}75$.</p>
+  <div class="box tip"><span class="h">Comprobación</span>
+    <ul>
+      <li><b>Reparto de energía:</b> $196$ J iniciales $=183{,}5$ J (disipados en BC) $+\,12{,}5$ J (resorte) ✓; con $\mu=0{,}749$, $\mu mgL=0{,}749(245)=183{,}5$ J.</li>
+      <li><b>Sentido común:</b> $0\lt\mu\lt1$ es un valor razonable; si no hubiera resorte (toda la energía disipada), $\mu=196/245=0{,}80$; con el resorte guardando $12{,}5$ J, $\mu$ baja a $0{,}749$ ✓.</li>
+      <li><b>Unidades:</b> $\mu$ no tiene unidades; $\tfrac12kx^2$ en J.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X1">P</span></div>
   <div class="recipe"><b>Receta:</b> toma como estado final el de compresión máxima ($v=0$): la energía inicial se reparte en «energía disipada por la fricción» más «energía elástica», $mgh=\mu mgL+\tfrac12kx^2$.</div>
-  <div class="recipe"><b>Error típico:</b> olvidar convertir 25 cm a 0,25 m (saldría $\tfrac12kx^2=125\,000$ J, absurdo) o aplicar la fricción a todo el recorrido cuando solo actúa en BC.</div>
+  <div class="box warn"><span class="h">Error típico</span>
+    <ul>
+      <li>Olvidar convertir 25 cm a 0,25 m ($\tfrac12kx^2$ saldría $125\,000$ J, absurdo).</li>
+      <li>Aplicar la fricción a todo el recorrido cuando solo actúa en BC.</li>
+      <li>Pensar que el bloque llega a D con velocidad: en la compresión máxima $v=0$.</li>
+    </ul></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): una sola pregunta: coeficiente de rozamiento en BC. Dentro de cada apartado suele valorarse en este orden:</p>
