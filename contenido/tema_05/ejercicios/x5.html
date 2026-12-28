@@ -1,6 +1,16 @@
 <p class="enun">Sobre la superficie exterior lisa y sin fricción de un cono de revolución, que gira alrededor de su propio eje con una velocidad angular de 15 r.p.m., está situado un cuerpo A de 2 kg sujeto al vértice del cono por un hilo inextensible y sin masa de 4 m de longitud. Calcular: a) velocidad lineal del cuerpo A respecto a la Tierra; b) reacción de la superficie del cono sobre A; c) tensión del hilo; d) velocidad angular a que debe girar el cono para anular su fuerza de reacción sobre A. (3 puntos.)</p>
-  {{fig:x5-planteamiento}}
-  <p>La figura del examen: cono de eje vertical y vértice arriba; el ángulo de 30° está entre el eje y la generatriz (semiángulo del cono). g no indicada: 9,80.</p>
+{{fig:x5-planteamiento}}
+  <div class="box intu"><span class="h">Idea física</span>
+    <p>El cuerpo describe una circunferencia horizontal alrededor del eje del cono: su aceleración es <b>centrípeta, horizontal y hacia el eje</b>. Por eso los ejes se eligen horizontal-hacia-el-eje y vertical, no los de la superficie del cono.</p>
+    <p>El radio de giro no es la longitud del hilo, sino su proyección horizontal. Las fuerzas son el peso, la tensión del hilo y la normal del cono (superficie lisa: sin fricción); si el cono gira lo bastante deprisa, la normal se anula y el cuerpo se despega.</p> <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X5">P</span></div>
+  <div class="box def"><span class="h">Repaso exprés (por si hace años que no lo ves)</span>
+    <ul>
+      <li><b>rpm a rad/s:</b> $\omega=\text{rpm}\cdot2\pi/60$; $15$ rpm $=\pi/2=1{,}571$ rad/s.</li>
+      <li><b>Movimiento circular uniforme:</b> $v=\omega r$ y $a_{rad}=\omega^2r$, hacia el eje; en el eje vertical, $\sum F=0$.</li>
+      <li><b>Geometría:</b> el hilo forma $30^\circ$ con el eje, luego $r=L\sin30^\circ$; la normal es perpendicular a la generatriz.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X5">P</span></div>
+    <p>La figura del examen: cono de eje vertical y vértice arriba; el ángulo de 30° está entre el eje y la generatriz (semiángulo del cono). g no indicada: 9,80.</p>
   {{fig:cuerpo-sobre-un-cono-giratorio}}
   <div class="box def datos"><span class="h">Datos</span>
     <ul>
@@ -13,7 +23,7 @@
       <li>Radio de giro: $r=L\sin30^\circ$; $\omega=\text{rpm}\cdot\dfrac{2\pi}{60}$; $v=\omega\,r$; $a_{rad}=\omega^2r$</li>
       <li>Ejes: $x$ horizontal hacia el eje (centrípeta) e $y$ vertical</li>
       <li>$T\sin30^\circ-n\cos30^\circ=m\omega^2r$; $\ T\cos30^\circ+n\sin30^\circ-m\,g=0$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $r$ radio de la trayectoria circular; $L$ longitud del hilo o cable; $\omega$ velocidad angular; $\pi$ número π (3,1416…); $v$ rapidez; $a_\text{rad}$ aceleración radial (centrípeta); $T$ tensión de la cuerda; $m$ masa; $g$ aceleración de la gravedad (9,80 m/s²); $n$ reacción de la superficie del cono sobre A; $\beta$ ángulo de 30° entre el eje del cono y la generatriz; $\omega_{0}$ velocidad angular a la que se anula la reacción del cono; $x$ eje horizontal, hacia el eje del cono; $y$ eje vertical; $\theta$ ángulo de 30° entre el eje del cono y la generatriz.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $r$ radio de la trayectoria circular; $L$ longitud del hilo o cable; $\omega$ velocidad angular; $\pi$ número π (3,1416…); $v$ rapidez; $a_\text{rad}$ aceleración radial (centrípeta); $T$ tensión de la cuerda; $m$ masa; $g$ aceleración de la gravedad (9,80 m/s²); $n$ reacción de la superficie del cono sobre A; $\beta$ ángulo de 30° entre el eje del cono y la generatriz; $\omega_{0}$ velocidad angular a la que se anula la reacción del cono; $F$ fuerza; $x$ eje horizontal, hacia el eje del cono; $y$ eje vertical; $\theta$ ángulo de 30° entre el eje del cono y la generatriz.</p></div>
   <p>Figura del examen: cono de eje vertical y vértice arriba; 30° es el ángulo entre el eje y la generatriz. $g=9{,}80$.</p>
   <ol class="steps">
     <li><b>Radio de giro</b> (proyección horizontal del hilo, no $L$) y $\omega$:
@@ -32,8 +42,22 @@
       $$T\sin\beta=m\omega^2r,\quad T\cos\beta=m\,g\ \Rightarrow\ \omega_0^2=\frac{g\tan\beta}{r}=\frac{g}{L\cos\beta}\ \Rightarrow\ \omega_0=\mathbf{1{,}68\ rad/s}\approx\mathbf{16{,}1\ rpm}$$</li>
   </ol>
   <p><b>Resultado:</b> $v=3{,}14$ m/s; $n=1{,}25$ N (con $g=9{,}81$: $1{,}26$ N); $T=21{,}9$ N; $\omega_0=1{,}68$ rad/s ≈ 16,1 rpm.</p>
+  <p><b>Resultado:</b> $v=3{,}14$ m/s; $n=1{,}25$ N; $T=21{,}9$ N; $\omega_0=1{,}68$ rad/s ≈ 16,1 rpm.</p>
+  <div class="box tip"><span class="h">Comprobación</span>
+    <ul>
+      <li><b>Vertical:</b> $T\cos30^\circ+n\sin30^\circ=18{,}96+0{,}63=19{,}6$ N $=mg$ ✓.</li>
+      <li><b>Horizontal:</b> $T\sin30^\circ-n\cos30^\circ=10{,}95-1{,}08=9{,}87$ N $=m\omega^2r=2(4{,}93)$ ✓.</li>
+      <li><b>$n\gt0$:</b> el cuerpo sigue apoyado; y $\omega_0=1{,}68\gt1{,}571$ rad/s: hay que girar más deprisa para que se despegue ✓.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X5">P</span></div>
   <div class="recipe"><b>Receta:</b> en movimiento circular, un eje apunta al centro (ahí $\sum F=mv^2/r$) y otro es perpendicular al plano del giro (ahí $\sum F=0$); descompón cada fuerza en <i>esos</i> ejes, no en los de la superficie.</div>
-  <div class="recipe"><b>Error típico:</b> poner los ejes a lo largo de la superficie del cono (la aceleración centrípeta tendría entonces dos componentes); tomar $r=L$ en lugar de $L\sin\beta$; no pasar rpm a rad/s; dar una $n$ negativa sin interpretar que el cuerpo ya se ha separado.</div>
+  <div class="box warn"><span class="h">Error típico</span>
+    <ul>
+      <li>Poner los ejes a lo largo de la superficie del cono (la aceleración centrípeta tendría entonces dos componentes).</li>
+      <li>Tomar $r=L$ en lugar de $L\sin30^\circ$.</li>
+      <li>No pasar rpm a rad/s.</li>
+      <li>Dar una $n$ negativa sin interpretar que el cuerpo ya se ha separado.</li>
+    </ul></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): a) velocidad (0,6) · b) reacción (0,9) · c) tensión (0,9) · d) $\omega_0$ (0,6). Dentro de cada apartado suele valorarse en este orden:</p>

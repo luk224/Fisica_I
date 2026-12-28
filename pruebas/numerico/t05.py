@@ -92,3 +92,8 @@ def comprobaciones(c):
     c('pagina', 'mini-test: curva plana', sp.sqrt(0.5 * g * 50), 1)
     c('pagina', 'mini-test: lámpara, normal en rampa', 20 * g * cos(30), 0)
     c('pagina', 'mini-test: ascensor 70 kg', 70 * (g + 2), 0)
+    # ---- cierre de los ejercicios reescritos (comprobaciones)
+    c('x2', 'fuerzas totales', 14 * 9.81 * 0.27564 - 10.37 - 20.04, 2)
+    c('x4', '2T-mBg', 10.14 - 9.80, 2)
+    c('x5', 'vertical', 21.9 * 0.866 + 1.25 * 0.5, 1)
+    c('x5', 'horizontal', 21.9 * 0.5 - 1.25 * 0.866, 2)
