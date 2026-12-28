@@ -629,6 +629,16 @@
 <div class="figph" role="img" aria-label="Planteamiento: expansión adiabática reversible de un gas monoatómico en un diagrama pV" style="aspect-ratio:360/348"></div>
 <figcaption>Planteamiento como en el examen: diagrama pV con los estados, los procesos y los datos conocidos (esquema sin escala; sin resultados). <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
 </figure>
+  <div class="box intu"><span class="h">Idea física</span>
+    <p>En una expansión adiabática reversible el gas empuja el pistón sin recibir calor: el trabajo sale de su propia energía interna, así que se <b>enfría</b>.</p>
+    <p>Como no nos dan $n$ ni $T$, trabajamos con el producto $p_1V_1$, que ya es una energía. Y el trabajo es menor que el de una isoterma entre los mismos volúmenes, porque al enfriarse el gas la presión cae más deprisa.</p> <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X3">P</span></div>
+  <div class="box def"><span class="h">Repaso exprés (por si hace años que no lo ves)</span>
+    <ul>
+      <li><b>Unidades:</b> $1\ \text{atm}=1{,}013\times10^5$ Pa y $1\ \text{L}=10^{-3}\ \text{m}^3$; por tanto $1\ \text{atm}\cdot\text{L}=101{,}3$ J.</li>
+      <li><b>Adiabática ($Q=0$) reversible:</b> $pV^{\gamma}$ constante, $\gamma=\tfrac53$ en un monoatómico; $W=-\Delta E_{int}$.</li>
+      <li><b>«Multiplicar por tres el volumen»:</b> $V_2=3V_1$, luego $V_1/V_2=\tfrac13$.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X3">P</span></div>
   <div class="box def datos"><span class="h">Datos</span>
     <ul>
       <li>Gas monoatómico ideal ($\gamma=\tfrac53$); expansión adiabática reversible</li>
@@ -639,7 +649,7 @@
     <ul>
       <li>Adiabática reversible: $p\,V^{\gamma}=\text{cte}$; monoatómico $\gamma=\tfrac53$</li>
       <li>$W=\dfrac{p_1V_1}{\gamma-1}\Big[1-\Big(\dfrac{V_1}{V_2}\Big)^{\gamma-1}\Big]$; $1\ \text{atm}=1{,}013\times10^5$ Pa</li>
-    </ul>    <p class="donde"><b>Donde:</b> $p_{1}$ presión en el estado 1; $V_{1}$ volumen en el estado 1; $p_{2}$ presión en el estado 2; $V_{2}$ volumen en el estado 2; $\gamma$ cociente $C_p/C_V$ (índice adiabático); $W$ trabajo realizado por el gas (negativo si se comprime); $p$ presión; $V$ volumen; $Q$ calor que entra en el gas (negativo si sale); $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $n$ número de moles; $T$ temperatura; $R$ constante de los gases ideales, 8,314 J/(mol·K).</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $p_{1}$ presión en el estado 1; $V_{1}$ volumen en el estado 1; $p_{2}$ presión en el estado 2; $V_{2}$ volumen en el estado 2; $\gamma$ cociente $C_p/C_V$ (índice adiabático); $W$ trabajo realizado por el gas (negativo si se comprime); $n$ número de moles; $T$ temperatura; $Q$ calor que entra en el gas (negativo si sale); $p$ presión; $V$ volumen; $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $R$ constante de los gases ideales, 8,314 J/(mol·K).</p></div>
   <ol class="steps">
     <li><b>Datos en SI:</b>
       $$p_1V_1=(1{,}013\times10^5)(3\times10^{-3})=303{,}9\ \text{J}$$</li>
@@ -654,7 +664,22 @@
 <figcaption>Examen Sept. 2019 (Reserva): expansión adiabática de 3 a 9 L a partir de 1 atm. $p_2=0{,}160$ atm; $W=237$ J (área sombreada), menor que en la isoterma (334 J). <span class="src" data-l="P" data-ref="Diagrama propio del examen Septiembre 2019 (Reserva) P-2">P</span></figcaption>
 </figure>
 
-  <div class="recipe"><b>Receta:</b> adiabática con $p_1$, $V_1$ y la razón de volúmenes: $W=\dfrac{p_1V_1}{\gamma-1}\left[1-(V_1/V_2)^{\gamma-1}\right]$. <b>Error típico:</b> usar $W=nRT\ln3$ (isotermo: da 334 J, más que la adiabática); usar L·atm sin convertir.</div>
+  <p><b>Resultado:</b> $W\approx237$ J (positivo: lo hace el gas al expandirse); el gas se enfría hasta $T_2=0{,}481\,T_1$.</p>
+  <div class="box tip"><span class="h">Comprobación</span>
+    <ul>
+      <li><b>Otra vía:</b> $W=-\Delta E_{int}=\tfrac32(p_1V_1-p_2V_2)=\tfrac32(303{,}9-146{,}1)=236{,}7$ J ✓ (con $p_2V_2=p_1V_1\,3^{-2/3}=146{,}1$ J).</li>
+      <li><b>Signo:</b> expansión ⇒ $W\gt0$; $T_2/T_1=3^{-2/3}=0{,}481\lt1$: el gas se enfría ✓.</li>
+      <li><b>Orden de magnitud:</b> menor que el trabajo isotermo $p_1V_1\ln3=333{,}9$ J ✓.</li>
+      <li><b>Unidades:</b> $p_1V_1$ en pascales por metro cúbico es julios.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X3">P</span></div>
+  <div class="recipe"><b>Receta:</b> adiabática con $p_1$, $V_1$ y la razón de volúmenes: $W=\dfrac{p_1V_1}{\gamma-1}\left[1-(V_1/V_2)^{\gamma-1}\right]$.</div>
+  <div class="box warn"><span class="h">Error típico</span>
+    <ul>
+      <li>Usar $W=nRT\ln3$ (isotermo): daría $333{,}9$ J, más que la adiabática.</li>
+      <li>Dejar L$\cdot$atm sin convertir a julios.</li>
+      <li>Usar $\gamma=\tfrac75$ con un gas monoatómico.</li>
+    </ul></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): una sola pregunta: trabajo de la expansión adiabática reversible. Dentro de cada apartado suele valorarse en este orden:</p>
@@ -672,6 +697,16 @@
 <div class="figph" role="img" aria-label="Planteamiento: compresión adiabática de un gas monoatómico en un diagrama pV" style="aspect-ratio:360/348"></div>
 <figcaption>Planteamiento como en el examen: diagrama pV con los estados, los procesos y los datos conocidos (esquema sin escala; sin resultados). <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
 </figure>
+  <div class="box intu"><span class="h">Idea física</span>
+    <p>En una compresión adiabática el gas no puede soltar calor ($Q=0$): todo el trabajo que recibe se queda como energía interna y el gas se <b>calienta</b>. Por eso la presión sube más que en una compresión isoterma con la misma reducción de volumen.</p>
+    <p>Tres preguntas, tres fórmulas de la adiabática del gas ideal: una para $p$, otra para el trabajo y otra para $T$. No hace falta conocer $n$.</p> <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X2">P</span></div>
+  <div class="box def"><span class="h">Repaso exprés (por si hace años que no lo ves)</span>
+    <ul>
+      <li><b>$\gamma=C_p/C_V$:</b> $\tfrac53$ en un gas monoatómico y $\tfrac75$ en uno diatómico.</li>
+      <li><b>Adiabática ($Q=0$) de un gas ideal:</b> $pV^{\gamma}$ y $TV^{\gamma-1}$ son constantes; $\Delta E_{int}=-W$.</li>
+      <li><b>Volumen mitad</b> significa $V_1/V_2=2$. Con la calculadora: $2^{5/3}=3{,}175$ y $2^{2/3}=1{,}587$.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X2">P</span></div>
   <div class="box def datos"><span class="h">Datos</span>
     <ul>
       <li>Gas monoatómico ideal ($\gamma=\tfrac53$); compresión adiabática ($Q=0$)</li>
@@ -682,13 +717,13 @@
     <ul>
       <li>Adiabática de gas ideal: $p\,V^{\gamma}=\text{cte}$; $T\,V^{\gamma-1}=\text{cte}$; monoatómico: $\gamma=\tfrac53$</li>
       <li>Trabajo: $W=\dfrac{p_1V_1-p_2V_2}{\gamma-1}$; $Q=0$ ⇒ $\Delta E_{int}=-W$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $p_{1}$ presión en el estado 1; $V_{1}$ volumen en el estado 1; $p_{2}$ presión en el estado 2; $V_{2}$ volumen en el estado 2; $\gamma$ cociente $C_p/C_V$ (índice adiabático); $W$ trabajo realizado por el gas (negativo si se comprime); $T_{1}$ temperatura en el estado 1; $T_{2}$ temperatura en el estado 2; $Q$ calor que entra en el gas (negativo si sale); $p$ presión; $V$ volumen; $T$ temperatura; $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $E_\text{int}$ energía interna del sistema.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $p_{1}$ presión en el estado 1; $V_{1}$ volumen en el estado 1; $p_{2}$ presión en el estado 2; $V_{2}$ volumen en el estado 2; $\gamma$ cociente $C_p/C_V$ (índice adiabático); $W$ trabajo realizado por el gas (negativo si se comprime); $T_{1}$ temperatura en el estado 1; $T_{2}$ temperatura en el estado 2; $Q$ calor que entra en el gas (negativo si sale); $p$ presión; $T$ temperatura; $n$ número de moles; $C_{p}$ capacidad calorífica molar a presión constante; $C_{V}$ capacidad calorífica molar a volumen constante; $V$ volumen; $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $E_\text{int}$ energía interna del sistema.</p></div>
   <ol class="steps">
     <li><b>a) Presión final:</b>
-      $$p_1V_1^{\gamma}=p_2V_2^{\gamma}\ \Rightarrow\ p_2=p_1\Big(\frac{V_1}{V_2}\Big)^{\gamma}=3\times10^5\cdot2^{5/3}=\mathbf{9{,}52\times10^5\ Pa}$$
+      $$p_1V_1^{\gamma}=p_2V_2^{\gamma}\ \Rightarrow\ p_2=p_1\Big(\frac{V_1}{V_2}\Big)^{\gamma}=3\times10^5\cdot2^{5/3}=3\times10^5\cdot3{,}175=\mathbf{9{,}52\times10^5\ Pa}$$
       <span class="por">Si fuese isoterma sería solo $6\times10^5$ Pa: en la adiabática sube más porque además sube $T$.</span></li>
     <li><b>b) Trabajo:</b>
-      $$W=\frac{p_1V_1-p_2V_2}{\gamma-1}=\frac{30\,000-47\,622}{2/3}=\mathbf{-2{,}64\times10^4\ J}$$
+      $$W=\frac{p_1V_1-p_2V_2}{\gamma-1}=\frac{3\times10^5(0{,}10)-9{,}52\times10^5(0{,}05)}{2/3}=\frac{30\,000-47\,622}{2/3}=\mathbf{-2{,}64\times10^4\ J}$$
       <span class="por">Negativo: el gas recibe trabajo.</span></li>
     <li><b>c) Razón de temperaturas:</b>
       $$T_1V_1^{\gamma-1}=T_2V_2^{\gamma-1}\ \Rightarrow\ \frac{T_2}{T_1}=\Big(\frac{V_1}{V_2}\Big)^{\gamma-1}=2^{2/3}=\mathbf{1{,}587}>1\ \Rightarrow\ \text{la compresión calienta el gas}$$
@@ -699,7 +734,21 @@
 <figcaption>Examen Feb. 2022: compresión adiabática ($\gamma=5/3$) de 0,10 a 0,05 m³. $p_2=9{,}52\times10^5$ Pa (la isoterma, a trazos, solo daría $6\times10^5$); el área sombreada es $|W|=26{,}4$ kJ. <span class="src" data-l="P" data-ref="Diagrama propio del examen Febrero 2022 (1ª semana) P-2">P</span></figcaption>
 </figure>
 
-  <div class="recipe"><b>Receta:</b> adiabática de gas ideal: $pV^{\gamma}$ cte para $p$, $TV^{\gamma-1}$ cte para $T$ y $W=(p_1V_1-p_2V_2)/(\gamma-1)$ (o $W=-\Delta E_{int}=nC_V(T_1-T_2)$). <b>Error típico:</b> usar $p_1V_1=p_2V_2$ (isotermo); usar $\gamma=1{,}4$ con un monoatómico; dar positivo el trabajo de una compresión.</div>
+  <p><b>Resultado:</b> a) $p_2=9{,}52\times10^5$ Pa; b) $W=-2{,}64\times10^4$ J (lo recibe el gas); c) $T_2/T_1=1{,}587$: la compresión <b>calienta</b> el gas.</p>
+  <div class="box tip"><span class="h">Comprobación</span>
+    <ul>
+      <li><b>Energía:</b> $\Delta E_{int}=\tfrac32(p_2V_2-p_1V_1)=\tfrac32(47\,622-30\,000)=26\,433$ J $=-W$ ✓.</li>
+      <li><b>Signos:</b> compresión ⇒ $W\lt0$; $Q=0$ ⇒ $\Delta E_{int}\gt0$ ⇒ $T$ sube ✓ (y $T_2/T_1\gt1$).</li>
+      <li><b>Orden de magnitud:</b> la isoterma daría $p_2=6\times10^5$ Pa; la adiabática, $9{,}52\times10^5$ Pa, mayor ✓.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X2">P</span></div>
+  <div class="recipe"><b>Receta:</b> adiabática de gas ideal: $pV^{\gamma}$ constante para $p$, $TV^{\gamma-1}$ constante para $T$ y $W=(p_1V_1-p_2V_2)/(\gamma-1)$ (o $W=-\Delta E_{int}=nC_V(T_1-T_2)$).</div>
+  <div class="box warn"><span class="h">Error típico</span>
+    <ul>
+      <li>Usar $p_1V_1=p_2V_2$ (eso es isotermo).</li>
+      <li>Usar $\gamma=1{,}4$ con un gas monoatómico (corresponde al diatómico).</li>
+      <li>Dar positivo el trabajo de una compresión, o decir que el gas se enfría.</li>
+    </ul></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): a) presión final (1) · b) trabajo (1) · c) razón de temperaturas y conclusión (1). Dentro de cada apartado suele valorarse en este orden:</p>
@@ -717,6 +766,16 @@
 <div class="figph" role="img" aria-label="Planteamiento: dos trayectorias abc y adc entre los mismos estados, en un diagrama pV" style="aspect-ratio:360/364"></div>
 <figcaption>Planteamiento como en el examen: diagrama pV con los estados, los procesos y los datos conocidos (esquema sin escala; sin resultados). <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
 </figure>
+  <div class="box intu"><span class="h">Idea física</span>
+    <p>La energía interna $E_{int}$ es una <b>función de estado</b>: solo depende de en qué estado está el sistema, no de cómo llegó hasta él. El calor y el trabajo, en cambio, <i>sí</i> dependen del camino.</p>
+    <p>Aquí nos dan el trabajo de dos caminos distintos de $a$ a $c$ y la $E_{int}$ de cada estado: la primera ley da el calor de cada tramo. La clave está en la figura: en un tramo vertical el volumen no cambia, luego no hay trabajo, y todo el trabajo de cada camino está en su tramo horizontal.</p> <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X1">P</span></div>
+  <div class="box def"><span class="h">Repaso exprés (por si hace años que no lo ves)</span>
+    <ul>
+      <li><b>Primera ley:</b> $Q=\Delta E_{int}+W$. $Q>0$ si el calor entra en el sistema; $W>0$ si el sistema hace trabajo (se expande).</li>
+      <li><b>Trabajo en un diagrama $pV$:</b> área bajo el tramo; es $0$ si $V$ no cambia (tramo vertical) y positivo si $V$ aumenta.</li>
+      <li><b>$\Delta E_{int}$</b> es siempre «valor final menos valor inicial» del tramo, sea cual sea el camino.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X1">P</span></div>
   <div class="box def datos"><span class="h">Datos</span>
     <ul>
       <li>Trayectoria $abc$: $W=450$ J; trayectoria $adc$: $W=120$ J</li>
@@ -728,7 +787,7 @@
     <ul>
       <li>Primera ley: $Q=\Delta E_{int}+W$, con $\Delta E_{int}=E_{int,final}-E_{int,inicial}$ (función de estado)</li>
       <li>Tramo vertical ($V$ constante): $W=0$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $W_\text{ab}$ trabajo realizado por el gas (negativo si se comprime) en el proceso a→b; $W_\text{bc}$ trabajo realizado por el gas (negativo si se comprime) en el proceso b→c; $W_\text{ad}$ trabajo realizado por el gas (negativo si se comprime) en el proceso a→d; $W_\text{dc}$ trabajo realizado por el gas (negativo si se comprime) en el proceso d→c; $\Delta E_{int,ab}$ variación de energía interna en el proceso a→b; $\Delta E_{int,bc}$ variación de energía interna en el proceso b→c; $\Delta E_{int,ad}$ variación de energía interna en el proceso a→d; $\Delta E_{int,dc}$ variación de energía interna en el proceso d→c; $Q_\text{ab}$ calor que entra en el gas (negativo si sale) en el proceso a→b; $Q_\text{bc}$ calor que entra en el gas (negativo si sale) en el proceso b→c; $Q_\text{ad}$ calor que entra en el gas (negativo si sale) en el proceso a→d; $Q_\text{dc}$ calor que entra en el gas (negativo si sale) en el proceso d→c; $Q_\text{abc}$ calor que entra en el gas (negativo si sale) en el proceso a→b→c; $W_\text{abc}$ trabajo realizado por el gas (negativo si se comprime) en el proceso a→b→c; $Q_\text{adc}$ calor que entra en el gas (negativo si sale) en el proceso a→d→c; $W_\text{adc}$ trabajo realizado por el gas (negativo si se comprime) en el proceso a→d→c; $a$ estado a (punto del diagrama $pV$); $c$ estado c (punto del diagrama $pV$); $b$ estado b (punto del diagrama $pV$); $W$ trabajo realizado por el gas (negativo si se comprime); $d$ estado d (punto del diagrama $pV$); $E_{int,a}$ energía interna en el estado a; $E_{int,b}$ energía interna en el estado b; $E_{int,c}$ energía interna en el estado c; $E_{int,d}$ energía interna en el estado d; $Q$ calor que entra en el gas (negativo si sale); $p$ presión; $V$ volumen; $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $E_{int,final}$ energía interna final; $E_{int,inicial}$ energía interna inicial; $E_{int,f}$ energía interna final; $E_{int,i}$ energía interna inicial; $\Delta E_{int,ac}$ variación de energía interna en el proceso a→c.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $W_\text{ab}$ trabajo realizado por el gas (negativo si se comprime) en el proceso a→b; $W_\text{bc}$ trabajo realizado por el gas (negativo si se comprime) en el proceso b→c; $W_\text{ad}$ trabajo realizado por el gas (negativo si se comprime) en el proceso a→d; $W_\text{dc}$ trabajo realizado por el gas (negativo si se comprime) en el proceso d→c; $\Delta E_{int,ab}$ variación de energía interna en el proceso a→b; $\Delta E_{int,bc}$ variación de energía interna en el proceso b→c; $\Delta E_{int,ad}$ variación de energía interna en el proceso a→d; $\Delta E_{int,dc}$ variación de energía interna en el proceso d→c; $Q_\text{ab}$ calor que entra en el gas (negativo si sale) en el proceso a→b; $Q_\text{bc}$ calor que entra en el gas (negativo si sale) en el proceso b→c; $Q_\text{ad}$ calor que entra en el gas (negativo si sale) en el proceso a→d; $Q_\text{dc}$ calor que entra en el gas (negativo si sale) en el proceso d→c; $Q_\text{abc}$ calor que entra en el gas (negativo si sale) en el proceso a→b→c; $W_\text{abc}$ trabajo realizado por el gas (negativo si se comprime) en el proceso a→b→c; $Q_\text{adc}$ calor que entra en el gas (negativo si sale) en el proceso a→d→c; $W_\text{adc}$ trabajo realizado por el gas (negativo si se comprime) en el proceso a→d→c; $a$ estado a (punto del diagrama $pV$); $c$ estado c (punto del diagrama $pV$); $b$ estado b (punto del diagrama $pV$); $W$ trabajo realizado por el gas (negativo si se comprime); $d$ estado d (punto del diagrama $pV$); $E_{int,a}$ energía interna en el estado a; $E_{int,b}$ energía interna en el estado b; $E_{int,c}$ energía interna en el estado c; $E_{int,d}$ energía interna en el estado d; $Q$ calor que entra en el gas (negativo si sale); $p$ presión; $V$ volumen; $E_\text{int}$ energía interna del sistema; $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $E_{int,final}$ energía interna final; $E_{int,inicial}$ energía interna inicial; $E_{int,f}$ energía interna final; $E_{int,i}$ energía interna inicial; $\Delta E_{int,ac}$ variación de energía interna en el proceso a→c.</p></div>
   <ol class="steps">
     <li><b>Trabajo de cada tramo</b> (en $ab$ y $dc$ no cambia el volumen, así que todo el trabajo de $abc$ está en $bc$ y el de $adc$ en $ad$):
       $$W_{ab}=0,\quad W_{bc}=450\ \text{J},\quad W_{ad}=120\ \text{J},\quad W_{dc}=0$$</li>
@@ -747,7 +806,23 @@
 <figcaption>Examen Feb. 2024 (2ª): los tramos verticales ($ab$, $dc$) no hacen trabajo; $Q=\Delta E_{int}+W$ da $+90$, $+890$, $+300$ y $+350$ J. (Dibujo esquemático, sin escala.) <span class="src" data-l="P" data-ref="Diagrama propio del examen Febrero 2024 (2ª semana) P-2">P</span></figcaption>
 </figure>
 
-  <div class="recipe"><b>Receta:</b> primera ley con tabla (Estrategia 19.1): por cada tramo, $W$ del área (0 si es vertical), $\Delta E_{int}$ de los valores de $E_{int}$ y $Q=\Delta E_{int}+W$. <b>Error típico:</b> repartir el trabajo de $abc$ a medias entre $ab$ y $bc$ (en $ab$ no cambia el volumen); escribir $Q=\Delta E_{int}-W$.</div>
+  <p><b>Resultado:</b> $Q_{ab}=+90$ J, $Q_{bc}=+890$ J, $Q_{ad}=+300$ J, $Q_{dc}=+350$ J: en los cuatro tramos el sistema <b>absorbe</b> calor.</p>
+  <div class="box tip"><span class="h">Comprobación</span>
+    <ul>
+      <li><b>Función de estado:</b> $\Delta E_{int,ac}=680-150=530$ J por los dos caminos (ya comprobado en el paso 4).</li>
+      <li><b>Signos:</b> $E_{int}$ aumenta en los cuatro tramos y $W\ge0$, luego $Q=\Delta E_{int}+W>0$ en todos: el sistema absorbe calor.</li>
+      <li><b>Ciclo $a\to b\to c\to d\to a$:</b> trabajo neto $450-120=330$ J y calor neto $980-650=330$ J: coinciden, como exige $\Delta E_{int}=0$ en un ciclo.</li>
+      <li><b>Unidades:</b> todo en julios.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X1">P</span></div>
+  <div class="recipe"><b>Receta:</b> primera ley con tabla (Estrategia 19.1): por cada tramo, $W$ del área (0 si es vertical), $\Delta E_{int}$ de los valores de $E_{int}$ y $Q=\Delta E_{int}+W$.</div>
+  <div class="box warn"><span class="h">Error típico</span>
+    <ul>
+      <li>Repartir el trabajo de $abc$ a medias entre $ab$ y $bc$: en $ab$ no cambia el volumen.</li>
+      <li>Escribir $Q=\Delta E_{int}-W$ (el signo de $W$ es el contrario).</li>
+      <li>Calcular $\Delta E_{int}$ como «inicial menos final».</li>
+      <li>Pensar que $Q$ y $W$ valen lo mismo por los dos caminos: solo $\Delta E_{int}$ no depende del camino.</li>
+    </ul></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): una sola pregunta: $Q$ de $ab$, $bc$, $ad$, $dc$ y si absorbe o desprende. Dentro de cada apartado suele valorarse en este orden:</p>
@@ -765,6 +840,16 @@
 <div class="figph" role="img" aria-label="Planteamiento: cilindro aislado con un pistón conductor que se libera, antes y después" style="aspect-ratio:360/290"></div>
 <figcaption>Planteamiento como en el examen: esquema del cilindro antes y después con los datos y las condiciones de equilibrio (sin resultados). <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
 </figure>
+  <div class="box intu"><span class="h">Idea física</span>
+    <p>El cilindro es rígido y está aislado: no entra ni sale calor y no se hace trabajo hacia fuera, así que la <b>energía total</b> de los dos gases se conserva. Lo que pierde uno lo gana el otro a través del pistón.</p>
+    <p>El pistón es conductor, así que los gases acaban a la misma temperatura; y como no tiene rozamiento, se mueve hasta que las presiones se igualan. Ambos son aire y empiezan a 300 K: la temperatura final no cambia, y el pistón se desplaza hacia el lado de menor presión.</p> <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X4">P</span></div>
+  <div class="box def"><span class="h">Repaso exprés (por si hace años que no lo ves)</span>
+    <ul>
+      <li><b>Equilibrio:</b> térmico (misma $T$) y mecánico (misma $p$) a ambos lados del pistón.</li>
+      <li><b>Gas ideal:</b> $pV=nRT$ y $\Delta E_{int}=nC_V\Delta T$ (solo depende de $T$).</li>
+      <li><b>Entropía</b> (tema 20): $\Delta S=nR\ln(V_f/V_i)$ cuando $T$ no cambia (isoterma reversible entre los mismos estados). $1\ \text{atm}=1{,}013\times10^5$ Pa.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X4">P</span></div>
   <div class="box def datos"><span class="h">Datos</span>
     <ul>
       <li>Cilindro aislado y rígido; pistón conductor sin rozamiento</li>
@@ -776,7 +861,7 @@
       <li>Sistema aislado: $W=0$, $Q=0$ ⇒ $\Delta E_{int,total}=0$; gas ideal: $\Delta E_{int}=n\,C_V\,\Delta T$</li>
       <li>$pV=nRT$; equilibrio: misma $p_f$ y misma $T_f$</li>
       <li>Entropía (isoterma reversible equivalente): $\Delta S=nR\ln\dfrac{V_f}{V_i}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $n_{1}$ moles del gas de la parte 1; $C_{V}$ capacidad calorífica molar a volumen constante; $T_{f}$ temperatura final; $n_{2}$ moles del gas de la parte 2; $p_{f}$ presión final; $R$ constante de los gases ideales, 8,314 J/(mol·K); $T$ temperatura; $V_\text{total}$ volumen inicial de cada parte total; $p_{1}$ presión inicial de la parte 1; $V$ volumen inicial de cada parte; $p_{2}$ presión inicial de la parte 2; $V_{1}$ volumen final del gas 1; $V_{2}$ volumen final del gas 2; $\Delta S$ variación de entropía; $W$ trabajo realizado por el gas (negativo si se comprime); $Q$ calor que entra en el gas (negativo si sale); $\Delta E_{int,total}$ variación de energía interna total; $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $n$ número de moles; $\Delta T$ variación de temperatura; $p$ presión; $V_{f}$ volumen final; $V_{i}$ volumen inicial.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $n_{1}$ moles del gas de la parte 1; $C_{V}$ capacidad calorífica molar a volumen constante; $T_{f}$ temperatura final; $n_{2}$ moles del gas de la parte 2; $p_{f}$ presión final; $R$ constante de los gases ideales, 8,314 J/(mol·K); $T$ temperatura; $V_\text{total}$ volumen inicial de cada parte total; $p_{1}$ presión inicial de la parte 1; $V$ volumen inicial de cada parte; $p_{2}$ presión inicial de la parte 2; $V_{1}$ volumen final del gas 1; $V_{2}$ volumen final del gas 2; $\Delta S$ variación de entropía; $p$ presión; $n$ número de moles; $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $\Delta T$ variación de temperatura; $V_{f}$ volumen final; $V_{i}$ volumen inicial; $W$ trabajo realizado por el gas (negativo si se comprime); $Q$ calor que entra en el gas (negativo si sale); $\Delta E_{int,total}$ variación de energía interna total.</p></div>
   <ol class="steps">
     <li><b>Sistema:</b> los dos gases y el pistón; cilindro rígido y aislado ⇒ $W=0$ y $Q=0$ ⇒ $\Delta E_{int,total}=0$.</li>
     <li><b>Temperatura final</b> (el pistón es conductor):
@@ -794,7 +879,21 @@
 <figcaption>Examen Sept. 2019 (Original): al soltar el pistón se alcanza $p_f=1{,}5$ atm con $T$ sin cambio (300 K); el gas de la izquierda ocupa $4/3$ L y el de la derecha $2/3$ L. <span class="src" data-l="P" data-ref="Diagrama propio del examen Septiembre 2019 (Original) P-2">P</span></figcaption>
 </figure>
 
-  <div class="recipe"><b>Receta:</b> sistema aislado de gases ideales: $\Delta E_{int,total}=0$ da la temperatura final; el equilibrio mecánico y $pV=nRT$ dan la presión y los volúmenes. <b>Error típico:</b> pensar que la temperatura cambia porque «un gas se expande y otro se comprime» (lo que pierde uno lo gana el otro a través del pistón conductor); promediar presiones sin justificar (aquí sale la media porque los volúmenes iniciales y las temperaturas son iguales).</div>
+  <p><b>Resultado:</b> $p_f=1{,}5$ atm ($1{,}52\times10^5$ Pa), $T_f=300$ K y $\Delta S=+0{,}057$ J/K.</p>
+  <div class="box tip"><span class="h">Comprobación</span>
+    <ul>
+      <li><b>Volumen total:</b> $\tfrac43+\tfrac23=2$ L ✓.</li>
+      <li><b>Presión:</b> $p_f\,(2\ \text{L})=1{,}5\ \text{atm}\cdot2\ \text{L}=303{,}9$ J $=(n_1+n_2)RT=0{,}1218(8{,}314)(300)$ ✓; y $1\lt p_f\lt2$ atm, entre las dos iniciales.</li>
+      <li><b>Signo de $\Delta S$:</b> $\gt0$ en un sistema aislado ⇒ proceso irreversible ✓.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X4">P</span></div>
+  <div class="recipe"><b>Receta:</b> sistema aislado de gases ideales: $\Delta E_{int,total}=0$ da la temperatura final; el equilibrio mecánico y $pV=nRT$ dan la presión y los volúmenes.</div>
+  <div class="box warn"><span class="h">Error típico</span>
+    <ul>
+      <li>Pensar que $T$ cambia porque «un gas se expande y otro se comprime».</li>
+      <li>Promediar las presiones sin justificarlo: aquí sale la media solo porque los volúmenes iniciales y las temperaturas son iguales.</li>
+      <li>Calcular $\Delta S$ de un solo gas, o con un signo cambiado.</li>
+    </ul></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): $p_f$ (1) · $T_f$ (1) · $\Delta S$ (1). Dentro de cada apartado suele valorarse en este orden:</p>
@@ -819,6 +918,16 @@
 <div class="figph" role="img" aria-label="Planteamiento: ciclo de 3 mol con isócora AB, isoterma BC e isóbara CA" style="aspect-ratio:360/348"></div>
 <figcaption>Planteamiento como en el examen: diagrama pV con los estados, los procesos y los datos conocidos (esquema sin escala; sin resultados). <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
 </figure>
+  <div class="box intu"><span class="h">Idea física</span>
+    <p>Una máquina térmica es un ciclo recorrido en sentido horario: absorbe calor de un foco caliente, convierte parte en trabajo y cede el resto al foco frío. El dato clave es la temperatura máxima: es la de la isoterma $BC$, y de ella salen las demás con las presiones.</p>
+    <p>La eficiencia es $W/Q_H$; la de Carnot, calculada con las mismas temperaturas extremas, es el máximo que podría lograr cualquier máquina entre esos focos y sirve de comparación.</p> <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X6">P</span></div>
+  <div class="box def"><span class="h">Repaso exprés (por si hace años que no lo ves)</span>
+    <ul>
+      <li><b>Kelvin:</b> $T=300+273{,}15=573{,}15$ K. Carnot siempre en kelvin.</li>
+      <li><b>En una máquina,</b> $Q_H$ es la <i>suma de todos</i> los calores positivos del ciclo (aquí isócora más isoterma) y $|Q_C|$ el que sale.</li>
+      <li><b>Temperatura mínima</b> del ciclo: la del estado $A$ (a $p$ baja y $V$ baja); es la del foco frío de Carnot.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X6">P</span></div>
   <div class="box def datos"><span class="h">Datos</span>
     <ul>
       <li>$n=3$ mol, monoatómico; $T_{máx}=300\ ^\circ\text{C}=573{,}15$ K; $R=8{,}31$ J/(mol·K)</li>
@@ -830,7 +939,7 @@
       <li>$pV=nRT$; monoatómico: $C_V=\tfrac32R$, $C_p=\tfrac52R$; $\Delta E_{int}=nC_V\Delta T$</li>
       <li>Isócora: $Q=nC_V\Delta T$; isoterma: $Q=W=nRT\ln\dfrac{V_2}{V_1}$; isóbara: $Q=nC_p\Delta T$, $W=p\Delta V$</li>
       <li>$e=\dfrac{W}{Q_H}$; Carnot: $e_C=1-\dfrac{T_C}{T_H}$ (kelvin)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $p_{A}$ presión en el estado A; $T_{A}$ temperatura en el estado A; $p_{B}$ presión en el estado B; $T_{B}$ temperatura en el estado B; $V_{A}$ volumen en el estado A; $V_{B}$ volumen en el estado B; $n$ número de moles; $R$ constante de los gases ideales, 8,314 J/(mol·K); $V_{C}$ volumen en el estado C; $p_{C}$ presión en el estado C; $Q_\text{AB}$ calor que entra en el gas (negativo si sale) en el proceso A→B; $C_{V}$ capacidad calorífica molar a volumen constante; $W$ trabajo realizado por el gas (negativo si se comprime); $Q_\text{BC}$ calor que entra en el gas (negativo si sale) en el proceso B→C; $W_\text{BC}$ trabajo realizado por el gas (negativo si se comprime) en el proceso B→C; $Q_\text{CA}$ calor que entra en el gas (negativo si sale) en el proceso C→A; $C_{p}$ capacidad calorífica molar a presión constante; $T_{C}$ temperatura en el estado C (en Carnot, la de la fuente fría); $W_\text{CA}$ trabajo realizado por el gas (negativo si se comprime) en el proceso C→A; $Q_{H}$ calor absorbido de la fuente caliente; $Q_{C}$ calor cedido a la fuente fría; $e$ eficiencia (rendimiento) del ciclo, $W/Q_H$; $e_{C}$ eficiencia del ciclo de Carnot; $T_{H}$ temperatura de la fuente caliente; $T$ temperatura; $T_\text{máx}$ temperatura máxima; $B$ estado B; $C$ capacidad calorífica molar; $A$ estado A (punto del diagrama $pV$); $p$ presión; $V$ volumen; $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $\Delta T$ variación de temperatura; $Q$ calor que entra en el gas (negativo si sale); $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1; $\Delta V$ variación de volumen.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $p_{A}$ presión en el estado A; $T_{A}$ temperatura en el estado A; $p_{B}$ presión en el estado B; $T_{B}$ temperatura en el estado B; $V_{A}$ volumen en el estado A; $V_{B}$ volumen en el estado B; $n$ número de moles; $R$ constante de los gases ideales, 8,314 J/(mol·K); $V_{C}$ volumen en el estado C; $p_{C}$ presión en el estado C; $Q_\text{AB}$ calor que entra en el gas (negativo si sale) en el proceso A→B; $C_{V}$ capacidad calorífica molar a volumen constante; $W$ trabajo realizado por el gas (negativo si se comprime); $Q_\text{BC}$ calor que entra en el gas (negativo si sale) en el proceso B→C; $W_\text{BC}$ trabajo realizado por el gas (negativo si se comprime) en el proceso B→C; $Q_\text{CA}$ calor que entra en el gas (negativo si sale) en el proceso C→A; $C_{p}$ capacidad calorífica molar a presión constante; $T_{C}$ temperatura en el estado C (en Carnot, la de la fuente fría); $W_\text{CA}$ trabajo realizado por el gas (negativo si se comprime) en el proceso C→A; $Q_{H}$ calor absorbido de la fuente caliente; $Q_{C}$ calor cedido a la fuente fría; $e$ eficiencia (rendimiento) del ciclo, $W/Q_H$; $e_{C}$ eficiencia del ciclo de Carnot; $T_{H}$ temperatura de la fuente caliente; $T$ temperatura; $B$ estado B; $C$ capacidad calorífica molar; $A$ estado A (punto del diagrama $pV$); $p$ presión; $V$ volumen; $T_\text{máx}$ temperatura máxima; $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $\Delta T$ variación de temperatura; $Q$ calor que entra en el gas (negativo si sale); $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1; $\Delta V$ variación de volumen; $\Delta E_\text{CA}$ variación de energía interna del gas en el tramo C→A; $\Delta E_\text{AB}$ variación de energía interna del gas en el tramo A→B.</p></div>
   <ol class="steps">
     <li><b>Temperaturas.</b> A→B ($V$ cte, $p\times4$) sube $T$; B→C isoterma; C→A ($p$ cte, $V$ baja) baja $T$. Luego $T_B=T_C=573{,}15$ K y $T_A$ es la mínima:
       $$\frac{p_A}{T_A}=\frac{p_B}{T_B}\ \Rightarrow\ T_A=T_B\frac{p_A}{p_B}=\mathbf{143{,}29\ K}$$</li>
@@ -853,7 +962,25 @@
 <figcaption>Examen Feb. 2023 (2ª) P-2: $Q_H=16{,}1+19{,}8=35{,}9$ kJ, $|Q_C|=26{,}8$ kJ, $W=9{,}09$ kJ, $e=25{,}3\,\%$ (Carnot: $75\,\%$). <span class="src" data-l="P" data-ref="Diagrama propio del examen Febrero 2023 (2ª semana) P-2">P</span></figcaption>
 </figure>
 
-  <div class="recipe"><b>Receta:</b> igual que X5; para la eficiencia, $Q_H$ suma <b>todos</b> los tramos con $Q>0$ (isócora + isoterma). <b>Error típico:</b> poner $T_A=573{,}15$ K; olvidar el calor de la isoterma en $Q_H$; usar 300 °C sin pasar a kelvin en Carnot.</div>
+  <figure class="fig" data-svg="../assets/figs/t19/x6-flujos.svg">
+<div class="figph" role="img" aria-label="Flujos de energía de la máquina térmica: entran 35 883 J de calor, salen 26 791 J al foco frío y se obtienen 9092 J de trabajo" style="aspect-ratio:340/215"></div>
+<figcaption>Flujos de energía por ciclo (flechas sin escala): entra $Q<sub>H</sub>$, sale $|Q<sub>C</sub>|$ y la diferencia es el trabajo; $e=W/Q<sub>H</sub>$. <span class="src" data-l="P" data-ref="Diagrama propio del examen Febrero 2023 (2ª semana) P-2">P</span></figcaption>
+</figure>
+  <p><b>Resultado:</b> a) $Q_H=35\,883$ J y $|Q_C|=26\,791$ J; b) $W=9092$ J; c) $e=25{,}3\ \%$, frente a $e_C=75\ \%$.</p>
+  <div class="box tip"><span class="h">Comprobación</span>
+    <ul>
+      <li><b>Primera ley:</b> $\Delta E_{CA}=Q_{CA}-W_{CA}=-26\,791+10\,717=-16\,074$ J, que cancela $\Delta E_{AB}=+16\,075$ J ✓ (redondeo).</li>
+      <li><b>Dos vías para $W$:</b> $Q_H-|Q_C|=9092$ J y $0+19\,808-10\,717=9092$ J ✓.</li>
+      <li><b>Sentido común:</b> $e=25{,}3\ \%\lt e_C=75\ \%$ ✓ (ninguna máquina real supera a Carnot).</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X6">P</span></div>
+  <div class="recipe"><b>Receta:</b> igual que X5; para la eficiencia, $Q_H$ suma <b>todos</b> los tramos con $Q\gt0$.</div>
+  <div class="box warn"><span class="h">Error típico</span>
+    <ul>
+      <li>Poner $T_A=573{,}15$ K (es la mínima, no la máxima).</li>
+      <li>Olvidar el calor de la isoterma en $Q_H$.</li>
+      <li>Usar 300 °C sin pasar a kelvin en Carnot.</li>
+    </ul></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): a) calor entrante y cedido (1,2) · b) trabajo (0,6) · c) eficiencia y comparación con Carnot (1,2). Dentro de cada apartado suele valorarse en este orden:</p>
@@ -861,6 +988,8 @@
     <p>Un resultado numérico sin planteamiento rara vez puntúa; un planteamiento correcto con un fallo de cuentas sí suele puntuar la mayor parte.</p></div>
 <!--def: T_C = temperatura en el estado C (en Carnot, la de la fuente fría)-->
 <!--def: T_A = temperatura en el estado A-->
+<!--def: ΔE_CA = variación de energía interna del gas en el tramo C→A-->
+<!--def: ΔE_AB = variación de energía interna del gas en el tramo A→B-->
 </details>
 </details>
 <details class="sol" id="x5"><summary>X5 — Ciclo ABCA de un mol de gas monoatómico <span class="src" data-l="X" data-ref="Examen Febrero 2019 (1ª semana) P-1">X</span> <span class="prio p1">🔴 examen real</span> <span class="src" data-l="U" data-ref="U §19.2 p. 621 (19.3 y ejemplo 19.1); §19.4-19.5 pp. 624-629; §19.7 pp. 631-632">U p.621-632</span></summary>
@@ -873,6 +1002,16 @@
 <div class="figph" role="img" aria-label="Planteamiento: ciclo ABCA de un mol de gas monoatómico en un diagrama pV" style="aspect-ratio:360/364"></div>
 <figcaption>Planteamiento como en el examen: diagrama pV con los estados, los procesos y los datos conocidos (esquema sin escala; sin resultados). <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
 </figure>
+  <div class="box intu"><span class="h">Idea física</span>
+    <p>Un ciclo es un recorrido cerrado en el diagrama $pV$: el gas vuelve al estado inicial, así que $\Delta E_{int}=0$ y el trabajo neto es igual al calor neto. El método: identificar el tipo de cada tramo, calcular $W$, $\Delta E_{int}$ y $Q$ de cada uno, y sumar.</p>
+    <p>El rendimiento compara lo útil (el trabajo neto) con lo que cuesta (solo el calor que <b>entra</b>).</p> <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X5">P</span></div>
+  <div class="box def"><span class="h">Repaso exprés (por si hace años que no lo ves)</span>
+    <ul>
+      <li><b>Unidades:</b> $0{,}5\ \text{L}=5\times10^{-4}\ \text{m}^3$; $1\ \text{atm}=1{,}013\times10^5$ Pa.</li>
+      <li><b>Tipos de tramo:</b> isóbaro ($p$ constante, $W=p\Delta V$), isócoro ($V$ constante, $W=0$), isotermo ($T$ constante, $\Delta E_{int}=0$). Si $p_1V_1=p_2V_2$, los dos estados están en la misma isoterma.</li>
+      <li><b>Monoatómico:</b> $C_V=\tfrac32R$, $C_p=\tfrac52R$, $\Delta E_{int}=\tfrac32\Delta(pV)$.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X5">P</span></div>
   <div class="box def datos"><span class="h">Datos</span>
     <ul>
       <li>$n=1$ mol, monoatómico ($\gamma=\tfrac53$); $A$: $V_A=0{,}5$ L $=5\times10^{-4}\ \text{m}^3$, $p_A=1$ atm $=1{,}013\times10^5$ Pa</li>
@@ -884,7 +1023,7 @@
       <li>$T=\dfrac{pV}{nR}$; monoatómico: $C_V=\tfrac32R$, $C_p=\tfrac52R$; $\Delta E_{int}=\tfrac32\Delta(pV)$</li>
       <li>Isóbara: $W=p\,\Delta V$, $Q=\Delta E_{int}+W$; isócora: $W=0$; isoterma: $\Delta E_{int}=0$, $Q=W=nRT\ln\dfrac{V_2}{V_1}$</li>
       <li>Entropía: isóbara $nC_p\ln\dfrac{T_2}{T_1}$; isócora $nC_V\ln\dfrac{T_2}{T_1}$; isoterma $\dfrac QT$; rendimiento $e=\dfrac{W}{Q_H}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $A$ estado A (punto del diagrama $pV$); $B$ estado B; $C$ estado C; $T_{A}$ temperatura en el estado A; $T_{B}$ temperatura en el estado B; $T_{C}$ temperatura en el estado C; $W$ trabajo realizado por el gas (negativo si se comprime); $p$ presión; $\Delta V$ variación de volumen; $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $Q$ calor que entra en el gas (negativo si sale); $R$ constante de los gases ideales, 8,314 J/(mol·K); $e$ eficiencia (rendimiento) del ciclo, $W/Q_H$; $Q_{H}$ calor absorbido de la fuente caliente; $\gamma$ cociente $C_p/C_V$ (índice adiabático); $n$ número de moles; $V_{A}$ volumen en el estado A; $p_{A}$ presión en el estado A; $V_{B}$ volumen en el estado B; $V$ volumen; $p_{C}$ presión en el estado C; $\Delta S$ variación de entropía; $T$ temperatura; $C_{V}$ capacidad calorífica molar a volumen constante; $C_{p}$ capacidad calorífica molar a presión constante; $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1; $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $V_{C}$ volumen en el estado C; $S$ entropía; $Q_\text{AB}$ calor que entra en el gas (negativo si sale) en el proceso A→B; $W_\text{ciclo}$ trabajo neto realizado por el gas en el ciclo.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $A$ estado A (punto del diagrama $pV$); $B$ estado B; $C$ estado C; $T_{A}$ temperatura en el estado A; $T_{B}$ temperatura en el estado B; $T_{C}$ temperatura en el estado C; $W$ trabajo realizado por el gas (negativo si se comprime); $p$ presión; $\Delta V$ variación de volumen; $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $Q$ calor que entra en el gas (negativo si sale); $R$ constante de los gases ideales, 8,314 J/(mol·K); $e$ eficiencia (rendimiento) del ciclo, $W/Q_H$; $Q_{H}$ calor absorbido de la fuente caliente; $\gamma$ cociente $C_p/C_V$ (índice adiabático); $V$ volumen; $T$ temperatura; $p_{1}$ presión en el estado 1; $V_{1}$ volumen en el estado 1; $p_{2}$ presión en el estado 2; $V_{2}$ volumen en el estado 2; $C_{V}$ capacidad calorífica molar a volumen constante; $C_{p}$ capacidad calorífica molar a presión constante; $n$ número de moles; $V_{A}$ volumen en el estado A; $p_{A}$ presión en el estado A; $V_{B}$ volumen en el estado B; $p_{C}$ presión en el estado C; $\Delta S$ variación de entropía; $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $V_{C}$ volumen en el estado C; $S$ entropía; $Q_\text{AB}$ calor que entra en el gas (negativo si sale) en el proceso A→B; $Q_{C}$ calor cedido a la fuente fría; $W_\text{ciclo}$ trabajo neto realizado por el gas en el ciclo.</p></div>
   <ol class="steps">
     <li><b>Estados</b> (SI) y productos $pV$:
       $$A:(5\times10^{-4};\,1{,}013\times10^5)\to50{,}65\ \text{J},\quad B:(2\times10^{-3};\,1{,}013\times10^5)\to202{,}6\ \text{J},\quad C:(2\times10^{-3};\,2{,}533\times10^4)\to50{,}65\ \text{J}$$
@@ -911,7 +1050,27 @@
 <figcaption>Examen Feb. 2019 (1ª) P-1: ciclo horario $A\to B\to C\to A$. $W_ {ciclo}=81{,}7$ J $=\sum Q$; sólo entra calor en $A\to B$ ($380$ J): $e=0{,}215$. <span class="src" data-l="P" data-ref="Diagrama propio del examen Febrero 2019 (1ª semana) P-1">P</span></figcaption>
 </figure>
 
-  <div class="recipe"><b>Receta:</b> ciclo de gas ideal: tabla de estados con $pV$; reconocer el tipo de cada tramo (si $p_1V_1=p_2V_2$ es una isoterma); $W$, $\Delta E_{int}=\frac{C_V}{R}\Delta(pV)$, $Q=\Delta E_{int}+W$; $Q_H$ = suma de los calores positivos. <b>Error típico:</b> tomar $C_V$ en el isóbaro ($Q_{AB}$ saldría 227,9 J); meter en $Q_H$ el calor neto del ciclo; usar litros sin convertir.</div>
+  <figure class="fig" data-svg="../assets/figs/t19/x5-flujos.svg">
+<div class="figph" role="img" aria-label="Flujos de energía de la máquina térmica: entran 379,9 J de calor, salen 298,1 J al foco frío y se obtienen 81,7 J de trabajo" style="aspect-ratio:340/215"></div>
+<figcaption>Flujos de energía por ciclo (flechas sin escala): entra $Q<sub>H</sub>$, sale $|Q<sub>C</sub>|$ y la diferencia es el trabajo; $e=W/Q<sub>H</sub>$. Redondeos: $379{,}9-298{,}1\approx81{,}7$. <span class="src" data-l="P" data-ref="Diagrama propio del examen Febrero 2019 (1ª semana) P-1">P</span></figcaption>
+</figure>
+  <p><b>Resultado:</b> a) $T_A=T_C=6{,}09$ K y $T_B=24{,}4$ K; b) tabla de tramos con $W=81{,}7$ J por ciclo; c) $e=0{,}215$ (21,5 %).</p>
+  <div class="box tip"><span class="h">Comprobación</span>
+    <ul>
+      <li><b>Cierre del ciclo:</b> $\Delta E_{int}=227{,}9-227{,}9+0=0$ ✓.</li>
+      <li><b>Calor neto = trabajo neto:</b> $|Q_C|=227{,}9+70{,}2=298{,}1$ J y $379{,}9-298{,}1=81{,}8\approx81{,}7$ J (redondeos) ✓.</li>
+      <li><b>Entropía:</b> $28{,}8-17{,}3-11{,}5=0$ ✓ (función de estado).</li>
+      <li><b>Signos:</b> $A\to B$ expansión ($W\gt0$, entra calor); $C\to A$ compresión ($W\lt0$, sale calor) ✓. $e=21{,}5\ \%\lt$ Carnot $75\ \%$ ✓.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X5">P</span></div>
+  <div class="recipe"><b>Receta:</b> ciclo de gas ideal: tabla de estados con $pV$; reconocer el tipo de cada tramo; $W$, $\Delta E_{int}=\frac{C_V}{R}\Delta(pV)$ y $Q=\Delta E_{int}+W$; $Q_H$ = suma de los calores positivos.</div>
+  <div class="box warn"><span class="h">Error típico</span>
+    <ul>
+      <li>Usar $C_V$ en la isóbara ($Q_{AB}$ saldría $227{,}9$ J en vez de $379{,}9$ J).</li>
+      <li>Meter en $Q_H$ el calor neto del ciclo en lugar de solo el que entra.</li>
+      <li>Usar litros y atmósferas sin pasar a SI.</li>
+      <li>No reconocer que $C\to A$ es una isoterma y calcularla como una recta.</li>
+    </ul></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): a) temperaturas (0,8) · b) $W$, $Q$, $\Delta E_{int}$ y $\Delta S$ por proceso (1,4) · c) rendimiento (0,8). Dentro de cada apartado suele valorarse en este orden:</p>
@@ -929,6 +1088,16 @@
 <div class="figph" role="img" aria-label="Planteamiento: ciclo de aire con dos adiabáticas, una isóbara y una isócora en un diagrama pV" style="aspect-ratio:360/380"></div>
 <figcaption>Planteamiento como en el examen: diagrama pV con los estados, los procesos y los datos conocidos (esquema sin escala; sin resultados). <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
 </figure>
+  <div class="box intu"><span class="h">Idea física</span>
+    <p>Ciclo de aire con dos adiabáticas (donde no se intercambia calor) y dos tramos con calor: una isóbara (entra) y una isócora (sale). Se va estado por estado usando la pareja de variables que se conoce.</p>
+    <p>No nos dan los moles: se trabaja <b>por kilogramo</b> con $c_p$, $c_V$ y $r=c_p-c_V$, de modo que $pV=m\,r\,T$.</p> <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X10">P</span></div>
+  <div class="box def"><span class="h">Repaso exprés (por si hace años que no lo ves)</span>
+    <ul>
+      <li><b>Unidades:</b> $1\ \text{kcal}=4180$ J (con $1\ \text{cal}=4{,}18$ J); $T$ en kelvin: $15+273{,}15=288{,}15$ K; $1\ \text{atm}=1{,}013\times10^5$ Pa.</li>
+      <li><b>Relaciones:</b> $\gamma=c_p/c_V$ y $r=c_p-c_V$.</li>
+      <li><b>Adiabática:</b> $TV^{\gamma-1}$ y $p^{(1-\gamma)/\gamma}T$ constantes; $W=m\,c_V(T_i-T_f)$ y $Q=0$.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X10">P</span></div>
   <div class="box def datos"><span class="h">Datos</span>
     <ul>
       <li>Aire: $m=1$ kg, $T_1=15\ ^\circ\text{C}=288{,}15$ K, $p_1=1$ atm $=1{,}013\times10^5$ Pa</li>
@@ -941,7 +1110,7 @@
       <li>Por unidad de masa: $c_V=\dfrac{c_p}{\gamma}$; $r=c_p-c_V$; $pV=m\,r\,T$</li>
       <li>Adiabática: $T_2=T_1\Big(\dfrac{p_2}{p_1}\Big)^{(\gamma-1)/\gamma}$, $V_2=V_1\Big(\dfrac{p_1}{p_2}\Big)^{1/\gamma}$, $T_4=T_3\Big(\dfrac{V_3}{V_4}\Big)^{\gamma-1}$</li>
       <li>$Q=m\,c\,\Delta T$; $W=m\,c_V\,(T_i-T_f)$ en adiabática; $e=1-\dfrac{|Q_{sale}|}{Q_{entra}}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $c_{p}$ calor específico a presión constante; $c_{V}$ calor específico a volumen constante; $r$ constante del aire por unidad de masa, $r=c_p-c_V$; $p_{1}$ presión en el estado 1; $T_{1}$ temperatura en el estado 1; $V_{1}$ volumen en el estado 1; $m$ masa; $T_{2}$ temperatura en el estado 2; $V_{2}$ volumen en el estado 2; $p_{2}$ presión en el estado 2; $\Delta T$ variación de temperatura; $Q$ calor que entra en el gas (negativo si sale); $T_{3}$ temperatura en el estado 3; $V_{3}$ volumen en el estado 3; $p_{3}$ presión en el estado 3; $T_{4}$ temperatura en el estado 4; $\gamma$ cociente $C_p/C_V$ (índice adiabático); $p_{4}$ presión en el estado 4; $W$ trabajo realizado por el gas (negativo si se comprime); $Q_{41}$ calor que entra en el gas (negativo si sale) en el proceso 4→1; $W_{12}$ trabajo realizado por el gas (negativo si se comprime) en el proceso 1→2; $W_{23}$ trabajo realizado por el gas (negativo si se comprime) en el proceso 2→3; $W_{34}$ trabajo realizado por el gas (negativo si se comprime) en el proceso 3→4; $Q_{23}$ calor que entra en el gas (negativo si sale) en el proceso 2→3; $e$ eficiencia (rendimiento) del ciclo, $W/Q_H$; $V_{4}$ volumen en el estado 4; $p$ presión; $V$ volumen; $T$ temperatura; $c$ calor específico; $T_{i}$ temperatura inicial; $T_{f}$ temperatura final; $Q_\text{sale}$ calor que sale del gas en el ciclo; $Q_\text{entra}$ calor que entra en el gas en el ciclo.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $c_{p}$ calor específico a presión constante; $c_{V}$ calor específico a volumen constante; $r$ constante del aire por unidad de masa, $r=c_p-c_V$; $p_{1}$ presión en el estado 1; $T_{1}$ temperatura en el estado 1; $V_{1}$ volumen en el estado 1; $m$ masa; $T_{2}$ temperatura en el estado 2; $V_{2}$ volumen en el estado 2; $p_{2}$ presión en el estado 2; $\Delta T$ variación de temperatura; $Q$ calor que entra en el gas (negativo si sale); $T_{3}$ temperatura en el estado 3; $V_{3}$ volumen en el estado 3; $p_{3}$ presión en el estado 3; $T_{4}$ temperatura en el estado 4; $\gamma$ cociente $C_p/C_V$ (índice adiabático); $p_{4}$ presión en el estado 4; $W$ trabajo realizado por el gas (negativo si se comprime); $Q_{41}$ calor que entra en el gas (negativo si sale) en el proceso 4→1; $W_{12}$ trabajo realizado por el gas (negativo si se comprime) en el proceso 1→2; $W_{23}$ trabajo realizado por el gas (negativo si se comprime) en el proceso 2→3; $W_{34}$ trabajo realizado por el gas (negativo si se comprime) en el proceso 3→4; $Q_{23}$ calor que entra en el gas (negativo si sale) en el proceso 2→3; $e$ eficiencia (rendimiento) del ciclo, $W/Q_H$; $p$ presión; $V$ volumen; $T$ temperatura; $T_{i}$ temperatura inicial; $T_{f}$ temperatura final; $V_{4}$ volumen en el estado 4; $c$ calor específico; $Q_\text{sale}$ calor que sale del gas en el ciclo; $Q_\text{entra}$ calor que entra en el gas en el ciclo; $e_{C}$ eficiencia del ciclo de Carnot.</p></div>
   <ol class="steps">
     <li><b>Calores específicos:</b>
       $$c_p=0{,}25(4{,}18)(1000)=1045\ \text{J/(kg}\cdot\text{K)},\quad c_V=\frac{1045}{1{,}4}=746{,}4\ \text{J/(kg}\cdot\text{K)},\quad r=298{,}6\ \text{J/(kg}\cdot\text{K)}$$</li>
@@ -973,7 +1142,25 @@
 <figcaption>Examen Feb. 2019 (2ª) P-2: dos adiabáticas, la isóbara a 30 atm (entra $1254$ kJ) y la isócora (salen $594$ kJ); $W=660$ kJ, $e=0{,}526$. (Esquema a escala.) <span class="src" data-l="P" data-ref="Diagrama propio del examen Febrero 2019 (2ª semana) P-2">P</span></figcaption>
 </figure>
 
-  <div class="recipe"><b>Receta:</b> ciclo con adiabáticas: en cada una usa la pareja de variables que conoces ($T$–$p$ con exponente $(\gamma-1)/\gamma$; $T$–$V$ con $\gamma-1$); el calor solo se intercambia en los tramos no adiabáticos; $e=1-|Q_{sale}|/Q_{entra}$. <b>Error típico:</b> usar 15 °C en lugar de 288,15 K en las potencias; olvidar convertir kcal a J; usar $c_p$ en la isócora.</div>
+  <figure class="fig" data-svg="../assets/figs/t19/x10-flujos.svg">
+<div class="figph" role="img" aria-label="Flujos de energía de la máquina térmica: entran 1,254·10⁶ J de calor, salen 5,94·10⁵ J al foco frío y se obtienen 6,60·10⁵ J de trabajo" style="aspect-ratio:340/215"></div>
+<figcaption>Flujos de energía por ciclo (flechas sin escala): entra $Q<sub>H</sub>$, sale $|Q<sub>C</sub>|$ y la diferencia es el trabajo; $e=W/Q<sub>H</sub>$. <span class="src" data-l="P" data-ref="Diagrama propio del examen Febrero 2019 (2ª semana) P-2">P</span></figcaption>
+</figure>
+  <p><b>Resultado:</b> tabla de estados (abajo); $Q_{entra}=1{,}254\times10^6$ J, $|Q_{sale}|=5{,}94\times10^5$ J, $W=6{,}60\times10^5$ J y $e=52{,}6\ \%$.</p>
+  <div class="box tip"><span class="h">Comprobación</span>
+    <ul>
+      <li><b>Primera ley:</b> $W=Q_{23}-|Q_{41}|=1{,}254\times10^6-5{,}94\times10^5=6{,}60\times10^5$ J ✓ (coincide con la suma de los cuatro trabajos).</li>
+      <li><b>Isócora:</b> $p_4=p_1\,T_4/T_1=3{,}76$ atm ✓ (paso 5).</li>
+      <li><b>Sentido común:</b> $e=52{,}6\ \%\lt e_C=1-288/1961=85{,}3\ \%$ ✓.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X10">P</span></div>
+  <div class="recipe"><b>Receta:</b> ciclo con adiabáticas: en cada una usa la pareja de variables que conoces ($T$–$p$ con exponente $(\gamma-1)/\gamma$; $T$–$V$ con $\gamma-1$); el calor solo se intercambia en los tramos no adiabáticos; $e=1-|Q_{sale}|/Q_{entra}$.</div>
+  <div class="box warn"><span class="h">Error típico</span>
+    <ul>
+      <li>Usar $15$ °C en lugar de $288{,}15$ K en las potencias.</li>
+      <li>Olvidar convertir las kcal a julios.</li>
+      <li>Usar $c_p$ en la isócora (donde corresponde $c_V$).</li>
+    </ul></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): presión, volumen y temperatura al final de cada transformación (2) · rendimiento (1). Dentro de cada apartado suele valorarse en este orden:</p>
@@ -988,7 +1175,21 @@
 <details class="mas pista"><summary>Pista 1</summary><p>$T_b=T_c=573{,}2$ K (isoterma, la máxima); $T_a=T_b\,p_a/p_b$; volúmenes con $pV=nRT$.</p></details>
 <details class="mas pista"><summary>Pista 2</summary><p>Tabla de la primera ley por tramos; $e=W/Q_H$ comparado con $1-T_C/T_H$.</p></details>
 <details class="mas pasos"><summary>Solución completa</summary>
-<div class="box def datos"><span class="h">Datos</span>
+<figure class="fig" data-svg="../assets/figs/t19/x7-planteamiento.svg">
+<div class="figph" role="img" aria-label="Planteamiento: ciclo de helio con isócora, isoterma e isóbara en un diagrama pV" style="aspect-ratio:360/348"></div>
+<figcaption>Planteamiento como en el examen: diagrama pV con los estados, los procesos y los datos conocidos (esquema sin escala; sin resultados). <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
+</figure>
+  <div class="box intu"><span class="h">Idea física</span>
+    <p>Misma estructura que el problema de Febrero 2023: máquina horaria con una isócora, una isoterma y una isóbara. La temperatura máxima es la de la isoterma $bc$; con las dos presiones sale la temperatura mínima (la del estado $a$).</p>
+    <p>Se calcula el calor de cada tramo, se suman los que entran ($Q_H$) y se compara la eficiencia real con la de Carnot.</p> <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X7">P</span></div>
+  <div class="box def"><span class="h">Repaso exprés (por si hace años que no lo ves)</span>
+    <ul>
+      <li><b>Unidades de $R$:</b> $8{,}314$ kJ/(kmol$\cdot$K) $=8{,}314$ J/(mol$\cdot$K): es el mismo número.</li>
+      <li><b>Helio:</b> monoatómico, $C_V=\tfrac32R$ y $C_p=\tfrac52R$.</li>
+      <li><b>$Q_H$</b> = suma de los calores positivos del ciclo; $|Q_C|$ = calor que sale (isóbara).</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X7">P</span></div>
+  <div class="box def datos"><span class="h">Datos</span>
     <ul>
       <li>$n=1{,}5$ mol de helio (monoatómico, gas ideal); $R=8{,}314$ J/(mol·K); $T_{máx}=573{,}2$ K</li>
       <li>$p_a=1{,}5\times10^5$ Pa, $p_b=4\times10^5$ Pa; $ab$ isócora, $bc$ isoterma, $ca$ isóbara</li>
@@ -999,11 +1200,7 @@
       <li>$pV=nRT$; helio: $C_V=\tfrac32R$, $C_p=\tfrac52R$; $\Delta E_{int}=nC_V\Delta T$; $Q=\Delta E_{int}+W$</li>
       <li>Isócora: $W=0$; isoterma: $\Delta E_{int}=0$, $Q=W=nRT\ln\dfrac{V_2}{V_1}$; isóbara: $W=p\,\Delta V$, $Q=nC_p\Delta T$</li>
       <li>Ciclo: $W=\sum Q$; $e=\dfrac{W}{Q_H}$; Carnot: $e_C=1-\dfrac{T_C}{T_H}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $p_{a}$ presión en el estado a; $T_{a}$ temperatura en el estado a; $p_{b}$ presión en el estado b; $T_{b}$ temperatura en el estado b; $V_{a}$ volumen en el estado a; $V_{b}$ volumen en el estado b; $n$ número de moles; $R$ constante de los gases ideales, 8,314 J/(mol·K); $V_{c}$ volumen en el estado c; $Q_{H}$ calor absorbido de la fuente caliente; $Q_{C}$ calor cedido a la fuente fría; $W$ trabajo realizado por el gas (negativo si se comprime); $e$ eficiencia (rendimiento) del ciclo, $W/Q_H$; $e_{C}$ eficiencia del ciclo de Carnot; $T_{C}$ temperatura de la fuente fría; $T_{H}$ temperatura de la fuente caliente; $a$ estado a (punto del diagrama $pV$); $b$ estado b (punto del diagrama $pV$); $c$ estado c (punto del diagrama $pV$); $T_\text{máx}$ temperatura máxima; $p$ presión; $V$ volumen; $T$ temperatura; $C_{V}$ capacidad calorífica molar a volumen constante; $C_{p}$ capacidad calorífica molar a presión constante; $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $\Delta T$ variación de temperatura; $Q$ calor que entra en el gas (negativo si sale); $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1; $\Delta V$ variación de volumen; $T_{c}$ temperatura en el estado c.</p></div>
-<figure class="fig" data-svg="../assets/figs/t19/x7-planteamiento.svg">
-<div class="figph" role="img" aria-label="Planteamiento: ciclo de helio con isócora, isoterma e isóbara en un diagrama pV" style="aspect-ratio:360/348"></div>
-<figcaption>Planteamiento como en el examen: diagrama pV con los estados, los procesos y los datos conocidos (esquema sin escala; sin resultados). <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
-</figure>
+    </ul>    <p class="donde"><b>Donde:</b> $p_{a}$ presión en el estado a; $T_{a}$ temperatura en el estado a; $p_{b}$ presión en el estado b; $T_{b}$ temperatura en el estado b; $V_{a}$ volumen en el estado a; $V_{b}$ volumen en el estado b; $n$ número de moles; $R$ constante de los gases ideales, 8,314 J/(mol·K); $V_{c}$ volumen en el estado c; $Q_{H}$ calor absorbido de la fuente caliente; $Q_{C}$ calor cedido a la fuente fría; $W$ trabajo realizado por el gas (negativo si se comprime); $e$ eficiencia (rendimiento) del ciclo, $W/Q_H$; $e_{C}$ eficiencia del ciclo de Carnot; $T_{C}$ temperatura de la fuente fría; $T_{H}$ temperatura de la fuente caliente; $a$ estado a (punto del diagrama $pV$); $b$ estado b (punto del diagrama $pV$); $c$ estado c (punto del diagrama $pV$); $C_{V}$ capacidad calorífica molar a volumen constante; $C_{p}$ capacidad calorífica molar a presión constante; $T_\text{máx}$ temperatura máxima; $p$ presión; $V$ volumen; $T$ temperatura; $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $\Delta T$ variación de temperatura; $Q$ calor que entra en el gas (negativo si sale); $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1; $\Delta V$ variación de volumen; $T_{c}$ temperatura en el estado c; $\Delta E_\text{ab}$ variación de energía interna del gas en el tramo a→b; $\Delta E_\text{ca}$ variación de energía interna del gas en el tramo c→a.</p></div>
   <ol class="steps">
     <li><b>Temperaturas</b> ($R=8{,}314$ kJ/(kmol·K) $=8{,}314$ J/(mol·K); $T_b=T_c=573{,}2$ K es la máxima, igual que en X6):
       $$\frac{p_a}{T_a}=\frac{p_b}{T_b}\ \Rightarrow\ T_a=573{,}2\cdot\frac{1{,}5}{4}=\mathbf{214{,}95\ K}$$</li>
@@ -1026,12 +1223,31 @@
 <figcaption>Examen Sept. 2024 P-2 (1,5 mol de He): $Q_H=13{,}7$ kJ, $|Q_C|=11{,}2$ kJ, $W=2{,}54$ kJ, $e=18{,}5\,\%$ (Carnot: $62{,}5\,\%$). <span class="src" data-l="P" data-ref="Diagrama propio del examen Septiembre 2024 P-2">P</span></figcaption>
 </figure>
 
-  <div class="recipe"><b>Receta / error típico:</b> los de X6.</div>
+  <figure class="fig" data-svg="../assets/figs/t19/x7-flujos.svg">
+<div class="figph" role="img" aria-label="Flujos de energía de la máquina térmica: entran 13 713 J de calor, salen 11 169 J al foco frío y se obtienen 2544 J de trabajo" style="aspect-ratio:340/215"></div>
+<figcaption>Flujos de energía por ciclo (flechas sin escala): entra $Q<sub>H</sub>$, sale $|Q<sub>C</sub>|$ y la diferencia es el trabajo; $e=W/Q<sub>H</sub>$. <span class="src" data-l="P" data-ref="Diagrama propio del examen Septiembre 2024 P-2">P</span></figcaption>
+</figure>
+  <p><b>Resultado:</b> a) ciclo horario $a\to b\to c\to a$; b) $Q_H=13\,713$ J y $|Q_C|=11\,169$ J; c) $W=2544$ J; d) $e=18{,}5\ \%$ frente a $e_C=62{,}5\ \%$.</p>
+  <div class="box tip"><span class="h">Comprobación</span>
+    <ul>
+      <li><b>Estado $c$:</b> $p_aV_c=1{,}5\times10^5(0{,}04766)=7148$ J $=nRT_b=1{,}5(8{,}314)(573{,}2)$ ✓ (está en la isoterma de $b$).</li>
+      <li><b>Cierre:</b> $\Delta E_{ab}+\Delta E_{ca}=6702-6702=0$ y $\sum Q=W=2544$ J ✓.</li>
+      <li><b>Sentido común:</b> $e=18{,}5\ \%\lt e_C=62{,}5\ \%$ ✓.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X7">P</span></div>
+  <div class="recipe"><b>Receta:</b> ciclo con isócora, isoterma e isóbara: $T_{mín}=T_{máx}\,p_{mín}/p_{máx}$; $V$ por $nRT/p$; calores por tramo; $e=W/Q_H$ y comparar con $1-T_{mín}/T_{máx}$.</div>
+  <div class="box warn"><span class="h">Error típico</span>
+    <ul>
+      <li>Los de X6: usar la temperatura máxima como $T_a$, olvidar el calor de la isoterma en $Q_H$ o no pasar a kelvin.</li>
+      <li>Confundir el sentido: aquí el ciclo es horario ($W\gt0$), no un refrigerador.</li>
+    </ul></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): a) diagrama (0,5) · b) calores de entrada y salida (1) · c) trabajo (0,5) · d) eficiencia y comparación con Carnot (1). Dentro de cada apartado suele valorarse en este orden:</p>
     <ul><li><b>Planteamiento (≈30 %):</b> tabla de estados ($T_{máx}=573{,}2$ K, $T_a$ por la isócora, volúmenes) y sentido horario.</li><li><b>Ecuaciones (≈40 %):</b> tabla de la primera ley por tramo y $e=W/Q_H$ frente a $1-T_C/T_H$.</li><li><b>Resultado y unidades (≈30 %):</b> $Q_H=13\,713$ J, $|Q_C|=11\,169$ J, $W=2544$ J y $e=18{,}5\ \%$ frente a $62{,}5\ \%$.</li></ul>
     <p>Un resultado numérico sin planteamiento rara vez puntúa; un planteamiento correcto con un fallo de cuentas sí suele puntuar la mayor parte.</p></div>
+<!--def: ΔE_ab = variación de energía interna del gas en el tramo a→b-->
+<!--def: ΔE_ca = variación de energía interna del gas en el tramo c→a-->
 </details>
 </details>
 <details class="sol" id="x8"><summary>X8 — Ciclo isóbaro, isócoro y recta (gas monoatómico) <span class="src" data-l="X" data-ref="Examen Febrero 2025 (2ª semana) P-2">X</span> <span class="prio p1">🔴 examen real</span> <span class="src" data-l="U" data-ref="U §19.2 pp. 620-621; §19.4 p. 624 y p. 628 (ec. 19.7); §19.7 p. 631">U p.620-631</span></summary>
@@ -1040,7 +1256,21 @@
 <details class="mas pista"><summary>Pista 1</summary><p>No hace falta $n$: $\Delta E_{int}=\tfrac32\Delta(pV)$; $W$ de cada tramo es el área bajo él (trapecio en la recta).</p></details>
 <details class="mas pista"><summary>Pista 2</summary><p>En la recta el calor cambia de signo: el $Q_H$ de la eficiencia debe incluir la parte en la que entra calor.</p></details>
 <details class="mas pasos"><summary>Solución completa</summary>
-<div class="box def datos"><span class="h">Datos</span>
+<figure class="fig" data-svg="../assets/figs/t19/x8-planteamiento.svg">
+<div class="figph" role="img" aria-label="Planteamiento: ciclo con isóbara ab, isócora bc y recta ca en un diagrama pV" style="aspect-ratio:360/348"></div>
+<figcaption>Planteamiento como en el examen: diagrama pV con los estados, los procesos y los datos conocidos (esquema sin escala; sin resultados). <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
+</figure>
+  <div class="box intu"><span class="h">Idea física</span>
+    <p>Ciclo triangular de un gas monoatómico <b>sin datos de $n$ ni de $T$</b>: no hacen falta, porque con $\Delta E_{int}=\tfrac32\Delta(pV)$ todo se escribe con productos $pV$ y el trabajo es el área bajo cada tramo.</p>
+    <p>La dificultad está en la recta $c\to a$: en ella el calor <i>cambia de signo</i> (entra en una parte y sale en otra), y eso influye en qué se llama $Q_H$ para el rendimiento.</p> <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X8">P</span></div>
+  <div class="box def"><span class="h">Repaso exprés (por si hace años que no lo ves)</span>
+    <ul>
+      <li><b>Trabajo = área bajo la curva</b> en el diagrama $pV$: rectángulo para la isóbara, nulo para la isócora y trapecio para la recta (media de las presiones por la variación de volumen). Signo negativo si $V$ disminuye.</li>
+      <li><b>Monoatómico:</b> $\Delta E_{int}=\tfrac32\Delta(pV)$ (porque $nR\,\Delta T=\Delta(pV)$).</li>
+      <li><b>Rendimiento:</b> $e=W/Q_H$, con $Q_H$ todo el calor que entra en el gas.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X8">P</span></div>
+  <div class="box def datos"><span class="h">Datos</span>
     <ul>
       <li>Gas ideal monoatómico ($C_V=\tfrac32R$, $C_p=\tfrac52R$); $n$ no se da</li>
       <li>$p_a=p_b=4\times10^5$ Pa, $p_c=2\times10^5$ Pa; $V_a=0{,}55\ \text{m}^3$, $V_b=V_c=0{,}82\ \text{m}^3$</li>
@@ -1051,11 +1281,7 @@
     <ul>
       <li>Monoatómico: $\Delta E_{int}=\tfrac32\Delta(pV)$; $Q=\Delta E_{int}+W$; $W$ = área bajo cada tramo en el diagrama $pV$</li>
       <li>Ciclo: $W=\sum Q$; $e=\dfrac{W}{Q_H}$ ($Q_H$ = todo el calor que entra)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $a$ estado a (punto del diagrama $pV$); $b$ estado b (punto del diagrama $pV$); $c$ estado c (punto del diagrama $pV$); $p_{a}$ presión en el estado a; $p_{c}$ presión en el estado c; $V_{a}$ volumen en el estado a; $V_{b}$ volumen en el estado b; $C_{v}$ capacidad calorífica molar a volumen constante; $R$ constante de los gases ideales, 8,314 J/(mol·K); $C_{p}$ capacidad calorífica molar a presión constante; $C_{V}$ capacidad calorífica molar a volumen constante; $n$ número de moles; $p_{b}$ presión en el estado b; $V_{c}$ volumen en el estado c; $p$ presión; $V$ volumen; $Q$ calor que entra en el gas (negativo si sale); $W$ trabajo realizado por el gas (negativo si se comprime); $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $e$ eficiencia (rendimiento) del ciclo, $W/Q_H$; $Q_{H}$ calor absorbido de la fuente caliente; $\Delta T$ variación de temperatura; $T$ temperatura; $\Delta V$ variación de volumen; $W_\text{ciclo}$ trabajo neto realizado por el gas en el ciclo; $s$ pendiente de la recta $p(V)$, en Pa/m³; $E_\text{int}$ energía interna del sistema.</p></div>
-<figure class="fig" data-svg="../assets/figs/t19/x8-planteamiento.svg">
-<div class="figph" role="img" aria-label="Planteamiento: ciclo con isóbara ab, isócora bc y recta ca en un diagrama pV" style="aspect-ratio:360/348"></div>
-<figcaption>Planteamiento como en el examen: diagrama pV con los estados, los procesos y los datos conocidos (esquema sin escala; sin resultados). <span class="src" data-l="P" data-ref="Esquema de planteamiento propio, como se haría en el examen">P</span></figcaption>
-</figure>
+    </ul>    <p class="donde"><b>Donde:</b> $a$ estado a (punto del diagrama $pV$); $b$ estado b (punto del diagrama $pV$); $c$ estado c (punto del diagrama $pV$); $p_{a}$ presión en el estado a; $p_{c}$ presión en el estado c; $V_{a}$ volumen en el estado a; $V_{b}$ volumen en el estado b; $C_{v}$ capacidad calorífica molar a volumen constante; $R$ constante de los gases ideales, 8,314 J/(mol·K); $C_{p}$ capacidad calorífica molar a presión constante; $n$ número de moles; $T$ temperatura; $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $p$ presión; $V$ volumen; $Q_{H}$ calor absorbido de la fuente caliente; $\Delta T$ variación de temperatura; $e$ eficiencia (rendimiento) del ciclo, $W/Q_H$; $W$ trabajo realizado por el gas (negativo si se comprime); $C_{V}$ capacidad calorífica molar a volumen constante; $p_{b}$ presión en el estado b; $V_{c}$ volumen en el estado c; $Q$ calor que entra en el gas (negativo si sale); $\Delta V$ variación de volumen; $W_\text{ciclo}$ trabajo neto realizado por el gas en el ciclo; $s$ pendiente de la recta $p(V)$, en Pa/m³; $E_\text{int}$ energía interna del sistema; $Q_{C}$ calor cedido a la fuente fría.</p></div>
   <ol class="steps">
     <li><b>Estados.</b> $a$ (0,55 m³; $4\times10^5$ Pa) → isóbara → $b$ (0,82; $4\times10^5$) → isócora → $c$ (0,82; $2\times10^5$) → recta → $a$. Productos $pV$: 220 000, 328 000 y 164 000 J.</li>
     <li><b>No se da $n$ y no hace falta:</b> $\Delta E_{int}=nC_V\Delta T=\frac32\Delta(pV)$ (19.13 + $pV=nRT$).</li>
@@ -1073,7 +1299,25 @@
 <figcaption>Examen Feb. 2025 (2ª) P-2: $a\to b$ isóbara, $b\to c$ isócora, $c\to a$ recta. En la recta cambia el signo de $dQ$ en $V^*=0{,}681$ m³ (azul: entra calor; morado: sale). $W=27$ kJ (área del triángulo). <span class="src" data-l="P" data-ref="Diagrama propio del examen Febrero 2025 (2ª semana) P-2">P</span></figcaption>
 </figure>
 
-  <div class="recipe"><b>Receta:</b> sin $n$, trabaja con $pV$: $\Delta E_{int}=\frac{C_V}{R}\Delta(pV)$; trabajo = área (rectángulo, trapecio); en un tramo recto que corta isotermas, mira si $dQ$ cambia de signo (interactivo del §6). <b>Error típico:</b> inventar $n$; dar el trabajo de la recta con un solo valor de $p$; sumar en $Q_H$ el neto de la recta sin más.</div>
+  <figure class="fig" data-svg="../assets/figs/t19/x8-flujos.svg">
+<div class="figph" role="img" aria-label="Flujos de energía de la máquina térmica: entran 298 521 J de calor, salen 271 521 J al foco frío y se obtienen 27 000 J de trabajo" style="aspect-ratio:340/215"></div>
+<figcaption>Flujos de energía por ciclo (flechas sin escala): entra $Q<sub>H</sub>$, sale $|Q<sub>C</sub>|$ y la diferencia es el trabajo; $e=W/Q<sub>H</sub>$. $Q<sub>H</sub>$ incluye el calor que entra en la parte inicial de la recta $c\to a$. <span class="src" data-l="P" data-ref="Diagrama propio del examen Febrero 2025 (2ª semana) P-2">P</span></figcaption>
+</figure>
+  <p><b>Resultado:</b> tabla de $Q$, $W$ y $\Delta E_{int}$ por tramo con $W=27\,000$ J por ciclo; $e\approx9{,}0\ \%$ (con $Q_H=298\,521$ J).</p>
+  <div class="box tip"><span class="h">Comprobación</span>
+    <ul>
+      <li><b>Cierre:</b> $\Delta E_{int}$ total $=162\,000-246\,000+84\,000=0$ ✓ y $\sum Q=270\,000-246\,000+3000=27\,000$ J $=W$ ✓.</li>
+      <li><b>Área del triángulo:</b> $\tfrac12(0{,}27)(2\times10^5)=27\,000$ J ✓ (positivo: ciclo horario).</li>
+      <li><b>Conservación:</b> $Q_H-|Q_C|=298\,521-271\,521=27\,000$ J ✓.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X8">P</span></div>
+  <div class="recipe"><b>Receta:</b> sin $n$, trabaja con $pV$: $\Delta E_{int}=\frac{C_V}{R}\Delta(pV)$; trabajo = área (rectángulo, trapecio); en un tramo recto que corta isotermas, mira si $dQ$ cambia de signo.</div>
+  <div class="box warn"><span class="h">Error típico</span>
+    <ul>
+      <li>Inventar un valor de $n$: no hace falta.</li>
+      <li>Calcular el trabajo de la recta con un solo valor de $p$ en vez de la media.</li>
+      <li>Sumar en $Q_H$ solo el neto de la recta ($+3000$ J) sin advertir que en una parte de ella entra más calor y en otra sale.</li>
+    </ul></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): a) diagrama (0,6) · b) $Q$, $W$ y $\Delta E_{int}$ de cada proceso y del ciclo (1,6) · c) eficiencia (0,8). Dentro de cada apartado suele valorarse en este orden:</p>

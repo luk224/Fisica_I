@@ -1,5 +1,15 @@
 <p class="enun"><b>Examen Septiembre 2019 (Reserva) P-2 (3 puntos).</b> Calcular el trabajo desarrollado por 3 l de un gas ideal monoatómico que partiendo de una presión de 1 atm se expansiona reversible y adiabáticamente hasta multiplicar por tres su volumen.</p>
 {{fig:x3-planteamiento}}
+  <div class="box intu"><span class="h">Idea física</span>
+    <p>En una expansión adiabática reversible el gas empuja el pistón sin recibir calor: el trabajo sale de su propia energía interna, así que se <b>enfría</b>.</p>
+    <p>Como no nos dan $n$ ni $T$, trabajamos con el producto $p_1V_1$, que ya es una energía. Y el trabajo es menor que el de una isoterma entre los mismos volúmenes, porque al enfriarse el gas la presión cae más deprisa.</p> <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X3">P</span></div>
+  <div class="box def"><span class="h">Repaso exprés (por si hace años que no lo ves)</span>
+    <ul>
+      <li><b>Unidades:</b> $1\ \text{atm}=1{,}013\times10^5$ Pa y $1\ \text{L}=10^{-3}\ \text{m}^3$; por tanto $1\ \text{atm}\cdot\text{L}=101{,}3$ J.</li>
+      <li><b>Adiabática ($Q=0$) reversible:</b> $pV^{\gamma}$ constante, $\gamma=\tfrac53$ en un monoatómico; $W=-\Delta E_{int}$.</li>
+      <li><b>«Multiplicar por tres el volumen»:</b> $V_2=3V_1$, luego $V_1/V_2=\tfrac13$.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X3">P</span></div>
   <div class="box def datos"><span class="h">Datos</span>
     <ul>
       <li>Gas monoatómico ideal ($\gamma=\tfrac53$); expansión adiabática reversible</li>
@@ -10,7 +20,7 @@
     <ul>
       <li>Adiabática reversible: $p\,V^{\gamma}=\text{cte}$; monoatómico $\gamma=\tfrac53$</li>
       <li>$W=\dfrac{p_1V_1}{\gamma-1}\Big[1-\Big(\dfrac{V_1}{V_2}\Big)^{\gamma-1}\Big]$; $1\ \text{atm}=1{,}013\times10^5$ Pa</li>
-    </ul>    <p class="donde"><b>Donde:</b> $p_{1}$ presión en el estado 1; $V_{1}$ volumen en el estado 1; $p_{2}$ presión en el estado 2; $V_{2}$ volumen en el estado 2; $\gamma$ cociente $C_p/C_V$ (índice adiabático); $W$ trabajo realizado por el gas (negativo si se comprime); $p$ presión; $V$ volumen; $Q$ calor que entra en el gas (negativo si sale); $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $n$ número de moles; $T$ temperatura; $R$ constante de los gases ideales, 8,314 J/(mol·K).</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $p_{1}$ presión en el estado 1; $V_{1}$ volumen en el estado 1; $p_{2}$ presión en el estado 2; $V_{2}$ volumen en el estado 2; $\gamma$ cociente $C_p/C_V$ (índice adiabático); $W$ trabajo realizado por el gas (negativo si se comprime); $n$ número de moles; $T$ temperatura; $Q$ calor que entra en el gas (negativo si sale); $p$ presión; $V$ volumen; $\Delta E_\text{int}$ variación de la energía interna, $E_{int,f}-E_{int,i}$; $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $R$ constante de los gases ideales, 8,314 J/(mol·K).</p></div>
   <ol class="steps">
     <li><b>Datos en SI:</b>
       $$p_1V_1=(1{,}013\times10^5)(3\times10^{-3})=303{,}9\ \text{J}$$</li>
@@ -22,7 +32,22 @@
   </ol>
   {{fig:expansion-adiabatica-reversible-de-3-a-9-litros-}}
 
-  <div class="recipe"><b>Receta:</b> adiabática con $p_1$, $V_1$ y la razón de volúmenes: $W=\dfrac{p_1V_1}{\gamma-1}\left[1-(V_1/V_2)^{\gamma-1}\right]$. <b>Error típico:</b> usar $W=nRT\ln3$ (isotermo: da 334 J, más que la adiabática); usar L·atm sin convertir.</div>
+  <p><b>Resultado:</b> $W\approx237$ J (positivo: lo hace el gas al expandirse); el gas se enfría hasta $T_2=0{,}481\,T_1$.</p>
+  <div class="box tip"><span class="h">Comprobación</span>
+    <ul>
+      <li><b>Otra vía:</b> $W=-\Delta E_{int}=\tfrac32(p_1V_1-p_2V_2)=\tfrac32(303{,}9-146{,}1)=236{,}7$ J ✓ (con $p_2V_2=p_1V_1\,3^{-2/3}=146{,}1$ J).</li>
+      <li><b>Signo:</b> expansión ⇒ $W\gt0$; $T_2/T_1=3^{-2/3}=0{,}481\lt1$: el gas se enfría ✓.</li>
+      <li><b>Orden de magnitud:</b> menor que el trabajo isotermo $p_1V_1\ln3=333{,}9$ J ✓.</li>
+      <li><b>Unidades:</b> $p_1V_1$ en pascales por metro cúbico es julios.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X3">P</span></div>
+  <div class="recipe"><b>Receta:</b> adiabática con $p_1$, $V_1$ y la razón de volúmenes: $W=\dfrac{p_1V_1}{\gamma-1}\left[1-(V_1/V_2)^{\gamma-1}\right]$.</div>
+  <div class="box warn"><span class="h">Error típico</span>
+    <ul>
+      <li>Usar $W=nRT\ln3$ (isotermo): daría $333{,}9$ J, más que la adiabática.</li>
+      <li>Dejar L$\cdot$atm sin convertir a julios.</li>
+      <li>Usar $\gamma=\tfrac75$ con un gas monoatómico.</li>
+    </ul></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): una sola pregunta: trabajo de la expansión adiabática reversible. Dentro de cada apartado suele valorarse en este orden:</p>
