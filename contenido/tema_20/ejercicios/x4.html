@@ -1,5 +1,15 @@
 <p class="enun"><b>Examen Septiembre 2019 (Original) P-2 (3 puntos).</b> Un cilindro térmicamente aislado, cerrado por ambos extremos, está provisto de un pistón conductor sin rozamiento, que lo divide en dos partes. Inicialmente se sujeta al pistón en el centro del cilindro de forma que este está dividido en dos partes iguales, quedando a un lado un litro de aire a 300 K y a 2 atmósferas y al otro, un litro de aire a 300 K y a 1 atmósfera. Se abandona el pistón asimismo, alcanzándose el equilibrio de presión y temperatura en una nueva posición. Calcúlese la presión y la temperatura finales así como la variación de entropía ΔS.</p>
 {{fig:x4-planteamiento}}
+  <div class="box intu"><span class="h">Idea física</span>
+    <p>El proceso es <b>irreversible</b>: los gases se igualan sin control. Por eso $Q=0$ no implica $\Delta S=0$: $Q/T$ solo vale en procesos reversibles.</p>
+    <p>Pero la entropía es <b>función de estado</b>: basta imaginar un camino reversible entre el mismo estado inicial y final de cada gas (una isoterma, porque $T$ no cambia) y sumar. En un sistema aislado el resultado tiene que salir positivo. El cálculo de $p_f$ y $T_f$ está desarrollado en el <a href="tema_19_primera_ley_termodinamica.html#x4">tema 19, ejercicio X4</a>.</p> <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X4">P</span></div>
+  <div class="box def"><span class="h">Repaso exprés (por si hace años que no lo ves)</span>
+    <ul>
+      <li><b>Entropía:</b> depende solo del estado; $\Delta S_{universo}\ge0$ y $=0$ solo si el proceso es reversible.</li>
+      <li><b>Isoterma reversible de un gas ideal:</b> $\Delta S=nR\ln(V_f/V_i)=\dfrac{pV}{T}\ln\dfrac{V_f}{V_i}$ (si el gas se expande, $\gt0$; si se comprime, $\lt0$).</li>
+      <li><b>Unidades:</b> $1\ \text{atm}\cdot1\ \text{L}=101{,}3$ J.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X4">P</span></div>
   <div class="box def datos"><span class="h">Datos</span>
     <ul>
       <li>Dos gases en un cilindro aislado: $V=1\ \text{L}$, $T=300\ \text{K}$, $p_1=2\ \text{atm}$ en un lado y $p_2=1\ \text{atm}$ en el otro; volumen total $2\ \text{L}$</li>
@@ -9,7 +19,7 @@
     <ul>
       <li>Sistema aislado: $\Delta E_{int,total}=0$; gas ideal: $E_{int}$ solo depende de $T$</li>
       <li>$S$ es función de estado: se calcula por un camino reversible con los mismos extremos; isoterma: $\Delta S=nR\ln\dfrac{V_f}{V_i}=\dfrac{pV}{T}\ln\dfrac{V_f}{V_i}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $T_{f}$ temperatura final; $p_{f}$ presión final; $n_{1}$ número de moles del gas del compartimento 1; $n_{2}$ número de moles del gas del compartimento 2; $R$ constante de los gases ideales; $T$ temperatura; $V$ volumen; $p_{1}$ presión inicial del gas 1 (2 atm); $p_{2}$ presión inicial del gas 2 (1 atm); $V_{1}$ volumen del gas 1 (con prima, $V_1'$, el final); $V_{2}$ volumen del gas 2 (con prima, $V_2'$, el final); $\Delta S_{1}$ variación de entropía del gas del compartimento 1; $\Delta S_{2}$ variación de entropía del gas del compartimento 2; $\Delta S$ variación de entropía; $\Delta E_{int,total}$ variación de la energía interna del sistema completo; $E_\text{int}$ energía interna; $S$ entropía; $n$ número de moles; $V_{f}$ volumen final; $V_{i}$ volumen inicial; $p$ presión; $Q$ calor transferido (positivo si entra en el cuerpo); $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $\Delta E_\text{int}$ variación de energía interna.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $T_{f}$ temperatura final; $p_{f}$ presión final; $n_{1}$ número de moles del gas del compartimento 1; $n_{2}$ número de moles del gas del compartimento 2; $R$ constante de los gases ideales; $T$ temperatura; $V$ volumen; $p_{1}$ presión inicial del gas 1 (2 atm); $p_{2}$ presión inicial del gas 2 (1 atm); $V_{1}$ volumen del gas 1 (con prima, $V_1'$, el final); $V_{2}$ volumen del gas 2 (con prima, $V_2'$, el final); $\Delta S_{1}$ variación de entropía del gas del compartimento 1; $\Delta S_{2}$ variación de entropía del gas del compartimento 2; $\Delta S$ variación de entropía; $Q$ calor transferido (positivo si entra en el cuerpo); $\Delta S_\text{universo}$ variación de entropía del universo; $n$ número de moles; $V_{f}$ volumen final; $V_{i}$ volumen inicial; $p$ presión; $\Delta E_{int,total}$ variación de la energía interna del sistema completo; $E_\text{int}$ energía interna; $S$ entropía; $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $\Delta E_\text{int}$ variación de energía interna.</p></div>
   <ol class="steps">
     <li><b>Temperatura final:</b> sistema aislado ($Q=W=0$) y pistón conductor:
       $$T_f=\mathbf{300\ K}$$</li>
@@ -25,7 +35,21 @@
       <span class="por">Lo que exige el aumento de entropía para un proceso irreversible en un sistema aislado.</span></li>
   </ol>
   {{fig:cilindro-aislado-con-un-piston-conductor-antes-y}}
-  <div class="recipe"><b>Receta:</b> entropía en un proceso irreversible: identifica estados inicial y final de cada parte, elige para cada una un camino reversible cómodo (aquí isotermo, $nR\ln\frac{V_f}{V_i}$) y suma; si el sistema está aislado, el resultado debe salir $>0$. <b>Error típico:</b> decir $\Delta S=0$ «porque $Q=0$»; sumar los $\ln$ con las presiones intercambiadas; trabajar con $T$ en °C.</div>
+  <p><b>Resultado:</b> $p_f=1{,}5$ atm, $T_f=300$ K y $\Delta S=\Delta S_1+\Delta S_2=0{,}1943-0{,}1369=+0{,}057$ J/K.</p>
+  <div class="box tip"><span class="h">Comprobación</span>
+    <ul>
+      <li><b>Signos:</b> el gas 1 se expande ($\Delta S_1\gt0$) y el 2 se comprime ($\Delta S_2\lt0$); el total sale $\gt0$ porque el que se expande tiene el doble de moles ✓.</li>
+      <li><b>Aislado:</b> $\Delta S=+0{,}057\ \text{J/K}\gt0$ ⇒ irreversible ✓.</li>
+      <li><b>Unidades:</b> $pV/T$ es J/K.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X4">P</span></div>
+  <div class="recipe"><b>Receta:</b> entropía en un proceso irreversible: identifica estados inicial y final de cada parte, elige para cada una un camino reversible cómodo (aquí isotermo) y suma; si el sistema está aislado, el resultado debe salir $\gt0$.</div>
+  <div class="box warn"><span class="h">Error típico</span>
+    <ul>
+      <li>Decir $\Delta S=0$ «porque $Q=0$».</li>
+      <li>Intercambiar las razones de volumen en los $\ln$ de cada gas.</li>
+      <li>Trabajar con $T$ en °C.</li>
+    </ul></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): $p_f$ (1) · $T_f$ (1) · $\Delta S$ (1). Dentro de cada apartado suele valorarse en este orden:</p>

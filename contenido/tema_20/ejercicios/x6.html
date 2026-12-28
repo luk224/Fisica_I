@@ -1,5 +1,15 @@
 <p class="enun"><b>Examen Febrero 2023 (2ª semana) P-2 (3 puntos).</b> Una máquina térmica opera según el ciclo de la figura siendo la sustancia de trabajo 3 moles de un gas monoatómico con comportamiento ideal, que alcanza una temperatura máxima de 300 °C, y se sabe que el proceso BC es isotérmico. La presión en los estados A y C es de $1\times10^5$ Pa, y en el estado B, de $4\times10^5$ Pa. Calcular: (a) El calor entrante en el gas y el cedido por el gas en cada ciclo. (b) El trabajo que efectúa la máquina en cada ciclo. (c) La eficiencia que tiene la máquina y compárela con la máxima eficiencia posible que puede lograrse con los depósitos caliente y frío que se usan en este ciclo. Considere: T (K) = T (°C) + 273,15; R = 8,31 J mol⁻¹ K⁻¹. (Figura: A→B vertical hacia arriba, B→C isoterma hacia la derecha, C→A horizontal hacia la izquierda.)</p>
 {{fig:x6-planteamiento}}
+  <div class="box intu"><span class="h">Idea física</span>
+    <p>Máquina horaria con isócora, isoterma e isóbara (3 mol de gas monoatómico). Del tema 19 conocemos el calor y el trabajo de cada tramo; aquí lo que importa es compararla con la máquina de Carnot que trabajaría entre los mismos focos.</p>
+    <p>Carnot solo intercambia calor en dos isotermas (sin diferencias finitas de temperatura); este ciclo recibe calor mientras el gas sube de 143 K a 573 K, así que es irreversible y rinde menos. Las cuentas de calor y trabajo están desarrolladas en el <a href="tema_19_primera_ley_termodinamica.html#x6">tema 19, ejercicio X6</a>.</p> <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X6">P</span></div>
+  <div class="box def"><span class="h">Repaso exprés (por si hace años que no lo ves)</span>
+    <ul>
+      <li><b>Entropía de un gas ideal por tramo:</b> isóbara $nC_p\ln(T_2/T_1)$, isócora $nC_V\ln(T_2/T_1)$, isoterma $nR\ln(V_2/V_1)$, adiabática reversible $0$. Nunca $Q/T$ si $T$ cambia.</li>
+      <li><b>Carnot:</b> el máximo posible entre dos temperaturas es $e_C=1-T_{mín}/T_{máx}$ (kelvin); cualquier ciclo real queda por debajo.</li>
+      <li><b>$Q_H$</b> = suma de los calores que <i>entran</i> en el gas.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X6">P</span></div>
   <div class="box def datos"><span class="h">Datos</span>
     <ul>
       <li>$n=3\ \text{mol}$ monoatómico; $T_{m\acute ax}=300\ ^\circ\text{C}=573{,}15\ \text{K}$; $R=8{,}31\ \text{J/(mol}\cdot\text{K)}$</li>
@@ -11,7 +21,7 @@
       <li>Monoatómico: $C_V=\tfrac32R$, $C_p=\tfrac52R$; isócora $Q=nC_V\Delta T$; isoterma $Q=W=nRT\ln\dfrac{V_2}{V_1}$; isóbara $Q=nC_p\Delta T$</li>
       <li>$e=\dfrac{W}{Q_H}$; Carnot entre la $T$ máxima y la mínima del ciclo: $e_C=1-\dfrac{T_C}{T_H}$ (kelvin)</li>
       <li>Base: $\Delta S=\int\dfrac{\mathrm{d}Q}{T}$ ⇒ entropía: isócora $nC_V\ln\dfrac{T_2}{T_1}$; isoterma $nR\ln\dfrac{V_2}{V_1}$; isóbara $nC_p\ln\dfrac{T_2}{T_1}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $T_{B}$ temperatura en el estado B; $T_{C}$ temperatura en el estado C; $T_{A}$ temperatura en el estado A; $p_{A}$ presión en el estado A; $p_{B}$ presión en el estado B; $V_{A}$ volumen en el estado A; $V_{B}$ volumen en el estado B; $n$ número de moles; $R$ constante de los gases ideales; $V_{C}$ volumen en el estado C; $Q_\text{AB}$ calor transferido (positivo si entra en el cuerpo) en el proceso A→B; $C_{V}$ capacidad calorífica molar a volumen constante; $Q_\text{BC}$ calor transferido (positivo si entra en el cuerpo) en el proceso B→C; $Q_\text{CA}$ calor transferido (positivo si entra en el cuerpo) en el proceso C→A; $C_{p}$ capacidad calorífica molar a presión constante; $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $Q_{C}$ calor cedido al foco frío por ciclo (negativo; $|Q_C|$ es su valor absoluto); $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $e$ eficiencia térmica ($W/Q_H$); $e_{C}$ eficiencia de la máquina de Carnot; $\Delta S_\text{AB}$ variación de entropía en el proceso A→B; $\Delta S_\text{BC}$ variación de entropía en el proceso B→C; $\Delta S_\text{CA}$ variación de entropía en el proceso C→A; $T_\text{máx}$ temperatura máxima; $p_{C}$ presión en el estado C; $B$ estado B del ciclo; $C$ estado C del ciclo; $Q$ calor transferido (positivo si entra en el cuerpo); $\Delta T$ variación de temperatura; $T$ temperatura; $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1; $T_{H}$ temperatura del foco caliente (en K); $\Delta S$ variación de entropía; $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $A$ estado A del ciclo; $p$ presión.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $T_{B}$ temperatura en el estado B; $T_{C}$ temperatura en el estado C; $T_{A}$ temperatura en el estado A; $p_{A}$ presión en el estado A; $p_{B}$ presión en el estado B; $V_{A}$ volumen en el estado A; $V_{B}$ volumen en el estado B; $n$ número de moles; $R$ constante de los gases ideales; $V_{C}$ volumen en el estado C; $Q_\text{AB}$ calor transferido (positivo si entra en el cuerpo) en el proceso A→B; $C_{V}$ capacidad calorífica molar a volumen constante; $Q_\text{BC}$ calor transferido (positivo si entra en el cuerpo) en el proceso B→C; $Q_\text{CA}$ calor transferido (positivo si entra en el cuerpo) en el proceso C→A; $C_{p}$ capacidad calorífica molar a presión constante; $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $Q_{C}$ calor cedido al foco frío por ciclo (negativo; $|Q_C|$ es su valor absoluto); $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $e$ eficiencia térmica ($W/Q_H$); $e_{C}$ eficiencia de la máquina de Carnot; $\Delta S_\text{AB}$ variación de entropía en el proceso A→B; $\Delta S_\text{BC}$ variación de entropía en el proceso B→C; $\Delta S_\text{CA}$ variación de entropía en el proceso C→A; $T_{2}$ temperatura en el estado 2; $T_{1}$ temperatura en el estado 1; $V_{2}$ volumen en el estado 2; $V_{1}$ volumen en el estado 1; $Q$ calor transferido (positivo si entra en el cuerpo); $T$ temperatura; $T_\text{mín}$ temperatura mínima; $T_\text{máx}$ temperatura máxima; $p_{C}$ presión en el estado C; $B$ estado B del ciclo; $C$ estado C del ciclo; $\Delta T$ variación de temperatura; $T_{H}$ temperatura del foco caliente (en K); $\Delta S$ variación de entropía; $A$ estado A del ciclo; $p$ presión.</p></div>
   <ol class="steps">
     <li><b>Temperaturas y volúmenes:</b> $B\to C$ isoterma ⇒ $T_B=T_C$; $A\to B$ isócora ⇒ $T\propto p$:
       $$T_B=T_C=573{,}15\ \text{K},\quad T_A=T_B\frac{p_A}{p_B}=573{,}15\cdot\tfrac14=\mathbf{143{,}29\ K}$$
@@ -31,7 +41,21 @@
   </ol>
   {{fig:ciclo-isocora-isoterma-isobara-con-3-mol-a-b-y-c}}
   {{fig:eficiencia-real-frente-a-carnot-eficiencia-de-la}}
-  <div class="recipe"><b>Receta:</b> comparar con Carnot: $T_H$ = temperatura máxima del ciclo, $T_C$ = mínima, en kelvin; $e_{real}&lt;e_{Carnot}$ siempre. <b>Error típico:</b> usar 300 °C en la fórmula de Carnot ($e$ absurda); tomar $T_C=$ temperatura de un estado intermedio; olvidar el calor de la isoterma en $Q_H$.</div>
+  <p><b>Resultado:</b> a) $Q_H=35\,883$ J y $|Q_C|=26\,791$ J; b) $W=9092$ J; c) $e=25{,}3\ \%$ frente a $e_C=75\ \%$ (entropía del ciclo nula).</p>
+  <div class="box tip"><span class="h">Comprobación</span>
+    <ul>
+      <li><b>Entropía:</b> $51{,}84+34{,}56-86{,}40=0$ ✓.</li>
+      <li><b>Dos vías para $W$:</b> $Q_H-|Q_C|=9092$ J y $0+19\,808-10\,717=9092$ J ✓.</li>
+      <li><b>Segunda ley:</b> $e=25{,}3\ \%\lt e_C=75\ \%$; la máquina logra un tercio del máximo ($0{,}253/0{,}75=0{,}34$) ✓.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X6">P</span></div>
+  <div class="recipe"><b>Receta:</b> comparar con Carnot: $T_H$ = temperatura máxima del ciclo y $T_C$ = mínima, en kelvin; siempre $e_{real}\lt e_{Carnot}$.</div>
+  <div class="box warn"><span class="h">Error típico</span>
+    <ul>
+      <li>Usar 300 °C en la fórmula de Carnot (da una $e$ absurda).</li>
+      <li>Tomar como $T_C$ la temperatura de un estado intermedio.</li>
+      <li>Olvidar el calor de la isoterma en $Q_H$.</li>
+    </ul></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): a) calor entrante y cedido (1,2) · b) trabajo (0,6) · c) eficiencia y comparación con Carnot (1,2). Dentro de cada apartado suele valorarse en este orden:</p>
