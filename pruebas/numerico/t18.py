@@ -15,6 +15,11 @@ def mant(x):
 
 
 def comprobaciones(c):
+    _c = c
+    # ejercicios de examen que ahora están en otro tema (cada problema aparece una sola vez, en el tema mayor)
+    REDIR = {'x2': 'tema_20/x3'}
+    BAJA = {'x1', 'x3'}   # sus resultados se comprueban en pruebas/numerico/t20.py
+    c = lambda ej, desc, val, dec: None if ej in BAJA else _c(REDIR.get(ej, ej), desc, val, dec)
     """c(ejercicio, descripcion, valor, decimales) registra una comprobación."""
     # ---- e1
     c('e1', 'p2', 0.355 * 0.110 / 0.390, 3)

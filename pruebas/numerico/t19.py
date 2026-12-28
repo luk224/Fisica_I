@@ -7,6 +7,11 @@ ln = sp.log
 
 
 def comprobaciones(c):
+    _c = c
+    # ejercicios de examen que ahora están en otro tema (cada problema aparece una sola vez, en el tema mayor)
+    REDIR = {'x9': 'tema_20/x3'}
+    BAJA = {'x4', 'x5', 'x6', 'x7', 'x8', 'x10'}   # sus resultados se comprueban en pruebas/numerico/t20.py
+    c = lambda ej, desc, val, dec: None if ej in BAJA else _c(REDIR.get(ej, ej), desc, val, dec)
     """c(ejercicio, descripcion, valor, decimales) registra una comprobación."""
     # ---- E1
     c('e1', 'W isobarico', 2 * R * 80, 0)

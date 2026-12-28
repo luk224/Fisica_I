@@ -44,6 +44,8 @@ class Numerico(unittest.TestCase):
                     if ej == 'pagina':
                         arch = json.loads((CONTENIDO / f'tema_{n:02d}' / 'tema.json').read_text(encoding='utf8'))['archivo']
                         t = texto(TEMAS / arch)
+                    elif '/' in ej:      # ejercicio que ahora vive en otro tema: «tema_20/x5»
+                        t = texto(CONTENIDO / ej.split('/')[0] / 'ejercicios' / f'{ej.split("/")[1]}.html')
                     else:
                         t = texto(d / f'{ej}.html')
                     esperado = formatear(val, dec)

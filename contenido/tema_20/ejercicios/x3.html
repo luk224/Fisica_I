@@ -1,36 +1,98 @@
 <p class="enun"><b>Examen Febrero 2025 (1ª semana) P-2 (3 puntos).</b> Un ciclo de refrigeración opera un mol de un gas ideal diatómico. El ciclo consta de un proceso isotermo $a\to b$, un proceso isócoro $b\to c$ y un proceso isóbaro $c\to a$ que cierra el ciclo. Se conoce que $p_a=70$ kPa y que $V_a=0{,}03$ m³ y que $V_b=0{,}1$ m³. Conociendo estos datos: (a) Dibuje el ciclo termodinámico descrito en un diagrama pV. (b) Calcule el coeficiente de rendimiento del refrigerador. Considere: $C_V=5R/2$ y $C_p=7R/2$ y la constante de los gases $R=8{,}314$ J mol⁻¹K⁻¹.</p>
 {{fig:x3-planteamiento}}
-  <div class="box tip"><span class="h">Versión paso a paso</span><p>Este mismo problema está desarrollado con más detalle (idea física, repaso, balance por tramos, comprobación y diagrama de flujos de energía) en el <a href="tema_19_primera_ley_termodinamica.html#x9">tema 19, ejercicio X9</a>. Aquí se resuelve en formato de examen.</p></div>
+  <div class="box intu"><span class="h">Idea física</span>
+    <p>Un refrigerador es una máquina a la que <i>le damos trabajo</i> para que saque calor de un sitio frío (el motor del frigorífico de casa, que gasta electricidad para sacar calor del interior). En un diagrama $pV$ eso es un ciclo recorrido en sentido <b>antihorario</b>: el trabajo neto del gas es negativo, es decir, lo recibe el gas.</p>
+    <p>El «coeficiente de rendimiento» mide cuánto se consigue (calor que absorbe el gas) por cada julio que cuesta (trabajo aportado): $K=Q_{abs}/|W_{neto}|$.</p>
+    <p>Plan: (1) hallar $p$, $V$ y $T$ en los tres vértices; (2) calcular $Q$, $W$ y $\Delta E_{int}$ en cada tramo; (3) sumar. <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X9">P</span></p></div>
+  <div class="box def"><span class="h">Repaso exprés (por si hace años que no lo ves)</span>
+    <ul>
+      <li><b>Unidades.</b> $1\ \text{kPa}=1000$ Pa y Pa$\cdot$m³ = J. Así, $p_aV_a=70\,000\cdot0{,}03=2100$ J. La temperatura, siempre en kelvin.</li>
+      <li><b>Vocabulario.</b> <i>Isotermo</i>: temperatura constante. <i>Isócoro</i>: volumen constante (no hay trabajo). <i>Isóbaro</i>: presión constante. <i>Diatómico</i> (N$_2$, O$_2$): $C_V=\tfrac52R$ y $C_p=\tfrac72R$ (calor para subir 1 K un mol, a volumen o a presión constante).</li>
+      <li><b>Signos.</b> $Q>0$ si el calor <i>entra</i> en el gas; $W>0$ si el trabajo lo hace <i>el gas</i> (se expande). Primera ley: $\Delta E_{int}=Q-W$.</li>
+      <li><b>Logaritmo neperiano.</b> $\ln1=0$; si $x>1$, $\ln x>0$. Aparece al calcular el área bajo una hipérbola $p=\text{cte}/V$ (la isoterma): aquí $\ln(0{,}1/0{,}03)=1{,}204$.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X9">P</span></div>
   <div class="box def datos"><span class="h">Datos</span>
     <ul>
-      <li>$n=1\ \text{mol}$ diatómico; $p_a=70\ \text{kPa}$; $V_a=0{,}03\ \text{m}^3$; $V_b=0{,}1\ \text{m}^3$; $R=8{,}314\ \text{J/(mol}\cdot\text{K)}$</li>
-      <li>$a\to b$ isoterma, $b\to c$ isócora, $c\to a$ isóbara</li>
-      <li>Incógnita: $K$</li>
+      <li>$n=1$ mol, diatómico ($C_V=\tfrac52R$, $C_p=\tfrac72R$); $R=8{,}314$ J/(mol·K)</li>
+      <li>$p_a=70$ kPa, $V_a=0{,}03\ \text{m}^3$, $V_b=0{,}1\ \text{m}^3$; $ab$ isoterma, $bc$ isócora, $ca$ isóbara</li>
+      <li>Incógnitas: a) diagrama $pV$; b) coeficiente de rendimiento $K$ del refrigerador</li>
     </ul></div>
   <div class="box thm formulas"><span class="h">Fórmulas que vamos a usar</span>
     <ul>
-      <li>Diatómico: $\Delta E_{int}=\tfrac52\Delta(pV)$, $C_p=\tfrac72R$; isoterma: $Q=W=p_aV_a\ln\dfrac{V_b}{V_a}$; isóbara: $Q=\tfrac72p\,\Delta V$</li>
-      <li>Refrigerador: $K=\dfrac{|Q_C|}{|W|}$, $|Q_H|=|Q_C|+|W|$ ($Q_C$ = calor que absorbe la sustancia en el ciclo)</li>
-    </ul>    <p class="donde"><b>Donde:</b> $T_{a}$ temperatura en el estado a; $p_{a}$ presión en el estado a; $V_{a}$ volumen en el estado a; $R$ constante de los gases ideales; $p_{b}$ presión en el estado b; $V_{b}$ volumen en el estado b; $V_{c}$ volumen en el estado c; $p_{c}$ presión en el estado c; $T_{c}$ temperatura en el estado c; $Q_\text{ab}$ calor transferido (positivo si entra en el cuerpo) en el proceso a→b; $Q_\text{bc}$ calor transferido (positivo si entra en el cuerpo) en el proceso b→c; $Q_\text{ca}$ calor transferido (positivo si entra en el cuerpo) en el proceso c→a; $W_\text{ca}$ trabajo realizado por el sistema (positivo si lo realiza el gas) en el proceso c→a; $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $Q_{C}$ calor cedido al foco frío por ciclo (negativo; $|Q_C|$ es su valor absoluto); $K$ coeficiente de rendimiento del refrigerador ($|Q_C|/|W|$); $Q_{H}$ calor absorbido del foco caliente por ciclo (positivo); $a$ estado a del ciclo; $b$ estado b del ciclo; $c$ estado c del ciclo; $C_{V}$ capacidad calorífica molar a volumen constante; $C_{p}$ capacidad calorífica molar a presión constante; $n$ número de moles; $\Delta E_\text{int}$ variación de energía interna; $p$ presión; $V$ volumen; $Q$ calor transferido (positivo si entra en el cuerpo); $\Delta V$ variación de volumen; $W_\text{neto}$ trabajo neto en un ciclo; $T_{b}$ temperatura en el estado b; $K_{C}$ coeficiente de rendimiento del refrigerador de Carnot.</p></div>
+      <li>Gas ideal: $pV=nRT$ (para hallar los estados); primera ley: $\Delta E_{int}=Q-W$</li>
+      <li>Diatómico: $\Delta E_{int}=nC_V\Delta T=\tfrac52\Delta(pV)$. Base: $nR\,\Delta T=\Delta(pV)$ y $C_V=\tfrac52R$ ⇒ $\Delta E_{int}=\tfrac52\Delta(pV)$</li>
+      <li>Trabajos: isoterma $W=p_aV_a\ln\dfrac{V_b}{V_a}$ (con $\Delta E_{int}=0$, $Q=W$); isócora $W=0$; isóbara $W=p\,\Delta V$</li>
+      <li>Refrigerador: $K=\dfrac{|Q_C|}{|W|}$ ($Q_C$ = calor que absorbe el gas); ciclo: $\Delta E_{int}=0$, $W_{neto}=\sum Q$</li>
+    </ul>    <p class="donde"><b>Donde:</b> $T_{a}$ temperatura en el estado a; $p_{a}$ presión en el estado a; $V_{a}$ volumen en el estado a; $n$ número de moles; $R$ constante de los gases ideales; $p_{b}$ presión en el estado b; $V_{b}$ volumen en el estado b; $V_{c}$ volumen en el estado c; $p_{c}$ presión en el estado c; $T_{c}$ temperatura en el estado c; $W_\text{ab}$ trabajo realizado por el sistema (positivo si lo realiza el gas) en el proceso a→b; $Q_\text{ab}$ calor transferido (positivo si entra en el cuerpo) en el proceso a→b; $Q_\text{bc}$ calor transferido (positivo si entra en el cuerpo) en el proceso b→c; $\Delta E_\text{int}$ variación de energía interna; $W_\text{ca}$ trabajo realizado por el sistema (positivo si lo realiza el gas) en el proceso c→a; $\Delta E_\text{ca}$ variación de energía interna del gas en el tramo c→a; $Q_\text{ca}$ calor transferido (positivo si entra en el cuerpo) en el proceso c→a; $W_\text{neto}$ trabajo neto en un ciclo; $Q_{C}$ calor cedido al foco frío por ciclo (negativo; $|Q_C|$ es su valor absoluto); $K$ coeficiente de rendimiento del refrigerador ($|Q_C|/|W|$); $W$ trabajo realizado por el sistema (positivo si lo realiza el gas); $a$ estado a del ciclo; $b$ estado b del ciclo; $c$ estado c del ciclo; $C_{V}$ capacidad calorífica molar a volumen constante; $C_{p}$ capacidad calorífica molar a presión constante; $p$ presión; $V$ volumen; $Q_\text{abs}$ calor que absorbe el gas en el ciclo (suma de los Q positivos); $T$ temperatura; $Q$ calor transferido (positivo si entra en el cuerpo); $x$ posición; $\Delta T$ variación de temperatura; $\Delta V$ variación de volumen; $T_{b}$ temperatura en el estado b; $W_\text{bc}$ trabajo realizado por el sistema (positivo si lo realiza el gas) en el proceso b→c; $Q_\text{neto}$ calor transferido (positivo si entra en el cuerpo) neto; $Q_\text{ced}$ calor que el gas cede al exterior en el ciclo (valor absoluto); $K_{C}$ coeficiente de rendimiento del refrigerador de Carnot.</p></div>
   <ol class="steps">
-    <li><b>Estados</b> (la isoterma $a\to b$ da $p_b$; $b\to c$ es isócora y $c\to a$ isóbara, así que $V_c=V_b$ y $p_c=p_a$):
-      $$T_a=\frac{p_aV_a}{R}=\frac{2100}{8{,}314}=\mathbf{252{,}6\ K},\qquad p_b=\frac{p_aV_a}{V_b}=\frac{2100}{0{,}1}=\mathbf{21\ kPa}$$
-      $$V_c=0{,}1\ \text{m}^3,\quad p_c=70\ \text{kPa},\quad T_c=\frac{p_cV_c}{R}=\frac{7000}{8{,}314}=\mathbf{842{,}0\ K}$$</li>
-    <li><b>a) Diagrama:</b> $a$ (0,03; 70) baja por la hipérbola a $b$ (0,1; 21), sube vertical a $c$ (0,1; 70) y vuelve horizontal a $a$: sentido antihorario ⇒ $W_{neto}<0$ (refrigerador).</li>
-    <li><b>Calor de cada tramo:</b> ($p_aV_a=2100$ J, $p_bV_b=2100$ J, $p_cV_c=7000$ J)
-      $$Q_{ab}=p_aV_a\ln\frac{V_b}{V_a}=2100\ln\tfrac{10}{3}=\mathbf{+2528\ J}$$
-      $$Q_{bc}=\tfrac52(p_cV_c-p_bV_b)=\tfrac52(7000-2100)=\mathbf{+12\,250\ J}$$
-      $$Q_{ca}=\tfrac72(p_aV_a-p_cV_c)=\tfrac72(2100-7000)=\mathbf{-17\,150\ J},\qquad W_{ca}=p_a(V_a-V_c)=-4900\ \text{J}$$</li>
-    <li><b>Trabajo neto:</b>
-      $$W=Q_{ab}+Q_{bc}+Q_{ca}=2528+12\,250-17\,150=\mathbf{-2372\ J}\ \ (\text{comprobación: }2528+0-4900)$$</li>
-    <li><b>b) Coeficiente de rendimiento:</b> $Q_C$ es lo que absorbe el gas (los dos $Q>0$).
-      $$Q_C=2528+12\,250=14\,778\ \text{J}\ \Rightarrow\ K=\frac{|Q_C|}{|W|}=\frac{14\,778}{2372}=\mathbf{6{,}23}\quad(|Q_H|=17\,150=|Q_C|+|W|\ \checkmark)$$
-      <span class="por">Comprobación con entropía: $R\ln\frac{10}{3}=+10{,}01$; $C_V\ln\frac{T_c}{T_b}=+25{,}02$; $C_p\ln\frac{T_a}{T_c}=-35{,}03$ J/K; suma 0 ✓. No se compara con el $K$ de Carnot ($K_C=0{,}43$ entre 252,6 K y 842 K): el gas absorbe calor también a temperaturas altas (hasta 842 K).</span></li>
+    <li><b>Estado $a$</b> (conocemos $p_a$ y $V_a$; $n=1$):
+      $$T_a=\frac{p_aV_a}{nR}=\frac{70\,000(0{,}03)}{8{,}314}=\frac{2100}{8{,}314}=\mathbf{252{,}6\ K}$$</li>
+    <li><b>Estado $b$</b> (viene de $a$ por una isoterma: $T_b=T_a$ y $p_bV_b=p_aV_a$):
+      $$p_b=p_a\frac{V_a}{V_b}=70\ \text{kPa}\cdot\frac{0{,}03}{0{,}1}=\mathbf{21\ kPa}$$
+      <span class="por">A temperatura constante el producto $pV$ no cambia: $p_bV_b=21\,000(0{,}1)=2100$ J.</span></li>
+    <li><b>Estado $c$:</b> $b\to c$ es isócora ($V_c=V_b$) y $c\to a$ isóbara ($p_c=p_a$):
+      $$V_c=0{,}1\ \text{m}^3,\quad p_c=70\ \text{kPa}\ \Rightarrow\ T_c=\frac{p_cV_c}{nR}=\frac{70\,000(0{,}1)}{8{,}314}=\frac{7000}{8{,}314}=\mathbf{842{,}0\ K}$$
+      <table>
+      <tr><th>Estado</th><th>$p$ (kPa)</th><th>$V$ (m³)</th><th>$T$ (K)</th></tr>
+      <tr><td>$a$</td><td>70</td><td>0,03</td><td>252,6</td></tr>
+      <tr><td>$b$</td><td>21</td><td>0,10</td><td>252,6</td></tr>
+      <tr><td>$c$</td><td>70</td><td>0,10</td><td>842,0</td></tr></table></li>
+    <li><b>(a) Diagrama $pV$.</b> De $a$ (0,03; 70) baja por la isoterma (una hipérbola, no una recta) hasta $b$ (0,1; 21); sube en vertical hasta $c$ (0,1; 70) y vuelve en horizontal a $a$. No olvides las flechas.
+      <span class="por">Se expande por abajo (poco trabajo hecho por el gas) y se comprime por arriba (mucho trabajo recibido): sentido <b>antihorario</b> ⇒ $W_{neto}&lt;0$ ⇒ refrigerador.</span></li>
   </ol>
-  {{fig:ciclo-de-refrigeracion-a-b-c-en-sentido-antihora}}
-  <div class="recipe"><b>Receta:</b> refrigerador con ciclo cualquiera: tabla de $Q$ por tramo → $Q_C$ = suma de los $Q>0$, $|Q_H|$ = suma de los $|Q|$ con $Q&lt;0$ → $|W|=|Q_H|-|Q_C|$ → $K=|Q_C|/|W|$. <b>Error típico:</b> poner en el numerador el calor cedido (daría $K=7{,}23$); usar $\frac32R$; olvidar el calor de la isócora.</div>
+  {{fig:ciclo-de-refrigeracion-con-gas-diatomico-isoterm}}
+  <ol class="steps" style="counter-reset:s 4">
+    <li><b>Tramo $a\to b$ (isoterma).</b> $\Delta E_{int}=0$, luego $Q=W$ y el trabajo es el área bajo la hipérbola:
+      $$W_{ab}=p_aV_a\ln\frac{V_b}{V_a}=2100\ln\frac{0{,}1}{0{,}03}=2100(1{,}204)=\mathbf{+2528\ J}\ \Rightarrow\ Q_{ab}=\mathbf{+2528\ J}$$
+      <span class="por">El gas se expande ($W>0$) y absorbe calor ($Q>0$) para mantener $T$.</span></li>
+    <li><b>Tramo $b\to c$ (isócora).</b> No cambia el volumen, así que $W_{bc}=0$ y todo el calor va a energía interna:
+      $$Q_{bc}=\Delta E_{int}=\tfrac52\,(p_cV_c-p_bV_b)=\tfrac52\,(7000-2100)=\mathbf{+12\,250\ J}$$
+      <span class="por">Se ha usado $nR\,\Delta T=\Delta(pV)$, que evita arrastrar los redondeos de las temperaturas.</span></li>
+    <li><b>Tramo $c\to a$ (isóbara).</b> Trabajo a presión constante y variación de energía interna:
+      $$W_{ca}=p_a(V_a-V_c)=70\,000(0{,}03-0{,}1)=\mathbf{-4900\ J}\qquad\Delta E_{ca}=\tfrac52(p_aV_a-p_cV_c)=\tfrac52(2100-7000)=-12\,250\ \text{J}$$
+      $$Q_{ca}=\Delta E_{ca}+W_{ca}=-12\,250-4900=\mathbf{-17\,150\ J}$$
+      <span class="por">$W\lt 0$: se comprime, el gas recibe trabajo. $Q\lt 0$: el gas <i>cede</i> calor. Comprobación: $Q_{ca}=\tfrac72\Delta(pV)=\tfrac72(-4900)=-17\,150$ J.</span></li>
+    <li><b>Balance del ciclo:</b> <table>
+      <tr><th>Tramo</th><th>$Q$ (J)</th><th>$W$ del gas (J)</th><th>$\Delta E_{int}=Q-W$ (J)</th></tr>
+      <tr><td>$a\to b$ (isoterma)</td><td>+2528</td><td>+2528</td><td>0</td></tr>
+      <tr><td>$b\to c$ (isócora)</td><td>+12 250</td><td>0</td><td>+12 250</td></tr>
+      <tr><td>$c\to a$ (isóbara)</td><td>−17 150</td><td>−4900</td><td>−12 250</td></tr>
+      <tr><td><b>Ciclo completo</b></td><td><b>−2372</b></td><td><b>−2372</b></td><td><b>0</b></td></tr></table>
+      $$W_{neto}=2528+0-4900=\mathbf{-2372\ J}$$
+      <span class="por">Al volver al estado inicial $\Delta E_{int}=0$, así que $Q_{neto}=W_{neto}$: se cumple. El signo negativo confirma el refrigerador: el gas recibe $|W|=2372$ J por ciclo.</span></li>
+    <li><b>(b) Coeficiente de rendimiento.</b> El gas absorbe calor en $a\to b$ y en $b\to c$:
+      $$Q_C=2528+12\,250=14\,778\ \text{J}\ \Rightarrow\ K=\frac{|Q_C|}{|W|}=\frac{14\,778}{2372}=\mathbf{6{,}23}$$
+      <span class="por">El calor que sale ($17\,150$ J) es la suma del que entra y del trabajo aportado: $14\,778+2372=17\,150$ J.</span></li>
+  </ol>
+  {{fig:x3-flujos}}
+  <p><b>Resultado:</b> (a) ciclo antihorario con vértices $a$ (0,03 m³; 70 kPa), $b$ (0,1 m³; 21 kPa) y $c$ (0,1 m³; 70 kPa): hipérbola $a\to b$, vertical $b\to c$, horizontal $c\to a$. (b) $K=Q_{abs}/|W|=14\,778/2372\approx6{,}23$: por cada julio de trabajo, el gas absorbe unos $6{,}2$ J de calor.</p>
+  <div class="box tip"><span class="h">Comprobación</span>
+    <ul>
+      <li><b>Cierre del ciclo:</b> $\Delta E_{int}$ total $=0+12\,250-12\,250=0$ y $Q_{neto}=W_{neto}=-2372$ J.</li>
+      <li><b>Conservación de la energía:</b> $|Q_{ced}|=Q_{abs}+|W|$, es decir $17\,150=14\,778+2372$ ✓.</li>
+      <li><b>Signos:</b> ciclo antihorario ⇒ $W_{neto}\lt 0$ ✓; calor que entra $Q>0$ en dos tramos y sale en uno ✓.</li>
+      <li><b>Entropía del gas:</b> $R\ln\tfrac{10}{3}=+10{,}01$, $C_V\ln\tfrac{T_c}{T_b}=+25{,}02$ y $C_p\ln\tfrac{T_a}{T_c}=-35{,}03$ J/K; suma $0$ ✓.</li>
+      <li><b>Segunda ley:</b> entre 252,6 K y 842 K un refrigerador de Carnot daría $K_C=0{,}43$; no es comparable, porque el gas absorbe calor también a temperaturas altas (hasta 842 K).</li>
+      <li><b>Unidades:</b> $K$ es cociente de energías: no tiene unidades. Que sea mayor que 1 es razonable en un refrigerador.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X9">P</span></div>
+  <div class="box intu"><span class="h">Comentario para redondear la respuesta</span>
+    <p>Es un ciclo ideal «de libro»: en $b\to c$ el gas absorbe calor mientras su temperatura sube de $253$ a $842$ K, de modo que ese calor no procede de un único «foco frío». Con la definición general de $K$ (todo el calor que entra en el gas durante el ciclo, dividido por el trabajo aportado) sale $6{,}23$. Si solo se contara el calor de la isoterma fría ($2528$ J) saldría $1{,}07$; conviene dejar escrito en el examen qué definición se usa. <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X9">P</span></p></div>
+  <div class="recipe"><b>Receta:</b> tabla de la primera ley por tramos (estados por $pV=nRT$, luego $W$ y $\Delta E_{int}$ de cada proceso y $Q=\Delta E_{int}+W$); signo del trabajo neto según el sentido de giro; $K=Q_{abs}/|W_{neto}|$.</div>
+  <div class="box warn"><span class="h">Error típico</span>
+    <ul>
+      <li>Poner el calor <i>cedido</i> en el numerador de $K$ (daría $7{,}23$).</li>
+      <li>Usar $\tfrac32R$ en vez de $\tfrac52R$ (el gas es diatómico, no monoatómico).</li>
+      <li>Olvidar el calor de la isócora, o contar el signo del trabajo de $c\to a$ como positivo.</li>
+      <li>Dejar $p$ en kPa y $V$ en m³ y mezclarlos con $R$ en J/(mol·K) sin pasar a Pa (o usar litros sin convertir).</li>
+      <li>Dibujar la isoterma como una recta, o el ciclo en sentido horario.</li>
+    </ul></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): a) diagrama (1) · b) coeficiente de rendimiento (2). Dentro de cada apartado suele valorarse en este orden:</p>
-    <ul><li><b>Planteamiento (≈30 %):</b> estados por isoterma, isócora e isóbara; sentido antihorario (refrigerador).</li><li><b>Ecuaciones (≈40 %):</b> tabla de la primera ley por tramo y $K=|Q_C|/|W|$ con el calor que absorbe el gas.</li><li><b>Resultado y unidades (≈30 %):</b> $W=-2372$ J y $K=6{,}23$.</li></ul>
+    <ul><li><b>Planteamiento (≈30 %):</b> estados por isoterma, isócora e isóbara; sentido antihorario (refrigerador).</li><li><b>Ecuaciones (≈40 %):</b> tabla de la primera ley ($\Delta E_{int}=\tfrac52\Delta(pV)$) y $K=|Q_C|/|W|$ con el calor que absorbe el gas.</li><li><b>Resultado y unidades (≈30 %):</b> $W=-2372$ J y $K=6{,}23$.</li></ul>
     <p>Un resultado numérico sin planteamiento rara vez puntúa; un planteamiento correcto con un fallo de cuentas sí suele puntuar la mayor parte.</p></div>
+<!--def: ΔE_ca = variación de energía interna del gas en el tramo c→a-->
+<!--def: Q_ced = calor que el gas cede al exterior en el ciclo (valor absoluto)-->
+<!--def: Q_abs = calor que absorbe el gas en el ciclo (suma de los Q positivos)-->
