@@ -1,7 +1,16 @@
 <p class="enun">Sea un cilindro de masa $m=30$ kg y radio $R=600$ mm que se puede mover en un plano horizontal con rozamiento $\mu=0{,}3$. Si, partiendo del reposo, se le aplica una fuerza $F=t^2/2$ (siendo $t$ el tiempo) en el centro del cilindro, se pide calcular: (a) el tiempo al cabo del cual el cilindro empieza a deslizar; (b) la aceleración de cualquier punto del centro del cilindro cuando empieza a deslizar; (c) la aceleración del centro de masas y la aceleración angular del cilindro a los 4 segundos de aplicar la fuerza.</p>
 {{fig:x4-planteamiento}}
+  <div class="box intu"><span class="h">Idea física</span>
+    <p>La fuerza crece con el tiempo y se aplica en el centro: no da torca, así que el cilindro gira solo gracias al rozamiento. Mientras $F$ es pequeña, el cilindro rueda sin deslizar y el rozamiento vale solo lo necesario ($F/3$). Cuando $F$ crece, el rozamiento necesario alcanza el máximo $\mu_smg$ y el cilindro empieza a resbalar.</p>
+    <p>Por eso se resuelve primero <i>como si rodara</i> y se pregunta hasta cuándo es cierto.</p> <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X4">P</span></div>
+  <div class="box def"><span class="h">Repaso exprés (por si hace años que no lo ves)</span>
+    <ul>
+      <li><b>Rodando sin deslizar:</b> $a_{cm}=R\alpha$ y, para un cilindro macizo con $F$ en el centro, $f=F/3$ y $a_{cm}=2F/(3m)$.</li>
+      <li><b>Límite de la fricción estática:</b> $f\le\mu_s\,mg$ (normal $=mg$ en un plano horizontal).</li>
+      <li><b>$F=t^2/2$</b> está en newtons con $t$ en segundos; $600\ \text{mm}=0{,}600$ m.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X4">P</span></div>
   <p><b>Supuestos:</b> cilindro macizo homogéneo ($I=\tfrac12mR^2$); $F$ en newtons y $t$ en segundos; $\mu_s=\mu_k=0{,}3$; $g=9{,}8$ m/s²; «puntos del centro» = puntos del eje del cilindro, que se mueven como el cm.</p>
-  <p><b>Supuestos:</b> cilindro macizo ($I=\tfrac12mR^2$); $F$ en N y $t$ en s; $\mu_s=\mu_k=0{,}3$; $g=9{,}8$ m/s²; «puntos del centro» = puntos del eje, que se mueven como el cm.</p>
   <div class="box def datos"><span class="h">Datos</span>
     <ul>
       <li>Cilindro macizo: $m=30\ \text{kg}$, $R=600\ \text{mm}=0{,}600\ \text{m}$; $\mu_s=\mu_k=0{,}3$; $g=9{,}8\ \text{m/s}^2$</li>
@@ -31,8 +40,21 @@
   </ol>
   {{fig:grafica-de-la-friccion-necesaria-para-rodar-sin-}}
   <p><b>Resultado:</b> (a) $t=\sqrt{6\mu mg}=23{,}0$ s; (b) $a_{cm}=2\mu g=5{,}88$ m/s² (y $\alpha=9{,}80$ rad/s²); (c) $a_{cm}=0{,}178$ m/s², $\alpha=0{,}296$ rad/s² (con $g=9{,}81$: 23,0 s y 5,89 m/s²).</p>
+  <p><b>Resultado:</b> (a) $t=\sqrt{6\mu mg}=23{,}0$ s; (b) $a_{cm}=2\mu g=5{,}88$ m/s² (y $\alpha=9{,}80$ rad/s²); (c) $a_{cm}=0{,}178$ m/s², $\alpha=0{,}296$ rad/s².</p>
+  <div class="box tip"><span class="h">Comprobación</span>
+    <ul>
+      <li><b>Continuidad:</b> justo antes y después de deslizar, $a_{cm}=5{,}88$ m/s² (rodando y con fricción cinética) ✓.</li>
+      <li><b>A los 4 s:</b> $f=F/3=2{,}67$ N $\ll\mu_smg=88{,}2$ N: efectivamente rueda ✓ ($4\lt23$ s).</li>
+      <li><b>Unidades:</b> $t=\sqrt{6\mu mg}$ en segundos: $\sqrt{\text{N}}$ con $F=t^2/2$ (en N y s) ✓.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X4">P</span></div>
   <div class="recipe"><b>Receta:</b> fuerza variable en el centro de un cuerpo que rueda: resuelve primero <i>como si rodara</i> (te da la $f$ necesaria en función de $F$) y compara con $\mu_sn$; el instante en que se igualan es el del inicio del deslizamiento. Antes, rodadura ($a=R\alpha$); después, fricción cinética $\mu_kn$ y $a\ne R\alpha$.</div>
-  <div class="box warn"><span class="h">Error típico</span><p>Poner desde el principio $f=\mu mg$ (eso solo vale cuando ya desliza); fricción hacia delante; calcular (c) con fricción cinética sin comprobar que a los 4 s aún rueda.</p></div>
+  <div class="box warn"><span class="h">Error típico</span>
+    <ul>
+      <li>Poner desde el principio $f=\mu mg$: eso solo vale cuando ya desliza.</li>
+      <li>Dibujar la fricción hacia delante.</li>
+      <li>Calcular (c) con fricción cinética sin comprobar que a los 4 s aún rueda.</li>
+    </ul></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): a) instante de deslizamiento (1) · b) aceleración al empezar a deslizar (1) · c) $a_{cm}$ y $\alpha$ a los 4 s (1). Dentro de cada apartado suele valorarse en este orden:</p>

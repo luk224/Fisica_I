@@ -1,5 +1,15 @@
 <p class="enun">Un acróbata de 60 kg se encuentra al final de una barra delgada y uniforme que está inicialmente en reposo sobre una superficie horizontal lisa. El otro extremo de la barra está unido a un eje fijado al suelo que permite el giro. La masa de la barra es 10 kg y su longitud 3 m. El acróbata salta en dirección horizontal, perpendicular a la barra, con una velocidad de módulo 10 m/s respecto a la superficie lisa. Obtenga: (a) la velocidad angular de la barra tras el salto; (b) la energía cinética del sistema inmediatamente después del salto; (c) ¿de dónde proviene la energía? Considere $I=\tfrac13m_br^2$ para la barra respecto a su eje de giro.</p>
 {{fig:x5-planteamiento}}
+  <div class="box intu"><span class="h">Idea física</span>
+    <p>El acróbata salta y la barra queda girando al revés, como el retroceso de un arma. Durante el salto el eje del suelo ejerce una fuerza desconocida, pero la ejerce <b>en el eje</b>: su torca respecto al eje es cero. Por eso se conserva el momento angular respecto al eje, aunque no la cantidad de movimiento lineal.</p>
+    <p>Antes todo estaba en reposo ($L=0$): después, el momento angular del acróbata y el de la barra tienen que ser iguales y opuestos.</p> <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X5">P</span></div>
+  <div class="box def"><span class="h">Repaso exprés (por si hace años que no lo ves)</span>
+    <ul>
+      <li><b>Momento angular de una partícula</b> respecto a un eje: $L=m\,v\,r$ si la velocidad es perpendicular al radio.</li>
+      <li><b>De un sólido que gira:</b> $L=I\omega$; barra por un extremo: $I=\tfrac13m_bL_b^2$.</li>
+      <li><b>Energía cinética de un sistema:</b> suma de la de cada parte, $\tfrac12mv^2+\tfrac12I\omega^2$.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X5">P</span></div>
   <div class="box def datos"><span class="h">Datos</span>
     <ul>
       <li>Acróbata: $m=60\ \text{kg}$, salta con $v=10\ \text{m/s}$ respecto al suelo, a $r=3\ \text{m}$ del eje</li>
@@ -12,7 +22,7 @@
       <li>Base: $\vec L=\vec r\times m\vec v$ ⇒ partícula en movimiento lineal: $L=m\,v\,r$ (velocidad perpendicular al radio)</li>
       <li>Sólido que gira: $L=I\,\omega$; barra por su extremo: $I=\tfrac13m_bL_b^2$</li>
       <li>Energía cinética: $E_c=\tfrac12mv^2+\tfrac12I\omega^2$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $L_\text{antes}$ momento angular justo antes; $L_\text{ac}$ momento angular del acróbata; $m$ masa del acróbata; $v$ rapidez del acróbata respecto al suelo; $r$ distancia del acróbata al eje (longitud de la barra, 3 m); $I$ momento de inercia respecto al eje de giro; $m_{b}$ masa de la barra; $L_{b}$ longitud de la barra; $L_\text{barra}$ momento angular de la barra; $\omega$ velocidad angular; $E_{c}$ energía cinética; $p_\text{ac}$ cantidad de movimiento del acróbata; $p_{b}$ cantidad de movimiento del centro de la barra; $L_\text{después}$ momento angular justo después; $L$ momento angular respecto al eje; $L_{z}$ componente z del momento angular; $p$ cantidad de movimiento lineal.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $L_\text{antes}$ momento angular justo antes; $L_\text{ac}$ momento angular del acróbata; $m$ masa del acróbata; $v$ rapidez del acróbata respecto al suelo; $r$ distancia del acróbata al eje (longitud de la barra, 3 m); $I$ momento de inercia respecto al eje de giro; $m_{b}$ masa de la barra; $L_{b}$ longitud de la barra; $L_\text{barra}$ momento angular de la barra; $\omega$ velocidad angular; $E_{c}$ energía cinética; $p_\text{ac}$ cantidad de movimiento del acróbata; $p_{b}$ cantidad de movimiento del centro de la barra; $L$ momento angular respecto al eje; $L_\text{después}$ momento angular justo después; $L_{z}$ componente z del momento angular; $p$ cantidad de movimiento lineal.</p></div>
   <ol class="steps">
     <li><b>Qué se conserva.</b> Sistema = acróbata + barra. El eje fijo da una fuerza desconocida durante el salto.
       <span class="por">Esa fuerza actúa <i>en el eje</i>: su torca respecto al eje es cero. Peso y normal son verticales (sin torca respecto al eje vertical). Luego $L_z$ se conserva. La cantidad de movimiento lineal <b>no</b> se conserva (el eje la cambia).</span></li>
@@ -35,8 +45,21 @@
   </ol>
   {{fig:vista-desde-arriba-de-una-barra-con-eje-en-un-ex}}
   <p><b>Resultado:</b> (a) $\omega=60$ rad/s (sentido opuesto al del acróbata); (b) $E_c=5{,}7\times10^4$ J; (c) del trabajo interno (muscular) del acróbata.</p>
+  <p><b>Resultado:</b> (a) $\omega=60$ rad/s (sentido opuesto al del acróbata); (b) $E_c=5{,}7\times10^4$ J; (c) del trabajo interno (muscular) del acróbata.</p>
+  <div class="box tip"><span class="h">Comprobación</span>
+    <ul>
+      <li><b>Momento angular:</b> $1800-30(60)=0$ ✓.</li>
+      <li><b>Energía:</b> el reparto es $3000$ J (acróbata) y $54\,000$ J (barra): el $95\ \%$ se lo lleva la barra, que tiene menos inercia que el movimiento lineal equivalente ✓ ($E_c=L^2/2I$).</li>
+      <li><b>Cantidad de movimiento:</b> $600$ y $900$ kg$\cdot$m/s opuestos: la diferencia es el impulso del eje ✓.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X5">P</span></div>
   <div class="recipe"><b>Receta:</b> si hay un eje fijo que da fuerzas desconocidas durante un choque, salto o empujón, toma momentos <b>respecto a ese eje</b>: la torca del eje es cero y $L$ se conserva aunque $\vec p$ no. Partícula: $L=mvl$; sólido: $L=I\omega$; cuidado con los signos.</div>
-  <div class="box warn"><span class="h">Error típico</span><p>Conservar la cantidad de movimiento lineal (el eje la cambia); usar $\tfrac1{12}m_bL^2$ (eso es respecto al centro de la barra); pensar que la energía cinética también se conserva.</p></div>
+  <div class="box warn"><span class="h">Error típico</span>
+    <ul>
+      <li>Conservar la cantidad de movimiento lineal (el eje la cambia).</li>
+      <li>Usar $\tfrac1{12}m_bL^2$ (eso es respecto al centro de la barra).</li>
+      <li>Pensar que la energía cinética también se conserva (sale del trabajo muscular).</li>
+    </ul></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): a) $\omega$ (1) · b) energía cinética (1) · c) origen de la energía (1). Dentro de cada apartado suele valorarse en este orden:</p>

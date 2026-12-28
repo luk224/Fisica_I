@@ -1,5 +1,15 @@
 <p class="enun">Se deja caer un cilindro sólido de masa $m$ y radio $r$ por una superficie inclinada que forma un ángulo de 50° con la horizontal. (a) Calcular el valor mínimo del coeficiente de fricción estática entre la superficie del cilindro y la de la rampa para que ruede sin deslizamiento. (b) Calcular la aceleración lineal del primer cilindro si cae rodando como en el apartado anterior, sabiendo que su masa es 1 kg y su radio 0,5 m. (c) ¿Qué pasaría si en lugar de un cilindro macizo fuera uno hueco con la misma masa concentrada en la superficie y el coeficiente de fricción calculado en (a)? ¿Rodaría también sin deslizamiento? Considere $g=9{,}81$ m/s², $I_{cilindro}=\tfrac12mr^2$, $I_{hueco}=mr^2$.</p>
 {{fig:x1-planteamiento}}
+  <div class="box intu"><span class="h">Idea física</span>
+    <p>Un cilindro que baja rodando por una rampa tiene dos movimientos acoplados: el del centro de masa y el de giro. Lo que lo hace girar es el <b>rozamiento estático</b> en el punto de contacto, que vale solo lo necesario para que no patine (no $\mu_sn$, que es su tope).</p>
+    <p>Cuanto más cuesta girar el cuerpo (mayor momento de inercia), más rozamiento hace falta y más lento baja. Por eso el cilindro hueco necesita más rozamiento que el macizo y, si no lo tiene, resbala.</p> <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X1">P</span></div>
+  <div class="box def"><span class="h">Repaso exprés (por si hace años que no lo ves)</span>
+    <ul>
+      <li><b>Momento de inercia</b> de un cilindro macizo: $\tfrac12mr^2$; de uno hueco con la masa en la superficie: $mr^2$. Se escribe $I=c\,mr^2$ con $c=\tfrac12$ o $1$.</li>
+      <li><b>Rodar sin deslizar:</b> $a_{cm}=r\alpha$. <b>Fricción estática:</b> $f\le\mu_sn$.</li>
+      <li><b>Peso en una rampa de $\theta$:</b> componente a lo largo $mg\sin\theta$ y perpendicular $mg\cos\theta=n$.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X1">P</span></div>
   <div class="box def datos"><span class="h">Datos</span>
     <ul>
       <li>Cilindro: $\theta=50^\circ$; $g=9{,}81\ \text{m/s}^2$; macizo $I=\tfrac12mr^2$, hueco $I=mr^2$</li>
@@ -13,7 +23,7 @@
       <li>Rodar sin deslizar: $a_{cm}=r\,\alpha$</li>
       <li>Momentos de inercia: cilindro macizo $I=\tfrac12mr^2$; cilindro hueco $I=mr^2$</li>
       <li>Fricción estática: $f\le\mu_s\,n$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $n$ fuerza normal; $m$ masa; $g$ aceleración de la gravedad; $\theta$ ángulo de la rampa con la horizontal (50°); $f$ fuerza de fricción (en el punto de contacto); $a_\text{cm}$ aceleración del centro de masa; $r$ distancia al eje de giro o al punto considerado (radio); $\alpha$ aceleración angular; $\mu_{s}$ coeficiente de fricción estática; $I_\text{cilindro}$ momento de inercia del cilindro macizo; $I_\text{hueco}$ momento de inercia del cilindro hueco; $I$ momento de inercia respecto al eje de giro; $F_{x}$ componente x de la fuerza; $\tau_\text{cm}$ torca respecto al centro de masa; $I_\text{cm}$ momento de inercia respecto al eje que pasa por el centro de masa; $x$ eje paralelo a la rampa, positivo rampa abajo; $y$ eje perpendicular a la rampa; $\mu_{k}$ coeficiente de fricción cinética; $\mu_{s,min}$ coeficiente de fricción estática mínimo para rodar sin resbalar.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $n$ fuerza normal; $m$ masa; $g$ aceleración de la gravedad; $\theta$ ángulo de la rampa con la horizontal (50°); $f$ fuerza de fricción (en el punto de contacto); $a_\text{cm}$ aceleración del centro de masa; $r$ distancia al eje de giro o al punto considerado (radio); $\alpha$ aceleración angular; $\mu_{s}$ coeficiente de fricción estática; $I_\text{cilindro}$ momento de inercia del cilindro macizo; $I_\text{hueco}$ momento de inercia del cilindro hueco; $I$ momento de inercia respecto al eje de giro; $c$ coeficiente del momento de inercia, $I_{cm}=cMR^2$; $F_{x}$ componente x de la fuerza; $\tau_\text{cm}$ torca respecto al centro de masa; $I_\text{cm}$ momento de inercia respecto al eje que pasa por el centro de masa; $x$ eje paralelo a la rampa, positivo rampa abajo; $y$ eje perpendicular a la rampa; $\mu_{k}$ coeficiente de fricción cinética; $\mu_{s,min}$ coeficiente de fricción estática mínimo para rodar sin resbalar; $h$ altura; $v$ rapidez; $a$ aceleración.</p></div>
   <ol class="steps">
     <li><b>Dibujo y ejes.</b> Eje $x$ rampa abajo, eje $y$ perpendicular a la rampa. Fuerzas: peso $mg$, normal $n$ y fricción $f$ rampa arriba.
       <span class="por">$f$ es la única fuerza con torca respecto al cm (peso y normal pasan por él). Rampa arriba, porque frena el punto de contacto y así hace girar al cilindro.</span></li>
@@ -37,8 +47,21 @@
   </ol>
   {{fig:cilindro-macizo-en-una-rampa-de-50-grados-con-el}}
   <p><b>Resultado:</b> (a) $\mu_{s,min}=\tfrac13\tan50^\circ=0{,}397$; (b) $a_{cm}=\tfrac23g\sin50^\circ=5{,}01$ m/s²; (c) no: el hueco necesita $\mu_s\ge0{,}596$ y resbala.</p>
+  <p><b>Resultado:</b> (a) $\mu_{s,min}=\tfrac13\tan50^\circ=0{,}397$; (b) $a_{cm}=\tfrac23g\sin50^\circ=5{,}01$ m/s²; (c) no: el hueco necesita $\mu_s\ge0{,}596$ y resbala.</p>
+  <div class="box tip"><span class="h">Comprobación</span>
+    <ul>
+      <li><b>Por energía:</b> $mgh=\tfrac12mv^2(1+c)\Rightarrow a=\dfrac{g\sin\theta}{1+c}$: con $c=\tfrac12$, $\tfrac23g\sin\theta$ ✓; con $c=1$, $\tfrac12g\sin\theta$ ✓.</li>
+      <li><b>Segunda ley:</b> $mg\sin\theta-f=7{,}51-2{,}50=5{,}01$ N $=ma_{cm}$ ✓ (con $m=1$ kg).</li>
+      <li><b>Orden de magnitud:</b> $a_{cm}=5{,}01\lt g\sin50^\circ=7{,}51$ m/s² (un bloque sin fricción): parte de la energía va a girar; y el hueco ($3{,}76$ m/s²) baja más despacio que el macizo ✓.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X1">P</span></div>
   <div class="recipe"><b>Receta:</b> cuerpo que rueda por una rampa: DCL → $\sum F=ma_{cm}$ a lo largo de la rampa, $\sum\tau_{cm}=I_{cm}\alpha$ (solo la fricción da torca), $a_{cm}=R\alpha$. Con $I=cMR^2$: $a_{cm}=\dfrac{g\sin\theta}{1+c}$, $f=\dfrac{c}{1+c}Mg\sin\theta$, $\mu_{s,min}=\dfrac{c}{1+c}\tan\theta$.</div>
-  <div class="box warn"><span class="h">Error típico</span><p>Poner $f=\mu_sn$ desde el principio (la fricción estática vale lo que haga falta; $\mu_sn$ es solo su <i>máximo</i>); dibujar la fricción rampa abajo; olvidar que el hueco, al tener más $I$, necesita <i>más</i> fricción.</p></div>
+  <div class="box warn"><span class="h">Error típico</span>
+    <ul>
+      <li>Poner $f=\mu_sn$ desde el principio: la fricción estática vale lo que haga falta; $\mu_sn$ es solo su <i>máximo</i>.</li>
+      <li>Dibujar la fricción rampa abajo.</li>
+      <li>Olvidar que el hueco, al tener más $I$, necesita <i>más</i> fricción.</li>
+    </ul></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): a) $\mu_s$ mínimo (1) · b) aceleración (1) · c) cilindro hueco (1). Dentro de cada apartado suele valorarse en este orden:</p>
