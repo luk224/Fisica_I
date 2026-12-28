@@ -1,5 +1,15 @@
 <p class="enun">Sea un cohete que se lanza verticalmente al espacio. Se supone que en el ascenso vertical la aceleración de la gravedad va variando siguiendo la ley $g=g_0-k_3t$, siendo $g_0$ la aceleración de la gravedad en la superficie y $t$ el tiempo. Durante los 10 primeros segundos, la fuerza impulsora del cohete viene dada por la expresión $F_1=k_1M$, donde $M$ es la masa del cohete, variable al ir consumiendo el combustible. Tras esos 10 primeros segundos, la fuerza impulsora pasa a regirse por la expresión $F_2=k_2M$. Calcular la altura alcanzada tras 60 segundos de ascenso sabiendo que $g_0=10$ m/s², $k_1=20$ m/s², $k_2=15$ m/s², $k_3=0{,}1$ m/s³. (3 puntos.)</p>
 {{fig:x4-planteamiento}}
+  <div class="box intu"><span class="h">Idea física</span>
+    <p>La «fuerza impulsora» del cohete ya viene dada como $kM$: es proporcional a su masa. Al escribir la segunda ley, la masa $M$ (que va variando) se <b>cancela</b>: la aceleración queda como $k$ menos la gravedad, y solo depende del tiempo.</p>
+    <p>Después es cinemática por integración: dos tramos (empuje con $k_1$ y con $k_2$), integrando la aceleración dos veces y <b>empalmando</b> velocidad y posición en $t=10$ s.</p> <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X4">P</span></div>
+  <div class="box def"><span class="h">Repaso exprés (por si hace años que no lo ves)</span>
+    <ul>
+      <li><b>Aceleración variable:</b> $v=\int a\,dt$ y $y=\int v\,dt$, con condiciones iniciales en cada tramo.</li>
+      <li><b>Empalme:</b> $v$ e $y$ son continuas: al cambiar el empuje no saltan (la aceleración sí).</li>
+      <li><b>Gravedad variable:</b> $g(t)=g_0-k_3t$; a los $60$ s vale $10-6=4$ m/s².</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X4">P</span></div>
   <div class="box def datos"><span class="h">Datos</span>
     <ul>
       <li>$g=g_0-k_3t$ con $g_0=10\ \text{m/s}^2$ y $k_3=0{,}1\ \text{m/s}^3$</li>
@@ -11,7 +21,7 @@
       <li>Ecuación del cohete con peso (+$y$ arriba): $M\dfrac{dv}{dt}=F-Mg$, con $F=kM$ ⇒ $\dfrac{dv}{dt}=k-g(t)$</li>
       <li>Gravedad variable: $g=g_0-k_3t$</li>
       <li>Integrales: $v=\int a\,dt$, $y=\int v\,dt$; empalme de $v$ e $y$ en $t=10$ s</li>
-    </ul>    <p class="donde"><b>Donde:</b> $M$ masa del cohete (variable); $v$ velocidad del cohete; $t$ tiempo; $k$ constante de la fuerza impulsora $F=kM$ (empuje por unidad de masa, en m/s²); $g$ aceleración de la gravedad; $a$ aceleración; $g_{0}$ aceleración de la gravedad en la superficie; $k_{3}$ constante de la ley $g=g_0-k_3t$; $a_{1}$ aceleración del cohete en la fase 1 (0 a 10 s); $y$ altura del cohete; $a_{2}$ aceleración del cohete en la fase 2 (después de 10 s); $F_{1}$ fuerza impulsora en la fase 1; $k_{1}$ valor de $k$ durante los 10 primeros segundos; $F_{2}$ fuerza impulsora en la fase 2; $k_{2}$ valor de $k$ después de los 10 primeros segundos; $F$ fuerza impulsora (empuje); $v_\text{esc}$ velocidad de escape de los gases (relativa al cohete).</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $M$ masa del cohete (variable); $v$ velocidad del cohete; $t$ tiempo; $k$ constante de la fuerza impulsora $F=kM$ (empuje por unidad de masa, en m/s²); $g$ aceleración de la gravedad; $a$ aceleración; $g_{0}$ aceleración de la gravedad en la superficie; $k_{3}$ constante de la ley $g=g_0-k_3t$; $a_{1}$ aceleración del cohete en la fase 1 (0 a 10 s); $y$ altura del cohete; $a_{2}$ aceleración del cohete en la fase 2 (después de 10 s); $F_{1}$ fuerza impulsora en la fase 1; $k_{1}$ valor de $k$ durante los 10 primeros segundos; $F_{2}$ fuerza impulsora en la fase 2; $k_{2}$ valor de $k$ después de los 10 primeros segundos; $F$ fuerza impulsora (empuje); $v_\text{esc}$ velocidad de escape de los gases (relativa al cohete); $v_{0}$ velocidad inicial; $m_{0}$ masa inicial; $m$ masa.</p></div>
   <ol class="steps">
     <li><b>«Fuerza impulsora».</b> Es el empuje $F=-v_{esc}\,dM/dt$, que aquí ya es $kM$. No hace falta $v_{esc}$.</li>
     <li><b>La masa se cancela:</b>
@@ -34,8 +44,22 @@
   </ol>
 {{fig:rapidez-del-cohete-en-funcion-del-tiempo-con-el-}}
   <p><b>Resultado:</b> $y(60\ \text{s})=15\,350$ m (con $v=530$ m/s en ese instante).</p>
+  <p><b>Resultado:</b> $y(60\ \text{s})=15\,350$ m (con $v=530$ m/s en ese instante).</p>
+  <div class="box tip"><span class="h">Comprobación</span>
+    <ul>
+      <li><b>Unidades:</b> $k$ en m/s², $k_3t$ en m/s², $y$ en m ✓.</li>
+      <li><b>Signo de $a$:</b> $a\gt0$ en todo el intervalo, luego el cohete siempre sube; $v(60)=530$ m/s.</li>
+      <li><b>Orden de magnitud:</b> la velocidad media es $15\,350/60=256$ m/s, algo menor que la mitad de $v(60)=530$ m/s (265 m/s) porque la aceleración crece ✓.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X4">P</span></div>
   <div class="recipe"><b>Receta:</b> cohete con gravedad: $M\,dv/dt=F_{empuje}-Mg$; despeja $a(t)$, integra dos veces por tramos y empalma $v$ e $y$ en el cambio de régimen.</div>
-  <div class="recipe"><b>Error típico:</b> (1) olvidar el peso (saldría $a=k$); (2) tratar $g$ como constante; (3) reiniciar $v$ o $y$ a cero en $t=10$ s, o integrar la fase 2 desde $t=0$; (4) intentar usar $v-v_0=v_{esc}\ln(m_0/m)$, que aquí no sirve: no se da $v_{esc}$ y esa fórmula no incluye la gravedad.</div>
+  <div class="box warn"><span class="h">Error típico</span>
+    <ul>
+      <li>Olvidar el peso (saldría $a=k$).</li>
+      <li>Tratar $g$ como constante.</li>
+      <li>Reiniciar $v$ o $y$ a cero en $t=10$ s, o integrar la fase 2 desde $t=0$.</li>
+      <li>Usar $v-v_0=v_{esc}\ln(m_0/m)$: no se da $v_{esc}$ y esa fórmula no incluye la gravedad.</li>
+    </ul></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): una sola pregunta: altura a los 60 s. Dentro de cada apartado suele valorarse en este orden:</p>

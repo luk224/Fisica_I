@@ -1,5 +1,15 @@
 <p class="enun">Un resorte de masa despreciable y constante elástica $k=500$ N/m cuelga verticalmente y de su extremo inferior cuelga una bandeja de 0,5 kg. Se deja caer sobre la bandeja una masa deformable de 1 kg desde una altura de 0,5 m. Suponiendo que el impacto de la masa sobre la bandeja es perfectamente inelástico y que el sistema queda en movimiento armónico simple vertical, calcula: a) la velocidad de la bandeja y la masa justo después del impacto; b) la amplitud del movimiento posterior; c) el periodo de ese movimiento. (3 puntos.)</p>
 {{fig:x3-planteamiento}}
+  <div class="box intu"><span class="h">Idea física</span>
+    <p>Tres etapas encadenadas, cada una con su ley: <b>caída libre</b> (energía), <b>choque</b> (cantidad de movimiento, porque dura un instante) y <b>oscilación</b> posterior (energía o movimiento armónico).</p>
+    <p>El punto delicado es que el choque ocurre cuando la bandeja está en su posición de equilibrio <i>antiguo</i>, no en el del conjunto: por eso la amplitud no es solo $V/\omega$.</p> <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X3">P</span></div>
+  <div class="box def"><span class="h">Repaso exprés (por si hace años que no lo ves)</span>
+    <ul>
+      <li><b>Choque totalmente inelástico:</b> los dos cuerpos quedan unidos: $mv_0=(m+M)V$. Se pierde energía cinética, así que no se puede aplicar la energía a través del choque.</li>
+      <li><b>Equilibrio de un resorte vertical:</b> $k\,y_e=(\text{masa})\,g$; con más masa, el equilibrio baja.</li>
+      <li><b>MAS:</b> $T=2\pi\sqrt{M_{total}/k}$; la amplitud se mide desde el equilibrio del <i>conjunto</i>.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X3">P</span></div>
 {{fig:niveles-de-la-bandeja-colgada-del-resorte-longit}}
   <div class="box def datos"><span class="h">Datos</span>
     <ul>
@@ -13,7 +23,7 @@
       <li>Choque totalmente inelástico (base: $\vec P$ conservada con los dos cuerpos unidos ⇒) $m\,v_0=(m+M)\,V$</li>
       <li>Energía con resorte vertical: $\tfrac12(m+M)V^2+(m+M)g\,d=\tfrac12k\big[(y_0+d)^2-y_0^2\big]$</li>
       <li>Equilibrio del resorte: $y_e=\dfrac{(\text{masa})\,g}{k}$; MAS: $T=2\pi\sqrt{\dfrac{m+M}{k}}$, $\omega=\sqrt{\dfrac{k}{m+M}}$</li>
-    </ul>    <p class="donde"><b>Donde:</b> $m$ masa que cae (1 kg); $g$ aceleración de la gravedad; $h$ altura de caída (0,5 m); $v_{0}$ rapidez de la masa justo antes del choque; $M$ masa de la bandeja (0,5 kg); $V$ velocidad del conjunto justo después del choque; $y_{0}$ estiramiento del resorte con solo la bandeja; $k$ constante del resorte; $y_{e}$ estiramiento de equilibrio con bandeja y masa; $x_{0}$ distancia entre la posición tras el choque y el nuevo equilibrio; $d$ distancia que baja desde el impacto hasta el punto más bajo; $A$ amplitud del movimiento; $\omega$ velocidad angular; $T$ periodo; $\pi$ número π (3,1416…); $P$ cantidad de movimiento total del sistema; $v$ velocidad.</p></div>
+    </ul>    <p class="donde"><b>Donde:</b> $m$ masa que cae (1 kg); $g$ aceleración de la gravedad; $h$ altura de caída (0,5 m); $v_{0}$ rapidez de la masa justo antes del choque; $M$ masa de la bandeja (0,5 kg); $V$ velocidad del conjunto justo después del choque; $y_{0}$ estiramiento del resorte con solo la bandeja; $k$ constante del resorte; $y_{e}$ estiramiento de equilibrio con bandeja y masa; $x_{0}$ distancia entre la posición tras el choque y el nuevo equilibrio; $d$ distancia que baja desde el impacto hasta el punto más bajo; $A$ amplitud del movimiento; $\omega$ velocidad angular; $T$ periodo; $\pi$ número π (3,1416…); $M_\text{total}$ masa de la bandeja (0,5 kg) total; $P$ cantidad de movimiento total del sistema; $v$ velocidad.</p></div>
   <ol class="steps">
     <li><b>Tres etapas, tres leyes.</b> Caída libre ⇒ energía; choque instantáneo ⇒ cantidad de movimiento; oscilación posterior ⇒ energía (o MAS). 
       <span class="por">No se puede usar la energía a través del choque: en un choque totalmente inelástico se pierde energía cinética.</span></li>
@@ -37,8 +47,21 @@
       <span class="por">$T$ no depende de $g$ ni de la amplitud.</span></li>
   </ol>
   <p><b>Resultado:</b> a) $V=2{,}09$ m/s (hacia abajo); b) $A=0{,}116$ m; c) $T=0{,}344$ s. (Con $g=9{,}81$ salen las mismas cifras.)</p>
-  <div class="recipe"><b>Receta:</b> «cae–choca–oscila»: energía hasta el choque, cantidad de movimiento en el choque, energía (o MAS respecto al <i>nuevo</i> equilibrio) después. La amplitud se mide desde el equilibrio del conjunto, no desde donde ocurre el choque.</div>
-  <div class="recipe"><b>Error típico:</b> (1) usar la energía a través del choque ($mgh=\tfrac12(m+M)V^2$); (2) tomar como amplitud $V/\omega=0{,}114$ m, olvidando que el choque ocurre fuera del nuevo equilibrio; (3) usar solo $M$ o solo $m$ en el periodo.</div>
+  <p><b>Resultado:</b> a) $V=2{,}09$ m/s (hacia abajo); b) $A=0{,}116$ m; c) $T=0{,}344$ s.</p>
+  <div class="box tip"><span class="h">Comprobación</span>
+    <ul>
+      <li><b>Dos vías para $A$:</b> por energía ($d=0{,}1356$ m) y por MAS ($\sqrt{x_0^2+(V/\omega)^2}$) dan $0{,}116$ m ✓.</li>
+      <li><b>Energía perdida en el choque:</b> $4{,}90-3{,}27=1{,}63$ J, un tercio de la inicial.</li>
+      <li><b>Fuerza en el punto más bajo:</b> $k(y_0+d)=500(0{,}1454)=72{,}7$ N $\gt$ el peso $14{,}7$ N: el conjunto vuelve a subir ✓.</li>
+    </ul>
+    <span class="src" data-l="P" data-ref="Explicación propia sobre el ejercicio X3">P</span></div>
+  <div class="recipe"><b>Receta:</b> «cae–choca–oscila»: energía hasta el choque, cantidad de movimiento en el choque, energía (o MAS respecto al <i>nuevo</i> equilibrio) después.</div>
+  <div class="box warn"><span class="h">Error típico</span>
+    <ul>
+      <li>Usar la energía a través del choque ($mgh=\tfrac12(m+M)V^2$).</li>
+      <li>Tomar como amplitud $V/\omega=0{,}114$ m, olvidando que el choque ocurre fuera del nuevo equilibrio.</li>
+      <li>Usar solo $M$ o solo $m$ en el periodo.</li>
+    </ul></div>
 
   <div class="box tip"><span class="h">Cómo se reparte la puntuación</span><span class="src" data-l="P" data-ref="Reparto orientativo propio; el examen solo indica 3 puntos por problema">P</span>
     <p>Reparto orientativo (el enunciado solo fija 3 puntos): a) velocidad tras el impacto (1) · b) amplitud (1,3) · c) periodo (0,7). Dentro de cada apartado suele valorarse en este orden:</p>
