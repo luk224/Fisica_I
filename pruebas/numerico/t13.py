@@ -308,3 +308,6 @@ def comprobaciones(c):
     c('pagina', 'error 2: v del fallo (1e4)', sp.sqrt(G * mT / 8.9e5) / 1e4, 1); c('pagina', 'error 2: v (1e3)', sp.sqrt(G * mT / 7.26e6) / 1e3, 2)
     c('pagina', 'error 3: v del fallo (1e3)', sp.sqrt(G * 6.42e23 / 3.39e6) / 1e3, 2); c('pagina', 'error 3: v (1e3)', sp.sqrt(2 * G * 6.42e23 / 3.39e6) / 1e3, 2)
     c('pagina', 'error 4: g_ec', 3.727 - 0.0171, 3); c('pagina', 'error 4: del fallo', 3.727 + 0.0171, 3)
+    # ---- cierre de los ejercicios reescritos (comprobaciones)
+    c('x1', 'Marte/Tierra %', 100 * 3.727 / 9.81, 0)
+    c('x1', 'Titan/Tierra %', 100 * 1.364 / 9.81, 0)

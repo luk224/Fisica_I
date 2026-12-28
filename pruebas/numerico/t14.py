@@ -233,3 +233,6 @@ def comprobaciones(c):
     c('pagina', 'error 1: del fallo', 42.5 * (2.54 / 1.30 - 1), 1); c('pagina', 'error 1: m', 42.5 * ((2.54 / 1.30) ** 2 - 1), 0)
     c('pagina', 'error 3: x', 10.0 / sp.sqrt(2), 2)
     c('pagina', 'error 4: I del fallo (1e3)', 1.80 * 9.80 * 0.200 * (120 / (2 * sp.pi)) ** 2 / 1e3, 2); c('pagina', 'error 4: I', 1.80 * 9.80 * 0.200 * (1.20 / (2 * sp.pi)) ** 2, 3)
+    # ---- cierre de los ejercicios reescritos (comprobaciones)
+    c('x1', 'a max', (500 / 1.5) * 0.116, 1)
+    c('x1', 'omega T', 18.26 * 0.344, 2)
